@@ -1671,14 +1671,14 @@ Guided journey for a working codebase grown slow and tangled: measure before opt
 
 Want to go deeper with skills — how they work, how to create your own, and what's available across the community?
 
-**[The Skills Ecosystem](https://developertoolkit.ai/en/shared-workflows/skills-ecosystem/)** on [Developer Toolkit](https://developertoolkit.ai/) covers everything you need:
+**[Agent Skills Engineering Guide](https://developertoolkit.ai/en/ecosystem/skills/)** on [AI Developer Toolkit](https://developertoolkit.ai/en/) covers everything you need:
 
-- **How skills work** — persistent, markdown-based instructions that load automatically at the start of every AI coding session
-- **The skills marketplace** — browse 200+ community skills across categories at [skills.sh](https://skills.sh)
-- **Creating your own skills** — write custom skills encoding your team's conventions, framework patterns, and workflow instructions
-- **Cross-tool support** — skills work across Claude Code, Cursor, and Codex
+- **How progressive disclosure works** — lightweight `SKILL.md` frontmatter triggers that load procedural instructions on demand without bloating context
+- **The skills marketplace & vetting** — browse and pin community skills safely across repositories
+- **Audit your harness** — run [`npx @wondelai/harness-audit`](https://developertoolkit.ai/en/harness-audit/) across 30 deterministic checks for `AGENTS.md`, permissions, hooks, and test oracles
+- **Cross-tool comparisons** — side-by-side matrices for [Cursor vs Claude Code](https://developertoolkit.ai/en/compare/cursor-vs-claude-code/) and [Claude Code vs Codex](https://developertoolkit.ai/en/compare/claude-code-vs-codex/)
 
-Developer Toolkit is a comprehensive learning platform for mastering AI-assisted coding, with 350+ tutorials, 80+ copy-paste recipes, and weekly updates tracking tool evolution.
+[AI Developer Toolkit](https://developertoolkit.ai/en/) publishes 140+ free open guides per language (English & Polish) and an [8-book AI Engineering Library](https://developertoolkit.ai/en/books/) on Cursor, Claude Code, and OpenAI Codex.
 
 ---
 
