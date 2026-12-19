@@ -2,7 +2,7 @@
 
 ## Repository Purpose
 
-This is a collection of 66 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents. Skills provide specialized domain knowledge and frameworks for specific use cases (UX design, marketing, product strategy, sales, operations, positioning, virality, code quality, systems architecture, etc.). Fourteen of them are **metaskills** — guided journeys that orchestrate the other skills step by step toward a goal.
+This is a collection of 67 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents. Skills provide specialized domain knowledge and frameworks for specific use cases (UX design, marketing, product strategy, sales, operations, positioning, virality, code quality, systems architecture, etc.). Fifteen of them are **metaskills**: fourteen guided journeys that orchestrate the other skills step by step toward a goal, and `hillclimb`, a quality loop that scores what an agent creates against the other skills' rubrics and improves it round by round.
 
 ## Repository Structure
 
@@ -65,6 +65,10 @@ Skills adapted from a non-book source (a public style guide or standard, e.g. `t
 
 The 14 metaskills (create/improve/grow × business/website/app, improve-code-quality, remove-technical-debt, design-code-architecture, conversion-optimization, architecture-optimization) are **orchestrators, not book skills** — do not force-fit the book template above (no Scoring, Further Reading, or About the Author). Their SKILL.md sections, in order: intro → `## Core Principle` (the journey's sequencing law) → `## Journey Map` (Phase | Skill | Question it answers | Artifact) → `## Operating Rules` (rules 1–7 word-identical across all 14; rule 8 is the journey-specific guardrail) → `## Intake` → `## Phases` (each phase has six fields: Purpose, Brief (fallback), Invoke, Decide with the user, Artifact, Done when) → `## Optional Phases` → `## Common Mistakes` → `## Completing the Journey`. Descriptions follow a 5-sentence formula whose 4th sentence routes to sibling metaskills (negative triggers) — keep the routing mutually consistent when editing. Metaskills write UPPERCASE artifacts into the *user's project* `docs/` folder; the canonical skeletons and section headings live in [docs/ARTIFACT-REGISTRY.md](docs/ARTIFACT-REGISTRY.md) — artifact headings quoted in phases must match it, and each metaskill's `references/artifact-templates.md` copies the skeletons it creates. The two optimization metaskills (conversion-optimization, architecture-optimization) additionally ship `references/methods.md` — the full per-phase method — so they run standalone when no constituent skill is installed.
 
+### Hillclimb Format (the quality loop)
+
+`hillclimb` is the 15th metaskill and the only one that is not a guided journey: it has no Journey Map, Operating Rules, tracker, or `docs/` artifacts, and the journey contract above does not bind it. Its SKILL.md sections, in order: intro → `## Core Principle` → `## Scoring` → `## Stakes` → `## The Loop` (eight steps, each ending in **Done when**) → `## Judging` → `## Common Mistakes` → `## Quick Diagnostic` (audits the run, not the artifact) → `## About the Source` → `## Further Reading`. Three things stay in sync when editing it: the tier table in SKILL.md is the single source for targets, lens counts, and round limits (references quote it and never state a different number); the five Purpose rows live in SKILL.md only; and `references/lenses.md` routes artifact types to this repo's skills by slug, so a new skill whose Quick Diagnostic can judge a document, artifact, or UI gets a row there.
+
 ## Adding New Skills
 
 1. Create a new folder: `{skill-name}/`
@@ -77,6 +81,8 @@ The 14 metaskills (create/improve/grow × business/website/app, improve-code-qua
    - Add to "Copyright & Disclaimer" section
 5. Add the skill's path to `.claude-plugin/marketplace.json` under the appropriate plugin collection (add the `./skill-name` entry only — do **not** hand-pick a version; see Versioning Policy)
 6. Run `scripts/sync-ide-skills.sh` — regenerates the IDE mirrors (`.claude/.cursor/.windsurf/.pi/.agents`) **and** the plugin trees (`plugins/` + `.agents/plugins/` — Codex and Agent Plugins formats, including the `wondelai-skills` bundle). These are generated; never hand-edit them.
+7. If the skill's Quick Diagnostic can judge a document, artifact, or UI, add it to the routing table in `hillclimb/references/lenses.md`.
+8. Sync the landing site. The README links every skill to `https://skills.wondel.ai/skills/<slug>/`, and that page exists only after the skill is added to the `skills-landing` repo (`src/data/`, synced by hand) and the site is deployed from there with `bun run deploy`. Until then the link returns 404.
 
 ## Versioning Policy
 

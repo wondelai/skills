@@ -1,6 +1,6 @@
 # Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books
 
-66 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents — also packaged as spec-conformant [Agent Plugins](https://agent-plugins.org/): 52 expert frameworks from bestselling books and industry style guides, plus 14 **metaskills** — guided journeys that orchestrate them step by step to create, improve, or grow a business, website, or app, and to improve code quality, remove technical debt, design code architecture, optimize a conversion flow, or optimize an existing codebase. Each metaskill asks you the decision questions phase by phase and keeps its state in your project's `docs/` folder, so a journey survives across sessions. Browse all skills at [skills.wondel.ai](https://skills.wondel.ai/).
+67 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents — also packaged as spec-conformant [Agent Plugins](https://agent-plugins.org/): 52 expert frameworks from bestselling books and industry style guides, plus 15 **metaskills** that run them for you. Fourteen are guided journeys that orchestrate the frameworks step by step to create, improve, or grow a business, website, or app, and to improve code quality, remove technical debt, design code architecture, optimize a conversion flow, or optimize an existing codebase. Each journey asks you the decision questions phase by phase and keeps its state in your project's `docs/` folder, so it survives across sessions. The fifteenth, `hillclimb`, scores every document, artifact, or interface your agent creates 0-10 against the relevant frameworks and improves it round by round, with effort matched to how much the output matters. Browse all skills at [skills.wondel.ai](https://skills.wondel.ai/).
 
 ## Installation
 
@@ -20,7 +20,7 @@
 /plugin install team-motivation@wondelai-skills       # Drive (Autonomy, Mastery, Purpose)
 /plugin install code-craftsmanship@wondelai-skills    # Clean Code, Refactoring Patterns, Software Design Philosophy, Pragmatic Programmer, DDD, Working with Legacy Code, Google Docs Style, Harness Audit
 /plugin install systems-architecture@wondelai-skills  # DDIA, System Design, Clean Architecture, Release It!, High Performance Browser Networking
-/plugin install metaskills@wondelai-skills            # 14 guided journeys: create/improve/grow a business, website, or app + code quality, tech debt, architecture, conversion, optimization
+/plugin install metaskills@wondelai-skills            # 14 guided journeys: create/improve/grow a business, website, or app + code quality, tech debt, architecture, conversion, optimization; plus the hillclimb quality loop
 ```
 
 ### Via skills.sh
@@ -100,6 +100,9 @@ npx skills add wondelai/skills/remove-technical-debt --global
 npx skills add wondelai/skills/design-code-architecture --global
 npx skills add wondelai/skills/conversion-optimization --global
 npx skills add wondelai/skills/architecture-optimization --global
+
+# Quality loop — scores what your agent creates 0-10 and improves it to a stakes-based target
+npx skills add wondelai/skills/hillclimb --global
 ```
 
 ### Via OpenAI Codex
@@ -114,7 +117,7 @@ Codex adopted the same open `SKILL.md` standard, so every skill here works in Co
 The same collections also ship in the open [Agent Plugins](https://agent-plugins.org/) format (spec v1.0.0), so any conforming client can install them:
 
 - **Collection plugins** — each `plugins/<collection>/` directory is a self-contained Agent Plugin: a root `plugin.json` manifest plus real copies of its skills under `skills/` — the same 10 collections as the Claude marketplace.
-- **All-in-one bundle** — [`plugins/wondelai-skills/`](plugins/wondelai-skills/) is a single Agent Plugin containing all 66 skills.
+- **All-in-one bundle** — [`plugins/wondelai-skills/`](plugins/wondelai-skills/) is a single Agent Plugin containing all 67 skills.
 - **Installing** — the spec defines the package format; installation is client-specific. Clone this repo and point your client at a plugin directory (e.g. `plugins/marketing-cro` or `plugins/wondelai-skills`). The manifests are generated from [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) (single source of truth) by `scripts/generate-plugins.sh`.
 
 ## Available Skills
@@ -187,6 +190,7 @@ The same collections also ship in the open [Agent Plugins](https://agent-plugins
 | [design-code-architecture](https://skills.wondel.ai/skills/design-code-architecture/) | Guided journey: deliberate architecture for a new system | Orchestrates 8 skills, from clean-architecture to 37signals-way |
 | [conversion-optimization](https://skills.wondel.ai/skills/conversion-optimization/) | Guided journey: find, fix, and prove one leaking conversion flow | Orchestrates 6 skills, from lean-analytics to design-everyday-things |
 | [architecture-optimization](https://skills.wondel.ai/skills/architecture-optimization/) | Guided journey: make a working codebase measurably faster and cleaner | Orchestrates 8 skills, from working-with-legacy-code to pragmatic-programmer |
+| [hillclimb](https://skills.wondel.ai/skills/hillclimb/) | Quality loop: score any document, artifact, or interface 0-10, fix the biggest gap, repeat to a stakes-based target | Uses every relevant installed skill as a scoring lens; built-in rubrics when none fits |
 
 > **Looking for real-world scenarios?** See [EXAMPLES.md](EXAMPLES.md) for 96 copy-pasteable prompts organized by persona (founders, PMs, marketers, designers, sales, copywriters, solopreneurs) — including one for each guided journey.
 
@@ -1667,6 +1671,35 @@ Guided journey for a working codebase grown slow and tangled: measure before opt
 
 ---
 
+### [hillclimb](https://skills.wondel.ai/skills/hillclimb/)
+
+Quality loop for everything an agent creates: documents, artifacts, and interfaces. It scores the work 0-10 against the rubrics of every relevant installed skill, makes the highest-gain fix, re-scores, keeps only what scores higher, and stops at a target set by how much the output matters to its owner. A scratch note gets one read-through; a launch page gets every lens, an independent judge, and a restart when it plateaus.
+
+**About the method:** An original Wondel.ai method that applies hill-climbing search and the evaluator-optimizer loop to quality work. Four stakes signals (reach, consequence, permanence, lifespan) set one of four effort tiers. The scorecard is frozen before the first score, every verdict cites evidence, and a built-in Purpose lens keeps the loop pointed at the reader instead of the rubric. On important work an independent judge gives its own overall read of the result, and the score that counts is the lower of that read and the row score, so a page that merely has no defects cannot score itself to the top. In our blind test two independent judges ranked a hillclimbed launch page above the draft it started from (8 and 8.5 against 7.5 and 7); a critical-tier run took about 25 minutes and seven judge agents, which is why the tiers exist. It ships its own rubrics for documents, decks, UIs, landing pages, emails, and data, so it runs with no other skill installed.
+
+**Use when you need to:**
+- Have every document, page, deck, email, or screen your agent creates scored and improved before you see it
+- Know whether something is good enough to ship, with a score and the evidence behind it
+- Spend effort in proportion to stakes: two rounds on a team update, seven on a launch page
+- Get an independent read instead of the builder grading its own work
+- See what is still open and what it needs from you
+
+**Example prompts:**
+- *"Build the launch landing page for [product]. It goes to our whole list on Monday. Use hillclimb skill."*
+- *"Hillclimb this investor update before I send it: [paste]. Use hillclimb skill."*
+- *"Is this onboarding screen good enough to ship? Score it and fix what matters. Use hillclimb skill."*
+- *"Get this proposal to 8/10, two rounds at most. Use hillclimb skill."*
+
+**Make it automatic:** agents load a skill by themselves mostly for explicit requests like "score this". To run the loop on everything your agent creates, add one line to your `CLAUDE.md` or `AGENTS.md`:
+
+```
+After creating or substantially changing any document, artifact or interface, run the hillclimb skill on it before delivering.
+```
+
+In a ten-prompt test on Claude Haiku, the skill ran on one of the five requests it should handle with the description alone and on five of five with this line, and it stayed out of all five code tasks. The stakes tier keeps it cheap: a note only you will read gets one read-through and a one-line report.
+
+---
+
 ## Learn More: The Skills Ecosystem
 
 Want to go deeper with skills — how they work, how to create your own, and what's available across the community?
@@ -1684,7 +1717,7 @@ Want to go deeper with skills — how they work, how to create your own, and wha
 
 ## Work With Us
 
-These 66 skills are the open-source tip of what we do. **[Wondel.ai](https://skills.wondel.ai/work-with-us/)** builds custom Claude skills, agents, and MCP integrations — shipped to production, not demoed.
+These 67 skills are the open-source tip of what we do. **[Wondel.ai](https://skills.wondel.ai/work-with-us/)** builds custom Claude skills, agents, and MCP integrations — shipped to production, not demoed.
 
 - **Skill sprints** — a focused, eval-backed skill scoped and shipped fast
 - **Custom builds** — production AI systems combining skills, agents, and MCP integrations
@@ -1755,8 +1788,9 @@ The methodologies and frameworks referenced in these skills are the intellectual
 - **Lean Analytics**: Alistair Croll, Benjamin Yoskovitz
 - **Google Developer Documentation Style Guide**: Google LLC, adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **AI Developer Toolkit & Harness Audit Methodology**: Michal Jaskolski / Wondel.ai (MIT License, [developertoolkit.ai](https://developertoolkit.ai/en/ladder/)); Autonomy Ladder levels originated by Dan Shapiro
+- **Hillclimb quality loop**: Michal Jaskolski / Wondel.ai (MIT License)
 
-The 14 metaskills (create/improve/grow × business/website/app, improve-code-quality, remove-technical-debt, design-code-architecture, conversion-optimization, architecture-optimization) are orchestration workflows authored by Wondel.ai. They sequence and invoke the skills above; the frameworks they reference remain the intellectual property of the authors listed here.
+The 14 guided-journey metaskills (create/improve/grow × business/website/app, improve-code-quality, remove-technical-debt, design-code-architecture, conversion-optimization, architecture-optimization) are orchestration workflows authored by Wondel.ai. They sequence and invoke the skills above; the frameworks they reference remain the intellectual property of the authors listed here. The fifteenth metaskill, `hillclimb`, is an original Wondel.ai method; the frameworks it uses as scoring lenses remain the property of the same authors.
 
 These skills were created without directly copying or reproducing content from the original books or materials. They are based on:
 - Publicly available information about the methodologies

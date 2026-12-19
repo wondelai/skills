@@ -2475,6 +2475,56 @@ Use architecture-optimization skill.
 
 ---
 
+## Quality Loop (Hillclimb)
+
+One skill that runs the others as a scorecard. It scores what your agent just made, fixes the biggest gap, and repeats, with as many rounds as the output is worth.
+
+### Ship a Launch Page That Was Scored Before You Saw It
+
+> The page goes to your whole list on Monday. You want it built, judged by someone other than its builder, and improved until it holds up.
+
+**Prompt:**
+
+```
+Build the launch landing page for [product]: [paste positioning,
+offer, and the proof you actually have]. It goes out to our full
+list on Monday and the whole launch points at it.
+
+Then hillclimb it: score it against every relevant skill, fix the
+biggest gap first, and keep going until it reaches the target for
+something this important. Don't invent testimonials or numbers;
+ask me for what's missing. Show me the score round by round and
+what is still open.
+
+Use hillclimb skill.
+```
+
+**Skills used:** hillclimb (lenses for a landing page: cro-methodology, storybrand-messaging, refactoring-ui, web-typography, ux-heuristics, made-to-stick, high-perf-browser)
+
+---
+
+### Keep a Routine Update to Two Rounds
+
+> You write a status update every Friday. It should be clear, and it should not eat your afternoon.
+
+**Prompt:**
+
+```
+Write this week's status update for my team from these notes:
+[paste notes]. It's a routine update for people who know the
+project.
+
+Hillclimb it with effort that fits: tell me the stakes tier you
+picked, do no more rounds than it allows, and give me the score
+before and after in two lines.
+
+Use hillclimb skill.
+```
+
+**Skills used:** hillclimb (the Purpose lens plus one document lens)
+
+---
+
 ## Skill Index
 
 Quick reference showing where each skill appears in the examples above.
@@ -2546,3 +2596,4 @@ Quick reference showing where each skill appears in the examples above.
 | design-code-architecture | Guided Journeys |
 | conversion-optimization | Guided Journeys |
 | architecture-optimization | Guided Journeys |
+| hillclimb | Quality Loop (x2) |

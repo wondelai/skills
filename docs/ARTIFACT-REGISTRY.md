@@ -1,6 +1,6 @@
 # Metaskill Artifact Registry
 
-Canonical skeletons for the `docs/` artifacts that the 14 metaskills (create/improve/grow × business/website/app, improve-code-quality, remove-technical-debt, design-code-architecture, conversion-optimization, architecture-optimization) create and extend in a **user's project**. This file is maintainer-facing: it prevents drift between the 14 skills. Each metaskill ships the skeletons it *creates* in its own `references/artifact-templates.md`; for artifacts it only *extends*, the section headings below are the contract.
+Canonical skeletons for the `docs/` artifacts that the 14 guided-journey metaskills (create/improve/grow × business/website/app, improve-code-quality, remove-technical-debt, design-code-architecture, conversion-optimization, architecture-optimization) create and extend in a **user's project**. This file is maintainer-facing: it prevents drift between the 14 skills. Each metaskill ships the skeletons it *creates* in its own `references/artifact-templates.md`; for artifacts it only *extends*, the section headings below are the contract. The fifteenth metaskill, `hillclimb`, writes no `docs/` artifacts and is outside this registry.
 
 Rules every metaskill follows:
 
