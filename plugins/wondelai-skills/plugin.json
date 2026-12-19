@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wondelai-skills",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 67 skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, agent harnesses, and systems architecture, including 14 guided-journey metaskills that orchestrate them step by step and the hillclimb quality loop that scores and improves everything an agent creates",
   "author": {
     "name": "Wondel.ai",

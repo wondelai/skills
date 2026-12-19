@@ -1,6 +1,6 @@
 {
   "name": "metaskills",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Fourteen guided journeys that orchestrate the whole skill library step by step — create, improve, and grow a business, website, or app, plus improve code quality, remove technical debt, design code architecture, optimize a conversion flow, and optimize an existing codebase for speed and structure. Each journey invokes the right skills phase by phase, asks the user questions at every decision point, and records results as living documents in the project docs/ folder. Plus hillclimb, a quality loop that scores every document, artifact, or interface an agent creates 0-10 against the relevant skills and improves it round by round, with effort set by how much the output matters",
   "license": "MIT",
   "keywords": [
