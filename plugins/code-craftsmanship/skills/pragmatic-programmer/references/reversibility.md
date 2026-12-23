@@ -105,6 +105,7 @@ class MessageBroker(Protocol):
 # Current implementation (swappable)
 class KafkaMessageBroker:
     def __init__(self, bootstrap_servers: list[str]):
+        self.servers = bootstrap_servers
         self.producer = KafkaProducer(bootstrap_servers=bootstrap_servers)
 
     def publish(self, topic: str, message: dict) -> None:

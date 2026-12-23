@@ -252,6 +252,8 @@ If not qualified:
 | 4-6 | C-grade opportunity | Nurture, revisit in 30-60 days |
 | 0-3 | Not qualified | Disqualify, add to long-term nurture or remove |
 
+A 0 on any criterion blocks the handoff whatever the total: find out if it is unknown, disqualify if it is confirmed.
+
 ## When to Disqualify (and How to Do It Gracefully)
 
 ### Disqualification Criteria
@@ -280,7 +282,7 @@ Disqualify when:
 
 | Aspect | ANUM | BANT | MEDDIC |
 |--------|------|------|--------|
-| **Origin** | Predictable Revenue | IBM (1960s) | PTC (1990s) |
+| **Origin** | InsideSales.com, Ken Krogue (by 2013) | IBM (1960s) | PTC (1990s) |
 | **Best for** | SDR qualification (initial) | Simple, transactional sales | Complex enterprise sales |
 | **Lead with** | Authority | Budget | Metrics |
 | **Budget focus** | Last (need drives budget) | First (budget gates everything) | Implicit (Economic Buyer) |

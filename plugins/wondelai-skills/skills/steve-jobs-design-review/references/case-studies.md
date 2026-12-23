@@ -39,11 +39,11 @@ In a review, cases function as precedents: when a team resists a verdict ("we ca
 
 ## The original Mac's circuit board — back of the fence
 
-**What happened.** During the original Macintosh's development, Jobs reviewed the printed circuit board — a component no customer would ever see — and objected to how the lines and chips were laid out: "That part's really pretty… But look at the memory chips. That's ugly." When an engineer protested that nobody would see it, Jobs replied that *he* would see it, and invoked his father's standard: a great carpenter doesn't use plywood on the back of a cabinet. The team also signed their names on the inside of the case, "because real artists sign their work."
+**What happened.** During the original Macintosh's development, Jobs reviewed the printed circuit board — a component no customer would ever see — and objected to how the lines and chips were laid out: "That part's really pretty… But look at the memory chips. That's ugly." When an engineer protested that nobody would see it, Jobs replied that *he* would see it, and invoked his father's standard: a great carpenter doesn't use plywood on the back of a cabinet. He had a few boards made with a prettier layout, on the condition that the team would revert if they worked worse. They did, and the original layout came back. The team also signed their names on the inside of the case, "because real artists sign their work."
 
 The standard came from Paul Jobs' fence: building it as a boy, Steve asked why the back had to be as well-made as the front, and his father said the back mattered even if no one saw it — *you* would know. Jobs retold this story for decades as the root of his quality doctrine.
 
-**The review standard.** Quality is a property of the whole artifact, not of its visible surfaces. Teams that allow plywood where "nobody looks" are training themselves in corner-cutting that inevitably migrates to visible surfaces. And someone always looks: engineers, integrators, auditors, the next maintainer.
+**The review standard.** Quality is a property of the whole artifact, not of its visible surfaces. Teams that allow plywood where "nobody looks" are training themselves in corner-cutting that inevitably migrates to visible surfaces. And someone always looks: engineers, integrators, auditors, the next maintainer. The board also shows the limit: unseen beauty is worth paying to try, never worth breaking how it works.
 
 **Transferable question.** *What's your circuit board — the codebase, the API responses, the admin tools, the log messages? Open one in the review. Would the team sign it?*
 

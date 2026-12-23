@@ -1,10 +1,10 @@
 ---
 name: storybrand-messaging
-description: 'Clarify brand messaging using narrative structure that positions the customer as hero. Use when the user mentions "brand message", "website copy", "elevator pitch", "one-liner", "brand script", "StoryBrand framework", "customer as hero", or "my messaging isnt resonating". Also trigger when rewriting homepage copy, crafting email nurture sequences, or creating consistent messaging across sales and marketing collateral. Covers landing page copy, marketing collateral, and consistent communication. For memorable messaging, see made-to-stick. For product positioning, see obviously-awesome.'
+description: 'Write or fix website copy, a one-liner, or an elevator pitch so visitors instantly get what you offer. Use for "people don''t understand what we do", "rewrite my homepage", "our copy is all about us", or a welcome email series. For choosing a market category, use obviously-awesome.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # StoryBrand Messaging Framework
@@ -17,7 +17,7 @@ Clarify your message so customers will listen. Customers don't buy the best prod
 
 ## Scoring
 
-**Goal: 10/10.** Score any marketing copy or brand messaging by the Quick Diagnostic: 1 point per satisfied row (7 rows) plus up to 3 points for a one-liner that passes the cocktail party test (clear + repeatable in one hearing). Bands: 9-10 = customer is the hero, all three problem levels named, empathy + authority both shown, a 3-step plan, one obvious Direct CTA, and both success and failure stakes painted; 5-6 = SB7 partly applied but the internal problem, stakes, or CTA is missing; <=3 = brand-as-hero, feature-led, or no clear ask. Always state the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Score any marketing copy or brand messaging by the Quick Diagnostic: 1 point per satisfied row (7 rows) plus up to 3 points for a one-liner that passes the cocktail party test (clear + repeatable in one hearing). Bands: 9-10 = at most one point lost: customer is the hero, the internal problem named, empathy + authority both shown, a 3-4 step plan, one obvious Direct CTA, both success and failure stakes painted, and a repeatable one-liner; 7-8 = two or three points lost across the rows and the one-liner; 4-6 = SB7 partly applied but the internal problem, stakes, or CTA is missing; <=3 = brand-as-hero, feature-led, or no clear ask. Always state the current score and the specific changes needed to reach 10/10.
 
 ## The SB7 Framework
 
@@ -96,6 +96,8 @@ See: [references/brand-script.md](references/brand-script.md) — fill out the B
 - "We understand what it's like to [empathy statement]..."
 - "We've helped [number] [customers] achieve [result]..."
 - "You don't have to figure this out alone..."
+
+**Ethical boundary:** Authority must be real. Take client counts, results, logos, and quotes from the user; when they haven't given any, write a labelled gap such as `[client count: ask]` instead of a plausible number. Every figure in this skill's examples is illustrative.
 
 See: [references/sales-conversations.md](references/sales-conversations.md) — open when scripting a sales call or discovery session; covers discovery questions, objection handling, and full SB7 sales scripts.
 
@@ -201,13 +203,13 @@ See: [references/website-wireframe.md](references/website-wireframe.md) — open
 
 ## The One-Liner
 
-A single sentence that explains what you do. Use it everywhere.
+One or two short sentences that explain what you do. Use it everywhere.
 
 **Formula:** `[Problem] + [Solution] + [Result]`
 
-**Structure:** "We help [CHARACTER] who struggle with [PROBLEM] to [SOLUTION] so they can [RESULT]."
+**Structure:** "Most [CHARACTER] struggle with [PROBLEM]. We [SOLUTION], so they can [RESULT]." Open with the problem: it is the hook that makes the listener want the rest.
 
-**Example:** "We help small business owners who feel overwhelmed by marketing create a clear message so they can grow their revenue."
+**Example:** "Most small business owners feel overwhelmed by marketing. We help them create a clear message, so they can grow their revenue."
 
 **Test:** Can someone repeat it after hearing it once? (the cocktail party test)
 
@@ -240,11 +242,11 @@ See: [references/multi-channel-consistency.md](references/multi-channel-consiste
 
 | Question | If No | Action |
 |----------|-------|--------|
-| Can a caveman grasp the offer in 5 seconds? | Message too complex | Simplify to one desire, one outcome |
+| Can a stranger say within 5 seconds what you offer, how it makes their life better, and what to do to get it? | Message too complex | Simplify to one desire, one outcome, one next step |
 | Is the customer clearly the hero? | Brand competes with customer | Rewrite from customer's perspective |
 | Is the internal problem named, not just external? | Missing the emotional driver | Add "how it feels" language |
 | Do you show empathy AND authority? | Trust gap | Add "we understand" + proof points |
-| Is there a clear 3-step plan? | Path feels risky | Add Process + Agreement plans |
+| Is there a clear 3-4 step plan? | Path feels risky | Add Process + Agreement plans |
 | Is there one obvious CTA? | Nobody acts | Add prominent, repeated Direct CTA |
 | Do you show success AND failure stakes? | No narrative tension | Paint both outcome pictures |
 
@@ -253,6 +255,7 @@ See: [references/multi-channel-consistency.md](references/multi-channel-consiste
 For the complete methodology and worksheets:
 
 - [*"Building a StoryBrand: Clarify Your Message So Customers Will Listen"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329?tag=wondelai00-20) by Donald Miller
+- [*"Building a StoryBrand 2.0"*](https://www.amazon.com/dp/1400248876?tag=wondelai00-20) by Donald Miller (2025 revised edition)
 
 ## About the Author
 

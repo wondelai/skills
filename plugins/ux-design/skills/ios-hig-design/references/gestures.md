@@ -38,8 +38,8 @@ selection.selectionChanged()
 ```swift
 @Environment(\.accessibilityReduceMotion) var reduceMotion
 
-var animation: Animation {
-    reduceMotion ? .none : .spring()
+var animation: Animation? {
+    reduceMotion ? nil : .spring()
 }
 
 withAnimation(animation) {

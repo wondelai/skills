@@ -191,7 +191,7 @@ boolean canExecute()
 
 ### Python
 - `snake_case` for functions and variables: `calculate_total`, `user_count`
-- `PascalCase` for classes: `UserAccount`, `OrderProcessor`
+- `PascalCase` for classes: `UserAccount`, `OrderRepository`
 - `UPPER_SNAKE_CASE` for constants: `MAX_RETRIES`, `DEFAULT_TIMEOUT`
 - `_leading_underscore` for private: `_internal_cache`
 - `__dunder__` for magic methods: `__init__`, `__str__`

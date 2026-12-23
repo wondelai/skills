@@ -180,7 +180,7 @@ One of Cialdini's most powerful authority strategies: leading with a weakness be
 
 | Authority Signal | Implementation |
 |-----------------|---------------|
-| Regulatory compliance | "SEC Registered", "FINRA Member" badges |
+| Regulatory status | One plain sentence with a link to the public record ("Registered investment adviser with the SEC; registration does not imply skill or approval"). No regulator logos or approval-style badges |
 | AUM (Assets Under Management) | "$2.3B under management" |
 | Performance track record | Historical returns with proper disclaimers |
 | Team credentials | CFA, CFP, CPA designations prominently displayed |

@@ -63,7 +63,7 @@
   grid-template-columns: 
     [full-start] var(--grid-margin)
     [content-start] 2fr
-    [sidebar-start] 1fr
+    [content-end sidebar-start] 1fr
     [sidebar-end] var(--grid-margin)
     [full-end];
   gap: var(--grid-gutter);
@@ -91,7 +91,7 @@
   grid-template-columns:
     [full-start] minmax(var(--grid-margin), 1fr)
     [wide-start] minmax(0, 200px)
-    [content-start] min(65ch, 100%)
+    [content-start] min(65ch, 100% - 2 * var(--grid-margin))
     [content-end] minmax(0, 200px)
     [wide-end] minmax(var(--grid-margin), 1fr)
     [full-end];
@@ -308,6 +308,8 @@
 ```css
 /* Hero that works mobile-first */
 .hero {
+  position: relative; /* anchors .hero-media */
+  isolation: isolate; /* keeps z-index: -1 above the page background */
   min-height: 100svh;
   display: flex;
   flex-direction: column;

@@ -1,6 +1,6 @@
 # Agile Integration for Lean UX
 
-Lean UX was designed to work inside Agile development teams, not alongside them. The central mechanism is dual-track agile, where a discovery track (learning what to build) runs in parallel with a delivery track (building it). This reference covers the practical mechanics of making UX and Agile work together.
+Lean UX was designed to work inside Agile development teams, not alongside them. The central mechanism is dual-track agile, where one team does discovery work (learning what to build) and delivery work (building it) in the same iteration, from the same backlog. This reference covers the practical mechanics of making UX and Agile work together.
 
 ## Dual-Track Agile
 
@@ -16,14 +16,14 @@ Dual-track agile separates the work of figuring out what to build from the work 
 ### How the Tracks Connect
 
 ```
-DISCOVERY TRACK (Sprint N)          DELIVERY TRACK (Sprint N+1)
+DISCOVERY WORK (same team)          DELIVERY WORK (same team)
   Hypothesis → Experiment              Validated design → Development
   → Prototype → User test              → Code → QA → Deploy
-  → Validated design ─────────────────→ (enters delivery backlog)
+  → Validated design ─────────────────→ (becomes delivery stories)
   → Invalidated design ──→ (discard or re-hypothesize)
 ```
 
-**Key rule:** Only validated designs enter the delivery backlog. Invalidated designs are discarded, pivoted, or re-tested. The delivery team never builds something the discovery team has not tested.
+**Key rule:** Only validated designs become delivery stories. Invalidated designs are discarded, pivoted, or re-tested. The team does not commit to full delivery of something it has not tested.
 
 ### Discovery Track Activities
 
@@ -48,29 +48,25 @@ The delivery track follows standard Agile/Scrum ceremonies but with Lean UX modi
 
 ## Fitting UX Work into Sprints
 
-The most common complaint about UX in Agile is that design work does not fit into a sprint. Lean UX solves this with three techniques: staggered sprints, T-shaped participation, and hypothesis-driven stories.
+The most common complaint about UX in Agile is that design work does not fit into a sprint. Lean UX solves this with three techniques: one team on both tracks, T-shaped participation, and hypothesis-driven stories.
 
-### Staggered Sprints
+### One Team, Both Tracks
 
-Discovery runs one sprint ahead of delivery. While the delivery team builds features validated in Sprint N, the discovery team validates designs for Sprint N+1.
+Plan discovery and delivery work in the same sprint, from one backlog, for the same people. Reserve part of the team's capacity for discovery in every sprint, and set the share at sprint planning by what the team needs to learn and ship.
 
 ```
-Sprint 1 Discovery: Validate design for Feature A
-Sprint 1 Delivery:  (Build Feature Z from previous discovery)
-
-Sprint 2 Discovery: Validate design for Feature B
-Sprint 2 Delivery:  Build Feature A (validated in Sprint 1 Discovery)
-
-Sprint 3 Discovery: Validate design for Feature C
-Sprint 3 Delivery:  Build Feature B (validated in Sprint 2 Discovery)
+Sprint 1: Build Feature Z   + test riskiest assumption for Feature A
+Sprint 2: Build Feature A   + test riskiest assumption for Feature B
+Sprint 3: Build what survived from B   + test the next assumption
+          (same designers, engineers, and PM on both sides of the +)
 ```
 
 **Benefits:**
-- Design is never a bottleneck; validated designs are always ready when the sprint starts
-- Discovery and delivery happen simultaneously, not sequentially
-- If a hypothesis is invalidated, it does not derail the current delivery sprint
+- Engineers see the evidence first-hand, so no handoff document is needed
+- An invalidated hypothesis changes the plan within the sprint
+- Learning continues while features ship
 
-**Common pitfall:** If discovery gets more than one sprint ahead, validated designs become stale by the time they reach delivery. Keep the gap to exactly one sprint.
+**Common pitfall:** Splitting into a discovery team and a delivery team, or letting designers work a sprint ahead ("staggered sprints"). Staggering can help as a short transition from waterfall, or where releases are rare (embedded software); otherwise it becomes a mini-waterfall with a handoff each sprint.
 
 ### T-Shaped Participation
 
@@ -97,7 +93,7 @@ Acceptance criteria: [technical specification]
 ```
 As a [user], I want [feature], so that [benefit].
 
-HYPOTHESIS: We believe [outcome] will happen if [persona] achieves [action] with [feature].
+HYPOTHESIS: We believe [outcome] will happen if [persona] attains [benefit] with [feature].
 SUCCESS METRIC: [metric] will [change] by [amount] within [timeframe].
 EXPERIMENT: [How this was validated in discovery]
 
@@ -112,8 +108,8 @@ As a project manager, I want to filter tasks by due date, so that I can focus on
 HYPOTHESIS: We believe task completion rate will increase by 15% if project managers
 use a due-date filter to surface overdue tasks.
 SUCCESS METRIC: Task completion rate measured over 2 weeks post-launch.
-EXPERIMENT: Validated with clickable prototype (5 users, 4/5 completed filter task
-in under 10 seconds, all reported it would change their daily workflow).
+EXPERIMENT: Usability checked with clickable prototype (5 users, 4/5 completed filter
+task in under 10 seconds). The 15% lift is still untested; the post-launch metric decides.
 
 Acceptance criteria:
 - Filter dropdown with options: Today, This Week, Overdue, Custom Range
@@ -168,7 +164,7 @@ When designers and engineers disagree on a solution:
 
 1. **Frame it as a hypothesis.** "We have two approaches. Let's write a hypothesis for each and test the riskier one."
 2. **Use data, not authority.** "The experiment showed users preferred A. Let's go with the evidence."
-3. **Time-box the debate.** "We have 10 minutes to decide. If we can't agree, we test both with 5 users and let them decide."
+3. **Time-box the debate.** "We have 10 minutes to decide. If we can't agree, we test both with 5 users, fix what blocks them, and let the decider choose. Five people can expose problems; their preference can't settle a close call."
 
 ## Definition of Done for UX
 
@@ -213,7 +209,7 @@ The Definition of Done extends beyond deployment:
 - Start discovery and delivery simultaneously from day one
 - The first discovery sprint runs experiments with paper prototypes; there is no delay waiting for "finished designs"
 - Engineers participate in design sessions from the start
-- Use staggered sprints to maintain flow without a buffer sprint
+- Keep discovery and delivery work in one backlog, so no buffer sprint is needed
 
 ## Scaling Lean UX
 

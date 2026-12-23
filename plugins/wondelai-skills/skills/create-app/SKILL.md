@@ -1,10 +1,10 @@
 ---
 name: create-app
-description: 'Guided journey from a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence. Orchestrates ten skills phase by phase - lean-startup, design-sprint, clean-architecture, domain-driven-design, clean-code, pragmatic-programmer, system-design, ios-hig-design, 37signals-way, software-design-philosophy - asking the user questions at every decision point and recording results in the project docs/ folder (PRODUCT.md, ARCHITECTURE.md, EXPERIMENTS.md, CREATE-APP-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a new app, validate an idea before writing code, architect an MVP that will not need a rewrite, or says ''help me build my app the right way''. App already exists: use improve-app or grow-app. Business idea not yet validated: run create-business first. Marketing site only: use create-website. Architecture-only question: design-code-architecture. For one framework in isolation, invoke that skill directly.'
+description: 'Take an app idea to a first release, step by step: test demand before coding, then plan the structure, scope and launch. Use for ''I have an app idea'', ''help me build my app the right way'', planning an MVP, or starting a new app from scratch. App already live but clumsy: improve-app.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Create an App
@@ -21,7 +21,7 @@ This skill sequences the phases, asks the questions, and records the decisions; 
 
 | Phase | Skill | Question it answers | Artifact |
 |---|---|---|---|
-| 1 | lean-startup | Is the riskiest assumption true, and what is the MVP? | Creates docs/PRODUCT.md + docs/EXPERIMENTS.md |
+| 1 | lean-startup | Is the riskiest assumption true, and what is the MVP? | Creates docs/PRODUCT.md + docs/EXPERIMENTS.md — GATE |
 | 2 | design-sprint | What should the core flow be? | Creates docs/DESIGN.md, extends docs/EXPERIMENTS.md — awaiting-evidence |
 | 3 | clean-architecture | What boundaries keep options open? | Creates docs/ARCHITECTURE.md |
 | 4 | domain-driven-design | What does the code mean? | Extends docs/ARCHITECTURE.md |
@@ -48,7 +48,7 @@ This skill sequences the phases, asks the questions, and records the decisions; 
 Ask these before creating the tracker:
 
 1. What is the app idea in one sentence, and what is the riskiest belief behind it? (Gates Phase 1; if the job the app is hired for is fuzzy, add the jobs-to-be-done optional phase.)
-2. Is the underlying idea already validated with behavioral evidence, or still a hunch? (Unvalidated and high-stakes makes Phase 1 mandatory; if paying customers already exist you may be in the wrong journey — improve-app or grow-app.)
+2. Is the underlying idea already validated with behavioral evidence, or still a hunch? (Phase 1 is a GATE: with evidence in hand, record it and mark the phase done; without it, the phase may be deferred, never skipped. If paying customers already exist you may be in the wrong journey — improve-app or grow-app.)
 3. What is the stage — weekend prototype, funded build toward launch, or a team forming around it? (A prototype leans on Phases 1-3 and 10; a forming team may add inspired-product.)
 4. Will you ship a native iOS client? (Yes keeps Phase 8; no skips it.)
 5. Do you have customers to talk to, or must you find them? (Gates the human evidence loop in Phases 1-2 and optional mom-test / continuous-discovery.)
@@ -61,11 +61,11 @@ Then create `docs/CREATE-APP-PLAN.md` from the template with every phase statuse
 
 ## Phases
 
-### Phase 1 — Validate the riskiest assumption (lean-startup)
+### Phase 1 — Validate the riskiest assumption (lean-startup) — GATE
 
 **Purpose:** Prove the belief that would kill the app if false — before writing production code.
 
-**Brief (fallback):** Plan Build-Measure-Learn backward: what must you learn, how will you know, what is the smallest build that finds out. Rank leap-of-faith assumptions by what is fatal, not what is easy to test. An MVP is a learning vehicle, often crude (Dropbox validated with a video, not a sync engine). Climb the validation ladder — signups weak, paid deposit strong, active usage strongest; aim for behavioral level 4-5, never "would you use this?" opinion.
+**Brief (fallback):** Plan Build-Measure-Learn backward: what must you learn, how will you know, what is the smallest build that finds out. Rank leap-of-faith assumptions by what is fatal, not what is easy to test. An MVP is a learning vehicle, often crude (Dropbox validated with a video, not a sync engine). Climb the validation ladder — signups weak, paid deposit strong, active usage strongest; aim for a paid deposit or active usage, never "would you use this?" opinion.
 
 **Invoke:** Use the `lean-startup` skill with the idea and, if CUSTOMER.md exists, the job statement. Ask for ranked leap-of-faith assumptions, the single smallest experiment that falsifies the riskiest, and a pre-committed behavioral success threshold.
 
@@ -73,7 +73,7 @@ Then create `docs/CREATE-APP-PLAN.md` from the template with every phase statuse
 
 **Artifact:** Create docs/PRODUCT.md with `## Vision` and `## MVP Definition`; create docs/EXPERIMENTS.md with `## Experiment Cards` (EXP-001 with hypothesis, metric, decision rule) and `## Experiment Backlog`. Update the tracker.
 
-**Done when:** the fatal assumption is named, EXP-001 has a pre-committed threshold, PRODUCT.md states the MVP scope, and the user has the experiment to run.
+**Done when:** the fatal assumption is named, EXP-001 has a pre-committed threshold, PRODUCT.md states the MVP scope, and — once the user returns with results — EXP-001 records its result and verdict against that threshold (pivot / persevere / iterate). Until then the phase stays `awaiting-evidence`.
 
 ### Phase 2 — De-risk the core experience (design-sprint)
 
@@ -143,7 +143,7 @@ Then create `docs/CREATE-APP-PLAN.md` from the template with every phase statuse
 
 **Artifact:** Extend docs/TESTING.md (`## CI Gates`) and docs/TECH-DEBT.md (`## Debt Budget & Broken-Windows Policy` and `## Adopted Conventions`). Update the tracker.
 
-**Done when:** the tracer bullet is specified end-to-end, adapter interfaces are named for each provider, and the broken-windows policy is written down.
+**Done when:** the tracer bullet runs end-to-end (UI to use case to database and back), adapter interfaces are named for each provider, and the broken-windows policy is written down.
 
 ### Phase 7 — Size it honestly (system-design)
 
@@ -163,7 +163,7 @@ Then create `docs/CREATE-APP-PLAN.md` from the template with every phase statuse
 
 **Purpose:** Make an iPhone client feel native — the basis of iOS users' trust. Run only when shipping a native iOS client (decided at intake); skip otherwise.
 
-**Brief (fallback):** Three pillars — clarity, deference, depth. Respect safe areas (Dynamic Island, home indicator); every touch target at least 44x44 pt; semantic colors (Color(.label), Color(.systemBackground)) so Dark Mode is automatic; semantic text styles for Dynamic Type; native navigation — tab bars for primary destinations, NavigationStack for drill-down, sheets for focused tasks, never a hamburger menu. Accessibility is first-class: a label on every control, and VoiceOver can complete every task.
+**Brief (fallback):** Stay out of the way of the content, build on patterns people already know, and make mistakes easy to undo. Respect safe areas (Dynamic Island, home indicator); every touch target at least 44x44 pt; semantic colors (Color(.label), Color(.systemBackground)) so Dark Mode is automatic; semantic text styles for Dynamic Type; native navigation — tab bars for primary destinations, NavigationStack for drill-down, sheets for focused tasks, never a hamburger menu. Accessibility is first-class: a label on every control, and VoiceOver can complete every task.
 
 **Invoke:** Use the `ios-hig-design` skill with the app's key screens. Ask for a HIG review of safe areas, 44pt targets, semantic colors and type, native navigation, and accessibility labels.
 
@@ -236,7 +236,8 @@ Exit checklist:
 - [ ] TESTING.md shows the core use case tested with no infrastructure and the tracer bullet running end-to-end.
 - [ ] STRATEGY.md's No-List and a shaped next feature exist if shipping continues.
 
-Close the tracker: every phase `done` or `skipped: reason`, Key Decisions captured, and Next Actions carried into the artifacts (not left in the tracker). Forward routing:
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, Key Decisions captured, and Next Actions carried into the artifacts (not left in the tracker). Forward routing:
 
+- When the first version is in users' hands, continue with the `improve-app` skill if it works but feels rough, or the `grow-app` skill if people sign up and do not come back.
 - When the idea underneath the app turns out to be unvalidated, or is really a commercial-model question, continue with the `create-business` skill.
 - When the app grows past its first architecture and the structure itself becomes the hard problem, continue with the `design-code-architecture` skill.

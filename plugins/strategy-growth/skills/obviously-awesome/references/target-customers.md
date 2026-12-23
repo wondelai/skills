@@ -195,7 +195,7 @@ Rank by a composite of retention, expansion, usage, and satisfaction.
 For each customer, capture: industry, size, role of champion, tech stack, trigger event, previous solution, time to value, current usage level.
 
 ### Step 3: Identify Patterns
-Which characteristics appear in 70%+ of your top 10? Those are your best-fit criteria.
+Which characteristics appear in 80%+ of your top 10? Those are your best-fit criteria. Combined, they must still match 80%+ (Step 5), so drop any that narrows the set without adding insight.
 
 ### Step 4: Write the Definition
 "Our best-fit customers are __________ at __________ that __________ and __________."

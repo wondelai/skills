@@ -1,6 +1,6 @@
 # improve-website artifact templates
 
-Skeletons this metaskill creates in the user's docs/ folder. Extend-only artifacts (POSITIONING.md, METRICS.md) are governed by the section headings named in each phase — read the file before writing, add or update your sections, and preserve everyone else's. The three skeletons below are the files this journey most often creates from scratch; copy them verbatim only when the file is missing.
+Skeletons for every docs/ file this journey writes. If a file exists, extend it under the headings each phase names and preserve everyone else's sections; if it is missing, create it from the skeleton below, copied in full. The headings are shared with other journeys: do not rename or reorder them.
 
 ## Tracker: docs/IMPROVE-WEBSITE-PLAN.md
 
@@ -92,7 +92,7 @@ Spacing scale · color palette (shades, tinted grays) · shadows.
 
 ## docs/EXPERIMENTS.md
 
-Every test we run, with pre-committed criteria. Creates: create-business, create-app. Extends: improve-website, grow-website, grow-app, grow-business.
+Every test we run, with pre-committed criteria.
 
 ```markdown
 # Experiments
@@ -108,5 +108,58 @@ Every test we run, with pre-committed criteria. Creates: create-business, create
 
 ## Experiment Backlog
 | Idea | ICE (impact/confidence/ease) | Status |
+|---|---|---|
+```
+
+## docs/METRICS.md
+
+Extended in Phases 1 and 6.
+
+```markdown
+# Metrics
+
+## Stage & One Metric That Matters
+OMTM · counter-metric · why now.
+
+## KPI Definitions
+| Metric | Definition | Actionable ratio? | Owner |
+|---|---|---|---|
+
+## Baselines & Targets
+| Metric | Baseline (date) | Target | Line in the sand (miss response) |
+|---|---|---|---|
+
+## Funnel
+| Stage | Conversion | Benchmark | Bottleneck? |
+|---|---|---|---|
+
+## Cohort Notes
+```
+
+## docs/POSITIONING.md
+
+Extended in Phases 5 and 7.
+
+```markdown
+# Positioning & Messaging
+
+## Competitive Alternatives
+
+## Unique Attributes → Value Themes
+| Attribute | Value ("so what") | Proof |
+|---|---|---|
+
+## Best-Fit Customer
+
+## Market Category
+Choice (existing / subcategory / new) and rationale.
+
+## One-Liner
+
+## Brand Script (StoryBrand)
+Character · Problem (external/internal/philosophical) · Guide · Plan · Call to action · Failure · Success.
+
+## Key Messages
+| Surface | Message | Status |
 |---|---|---|
 ```

@@ -205,8 +205,8 @@ For important decisions requiring attention:
 - Title: Clear action question
 - Message: Explain consequences (brief)
 - Buttons: Specific verbs, not just "OK"
-- Destructive button on left (less expected position)
-- Cancel on right (easy to tap)
+- Cancel on the leading side of a row, or at the bottom of a stack; give it `role: .cancel` and the system places it
+- Give destructive actions `role: .destructive`; never make them the default button
 
 ### Undo vs. Confirm
 

@@ -66,12 +66,12 @@ Logical constraints use reasoning to limit what is possible through exclusion.
 | **Length restriction** | Character count | `maxlength="280"`, with visible counter |
 | **Format restriction** | Specific pattern required | Input mask for phone: (___) ___-____ |
 | **Enum restriction** | Only predefined options allowed | Dropdown, radio buttons, autocomplete with fixed list |
-| **Real-time validation** | Invalid input rejected as typed | Inline error showing before form submission |
+| **Inline validation** | Invalid input caught before submission | Inline error shown when the user leaves the field |
 
 ### Best Practices for Input Validation
 
 - Prefer prevention over detection: use a date picker instead of validating a typed date.
-- Validate in real time, not only on submit. Show inline feedback as the user types.
+- Validate each field when the user leaves it, not only on submit. Clear the error as soon as the input becomes valid. Live feedback while typing suits counters and password rules.
 - When rejecting input, explain what is expected: "Phone number must be 10 digits" not "Invalid input."
 - Accept flexible formats and normalize internally: "1234567890", "(123) 456-7890", and "123-456-7890" should all be accepted for a phone number.
 
@@ -99,13 +99,13 @@ Disabled states constrain users by making actions visually present but temporari
 | **Time-gated action** | Action requires waiting period | "You can send again in 30 seconds" with countdown |
 | **Auth-gated action** | Requires login or elevated permissions | Show the action but redirect to login on click |
 
-**Critical rule for disabled states**: Always explain why the action is disabled. A disabled button with no explanation is a constraint that creates frustration rather than guiding users.
+**Critical rule for disabled states**: Always explain why the action is disabled. A disabled button with no explanation is a constraint that creates frustration rather than guiding users. A form's submit button is the exception: keep it enabled, and on press name the fields still to fix and focus the first one.
 
 | Implementation | User Experience |
 |---------------|----------------|
 | Disabled button, no explanation | "Why can't I click this? Is it broken?" |
-| Disabled button with tooltip | "I see -- I need to fill in the required fields first." |
-| Disabled button with inline helper text | "Fill in all required fields to enable submission." |
+| Disabled button with tooltip | "I see -- only an admin can delete this project." |
+| Disabled button with inline helper text | "You can send again in 30 seconds." |
 
 ### Undo/Redo as Error Recovery Constraint
 
@@ -141,7 +141,7 @@ They are NOT appropriate for:
 |-----------|------|---------|
 | Cannot proceed to payment without shipping address | Logical (forced sequence) | Prevents incomplete orders |
 | Credit card field accepts only digits with auto-formatting | Physical (input mask) | Prevents format errors |
-| "Place Order" disabled until terms checkbox is checked | Logical (dependency) | Ensures legal compliance |
+| "Place Order" goes through only when the terms checkbox is checked, and points to it if not | Logical (dependency) | Ensures legal compliance |
 | Quantity selector with min=1, max=99 | Physical (range) | Prevents zero or absurd quantities |
 | Address autocomplete from verified database | Semantic (constrained options) | Prevents undeliverable addresses |
 
@@ -174,7 +174,7 @@ They are NOT appropriate for:
 | Scenario | Why It Helps |
 |----------|-------------|
 | Date picker instead of free text | Users cannot enter an invalid date format |
-| Disabled "Next" until required fields are complete | Users cannot skip required information |
+| "Next" stops at missing required fields and focuses the first one | Users cannot skip required information |
 | Autocomplete for city/state from zip code | Reduces typing and prevents mismatched data |
 | File upload limit with clear message | Prevents timeout errors on oversized files |
 | Character counter approaching limit | Users adjust their content proactively |
@@ -223,14 +223,14 @@ The goal is the middle zone: enough constraints to prevent errors, not so many t
 - [ ] All form inputs have appropriate type constraints (number fields accept only numbers, etc.).
 - [ ] Date and time inputs use pickers rather than free-text fields.
 - [ ] Required fields are clearly marked and enforced before submission.
-- [ ] Actions that depend on preconditions are disabled (with explanation) until preconditions are met.
+- [ ] Actions that depend on preconditions are disabled (with explanation) until preconditions are met; form submit stays enabled and names what is missing.
 - [ ] Destructive actions require confirmation or offer undo.
 
 ### Input Quality
 
 - [ ] Input masks or autocomplete are used for structured data (phone, postal code, credit card).
 - [ ] Range constraints are enforced with clear min/max indicators.
-- [ ] Real-time validation provides feedback as the user types.
+- [ ] Each field is validated when the user leaves it, not on the first keystroke.
 - [ ] Error messages explain what is expected, not just what is wrong.
 
 ### Sequence and Flow
@@ -242,7 +242,7 @@ The goal is the middle zone: enough constraints to prevent errors, not so many t
 
 ### Recovery
 
-- [ ] Undo is available for all non-destructive actions.
+- [ ] Undo is available for every reversible action, destructive ones first (delete, overwrite, bulk edit).
 - [ ] Soft delete (trash/archive) is used instead of permanent deletion.
 - [ ] Autosave prevents data loss.
 - [ ] Session recovery restores unsaved work after timeout or crash.

@@ -45,7 +45,7 @@ If your offer delivers $100,000 in value, charge $10,000. The customer gets a 10
 | **Revenue generated** | What additional revenue will the customer earn? | "Our system helps you close 5 additional deals/month at $10K each = $50K/month" |
 | **Cost saved** | What expenses are reduced or eliminated? | "Replaces 3 tools at $500/month each = $18K/year saved" |
 | **Time saved** | Value of time freed up | "Saves 10 hours/week x $200/hour = $2,000/week = $104K/year" |
-| **Risk avoided** | Cost of the problem continuing | "Average cost of a data breach: $4.35M. Our solution: $50K/year" |
+| **Risk avoided** | Cost of the problem continuing | "Average cost of a data breach: $4.99M (IBM, 2026). Our solution: $50K/year" |
 | **Opportunity cost** | What they miss by not solving the problem | "Every month without this, you lose $30K in potential revenue" |
 
 ## Anchoring Techniques
@@ -109,7 +109,7 @@ Present the total value of all components before revealing the price.
 Make large prices feel small by breaking them down.
 
 **Examples:**
-- "$25,000 divided by 365 days = $68/day. Less than your morning coffee and lunch combined."
+- "$25,000 divided by 365 days = $68/day. Less than one hour of a senior consultant."
 - "$997 over 12 months = $2.73/day for a complete business transformation."
 - "$5,000 to acquire 50 customers = $100 per customer. If each customer is worth $2,000, that's a 20x return per customer."
 
@@ -160,7 +160,7 @@ High prices create access barriers. Payment plans and financing remove the barri
 | Structure | Description | Best For | Revenue Impact |
 |-----------|-------------|----------|---------------|
 | **Pay in full** | One-time payment, often with a discount | Cash-rich customers, highest conversion value | Highest cash today |
-| **3-payment plan** | Split into 3 equal monthly payments | Mid-ticket offers ($1,000-$5,000) | Slight discount vs. pay-in-full |
+| **3-payment plan** | Split into 3 equal monthly payments | Mid-ticket offers ($1,000-$5,000) | Slight premium over pay-in-full |
 | **6 or 12-month plan** | Spread over 6-12 months | High-ticket offers ($5,000+) | Higher total (charge a premium for financing) |
 | **Subscription** | Ongoing monthly payment | SaaS, memberships, ongoing services | Lower per-month, higher LTV |
 | **Third-party financing** | External provider (Affirm, Klarna) | E-commerce, consumer purchases | Full payment to you immediately |
@@ -176,9 +176,11 @@ Charge more for payment plans, not less. The customer is getting a financing ben
 
 The payment plan total is higher than pay-in-full. This incentivizes paying in full (which improves your cash flow) while giving an option to those who cannot pay upfront.
 
+**Selling to US consumers?** A finance charge, or a written agreement with more than four installments, can make you a creditor under the Truth in Lending Act (Regulation Z) once you do it regularly, with disclosures due before signing. Four or fewer payments with no added charge usually stay outside it. Other countries have their own consumer-credit rules, so check before adding a premium or a 6-12 month plan.
+
 ### Financing Psychology
 
-- Payment plans convert 20-40% more customers than pay-in-full only
+- Payment plans let in buyers who can't pay at once; measure the lift in your own checkout rather than assuming one
 - Customers who use payment plans often get better results because they are investing over time and feel ongoing commitment
 - Position the payment plan as a benefit, not a concession: "We've made it easy to get started with flexible payments"
 - Never apologize for your price when offering a payment plan
@@ -217,7 +219,7 @@ When prospects say "it's too expensive," they mean one of two things:
 
 ### Exercise 1: Value Calculation
 
-Pick your core offer. Calculate the total value it delivers using all five methods (revenue generated, cost saved, time saved, risk avoided, opportunity cost). What is the total? What should your price be at a 10:1 ratio?
+Pick your core offer. Calculate the total value it delivers using all five methods (revenue generated, cost saved, time saved, risk avoided, opportunity cost). Add only the ones that don't overlap: lost revenue from not solving the problem is usually the same money as revenue generated. What is the total? What should your price be at a 10:1 ratio?
 
 ### Exercise 2: The 2x Price Test
 

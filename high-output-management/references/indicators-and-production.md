@@ -77,6 +77,8 @@ Indicators are the windows cut into the black box. Choosing them well:
 
 ## Pairing Indicators: Three Worked Examples
 
+Illustrative teams and figures: reuse the pairs, do not cite the numbers.
+
 **1. Code review throughput vs defect escape rate.**
 A platform team measured time-to-first-review (median 26 hours) and made it the headline metric. Within six weeks the median fell to 4 hours — and rubber-stamp approvals rose with it; "LGTM" reviews with zero comments went from 18% to 55%, and bugs found after merge climbed. The fix was the pair: *PRs reviewed per week* and *time-to-first-review* displayed only alongside *defect escape rate* (bugs attributed to merged PRs per 100 merges, found within 30 days). Reviewers could no longer win by waving work through; the pair forced the real goal — fast *and* sound review. Stabilized at 8-hour first response with escapes at half the original rate.
 

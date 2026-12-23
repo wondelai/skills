@@ -39,7 +39,7 @@ Designing for global audiences: RTL languages, color meanings, form conventions,
 
 | Element | Reason |
 |---------|--------|
-| Numbers | Always LTR (123, not ٣٢١) |
+| Numbers | Digits run left to right in Arabic too (123 = ١٢٣) |
 | Phone numbers | Universal format |
 | Clocks | Universal format |
 | Video player controls | Universal convention |
@@ -98,7 +98,7 @@ Icons with inherent direction need mirroring:
 | South Africa | Mourning |
 | Japan | Life, anger |
 
-**Design implication:** Don't use red for error states in apps targeting Chinese markets without context.
+**Design implication:** Red error states are standard in Chinese interfaces too. The exception is market data, where red means up and green means down. Pair color with an icon and text everywhere.
 
 ### White
 

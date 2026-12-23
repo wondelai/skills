@@ -82,33 +82,38 @@ Dark patterns that hide cancellation options, pre-checked boxes, and forced cont
 
 | Regulation | What It Covers | Penalty |
 |-----------|---------------|---------|
-| **FTC Act Section 5** | Unfair or deceptive acts or practices | Fines up to $50,000 per violation |
-| **CAN-SPAM Act** | Deceptive email practices | Up to $46,517 per email violation |
-| **COPPA** | Collecting data from children under 13 | $50,000+ per violation |
-| **Endorsement Guides** | Fake reviews, undisclosed sponsorships | Case-by-case enforcement |
-| **Negative Option Rule** | Automatic renewals and subscriptions | FTC enforcement actions |
+| **FTC Act Section 5** | Unfair or deceptive acts or practices | Refund orders; up to $53,088 per violation of an FTC rule or order |
+| **CAN-SPAM Act** | Deceptive email practices | Up to $53,088 per email |
+| **COPPA** | Collecting data from children under 13 | Up to $53,088 per violation |
+| **Consumer Reviews Rule** (16 CFR 465, since October 2024) | Fake or bought reviews, undisclosed insider reviews, review suppression | Up to $53,088 per knowing violation |
+| **Endorsement Guides** | Undisclosed sponsorships | Case-by-case enforcement |
+| **ROSCA** and state auto-renewal laws | Automatic renewals and subscriptions | Same per-violation maximum, plus refunds |
+
+Amounts are the 2025 levels, which the FTC kept for 2026; check 16 CFR 1.98 before quoting them. The FTC's 2024 "click to cancel" rule never took full effect: an appeals court struck it down in July 2025 and the FTC restarted the rulemaking in 2026. Easy cancellation is still enforced through ROSCA, Section 5, and state law.
 
 **Key FTC positions on influence tactics:**
 - Fake reviews and testimonials are explicitly prohibited
 - Influencer sponsorships must be clearly disclosed
 - "Dark patterns" that trick consumers are under active enforcement
 - Free trial to paid conversion must be clearly disclosed
-- Drip pricing (hiding fees until checkout) is deceptive
+- Drip pricing (hiding fees until checkout) is deceptive; a dedicated rule (16 CFR 464, since May 2025) covers live-event tickets and short-term lodging
 
 ### European Union
 
 | Regulation | What It Covers | Penalty |
 |-----------|---------------|---------|
-| **GDPR** | Data collection and use for personalization | Up to 4% of global annual revenue |
-| **Consumer Rights Directive** | Price reduction transparency, pre-checked boxes | National enforcement |
+| **GDPR** | Data collection and use for personalization | Up to 4% of global annual revenue or €20 million, whichever is higher |
+| **Consumer Rights Directive** | Pre-checked boxes, 14-day withdrawal, an order button that states the obligation to pay, and an online withdrawal function (since 19 June 2026) | National enforcement |
+| **Price Indication Directive** (Article 6a) | Discounts measured against the lowest price of at least the previous 30 days | National enforcement |
 | **Digital Services Act** | Dark patterns in online platforms | Up to 6% of global turnover |
 | **Unfair Commercial Practices Directive** | Misleading and aggressive practices | National enforcement |
 
 **Key EU positions:**
 - Pre-checked consent boxes are prohibited
 - Announced price reductions must reference a real prior price
-- "Dark patterns" are specifically targeted by the Digital Services Act
-- Personalization based on profiling requires explicit consent
+- The Digital Services Act bans dark patterns on online platforms (marketplaces, social networks, app stores); an ordinary shop or SaaS site falls under the Unfair Commercial Practices Directive instead
+- Profiling needs a legal basis, and tracking for ads needs consent; decisions made only by automation that seriously affect a person need explicit consent, a contract, or a law behind them (GDPR Article 22)
+- A Digital Fairness Act was proposed in November 2026; check its status before relying on this table
 - Children receive heightened protection
 
 ### Dark Patterns Legislation
@@ -120,8 +125,8 @@ Growing number of jurisdictions specifically targeting manipulative design:
 | **California (US)** | Active | CCPA prohibits dark patterns in consent flows |
 | **Colorado (US)** | Active | Consent mechanisms must be clear and symmetrical |
 | **EU** | Active | Digital Services Act bans manipulative interfaces |
-| **UK** | Active | Competition and Markets Authority enforcement |
-| **India** | Developing | Guidelines on dark patterns in e-commerce |
+| **UK** | Active | Digital Markets, Competition and Consumers Act 2024: since April 2025 the CMA can fine up to 10% of global turnover; fake reviews and drip pricing are banned |
+| **India** | Active | Dark-pattern guidelines in force since 30 November 2023 |
 
 ## Protecting Vulnerable Populations
 
@@ -195,9 +200,9 @@ Before deploying any influence tactic, complete this checklist:
 |------|-------------|-------------|--------|
 | **Hotel booking fake urgency** | "Only 1 room left!" (when more available), fake countdown timers, fabricated viewer counts | UK CMA investigation, forced removal of misleading claims, reputational damage | Fake scarcity creates regulatory and reputational risk that far exceeds conversion gains |
 | **Social media engagement manipulation** | Features designed to exploit dopamine loops, social comparison, and FOMO, especially affecting teens | Congressional hearings, leaked internal documents, regulatory proposals, trust erosion | Harming vulnerable populations triggers societal and regulatory backlash that threatens the entire business |
-| **Subscription dark patterns** | Easy to subscribe, deliberately complex to cancel (phone calls, multiple steps, aggressive retention) | FTC enforcement with millions in fines, class action lawsuits, "Click to Cancel" regulation | Asymmetric friction (easy in, hard out) is a dark pattern with real legal consequences |
+| **Subscription dark patterns** | Easy to subscribe, deliberately complex to cancel (phone calls, multiple steps, aggressive retention) | FTC enforcement with millions in fines, class action lawsuits, tougher state auto-renewal laws | Asymmetric friction (easy in, hard out) is a dark pattern with real legal consequences |
 | **Fake reviews at scale** | Purchased fake reviews, incentivized positive reviews, suppressed negative ones | FTC fines, platform bans, consumer trust in reviews broadly declined | Fake social proof poisons the well and is increasingly detectable and punishable |
-| **Drip pricing** | Low advertised prices with mandatory fees added at checkout (service fees, resort fees) | FTC all-in pricing rules, consumer backlash, competitive disadvantage | Hidden costs undermine trust, invite regulation, and create openings for honest competitors |
+| **Drip pricing** | Low advertised prices with mandatory fees added at checkout (service fees, resort fees) | FTC all-in pricing rule for event tickets and short-term lodging, consumer backlash, competitive disadvantage | Hidden costs undermine trust, invite regulation, and create openings for honest competitors |
 
 ## Building Trust Through Ethical Influence
 

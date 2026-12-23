@@ -1,10 +1,10 @@
 ---
 name: 37signals-way
-description: 'Build lean, opinionated products using the 37signals philosophy from "Getting Real", "Rework", and "Shape Up". Use when the user mentions "Getting Real", "Rework", "Shape Up", "37signals", "Basecamp method", "six-week cycles", "fixed time variable scope", "appetite vs estimates", "betting table", "breadboarding", "fat marker sketch", "build less", "underdo the competition", "opinionated software", "we have too many meetings", "how do we ship faster", or "stop overbuilding". Also trigger when cutting scope to ship sooner, running a small team, or avoiding long-term roadmaps. Covers shaping, betting, building, and the art of saying no. For MVP validation, see lean-startup. For design sprints, see design-sprint.'
+description: 'Ship small, focused products on a fixed deadline, the Shape Up way. Use when projects keep overrunning, scope keeps growing, the backlog never ends, a small team wants to drop sprints, or someone asks what to cut or how to refuse a feature. To test demand for an idea, see lean-startup.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # The 37signals Product Development Framework
@@ -17,7 +17,7 @@ A system for building profitable software without bloat, bureaucracy, or burnout
 
 ## Scoring
 
-**Goal: 10/10.** Rate product plans, feature scopes, and team processes 0-10 against these principles. Report the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Run product plans, feature scopes, and team processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply is left out (divide by the rows that do). Report the score, the failed rows, and the change that would pass each one. The bands describe the typical picture:
 
 - **9-10:** Fixed-time cycles, shaped pitches, small teams, no backlog, opinionated defaults, clear copy
 - **7-8:** Mostly shaped work and small teams, but some scope creep or process overhead
@@ -43,7 +43,7 @@ A system for building profitable software without bloat, bureaucracy, or burnout
 | Context | Application | Example |
 |---------|-------------|---------|
 | **Feature prioritization** | Default answer is no | Reporting dashboard requested → ship CSV export covering 90% of use cases |
-| **MVP scoping** | Cut until it hurts, then cut more | Drop user accounts for v1; use email magic links |
+| **MVP scoping** | Cut until it hurts, then cut more | Drop passwords for v1; sign in with email magic links |
 | **Competitive strategy** | Underdo, don't outdo | Competitor has 50 integrations; ship 3 that work flawlessly |
 
 See [references/build-less.md](references/build-less.md) when deciding what to cut — curation tactics, the constraints-as-feature argument, and worked scope-cut examples.
@@ -155,7 +155,7 @@ See [references/opinionated-software.md](references/opinionated-software.md) whe
 | Maintaining a backlog | Grows forever; false progress; diluted focus | Abolish it; bet on shaped pitches each cycle |
 | Estimating instead of setting appetite | Estimates grow to fill time and invite negotiation | Ask "how much time is this problem worth?" |
 | Pixel-perfect mockups before shaping | Too concrete too early; invites bikeshedding | Breadboards and fat marker sketches first |
-| Extending a six-week cycle | Zombie projects teach teams deadlines are fake | Circuit breaker: not done means not shipped |
+| Extending a six-week cycle | Zombie projects teach teams deadlines are fake | Circuit breaker: not done means not shipped. Rare exception: only must-haves remain and none has an open question; finish those in cool-down |
 | Adding preferences instead of deciding | Complexity for all users to serve a few | Pick the best default and ship it |
 | Daily standups and status meetings | Interrupt maker flow; reporting overhead | Hill charts for visibility; async updates |
 | Saying yes to good feature requests | Good features still add non-essential complexity | Default to no; bet only on what matters this cycle |

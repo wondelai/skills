@@ -1,6 +1,6 @@
 # Artifact Templates — create-website
 
-Skeletons this metaskill creates in the user's docs/ folder. Extend-only artifacts (CUSTOMER.md, EXPERIMENTS.md) are governed by the section headings named in each phase — read them before writing and preserve everyone else's sections.
+Skeletons for every docs/ file this journey writes. If a file exists, extend it under the headings each phase names and preserve everyone else's sections; if it is missing, create it from the skeleton below, copied in full. The headings are shared with other journeys: do not rename or reorder them.
 
 ## docs/CREATE-WEBSITE-PLAN.md (tracker)
 
@@ -93,7 +93,7 @@ Character · Problem (external/internal/philosophical) · Guide · Plan · Call 
 
 ## docs/WEBSITE.md
 
-Created in Phase 2 (Sitemap, Page Briefs); Conversion Elements added in Phase 8, Lead Capture in Phase 9, Audit Findings in Phases 7 and 10.
+Created in Phase 2 (Sitemap, Page Briefs); Conversion Elements added in Phase 8, Lead Capture in Phase 9, Audit Findings in Phase 10.
 
 ```markdown
 # Website
@@ -146,4 +146,56 @@ Spacing scale · color palette (shades, tinted grays) · shadows.
 ## Microinteraction Inventory
 | Interaction | Trigger/Rules/Feedback/Loops | Fix | Status |
 |---|---|---|---|
+```
+
+## docs/CUSTOMER.md
+
+Extended in Phase 1 (Segments & Best-Fit Customer).
+
+```markdown
+# Customer
+
+## Job Statement
+When [situation], I want to [motivation], so I can [outcome].
+
+## Job Dimensions
+| Dimension | Description |
+|---|---|
+| Functional | |
+| Emotional | |
+| Social | |
+
+## Competing Alternatives
+| Alternative (incl. non-consumption) | Why hired today | Weakness |
+|---|---|---|
+
+## Interview Evidence
+| Date | Who | Concrete facts (past behavior) | Commitment given |
+|---|---|---|---|
+
+## Validation Verdict
+Decision (proceed / revise / stop) and reasoning.
+
+## Segments & Best-Fit Customer
+```
+
+## docs/EXPERIMENTS.md
+
+Extended in Phase 8.
+
+```markdown
+# Experiments
+
+## Experiment Cards
+### EXP-001 — [name]
+- Hypothesis: We believe [outcome] if [who] [does what] because [reason]
+- Type: sprint / smoke test / concierge / painted door / A-B
+- Primary metric & threshold (pre-committed):
+- Guardrail metric:
+- Decision rule (pivot / persevere / iterate):
+- Result & verdict:
+
+## Experiment Backlog
+| Idea | ICE (impact/confidence/ease) | Status |
+|---|---|---|
 ```

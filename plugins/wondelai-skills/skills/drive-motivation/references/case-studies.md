@@ -1,6 +1,6 @@
 # Case Studies: Motivation Science in Practice
 
-Six real-world cases where motivation science -- applied or violated -- produced measurable outcomes. Each follows the same structure: context, motivation challenge, AMP application (or failure), results, and transferable lessons. The final section identifies cross-cutting patterns and common failure modes.
+Five real-world cases and one illustrative composite (Case 6) where motivation science was applied or violated. Each follows the same structure: context, motivation challenge, AMP application (or failure), results, and transferable lessons. The final section identifies cross-cutting patterns and common failure modes.
 
 ## Case Study 1: Atlassian ShipIt Days (Autonomy)
 
@@ -24,7 +24,7 @@ Atlassian created "ShipIt" (originally called FedEx Days because you had to "del
 
 **What Atlassian did NOT do:** No cash prizes. No restriction to business priorities. No manager approval required. No mandatory participation.
 
-**Results:** Dozens of customer-facing features originated from ShipIt. Employee engagement consistently high, with ShipIt cited as a top cultural element. Candidates mention ShipIt as a reason they want to join. Serves as a low-cost R&D pipeline with zero bureaucracy.
+**Results:** Atlassian credits ShipIt with many customer-facing features. It serves as a low-cost R&D pipeline with little bureaucracy.
 
 **Lessons:**
 1. **Autonomy without prizes works.** Intrinsic satisfaction of building, presenting, and potentially shipping is more motivating than cash.
@@ -50,7 +50,7 @@ Starting in the 1950s, 3M let technical employees spend 15% of work time on self
 | Failure tolerance | "Thou shalt not kill ideas" as cultural principle | Mastery mindset (failure = learning) |
 | Knowledge sharing | Internal technical forums, cross-divisional sharing | Purpose (advancing collective knowledge) |
 
-**Results:** Post-it Notes emerged from Spencer Silver's "failed" adhesive combined with Art Fry's 15% project -- now a multi-billion dollar product line. Numerous medical and industrial innovations came from self-directed exploration. 3M sustained 30%+ revenue from new products for decades.
+**Results:** Post-it Notes emerged from Spencer Silver's "failed" adhesive combined with Art Fry's 15% project -- now a multi-billion dollar product line. Numerous medical and industrial innovations came from self-directed exploration. 3M long drew about a third of sales from products under five years old; by 2007, after an efficiency drive, that had slipped to about a quarter.
 
 **Lessons:**
 1. **Autonomy produces serendipity.** Directed R&D would never have assigned "invent a weak adhesive."
@@ -69,15 +69,15 @@ Starting in the 1950s, 3M let technical employees spend 15% of work time on self
 | Element | Design Choice | AMP Principle |
 |---------|--------------|---------------|
 | Adaptive difficulty | AI adjusts question difficulty based on performance | Mastery (flow channel maintenance) |
-| Skill tree | Visual map of language competencies | Mastery (progress visibility) |
+| Learning path | Linear map of units (replaced the skill tree in 2022, at some cost to autonomy) | Mastery (progress visibility) |
 | Immediate feedback | Instant correction with explanation | Mastery (deliberate practice) |
-| Course choice | Users choose language and topics | Autonomy (task) |
+| Course choice | Users choose language and pace | Autonomy (task) |
 | Mission framing | "Free language education for the world" | Purpose (democratization) |
 | Stories feature | Narrative-based learning with cultural context | Purpose (human connection) |
 
 **The extrinsic tension:** Duolingo also uses streaks (can become anxiety-driven), leaderboards (discourages non-competitive users), gems/lingots (extrinsic currency), and streak freezes (monetizes the anxiety the streak created).
 
-**Results:** 500M+ registered users, 30M+ daily active users, higher retention than most educational apps. Research shows effectiveness for basic proficiency. Over $500M annual revenue.
+**Results:** 500M+ registered users, 30M+ daily active users, higher retention than most educational apps. Research shows effectiveness for basic proficiency. Over $1 billion revenue in 2025.
 
 **Lessons:**
 1. **Mastery design is the core engine.** Adaptive difficulty and immediate feedback keep learning effective.
@@ -102,13 +102,12 @@ Cali Ressler and Jody Thompson developed ROWE (Results-Only Work Environment) an
 | Vacation | Request and approval needed | Take time off when you want |
 | Measurement | Hours worked, face time | Results delivered |
 
-**Results:** Productivity increased 35% across participating departments. Voluntary turnover dropped 90%. Employee satisfaction increased significantly. Reduced stress and fewer sick days. In 2013, new CEO Hubert Joly reversed ROWE, requiring return to office.
+**Results:** Best Buy and ROWE's creators reported productivity up an average of 35% in participating departments, and voluntary turnover down 52-90% depending on the department. These are the company's own figures. An independent University of Minnesota study of 600+ employees found a smaller effect: over eight months, 6% of ROWE staff left versus 11% of the comparison group. In 2013, new CEO Hubert Joly reversed ROWE, requiring return to office.
 
 **Lessons:**
-1. **Autonomy produces measurable results.** 35% productivity increase and 90% turnover reduction are among the most compelling data points for workplace autonomy.
+1. **Autonomy produces measurable results.** Quote the independent turnover result (6% versus 11%) first; the 35% and 90% figures are self-reported.
 2. **ROWE requires cultural commitment.** When leadership changed, the program was reversed. Autonomy initiatives depending on a single champion are fragile.
 3. **Results measurement must precede autonomy.** ROWE only works when "results" are clearly defined. Departments with ambiguous outputs struggled.
-4. **Taking away autonomy is worse than never granting it.** Employees who experienced ROWE and lost it reported higher dissatisfaction than those who never had it.
 
 ## Case Study 5: Wikipedia (Purpose-Driven Contribution)
 
@@ -129,23 +128,23 @@ Cali Ressler and Jody Thompson developed ROWE (Results-Only Work Environment) an
 **Results:** 60M+ articles across 300+ languages. ~300,000 monthly active editors. Accuracy rivaling traditional encyclopedias. Top-10 global website. 20+ years of operation on ~$170M annual budget.
 
 **Lessons:**
-1. **Purpose can replace payment entirely.** Hundreds of thousands contribute billions of hours because they believe in the mission.
+1. **Purpose can replace payment entirely.** Hundreds of thousands contribute millions of hours because they believe in the mission.
 2. **Autonomy is the mechanism.** Anyone can edit anything -- no gatekeeper, no approval process.
 3. **Mission integrity matters.** Refusing advertising maintains credibility and editor trust. Ads would erode volunteer motivation.
 4. **Scale requires governance, not management.** Community-developed policies provide alignment without hierarchy.
 
 ## Case Study 6: The Motivation Destroyer -- A Cautionary Tale
 
-**Organization:** Composite case based on documented patterns at multiple organizations (Sears, Yahoo, Microsoft under stack-ranking) that implemented aggressive performance-based incentives.
+**Organization:** None. This is an illustrative composite of how aggressive performance-based incentives tend to fail; don't cite it as a real company.
 
 **What They Did (Motivation 2.0 Playbook):**
 - Stack-ranked engineers (bottom 10% on performance improvement plans)
 - Set escalating quarterly sales targets with escalating bonuses
 - Required cross-team collaboration metrics for bonus eligibility
 - Displayed real-time individual performance leaderboards
-- Tied up to 40% of compensation to individual metrics
+- Tied a large share of compensation to individual metrics
 
-**What Actually Happened:**
+**What Happened:**
 
 | Initiative | Actual Outcome | AMP Violation |
 |-----------|---------------|---------------|
@@ -157,11 +156,11 @@ Cali Ressler and Jody Thompson developed ROWE (Results-Only Work Environment) an
 
 **The cascade:** Aggressive incentives led to metric gaming, which led to more metrics, which led to more gaming and less trust, which led to surveillance, which collapsed autonomy, which killed intrinsic motivation. Only extrinsic motivation remained, requiring bigger incentives. The cycle repeated until talent left.
 
-**Results:** Short-term revenue briefly increased. Innovation declined significantly. Collaboration decreased despite metrics. Voluntary turnover among top performers rose 25%+. Long-term revenue declined.
+**Results:** Short-term revenue briefly increased. Innovation declined significantly. Collaboration decreased despite metrics. Top performers left. Long-term revenue declined.
 
 **Lessons:**
 1. **Incentives that measure everything motivate nothing.** People optimize the measurement system, not the actual work.
-2. **Stack ranking destroys collaboration.** Microsoft famously abandoned it in 2013 after years of internal damage.
+2. **Stack ranking destroys collaboration.** Microsoft dropped its forced ranking in November 2013.
 3. **The best people leave first.** Top performers have the most options and the lowest tolerance for controlling environments.
 4. **Recovery is slow.** Once intrinsic motivation culture is destroyed, rebuilding takes years.
 

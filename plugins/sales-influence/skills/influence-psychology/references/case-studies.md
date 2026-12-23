@@ -22,7 +22,7 @@ In 2008, Dropbox faced a common startup problem: they had a great product but we
 ### Implementation Details
 
 **The referral program:**
-- Both referrer and referee receive 500MB of free storage (later increased to 16GB maximum)
+- Both referrer and referee receive free storage: 250MB per referral at first, later 500MB, up to a 16GB cap
 - The reward is immediate and tangible (not a discount or points)
 - The referral is framed as doing a friend a favor, not selling to them
 - Progress tracking shows how much storage you've earned and can still earn
@@ -40,7 +40,7 @@ In 2008, Dropbox faced a common startup problem: they had a great product but we
 
 - Signups increased 60% permanently after launching the referral program
 - 35% of daily signups came from referral links
-- The program generated 2.8 million referral invitations in the first 18 months
+- Users sent 2.8 million direct referral invites in the 30 days to April 2010
 - Customer acquisition cost dropped from $233-388 to nearly zero for referral customers
 - Referred users had higher retention rates than paid-acquired users
 
@@ -76,7 +76,7 @@ Airbnb faced a fundamental trust problem: convincing strangers to stay in other 
 | **Superhost badge** | Earned through consistent high ratings | Authority + scarcity (not everyone qualifies) |
 | **Verified ID** | Government ID verification | Authority (credential-based trust) |
 | **Professional photography** | Free professional photos for listings | Authority + liking (halo effect) |
-| **Host guarantee** | $1M property damage protection | Authority (risk removal) |
+| **Host damage protection** | Up to $3M under AirCover (began in 2011 as a $50,000 guarantee, raised to $1M in 2012) | Authority (risk removal) |
 | **Personal profiles** | Bios, interests, verifications | Liking (similarity, familiarity) |
 
 **The review system in detail:**
@@ -88,11 +88,9 @@ Airbnb faced a fundamental trust problem: convincing strangers to stay in other 
 
 ### Results
 
-- Over 1 billion guest arrivals reached, with trust as a non-issue for most users
-- Superhosts earn up to 60% more than regular hosts
-- Listings with professional photos receive 40% more bookings
-- The dual review system maintains a marketplace average rating above 4.5 stars
-- Airbnb became a $75B+ company by solving the trust problem through influence principles
+- Strangers book and host each other at a scale of more than a billion guest arrivals
+- Reviews, verified profiles and the Superhost badge do the work a hotel brand does elsewhere: they let a guest judge an unknown host before paying
+- The figures often quoted for Superhosts or professional photos come from Airbnb itself and vary by year; look up the current one before citing it
 
 ### Lessons Learned
 
@@ -118,7 +116,7 @@ Amazon sells millions of products in a marketplace where comparison shopping is 
 
 ### Implementation Details
 
-**Scarcity**: Real-time inventory display ("Only 3 left in stock"), Lightning Deals with time limits, Prime Day annual countdown, and "Deal of the Day" 24-hour pricing. All based on real constraints.
+**Scarcity**: Real-time inventory display ("Only 3 left in stock"), Lightning Deals with time limits, Prime Day annual countdown, and "Deal of the Day" 24-hour pricing. Each is only legitimate while the constraint is real.
 
 **Social proof**: Star ratings with aggregate and distribution, specific review counts ("12,347 ratings"), "Bestseller" category badges, "Amazon's Choice" algorithmic recommendations, and collaborative filtering ("Customers who bought this also bought").
 
@@ -126,8 +124,8 @@ Amazon sells millions of products in a marketplace where comparison shopping is 
 
 ### Results
 
-- Amazon captures approximately 40% of US e-commerce
-- Prime members spend approximately 2.3x more than non-Prime members
+- Amazon takes about 40% of US e-commerce by eMarketer's estimate (2025); other trackers put it lower
+- Prime members spend about twice as much a year as non-members (CIRP survey estimates, 2022-2024). Heavy shoppers also choose Prime, so this does not show that Prime causes the gap
 - Products with 50+ reviews see significantly higher conversion rates
 - Lightning Deals create measurable traffic spikes
 - "Amazon's Choice" badge increases click-through rates substantially
@@ -135,8 +133,8 @@ Amazon sells millions of products in a marketplace where comparison shopping is 
 ### Lessons Learned
 
 1. **Combine scarcity with social proof for maximum urgency**: "Only 3 left" is powerful alone; combined with "4.8 stars from 10,000 reviews" it's nearly irresistible
-2. **Real scarcity beats fake scarcity**: Amazon's stock levels are real, which maintains trust
-3. **Subscription as commitment**: Prime membership creates a commitment that changes all subsequent purchasing behavior
+2. **Real scarcity beats fake scarcity**: Show a stock level or an end date only when it is true
+3. **Subscription as commitment, and where it broke the law**: Prime changes all later purchasing behavior, but in September 2025 Amazon agreed to pay $2.5 billion ($1 billion penalty, $1.5 billion in refunds) to settle FTC charges that it enrolled people in Prime without clear consent and made cancelling hard. Copy the value of the membership, not that flow: consent must be explicit, and leaving must be as easy as joining
 4. **Authority badges guide choice**: "Bestseller" and "Amazon's Choice" reduce decision fatigue
 
 ## Case Study 4: Charity:Water - Reciprocity and Unity
@@ -190,7 +188,7 @@ Language learning has one of the highest abandonment rates of any educational pu
 |-----------|------------|
 | **Commitment** | Streaks, daily goals, public progress |
 | **Social proof** | Leaderboards, friend activity, user count |
-| **Scarcity** | Streak freezes (limited), hearts system |
+| **Scarcity** | Streak freezes (limited), Energy (replaced hearts for free users in 2025) |
 | **Reciprocity** | Free product with premium features |
 | **Liking** | Duo the owl character, playful tone |
 
@@ -236,7 +234,7 @@ Language learning has one of the highest abandonment rates of any educational pu
 2. **Scarcity of preservation tools makes commitments more valuable**: Limited streak freezes increase streak value
 3. **Competition is social proof in action**: Leaderboards show what peers are doing and create urgency
 4. **Playful liking reduces friction**: Duo the owl makes commitment feel fun, not burdensome
-5. **Onboarding should be a commitment ladder**: Each step deepens investment before the user realizes
+5. **Onboarding should be a commitment ladder**: Each step is small, and each one visibly shapes the plan the user gets
 
 ## Case Study 6: Apple - Authority and Unity
 
@@ -259,8 +257,8 @@ Apple builds authority through industry-leading industrial design, meticulously 
 
 ### Results
 
-- Consistently commands 30-40% premium over comparable hardware
-- Customer loyalty rates consistently above 90%
+- Commands a clear price premium over comparable hardware
+- About 84-89% of iPhone owners buying a new phone stayed with iPhone (CIRP surveys, 2025)
 - "I'm an Apple person" is a common self-identification among users
 
 ### Lessons Learned
@@ -276,7 +274,7 @@ Apple builds authority through industry-leading industrial design, meticulously 
 |---------|---------|---------|
 | **Principles combine** | Multi-principle strategies outperform single-principle | Dropbox (reciprocity + social proof), Apple (authority + unity) |
 | **Trust is the meta-principle** | All principles are tools for building trust; violated trust collapses everything | Airbnb's layered trust system |
-| **Commitment creates retention** | Making leaving psychologically costly builds LTV | Duolingo streaks, Amazon Prime |
+| **Commitment creates retention** | Accumulated value (history, progress, saved work) gives people a reason to stay; leaving stays easy | Duolingo streaks, Amazon Prime |
 | **Best reciprocity feels generous** | Gifts with real unconditional value trigger strongest reciprocity | Dropbox storage, Charity:Water transparency |
 | **Unity is the ultimate moat** | Identity-based loyalty is the strongest competitive advantage | Apple, CrossFit |
 

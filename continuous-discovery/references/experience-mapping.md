@@ -70,9 +70,9 @@ Select a specific goal that your target customers are trying to accomplish. The 
 | "Do marketing" | "Write an email subject line" | "Plan and execute a product launch campaign" |
 | "Stay healthy" | "Log a meal" | "Decide what to eat for a healthy weeknight dinner" |
 
-### Step 2: Gather the Data
+### Step 2: Draft First, Then Gather the Data
 
-Experience maps must be built from real customer data, not team assumptions. Sources include:
+Before the first interview, each trio member draws the experience alone, from what they believe today. Compare the drafts, merge them into one shared map, and mark every step as a guess. The disagreements and gaps are your first interview topics. The map becomes evidence only as real customer data confirms or corrects each step. Sources include:
 
 | Source | What It Provides | How to Use |
 |--------|-----------------|------------|
@@ -81,7 +81,7 @@ Experience maps must be built from real customer data, not team assumptions. Sou
 | Analytics / session recordings | What users actually do in your product | Validate or challenge interview findings |
 | Contextual inquiry | Direct observation of users in their environment | Capture steps that users don't think to mention |
 
-**Minimum data:** At least 5 interview snapshots describing the same general experience before attempting to map it. Fewer than 5 and the map will reflect individual stories, not patterns.
+**When to trust it:** Start revising after the first interview. Treat a step as a pattern once 3 or more customers have described it independently; until then it stays marked as a guess or a single story.
 
 ### Step 3: Map the Steps
 

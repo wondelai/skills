@@ -66,9 +66,11 @@ Every clean test has three distinct phases:
 ```python
 def test_should_apply_bulk_discount_when_quantity_exceeds_threshold():
     # BUILD: Create the test data
-    order = an_order()
+    order = (
+        an_order()
         .with_item(product="Widget", quantity=25, unit_price=10.00)
         .build()
+    )
 
     # OPERATE: Execute the behavior under test
     invoice = billing_service.generate_invoice(order)

@@ -210,6 +210,19 @@ Focus on recordings from:
 4. Record for quotes (with permission)
 5. Look for patterns across interviews
 
+## From Raw Responses to a Ranked Objection List
+
+1. Put every response from every channel in one list, verbatim, with its source and whether the person bought
+2. Tag each with one objection: Trust, Price, Fit, Timing, Effort, or a new label when none fits; put pure usability complaints in a separate fix list
+3. Merge tags that mean the same thing and count people, not mentions
+4. Rank by count among non-buyers, and mark any objection that appears in only one channel as unconfirmed
+5. Keep the best verbatim quote for each: it becomes the wording of the counter-objection
+6. Take the top five into the O/CO table (see OBJECTIONS.md)
+
+| Rank | Objection | Category | Non-buyers | Channels | Verbatim quote |
+|------|-----------|----------|------------|----------|----------------|
+| 1 | | | | | |
+
 ## Research Prioritization
 
 1. Start with analytics (quick, free)

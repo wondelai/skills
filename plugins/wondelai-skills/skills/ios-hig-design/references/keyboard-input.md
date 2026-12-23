@@ -29,8 +29,8 @@ Match the keyboard to the expected input:
 | URL | URL-optimized (/, .com) | `.URL` |
 | Phone number | Number pad | `.phonePad` |
 | Numeric (with punctuation) | Numbers + punctuation | `.numbersAndPunctuation` |
-| Numeric only | Decimal pad | `.decimalPad` |
-| Twitter handle | Twitter keyboard | `.twitter` |
+| Digits only (codes, quantities) | Number pad | `.numberPad` |
+| Decimal amounts | Decimal pad | `.decimalPad` |
 | Web search | Search keyboard | `.webSearch` |
 | ASCII only | ASCII-capable | `.asciiCapable` |
 
@@ -40,8 +40,8 @@ Match the keyboard to the expected input:
 TextField("Email", text: $email)
     .keyboardType(.emailAddress)
     .textContentType(.emailAddress)
-    .autocapitalization(.none)
-    .disableAutocorrection(true)
+    .textInputAutocapitalization(.never)
+    .autocorrectionDisabled()
 ```
 
 ### UIKit Implementation
@@ -193,19 +193,15 @@ SwiftUI automatically adjusts for keyboard in most cases:
 ### Manual Keyboard Handling
 
 ```swift
-struct KeyboardAdaptive: ViewModifier {
-    @State private var keyboardHeight: CGFloat = 0
+// Don't add keyboard padding yourself; it doubles the automatic adjustment.
 
-    func body(content: Content) -> some View {
-        content
-            .padding(.bottom, keyboardHeight)
-            .onReceive(Publishers.keyboardHeight) { height in
-                withAnimation(.easeOut(duration: 0.25)) {
-                    keyboardHeight = height
-                }
-            }
-    }
-}
+// Keep a submit button visible just above the keyboard
+Form { /* fields */ }
+    .safeAreaInset(edge: .bottom) { submitButton }
+
+// Let a background or fixed element stay put when the keyboard appears
+backgroundView
+    .ignoresSafeArea(.keyboard)
 ```
 
 ### Best Practices
@@ -265,7 +261,11 @@ List {
         ItemRow(item: item)
     }
 }
-.onDeleteCommand(perform: deleteSelected)  // ⌘⌫
+.toolbar {
+    // onDeleteCommand is macOS only; on iPad attach the shortcut to a button
+    Button("Delete", role: .destructive, action: deleteSelected)
+        .keyboardShortcut(.delete, modifiers: .command)  // ⌘⌫
+}
 ```
 
 ### Keyboard Shortcut Discoverability
@@ -288,8 +288,8 @@ Button("Save", action: save)
 |-------|---------|
 | `.sentences` | General text, messages |
 | `.words` | Names, titles |
-| `.allCharacters` | Codes, abbreviations |
-| `.none` | Email, usernames, URLs |
+| `.characters` | Codes, abbreviations |
+| `.never` | Email, usernames, URLs |
 
 ### Autocorrection
 
@@ -300,8 +300,8 @@ Button("Save", action: save)
 
 ```swift
 TextField("Username", text: $username)
-    .autocapitalization(.none)
-    .disableAutocorrection(true)
+    .textInputAutocapitalization(.never)
+    .autocorrectionDisabled()
 ```
 
 ### Text Input Traits Summary
@@ -310,9 +310,8 @@ TextField("Username", text: $username)
 TextField("Email", text: $email)
     .keyboardType(.emailAddress)      // Keyboard layout
     .textContentType(.emailAddress)   // Autofill hint
-    .autocapitalization(.none)        // No auto-caps
-    .disableAutocorrection(true)      // No autocorrect
-    .textInputAutocapitalization(.never) // iOS 15+
+    .textInputAutocapitalization(.never) // No auto-caps
+    .autocorrectionDisabled()         // No autocorrect
 ```
 
 ---
@@ -343,7 +342,7 @@ struct PasswordField: View {
 
             Button(action: { isSecure.toggle() }) {
                 Image(systemName: isSecure ? "eye.slash" : "eye")
-                    .foregroundColor(.secondary)
+                    .foregroundStyle(.secondary)
             }
         }
         .textContentType(.password)
@@ -400,7 +399,7 @@ struct RegistrationForm: View {
     @State private var confirmPassword = ""
     @FocusState private var focusedField: Field?
 
-    enum Field: Hashable {
+    enum Field: Int, Hashable {
         case email, password, confirmPassword
     }
 
@@ -410,8 +409,8 @@ struct RegistrationForm: View {
                 TextField("Email", text: $email)
                     .keyboardType(.emailAddress)
                     .textContentType(.username)
-                    .autocapitalization(.none)
-                    .disableAutocorrection(true)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
                     .focused($focusedField, equals: .email)
                     .submitLabel(.next)
                     .onSubmit { focusedField = .password }
@@ -435,13 +434,20 @@ struct RegistrationForm: View {
         }
         .toolbar {
             ToolbarItemGroup(placement: .keyboard) {
-                Button("Previous") { moveFocus(-.previous) }
-                Button("Next") { moveFocus(.next) }
+                Button("Previous") { moveFocus(by: -1) }
+                Button("Next") { moveFocus(by: 1) }
                 Spacer()
                 Button("Done") { focusedField = nil }
             }
         }
     }
+
+    private func moveFocus(by offset: Int) {
+        guard let current = focusedField else { return }
+        focusedField = Field(rawValue: current.rawValue + offset) ?? current
+    }
+
+    private func register() { /* validate, then submit */ }
 }
 ```
 

@@ -1,6 +1,6 @@
 # SOLID Principles
 
-The SOLID principles are five design principles for managing dependencies at the class and module level. They were assembled and named by Robert C. Martin in the early 2000s, drawing on decades of software engineering wisdom. In Clean Architecture, SOLID principles serve as the mid-level building blocks that make the Dependency Rule possible. Without SOLID, the concentric circles would leak and the boundaries would crumble.
+The SOLID principles are five design principles for managing dependencies at the class and module level. They were assembled by Robert C. Martin around 2000, drawing on decades of software engineering wisdom; Michael Feathers coined the acronym around 2004. In Clean Architecture, SOLID principles serve as the mid-level building blocks that make the Dependency Rule possible. Without SOLID, the concentric circles would leak and the boundaries would crumble.
 
 This reference covers each principle with definitions, code examples, common violations, and practical application guidance.
 

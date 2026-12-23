@@ -91,49 +91,27 @@ our product automatically correlates alerts, identifies root cause, and suggests
 
 ## Market Alternative vs Product Alternative Positioning
 
-When entering the pragmatist market, you must choose a competitive frame of reference. There are two fundamental approaches:
+Pragmatists compare before they buy, so give them two reference points. Each answers a different question; name both.
 
 ### Market Alternative Positioning
 
-**Frame your product against the way the market currently solves the problem.** The "alternative" is the status quo -- spreadsheets, manual processes, legacy systems, or a combination of point tools.
+**The vendor or service your target already buys from to get this job done.** It tells the buyer which problem you solve and whose budget you are after.
 
-**When to use:**
-- You are creating a new product category
-- There is no direct competitor doing what you do
-- The status quo is painful and familiar to the target
-
-**Advantages:**
-- Easy for the buyer to understand the problem you solve
-- No direct competitor to fight
-- Large addressable market (everyone using the old way)
-
-**Disadvantages:**
-- Must educate on the new approach
-- No existing budget line item for your category
-- Buyers may not realize their current approach is the problem
-
-**Example:** "Unlike managing customer feedback in scattered Slack channels, email threads, and spreadsheets, our product centralizes all feedback in one system tied directly to your product roadmap."
+**How to pick it:**
+- The segment pays for it today: a legacy vendor, an outside service, or an in-house process with a real cost
+- It falls short in your segment's specific use case, not only in general
+- If all you can name is a habit nobody budgets for (a shared spreadsheet), find out before you launch who would fund the purchase, and from which budget
 
 ### Product Alternative Positioning
 
-**Frame your product against an established competitor in a recognized category.** You're saying "we do what they do, but better in this specific way."
+**Another company using the same new technology as you, aimed at a different or broader market.** It shows that the technology is credible. Your difference is the fit for this segment.
 
-**When to use:**
-- A recognized category and competitor exist
-- The category has budget (it's in the buyer's plan)
-- You have a clear, defensible advantage over the competitor
+**How to pick it:**
+- Buyers in the segment have heard of it and take it seriously
+- It does not cover the segment's whole use case; your whole product does
+- If there is none, expect buyers to doubt the technology itself, and bring stronger proof
 
-**Advantages:**
-- Buyer immediately understands what you do
-- Existing budget line item
-- Clear evaluation framework
-
-**Disadvantages:**
-- You're compared on the competitor's terms
-- Must differentiate on a dimension that matters
-- Risk of being seen as a "me too" product
-
-**Example:** "Unlike HubSpot, which requires enterprise pricing for advanced automation, our product includes full marketing automation at mid-market price points with no feature gating."
+**Example:** Box used SharePoint as the market alternative (the budget) and Dropbox as the product alternative (the new way of working), and placed itself where ease of use meets enterprise control.
 
 ## Positioning for Pragmatists vs Visionaries
 
@@ -170,22 +148,22 @@ Same product. Completely different positioning. The visionary version excites ea
 
 Pragmatists evaluate by comparison. You need exactly two competitors in your positioning:
 
-1. **The market alternative:** What they do today (validates the problem)
-2. **The product alternative:** The closest direct competitor (validates the category)
+1. **The market alternative:** Who they pay today (identifies the problem and the budget)
+2. **The product alternative:** Who else uses your technology (makes the technology credible)
 
-Position yourself as the best of both worlds:
+Position yourself against each on its own ground:
 
-- "We solve the problem that [market alternative] creates..."
-- "...with the ease and completeness that [product alternative] lacks."
+- "We do the job you pay [market alternative] for, the new way..."
+- "...and unlike [product alternative], we cover everything [segment] needs for it."
 
 ### Example
 
 **Product:** Cloud-based contract management
 
-**Market alternative:** Storing contracts in shared drives and tracking renewals in spreadsheets
-**Product alternative:** DocuSign CLM (enterprise, expensive, complex)
+**Market alternative:** The on-premise document system the legal team already pays to maintain
+**Product alternative:** General-purpose cloud contract tools sold to every department
 
-**Positioning:** "For legal teams at mid-market companies who track contracts in spreadsheets and shared folders, our product is a contract management platform that eliminates missed renewals and reduces contract cycle time by 50%. Unlike enterprise solutions like DocuSign CLM that require 6-month implementations, our product deploys in two weeks with pre-built templates for your industry."
+**Positioning:** "For legal teams at mid-market companies who miss renewals buried in an on-premise document system, our product is a contract management platform that flags every renewal and cuts contract cycle time by 50%. Unlike general-purpose cloud contract tools, it ships with your industry's templates and approval rules and is live in two weeks."
 
 ## The "Admit Weakness" Technique
 

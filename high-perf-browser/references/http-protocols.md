@@ -4,7 +4,7 @@ HTTP has evolved through three major generations, each solving critical performa
 
 ## HTTP/1.1: The Workaround Era
 
-HTTP/1.1 (1997, RFC 2616; updated in 2014, RFC 7230-7235) introduced persistent connections and pipelining over the original HTTP/1.0 model, but its fundamental constraint remains: **one request-response pair at a time per TCP connection**.
+HTTP/1.1 (1997, RFC 2068; now RFC 9110-9112, 2022) introduced persistent connections and pipelining over the original HTTP/1.0 model, but its fundamental constraint remains: **one request-response pair at a time per TCP connection**.
 
 ### Key features
 
@@ -54,16 +54,16 @@ Multiple streams share one TCP connection, and frames from different streams can
 
 ### Key performance features
 
-**Multiplexing:** Unlimited concurrent streams over one TCP connection. A browser can request CSS, JS, images, and API data simultaneously without waiting for any single response to complete. This eliminates HTTP/1.1's HOL blocking at the application layer.
+**Multiplexing:** Many concurrent streams over one TCP connection, up to the server's `SETTINGS_MAX_CONCURRENT_STREAMS` (100 or more is recommended). A browser can request CSS, JS, images, and API data simultaneously without waiting for any single response to complete. This eliminates HTTP/1.1's HOL blocking at the application layer.
 
 **Header compression (HPACK):** HTTP headers are repetitive -- `User-Agent`, `Cookie`, `Accept-Encoding` are sent identically on every request. HPACK compresses headers using:
 - A static dictionary of common header name-value pairs
 - A dynamic dictionary that learns session-specific headers
 - Huffman encoding for values
 
-Real-world compression: **85-95% reduction** in header overhead. For API-heavy applications sending large cookies or authorization tokens on every request, this is significant.
+Real-world compression: Cloudflare measured an average of **about 76%** on request headers and 69% on response headers. For API-heavy applications sending large cookies or authorization tokens on every request, this is significant.
 
-**Stream prioritization:** Clients can signal the relative importance of streams using dependency trees and weights. A well-configured priority scheme ensures:
+**Stream prioritization:** Clients signal importance with the `Priority` header: an urgency from 0 to 7 plus an `incremental` flag (RFC 9218). The original dependency trees and weights are deprecated in RFC 9113. A well-configured priority scheme ensures:
 - CSS and fonts load before images
 - Above-fold resources load before below-fold
 - Critical API calls complete before prefetched data
@@ -83,7 +83,7 @@ Caveats with Server Push:
 
 **Remove anti-patterns:**
 1. **Remove domain sharding** -- consolidate resources onto one origin; multiple connections defeat multiplexing
-2. **Stop concatenating files** -- serve individual modules for granular caching
+2. **Split one giant bundle into route-level chunks** -- granular caching, but keep the bundler: hundreds of raw modules load as a waterfall (unbundled suits apps under ~100 modules and 5 levels deep)
 3. **Eliminate sprites** -- individual images multiplex efficiently
 4. **Remove data URI inlining** -- let resources be cached independently
 
@@ -152,7 +152,7 @@ QUIC connections survive network changes because they are identified by a connec
 Alt-Svc: h3=":443"; ma=86400
 ```
 
-The browser first connects via HTTP/2 (TCP), receives the `Alt-Svc` header, and then migrates subsequent requests to HTTP/3 (QUIC). This provides a graceful upgrade path.
+The browser first connects via HTTP/2 (TCP), receives the `Alt-Svc` header, and then migrates subsequent requests to HTTP/3 (QUIC). This provides a graceful upgrade path. To let the very first connection use HTTP/3, also publish an HTTPS DNS record that lists `h3` in its `alpn` parameter: the browser learns about HTTP/3 before it connects.
 
 **Firewall considerations:** QUIC uses UDP port 443. Some networks and firewalls block UDP traffic. Browsers fall back to HTTP/2 over TCP when QUIC is unavailable.
 
@@ -160,7 +160,7 @@ The browser first connects via HTTP/2 (TCP), receives the `Alt-Svc` header, and 
 
 | Factor | HTTP/1.1 | HTTP/2 | HTTP/3 |
 |--------|---------|--------|--------|
-| **Multiplexing** | None (1 request per connection) | Full (unlimited streams over 1 TCP) | Full (unlimited streams over QUIC) |
+| **Multiplexing** | None (1 request per connection) | Full (many streams over 1 TCP) | Full (many streams over QUIC) |
 | **HOL blocking** | Application layer (per connection) | TCP layer (all streams blocked) | None (per-stream recovery) |
 | **Handshake latency** | TCP (1 RTT) + TLS (1-2 RTT) | Same as HTTP/1.1 | QUIC+TLS (1 RTT; 0-RTT resumption) |
 | **Header compression** | None | HPACK (static + dynamic tables) | QPACK (similar to HPACK, adapted for QUIC) |
@@ -171,7 +171,7 @@ The browser first connects via HTTP/2 (TCP), receives the `Alt-Svc` header, and 
 ### Migration strategy
 
 1. **Enable HTTP/2** on all web servers and CDNs (this should already be done)
-2. **Remove HTTP/1.1 workarounds** (domain sharding, concatenation, sprites)
+2. **Remove HTTP/1.1 workarounds** (domain sharding, single giant bundles, sprites)
 3. **Enable HTTP/3** on CDN first (lowest risk, highest mobile traffic benefit)
 4. **Advertise HTTP/3** via `Alt-Svc` headers
 5. **Monitor** connection protocol distribution and performance metrics per protocol
@@ -181,7 +181,7 @@ The browser first connects via HTTP/2 (TCP), receives the `Alt-Svc` header, and 
 
 ### HTTP/2 optimizations
 - [ ] Single connection per origin (remove domain sharding)
-- [ ] Individual resource serving (stop concatenating)
+- [ ] Route-level chunks instead of one bundle (keep the bundler)
 - [ ] Stream priority configuration on server
 - [ ] `103 Early Hints` for critical resources
 - [ ] Connection coalescing with wildcard certificates
@@ -210,9 +210,13 @@ entries.forEach(entry => {
 // Connection timing breakdown
 const nav = performance.getEntriesByType('navigation')[0];
 console.log('DNS:', nav.domainLookupEnd - nav.domainLookupStart);
-console.log('TCP:', nav.connectEnd - nav.connectStart);
-console.log('TLS:', nav.connectEnd - nav.secureConnectionStart);
-console.log('TTFB:', nav.responseStart - nav.requestStart);
+// connectEnd includes TLS, and secureConnectionStart is 0 on plain HTTP
+const tlsStart = nav.secureConnectionStart || nav.connectEnd;
+console.log('TCP:', tlsStart - nav.connectStart);
+console.log('TLS:', nav.connectEnd - tlsStart);
+console.log('Server wait:', nav.responseStart - nav.requestStart);
+// TTFB counts from navigation start, so it includes redirects, DNS, TCP, and TLS
+console.log('TTFB:', nav.responseStart - nav.startTime);
 ```
 
 Understanding protocol capabilities and constraints is essential for choosing the right optimizations. An optimization that helps on HTTP/1.1 may be neutral or harmful on HTTP/2, and the reverse is also true.

@@ -89,7 +89,7 @@ A generative metaphor is more powerful than a regular analogy because it does no
 
 | Generative Metaphor | Organization | Decisions It Drives |
 |---------------------|-------------|---------------------|
-| "THE low-fare airline" | Southwest Airlines | Reject first-class seating, reject assigned seats, reject hub model |
+| "THE low-fare airline" | Southwest Airlines | For decades: reject first-class seating, reject assigned seats, reject hub model (assigned seating arrived in January 2026) |
 | "Democracy dies in darkness" | Washington Post | Pursue investigative stories, resist access journalism |
 | "Don't be evil" | Google (early) | Reject short-term revenue for user trust |
 | "Move fast and break things" | Facebook (early) | Ship features before they are polished |

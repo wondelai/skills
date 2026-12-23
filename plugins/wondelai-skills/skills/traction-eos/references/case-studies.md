@@ -1,6 +1,6 @@
-# EOS Case Studies: Companies That Got Traction
+# EOS Case Studies: Illustrative Rollouts
 
-Implementing EOS transforms companies across every industry. This collection of case studies illustrates how different types of organizations -- from SaaS startups to manufacturing companies -- used the Entrepreneurial Operating System to overcome specific challenges and achieve measurable results. Each case follows a consistent structure and concludes with lessons that apply broadly.
+These scenarios are illustrative: no source backs the companies, benchmarks or results, so never cite them as evidence. They show how different types of organizations -- from SaaS startups to manufacturing companies -- could apply the Entrepreneurial Operating System to specific challenges. Each case follows a consistent structure and concludes with lessons that apply broadly.
 
 
 ## Table of Contents
@@ -254,7 +254,7 @@ Implementing EOS transforms companies across every industry. This collection of 
 
 ## Common Patterns in Successful EOS Implementations
 
-Across all case studies, consistent patterns emerge:
+The scenarios are built around these patterns, which are EOS advice rather than measured findings:
 
 ### What Successful Implementations Share
 

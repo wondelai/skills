@@ -1,6 +1,6 @@
 # Guarantees: Reversing Risk to Close the Deal
 
-The guarantee is one of the most powerful yet underutilized elements of a Grand Slam Offer. Most businesses either offer no guarantee (forcing the customer to bear all the risk) or offer a weak, generic money-back guarantee that does little to differentiate. A well-designed guarantee does more than reduce risk -- it demonstrates confidence, attracts better customers, and counterintuitively reduces refund rates. This reference covers the five guarantee types, naming strategies, stacking approaches, the psychology of guarantees, and legal considerations.
+The guarantee is one of the most powerful yet underutilized elements of a Grand Slam Offer. Most businesses either offer no guarantee (forcing the customer to bear all the risk) or offer a weak, generic money-back guarantee that does little to differentiate. A well-designed guarantee does more than reduce risk -- it demonstrates confidence, attracts better customers, and usually adds more sales than refunds. This reference covers the five guarantee types, naming strategies, stacking approaches, the psychology of guarantees, and legal considerations.
 
 ## The Psychology of Risk in Buying Decisions
 
@@ -21,11 +21,13 @@ A guarantee systematically addresses these risks by saying: "You cannot lose. Th
 
 ### The Guarantee Paradox
 
-Stronger guarantees lead to fewer refund requests, not more. This seems counterintuitive, but there are three reasons:
+Sellers fear a strong guarantee because refunds may rise. They may, and it can still be the better deal, because sales usually rise more. Hormozi's own example: 100 sales with 5 refunds leaves 95; add a guarantee, get 130 sales with 13 refunds, and you keep 117. A 2016 meta-analysis of 21 papers on return policies (Janakiraman, Syrdal, and Freling) points the same way: leniency raised purchases more than returns.
 
-1. **Confidence signal:** A strong guarantee signals that the seller is confident in their product. This makes the buyer more confident too, which leads to better effort and better results.
-2. **Customer quality:** Strong guarantees attract decisive, committed buyers who are confident they will succeed. Weak guarantees (or no guarantees) attract tentative, risk-averse buyers who are more likely to quit.
-3. **Cognitive dissonance:** Once someone buys, they want to believe they made a good decision. A guarantee removes the anxiety that would cause them to second-guess, so they invest more fully in the process.
+**The rule:** compare net sales, sales x (1 - refund rate), with and without the guarantee, and subtract the cost of serving refunded customers. The guarantee pays when
+
+`(1 + sales lift) x (1 - new refund rate) > (1 - old refund rate)`
+
+If refunds eat the lift, the problem is usually the product or the wrong buyers, and a guarantee will only expose it.
 
 ## The Five Guarantee Types
 
@@ -46,7 +48,7 @@ Stronger guarantees lead to fewer refund requests, not more. This seems counteri
 **Weaknesses:**
 - Attracts some "tire kickers" who never intended to keep the product
 - Does not filter for commitment or effort
-- Higher refund rates than conditional guarantees (but still typically 5-15%)
+- Higher refund rates than conditional guarantees; measure your own
 
 **Examples:**
 - "30-Day Money-Back Guarantee. If you're not satisfied for any reason, email us for a full refund."
@@ -63,7 +65,7 @@ Stronger guarantees lead to fewer refund requests, not more. This seems counteri
 
 **Strengths:**
 - Filters for committed buyers (people who will not do the work self-select out)
-- Much lower refund rates than unconditional (typically 2-5%)
+- Lower refund rates than unconditional, since only buyers who did the work qualify
 - Customers who meet the conditions almost always get results (making refunds rare)
 - Demonstrates that the offer works when the customer engages
 
@@ -93,20 +95,21 @@ Stronger guarantees lead to fewer refund requests, not more. This seems counteri
 **Strengths:**
 - Maximum customer commitment (no escape hatch = full effort)
 - Signals exclusivity and confidence
-- Zero refund management costs
+- Few refund management costs
 - Works when demand exceeds supply
 
 **Weaknesses:**
 - Only works when your brand, social proof, or demand is strong enough
 - Reduces conversion rate (some fence-sitters will not buy)
 - Requires more upfront trust-building
+- Cannot override the law: "all sales final" does not remove rights for faulty goods, and EU and UK consumers usually have 14 days to withdraw from an online purchase
 
 **Examples:**
 - "This is a serious investment. All sales are final. We work with people who are committed to results."
 - "Due to the personalized nature of this service, we do not offer refunds. We are confident in our process, and we only accept clients we are confident we can help."
 - "No refunds. No exceptions. This is for people who are ready."
 
-### Type 4: Implied Guarantee
+### Type 4: Trust-Based (No Formal Guarantee)
 
 **What it is:** No explicitly stated guarantee, but the offer structure implies safety through social proof, track record, and reputation.
 
@@ -129,7 +132,9 @@ Stronger guarantees lead to fewer refund requests, not more. This seems counteri
 - "Free for 14 days. No credit card required. See why 97% of trial users become paying customers."
 - "Rated 4.9/5 by 2,000+ customers. See their stories below."
 
-### Type 5: Performance-Based Guarantee
+### Type 5: Performance-Based Guarantee (Hormozi's "Implied" Guarantee)
+
+Hormozi's implied guarantee is the purest form: there is nothing to refund, because you are paid only on results (revenue share, profit share, pay per result, or bonuses tied to a metric). The refund, credit, and work-for-free versions below are the softer forms.
 
 **What it is:** You guarantee a specific, measurable outcome. If the outcome is not achieved, the customer receives a refund, credit, or continued service at no charge.
 
@@ -151,7 +156,7 @@ Stronger guarantees lead to fewer refund requests, not more. This seems counteri
 
 **Examples:**
 - "We guarantee 50 qualified leads in 90 days. If we fall short, we work for free until we deliver."
-- "Our SEO program guarantees page-one rankings for 5 target keywords within 6 months, or we continue working at no charge until we get there."
+- "We'll ship all 40 technical SEO fixes and 12 articles in 6 months, or you don't pay for the months we miss." (Guarantee work you control. Google itself says no one can guarantee a #1 ranking.)
 - "If our sales training doesn't increase your team's close rate by at least 20% within 60 days, you pay nothing."
 
 ## Naming Your Guarantee
@@ -207,6 +212,7 @@ Present stacked guarantees as layers of protection:
 - **FTC compliance (US):** Guarantees are considered advertising claims. You must honor them as stated. Failure to honor guarantees can result in FTC enforcement action.
 - **Document everything.** Keep records of guarantee terms, conditions, and all refund requests and resolutions.
 - **Clear terms.** The conditions of the guarantee must be clearly stated before purchase, not buried in fine print.
+- **Statutory rights come first.** Your guarantee adds to consumer rights; it cannot replace them. Check withdrawal, faulty-goods, and auto-renewal rules in each market you sell to.
 - **Reasonable conditions.** Conditional guarantee requirements must be reasonable and achievable. Requiring someone to "complete all 47 modules, attend all 52 calls, and submit weekly reports for 12 months" is not reasonable.
 
 ### Structuring Guarantee Terms
@@ -241,7 +247,7 @@ List every type of risk your prospect faces when considering your offer (financi
 
 ### Exercise 2: Guarantee Comparison
 
-Write out five versions of your guarantee -- one for each type (unconditional, conditional, anti-guarantee, implied, performance-based). Evaluate which one best fits your business model, customer profile, and risk tolerance.
+Write out five versions of your guarantee -- one for each type (unconditional, conditional, anti-guarantee, trust-based, performance-based). Evaluate which one best fits your business model, customer profile, and risk tolerance.
 
 ### Exercise 3: Name Your Guarantee
 
@@ -249,4 +255,4 @@ Using the naming formula, create 5 candidate names for your guarantee. Test them
 
 ### Exercise 4: Financial Modeling
 
-Assume a 10% refund rate under your proposed guarantee. Model the revenue impact over 12 months. Now model the conversion increase from adding the guarantee (typically 15-30% lift). Compare the two. In almost every case, the conversion lift dramatically exceeds the refund cost.
+Assume a 10% refund rate under your proposed guarantee. Model the revenue impact over 12 months. Then use the rule from The Guarantee Paradox to find the smallest sales lift that pays for those refunds. If you can't believe in that lift, change the terms before you launch, and check it against a test.

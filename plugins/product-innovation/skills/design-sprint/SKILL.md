@@ -1,10 +1,10 @@
 ---
 name: design-sprint
-description: 'Run a structured 5-day process to prototype, test, and validate product ideas with real users. Use when the user mentions "design sprint", "validate before we build", "rapid prototype", "test with users", or "should we build this". Also trigger when a team is stuck in endless debate over a high-stakes product decision, or wants to de-risk a costly idea before investing in development. Covers mapping, sketching, deciding, prototyping, and testing across Monday-Friday. For ongoing experimentation and MVPs, see lean-startup. For customer job analysis, see jobs-to-be-done. For non-leading user interviews, see mom-test.'
+description: 'Plan and run a one-week sprint that turns a big, disputed product decision into a prototype tested with five customers. Use for "we keep debating", "test this before we build it", "should we build this", or an agenda for each day. For testing a live first version, see lean-startup.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Design Sprint Framework
@@ -19,7 +19,7 @@ A five-day process for answering critical business questions through design, pro
 
 **Goal: 10/10.** Score a sprint plan or execution by awarding 1 point for each item present and correct (10 total). Report the score and the missing items needed to reach 10/10.
 
-1. Decider committed for the full week; one Sprint Master facilitating.
+1. Decider in the room for every decision point (Monday target, Wednesday Supervote, Friday debrief), with an empowered delegate for any time they are away; one Sprint Master facilitating.
 2. Monday produces a target customer and moment (not a vague "test the product").
 3. Hard time-boxes used (Crazy 8s in 8 min, 10am-5pm days, no open-ended sessions).
 4. Solution sketches done alone and anonymous — no group brainstorming.
@@ -28,7 +28,7 @@ A five-day process for answering critical business questions through design, pro
 7. Prototype is a Goldilocks-fidelity facade, testable in 5-15 min, with a trial run done.
 8. Exactly 5 target users recruited via screener (6 scheduled to absorb a no-show).
 9. Friday uses the Five-Act Interview; users interpret the prototype unexplained.
-10. End-of-sprint debrief converts the +/-/~ pattern grid into a decision on next steps.
+10. End-of-sprint debrief converts the ✓/✗/~ pattern grid into a decision on next steps.
 
 A plan missing the Decider, real users, or a same-day prototype caps at 6 — those are the failure modes the sprint exists to prevent.
 
@@ -39,7 +39,7 @@ Monday → Tuesday → Wednesday → Thursday → Friday
   Map      Sketch     Decide      Prototype    Test
 ```
 
-**Prerequisites:** a big challenge worth a week's focus; the right team (Decider plus 4-7 people with diverse expertise); five full days (10am-5pm) with no interruptions; a dedicated room with whiteboards. One **Sprint Master** facilitates, keeps time, and manages energy.
+**Prerequisites:** a big challenge worth a week's focus; the right team (Decider plus 4-7 people with diverse expertise; a Decider who cannot stay all week attends the decision points and names a delegate with real authority); five full days (10am-5pm) with no interruptions; a dedicated room with whiteboards. One **Sprint Master** facilitates, keeps time, and manages energy.
 
 See [references/facilitation.md](references/facilitation.md) when you are the Sprint Master — it has the full facilitation guide, time-boxing tactics, and energy-management moves for keeping a stuck or low-energy room productive.
 
@@ -51,10 +51,10 @@ See [references/facilitation.md](references/facilitation.md) when you are the Sp
 
 - **Long-term goal:** Write the optimistic answer to "What do we want to be true in 2 years?" — e.g., "Customers use our product daily."
 - **Sprint questions:** List obstacles and unknowns as questions on the whiteboard, whole team contributing — e.g., "Will customers trust us with payment info?"
-
-### Afternoon: Map the Challenge
-
 - **Customer journey map:** List the actors (customer types), then draw the journey left to right in 5-15 steps: "Hears about product → Visits site → Signs up → First use → Regular user."
+
+### Afternoon: Ask the Experts
+
 - **Ask the Experts:** Interview teammates with specialized knowledge (CEO, design, engineering, support, sales); capture notes on the whiteboard.
 - **How Might We (HMW):** Rephrase problems as opportunities — "Customers don't understand pricing" → "HMW make pricing immediately clear?" One per sticky note; vote and organize the best on the map.
 
@@ -167,7 +167,7 @@ About 45 minutes per customer (the five acts run ~35 min plus setup and transiti
 
 Patterns emerge after 3-5 people and returns diminish after 5 — and five interview-plus-break slots fit one day (see references/friday.md). Recruit target customers via a screener survey and offer an incentive ($100-$200 B2B, $50-$100 B2C).
 
-See [references/recruiting.md](references/recruiting.md) two weeks before the sprint — it has screener-survey questions, recruiting channels, scheduling logistics, and incentive guidance for locking in five on-target users.
+See [references/recruiting.md](references/recruiting.md) three weeks before the sprint — it has screener-survey questions, recruiting channels, scheduling logistics, and incentive guidance for locking in five on-target users.
 
 ### Take Notes: Pattern Recognition
 
@@ -195,9 +195,9 @@ See [references/friday.md](references/friday.md) before interviewing — verbati
 
 **Run when:** the decision is high-stakes, there's no time to build and test normally, the team is stuck in endless debate, multiple solutions compete, it's a new product/feature/major redesign, or you need to de-risk before investing.
 
-**Don't run when:** the problem and solution are obvious and you just need to execute, the team isn't bought in, or you can't get the Decider for the full week.
+**Don't run when:** the problem and solution are obvious and you just need to execute, the team isn't bought in, or no Decider will attend the decision points and give a delegate real authority for any time they are away.
 
-See [references/case-studies.md](references/case-studies.md) for worked sprint walk-throughs (Slack, Blue Bottle Coffee, Savioke and more) when you need a concrete precedent for how a sprint played out in a domain like yours.
+See [references/case-studies.md](references/case-studies.md) when you need a precedent — four real sprints (Slack, Blue Bottle Coffee, Savioke, Flatiron Health) you can cite, and three invented day-by-day walk-throughs to use as templates.
 
 ## Variations
 
@@ -213,7 +213,7 @@ See [references/case-studies.md](references/case-studies.md) for worked sprint w
 | **Over-engineer prototype** | Waste time on details that don't matter | Facade only, not working code |
 | **Test with wrong users** | Invalid feedback | Screen for target customers |
 | **Explain prototype to users** | Defeats the test; confusion is the data | Run Acts 3-4 as written — they interpret and struggle unaided |
-| **No decision maker** | Can't commit to decision | Get Decider for full week or don't sprint |
+| **No decision maker** | Can't commit to decision | Get the Decider at every decision point, with an empowered delegate for any time they are away, or don't sprint |
 | **Interruptions** | Breaks focus | Protect the week, no meetings/emails |
 
 ## Quick Diagnostic
@@ -222,10 +222,10 @@ Audit any sprint plan:
 
 | Question | If No | Action |
 |----------|-------|--------|
-| Do we have a Decider for full week? | Sprint will fail | Get commitment or postpone |
+| Is a Decider booked for every decision point, with a delegate for any time they are away? | Sprint will fail | Get commitment or postpone |
 | Is the problem important enough? | Waste of time | Only sprint on big challenges |
 | Can we prototype in 1 day? | Wrong problem for sprint | Choose more concrete problem |
-| Can we recruit 5 target users? | Can't test properly | Start recruiting now (2 weeks ahead) |
+| Can we recruit 5 target users? | Can't test properly | Start recruiting now (profile 3 weeks ahead, screener out 2 weeks ahead) |
 | Will team commit to no interruptions? | Won't maintain focus | Get buy-in from leadership |
 
 ## Further Reading
@@ -236,4 +236,4 @@ For the complete methodology, exercises, and case studies:
 
 ## About the Author
 
-**Jake Knapp** created the Design Sprint at Google, where he ran sprints on Gmail, Chrome, and Google X, then refined the process across 100+ startup sprints as a design partner at Google Ventures. The sprint is now used at Google, Slack, Airbnb, LEGO, and thousands of companies worldwide. He is also the author of *Make Time*.
+**Jake Knapp** created the Design Sprint at Google, where he ran sprints on Gmail, Chrome, and Google X, then refined the process across 100+ startup sprints as a design partner at Google Ventures. The sprint is now used at Google, Slack, Airbnb, LEGO, and thousands of companies worldwide. With John Zeratsky he also wrote *Make Time* and *Click* (2025), which adds a two-day Foundation Sprint for teams that have not yet settled on a customer, a problem, and an approach.

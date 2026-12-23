@@ -4,7 +4,7 @@ Most companies have processes. Few have them documented. Even fewer have them fo
 
 ## The 20/80 Rule
 
-You do not need to document every procedure in your company. That leads to thousand-page manuals nobody reads. Instead, document the 20% of your processes that drive 80% of your results.
+You do not need to document every procedure in your company. That leads to thousand-page manuals nobody reads. Instead, document all of your handful of core processes, and in each one only the 20% of steps that produce 80% of the result.
 
 **What this means in practice:**
 - Identify 5-7 core processes (not 50)
@@ -123,7 +123,7 @@ Give each process a memorable, branded name. This makes it easier for the team t
 | 2 | **Source** | Post on 3+ channels. Employee referral bonus active. | 10+ qualified applicants |
 | 3 | **Screen** | Phone screen (15 min) for core values and basic qualifications. | 5 candidates advance |
 | 4 | **Interview** | Two rounds: core values interview (behavioral), skills interview (technical). | 2-3 finalists |
-| 5 | **People Analyzer** | Score each finalist on core values and GWC. | All "+" on values, all "Y" on GWC |
+| 5 | **People Analyzer** | Score each finalist on core values and GWC. | Above The Bar on values, all "Y" on GWC |
 | 6 | **Offer** | Extend offer within 48 hours of final interview. | Offer accepted |
 | 7 | **Onboard** | 90-day onboarding plan: Week 1 orientation, 30/60/90 check-ins. | 90-day review passed |
 | 8 | **Develop** | Quarterly conversations using core values and GWC framework. | Ongoing |

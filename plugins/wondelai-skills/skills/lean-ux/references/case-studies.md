@@ -88,7 +88,7 @@ Top 3 to test:
 
 **Experiment 2 (monetization):** Created a smoke test landing page for a "tax estimation" feature with a $9/month price tag and "Get Early Access" button.
 - **Result:** 12% of the 200 beta users clicked. 4% entered their email. Weak signal. Partially invalidated.
-- **Pivot:** Interviewed the 8 users who clicked. Found they wanted "peace of mind" about taxes, not a calculator. Pivoted hypothesis to a "tax set-aside" feature that automatically suggests how much to save per invoice.
+- **Pivot:** Interviewed the 8 users who left an email. Found they wanted "peace of mind" about taxes, not a calculator. Pivoted hypothesis to a "tax set-aside" feature that automatically suggests how much to save per invoice.
 
 **Experiment 3 (bank sync):** Wizard of Oz test. Offered 10 users "automatic bank sync" and manually categorized their transactions for 1 week.
 - **Result:** 8 of 10 users logged in more frequently during the test week. Qualitative feedback was overwhelmingly positive. Validated.
@@ -212,21 +212,21 @@ The designer and PM spent 3 days observing actual users:
 
 **Hypothesis 1:** "We believe dispatcher dashboard adoption will reach 80% if we add the driver phone number field and a one-click call button."
 - **Experiment:** Added the field (30-minute code change). Monitored adoption for 1 week.
-- **Result:** Adoption went from 0% to 73% in one week. Validated.
+- **Result:** Adoption went from 0% to 73% in one week. Below the pre-set 80% target, so not validated as written. The gain was large enough to keep the change; the team interviewed the holdouts and set a new test.
 
 **Hypothesis 2:** "We believe customer service resolution time will decrease by 25% if agents can see order status, shipping status, and customer history in a single pane."
 - **Experiment:** Paper prototype of unified view, tested with 4 agents using real (anonymized) ticket scenarios.
-- **Result:** All 4 agents completed tasks faster and expressed strong preference for the unified view. 3 of 4 identified additional data fields they needed. Validated (with refinements).
+- **Result:** All 4 agents completed tasks faster and expressed strong preference for the unified view. 3 of 4 identified additional data fields they needed. Enough to go on, but four agents and a paper prototype cannot show a 25% drop in resolution time. That number stays unvalidated until it is measured on live tickets.
 
 **Hypothesis 3:** "We believe warehouse scan adoption will increase if scan time is under 1 second."
 - **Experiment:** Technical spike. Engineer determined that switching to a different barcode library could reduce scan time to 0.4 seconds. Built a prototype in 2 days.
-- **Result:** Tested with 5 warehouse staff. All 5 preferred the fast scanner. 4 of 5 said they would use it daily. Validated.
+- **Result:** Tested with 5 warehouse staff. All 5 preferred the fast scanner. 4 of 5 said they would use it daily. Promising, but adoption is validated only by real usage after release.
 
 ### Outcomes After 2 Months
 
 | Metric | Before | After |
 |--------|--------|-------|
-| Backlog items validated before building | 0% | 100% |
+| Backlog items tested before building | 0% | 100% |
 | Features adopted by target users | 33% | 90% |
 | Dispatcher dashboard adoption | 0% | 73% |
 | Time spent observing users per month | 0 hours | 12 hours |

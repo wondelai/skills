@@ -16,9 +16,9 @@ Revenue Goal
       = Prospects (Meetings) Needed
         / Meeting Book Rate
         = Responses Needed
-          / Response Rate
-          = Emails Needed
-            / Emails per SDR per Month
+          / Response Rate (per prospect, full sequence)
+          = Prospects to Sequence
+            / New Prospects per SDR per Year
             = SDRs Needed
 ```
 
@@ -37,16 +37,18 @@ Revenue Goal
 | Meetings needed | Discovery calls | 640 | 320 / 0.50 |
 | Meeting book rate | Response to meeting | 33% | Historical data |
 | Responses needed | Email replies | 1,940 | 640 / 0.33 |
-| Response rate | Email to response | 10% | Historical data |
-| Emails needed | Total outbound | 19,400 | 1,940 / 0.10 |
-| Emails per SDR per year | Capacity | 6,000 | ~500/month x 12 |
-| SDRs needed | Headcount | 3.2 (round to 4) | 19,400 / 6,000 |
+| Response rate | Sequenced prospect to reply | 10% | Historical data |
+| Prospects to sequence | Total outbound | 19,400 | 1,940 / 0.10 |
+| New prospects per SDR per year | Capacity | 3,600 | ~300/month x 12 |
+| SDRs needed | Headcount | 5.4 (round to 6) | 19,400 / 3,600 |
 
-**Result:** You need approximately 4 SDRs to generate $2M in new outbound ARR.
+**Result:** You need approximately 6 ramped SDRs to generate $2M in new outbound ARR. With a five-email sequence, 300 new prospects a month is up to 1,500 sends, close to the standard capacity below; 400 a month (2,000 sends) is the ceiling and takes 5 SDRs.
 
 ## Capacity Planning
 
 ### SDR Capacity
+
+These are total sends, follow-ups included. To compare with the worked example, divide by the emails each prospect receives.
 
 | Variable | Conservative | Standard | Aggressive |
 |----------|-------------|----------|------------|
@@ -75,13 +77,13 @@ Match SDR output to AE capacity.
 **Formula:**
 
 ```
-Qualified Opps per SDR per month / Opps an AE can handle per month = SDR:AE ratio
+New Opps an AE can handle per month / Qualified Opps per SDR per month = SDRs per AE
 ```
 
 **Example:**
 - SDR generates 15 qualified opps/month
 - AE can manage 8 new opps/month (given deal complexity)
-- Ratio: 15/8 = roughly 2 SDRs per AE
+- 8/15 = about 0.5 SDRs per AE, so one SDR feeds roughly two AEs
 
 ## Benchmark Conversion Rates
 
@@ -153,29 +155,29 @@ Never rely on a single forecast. Build three scenarios to bracket your expectati
 
 | Variable | Conservative | Realistic | Optimistic |
 |----------|-------------|-----------|------------|
-| Response rate | 7% | 10% | 14% |
+| Response rate | 7% | 10% | 12% |
 | Meeting book rate | 25% | 33% | 40% |
 | Qualification rate | 40% | 50% | 60% |
 | Win rate | 18% | 25% | 32% |
 | Average deal size | $20K | $25K | $30K |
 | SDR ramp time | 4 months | 3 months | 2 months |
 
-### Scenario Output (Goal: $2M ARR, 4 SDRs)
+### Scenario Output (Goal: $2M ARR, 6 SDRs)
 
 | Metric | Conservative | Realistic | Optimistic |
 |--------|-------------|-----------|------------|
-| Emails sent (annual) | 48,000 | 48,000 | 48,000 |
-| Responses | 3,360 | 4,800 | 6,720 |
-| Meetings booked | 840 | 1,584 | 2,688 |
-| Qualified opportunities | 336 | 792 | 1,613 |
-| Deals closed | 60 | 198 | 516 |
-| Revenue generated | $1.2M | $4.95M | $15.5M |
+| Prospects sequenced (annual) | 21,600 | 21,600 | 21,600 |
+| Responses | 1,512 | 2,160 | 2,592 |
+| Meetings booked | 378 | 713 | 1,037 |
+| Qualified opportunities | 151 | 356 | 622 |
+| Deals closed | 27 | 89 | 199 |
+| Revenue generated | $0.5M | $2.2M | $6.0M |
 
 This example shows how small improvements in each conversion rate compound into massive differences in outcome. Even the conservative scenario may over- or under-perform depending on ICP accuracy and email quality.
 
 ### How to Use Scenarios
 
-1. **Plan headcount to the conservative scenario** so you do not over-hire.
+1. **Plan headcount to the conservative scenario** so the goal survives weak conversion. It calls for more SDRs, not fewer, so hire in cohorts and stop when actual rates beat the plan.
 2. **Set quotas to the realistic scenario** so targets feel achievable.
 3. **Share the optimistic scenario to motivate** and show what excellent execution produces.
 4. **Update scenarios monthly** as you gather actual conversion data.
@@ -197,10 +199,10 @@ Build this spreadsheet to model your pipeline math. Each column represents one v
 | G: Meetings Needed | E / F | Calculated | 640 |
 | H: Meeting Book Rate | % of responses that book meetings | Sequence data | 33% |
 | I: Responses Needed | G / H | Calculated | 1,940 |
-| J: Response Rate | % of emails that get a response | Sequence data | 10% |
-| K: Emails Needed | I / J | Calculated | 19,400 |
-| L: Emails per SDR/Year | Capacity per person | 500/mo x 12 | 6,000 |
-| M: SDRs Needed | K / L | Calculated | 3.2 → 4 |
+| J: Response Rate | % of sequenced prospects who reply | Sequence data | 10% |
+| K: Prospects to Sequence | I / J | Calculated | 19,400 |
+| L: New Prospects per SDR/Year | Capacity per person | 300/mo x 12 | 3,600 |
+| M: SDRs Needed | K / L | Calculated | 5.4 → 6 |
 | N: Opps per AE/Year | Capacity per closer | 60/year | 60 |
 | O: AEs Needed | E / N | Calculated | 5.3 → 6 |
 
@@ -208,7 +210,7 @@ Build this spreadsheet to model your pipeline math. Each column represents one v
 
 Add a monthly tracking section to compare plan vs. actual:
 
-| Month | Emails (Plan) | Emails (Actual) | Responses (Plan) | Responses (Actual) | Meetings (Plan) | Meetings (Actual) | Opps (Plan) | Opps (Actual) | Revenue (Plan) | Revenue (Actual) |
+| Month | Prospects (Plan) | Prospects (Actual) | Responses (Plan) | Responses (Actual) | Meetings (Plan) | Meetings (Actual) | Opps (Plan) | Opps (Actual) | Revenue (Plan) | Revenue (Actual) |
 |-------|--------------|----------------|------------------|-------------------|----------------|-------------------|------------|--------------|----------------|-----------------|
 | Jan | | | | | | | | | | |
 | Feb | | | | | | | | | | |

@@ -63,6 +63,8 @@ Before you install Cascade, confirm you have Node.js 18 or later.
 
 ### Supported platforms
 
+`TODO(verify)`: list the platforms Cascade supports.
+
 ## Deploy an app
 
 ## Troubleshoot common errors
@@ -225,11 +227,11 @@ Link text should read as the destination's title, or a close description of it, 
 - "Read more at https://docs.cascade.dev/webhooks." → "For webhook payload formats, see [Webhook payloads](#)."
 - "This link explains how authentication works." → "See [How authentication works](#) for the full flow."
 
-Source: link-text, accessibility
+Source: cross-references, accessibility
 
 ## Images and alt text (S10)
 
-Alt text states what the image communicates in this context, not what it literally shows — skip "Image of" and "Screenshot of"; the screen reader already announces that it's an image. Keep it to one concise phrase or sentence, not a full transcription of every pixel.
+Alt text states what the image communicates in this context, not what it literally shows — skip "Image of" and "Screenshot of"; the screen reader already announces that it's an image. Keep it to one concise phrase or sentence, not a full transcription of every pixel. An image that is decorative, or that only repeats what the text already says, takes empty alt text (`alt=""`) so screen readers skip it.
 
 Information must never live only in an image: if a diagram is the sole place a required value, flag, or step appears, the doc is broken for anyone who can't see it and for anyone who needs to copy that value. This is a shippability gate (Blocking) — put the same fact in the surrounding text.
 
@@ -255,7 +257,7 @@ Source: images, accessibility
 
 ## Numbers, dates, and units (S11) `[EN]`
 
-Spell out zero through nine; use numerals for 10 and up. Always use numerals with units, versions, and measurements, no matter how small the number: "3 MB", "version 2 of the API", "5 retries". Dates must be unambiguous — "2026-08-29" or "August 29, 2026" — never "08/29/26" or "29/08/26", which read as different dates depending on the reader's locale. Include a time zone whenever a time matters across regions: "2:00 PM UTC", not "2:00 PM". Units get a space and the standard symbol, never a spelled-out or invented abbreviation: "10 MB", not "10MB" or "10 megs". The time-zone and unit-spacing forms are inferred — the sourced pages cover number and date formats.
+Spell out zero through nine; use numerals for 10 and up. Always use numerals with units, versions, percentages, and measurements, no matter how small the number: "3 MB", "version 2 of the API", "5%". Dates must be unambiguous — "2026-08-29" or "August 29, 2026" — never "08/29/26" or "29/08/26", which read as different dates depending on the reader's locale. Include a time zone whenever a time matters across regions: "2:00 PM UTC", not "2:00 PM". Units get a space and the standard symbol, never a spelled-out or invented abbreviation: "10 MB", not "10MB" or "10 megs". The time-zone and unit-spacing forms are inferred — the sourced pages cover number and date formats.
 
 - "The free tier includes 3 projects and up to 100mb of storage." → "The free tier includes three projects and up to 100 MB of storage."
 - "The migration finished on 08/09/26 at 2pm." → "The migration finished on 2026-08-09 at 2:00 PM UTC."
@@ -309,7 +311,7 @@ Caution: If your endpoint returns a non-2xx status the delivery is marked failed
 
 ## Set up a webhook
 
-To set up a webhook, complete these steps:
+To set up a webhook, do the following in any order:
 
 - Generate a signing secret.
 - Choose a delivery URL.
@@ -321,10 +323,10 @@ The following table lists the fields in every webhook payload:
 
 | Field | Description |
 |-------|-------------|
-| `event` | The event type, for example `payment.succeeded`. |
-| `id` | The event's unique ID. |
+| `event` | `TODO(verify)`: the source leaves this description empty. |
+| `id` | The event's ID. |
 
-Cascade retries a failed delivery up to five times before it gives up.
+Cascade retries webhook deliveries automatically. `TODO(verify)`: the source also says that a failed delivery isn't retried; state which failures Cascade retries.
 
-**Caution:** Changing the delivery URL cancels any retries already queued for the old URL.
+**Caution:** If your endpoint returns a non-2xx status, Cascade marks the delivery as failed and doesn't retry it.
 ```

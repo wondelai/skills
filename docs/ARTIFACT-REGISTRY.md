@@ -148,7 +148,7 @@ Every test we run, with pre-committed criteria. Creates: create-business, create
 
 ## docs/MARKETING.md
 
-Acquisition plan and channel playbooks. Creates: grow-business, create-website. Extends: grow-website.
+Acquisition plan and channel playbooks. Creates: grow-business, create-website, create-business (optional one-page-marketing phase). Extends: grow-website.
 
 ```markdown
 # Marketing
@@ -178,7 +178,7 @@ Roles, sequences, qualification, handoff.
 
 ## docs/METRICS.md
 
-What we measure and current baselines. Creates: improve-business, grow-app. Extends: grow-business, grow-website, improve-website, conversion-optimization, architecture-optimization (optional high-perf-browser phase).
+What we measure and current baselines. Creates: improve-business, grow-app, create-business (optional lean-analytics phase). Extends: grow-business, grow-website, improve-website, conversion-optimization, architecture-optimization (optional high-perf-browser phase).
 
 ```markdown
 # Metrics

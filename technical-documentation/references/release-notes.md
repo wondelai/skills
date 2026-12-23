@@ -70,11 +70,6 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [4.0.0] - 2026-08-14
 
-### Added
-
-- `meridian.events.record()` stores an event and returns the stored record,
-  including the server-assigned `id`. ([#755](…))
-
 ### Changed
 
 - **Breaking:** `meridian.query()` returns rows in ascending `timestamp` order
@@ -100,6 +95,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 - `meridian query` accepts `--output json` and prints one JSON object per row,
   so you can pipe results into `jq`. ([#780](…))
+- `meridian.events.record()` stores an event and returns the stored record,
+  including the server-assigned `id`. ([#755](…))
 
 ### Deprecated
 
@@ -109,8 +106,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ### Security
 
-- Upgraded `node-fetch` to 3.3.2, which fixes redirect handling that could
-  forward the `Authorization` header to a third-party host (CVE-2026-31488).
+- Upgraded `node-fetch` to 3.1.1, which fixes redirect handling that could
+  forward the `Authorization` header to a third-party host (CVE-2022-0235).
   Upgrade if you set a custom `baseUrl`. ([#807](…))
 
 [Unreleased]: https://github.com/meridian-labs/meridian-js/compare/v4.0.0...HEAD
@@ -124,7 +121,7 @@ The rules the skeleton encodes:
 |---|---|---|
 | Order | Newest version first, `[Unreleased]` above it | Oldest at the top |
 | Dates | `## [4.0.0] - 2026-08-14` | `Aug 14, 2026`, `08/14/26`, no date |
-| Categories | Added, Changed, Deprecated, Removed, Fixed, Security — in that order | Invented headings such as `### Misc` |
+| Categories | Added, Changed, Deprecated, Removed, Fixed, Security — in that order, except that categories with breaking entries lead (N4) | Invented headings such as `### Misc` |
 | Empty categories | Omit a category with no entries this release (convention) | Shipping `### Fixed` with nothing under it |
 | Duplicates | One category sub-heading per version | Two `### Added` blocks in one version |
 | Links | Bracketed headings resolved by compare links at the bottom | Bare version numbers, no diff link |
@@ -174,8 +171,8 @@ Fixed
 
 Security
 - chore: bump node-fetch
-+ Upgraded `node-fetch` to 3.3.2, which fixes redirect handling that could
-  forward the `Authorization` header to a third-party host (CVE-2026-31488).
++ Upgraded `node-fetch` to 3.1.1, which fixes redirect handling that could
+  forward the `Authorization` header to a third-party host (CVE-2022-0235).
   Upgrade if you set a custom `baseUrl`. ([#807](…))
 ```
 
@@ -257,7 +254,7 @@ Source: keepachangelog.com, api-reference-comments
 
 Entries are documentation, so the docs-set rules apply inside them. Tense needs one local decision: category headings already carry a tense ("Added"), so entries read as fragments or as sentences about the API. Pick one form per file under **V3** ([voice-and-words.md](voice-and-words.md)) — verb-first present ("Adds a `--dry-run` flag…"), subject-first present ("`meridian sync` accepts `--dry-run`…"), or simple past ("Added a `--dry-run` flag…") — and keep it for every entry in every version.
 
-Four rewrites:
+Four rewrites. The specifics in each `+` line come from the change itself; when you don't have them, write `TODO(verify)` rather than invent them:
 
 ```markdown
 V1 second person for actions ([voice-and-words.md](voice-and-words.md))
@@ -323,7 +320,7 @@ removed, and `meridian.query()` orders rows by `timestamp`. Follow
 ## Known issues
 
 `meridian sync --parallel` reports the offset of the last completed batch
-rather than the highest one ([#815](…)). Fix planned for 4.0.1.
+rather than the highest one ([#815](…)).
 
 For the complete list of changes, see the [changelog](CHANGELOG.md).
 ```

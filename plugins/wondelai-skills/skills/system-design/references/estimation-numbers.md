@@ -51,6 +51,8 @@ These numbers, originally compiled by Jeff Dean, define the performance landscap
 | Read 1 MB sequentially from HDD | 20 ms | |
 | Send packet CA -> Netherlands -> CA | 150 ms | |
 
+The figures date from about 2012. Current data center NVMe SSDs answer a 4 KB random read in roughly 60-100 us and data center links run at 10 Gbps or more, while memory latency and speed-of-light round trips have barely changed. Check a current figure before an SSD or network number decides the design.
+
 ### Key Takeaways
 
 1. **Memory is fast, disk is slow.** Memory access (~100 ns) is 100,000x faster than disk seek (~10 ms).
@@ -63,11 +65,11 @@ These numbers, originally compiled by Jeff Dean, define the performance landscap
 
 | Latency Requirement | Design Strategy |
 |--------------------|-----------------|
-| < 1 ms | Must be in memory (cache, in-process) |
-| < 10 ms | Can hit SSD or local cache |
-| < 100 ms | Can hit database (with indexes) or remote cache |
-| < 500 ms | Can make 1-2 network calls within datacenter |
-| < 1 second | Can make multiple datacenter calls or one cross-region call |
+| < 1 ms | In-process memory, or one remote cache call in the same datacenter (~0.5 ms round trip) |
+| < 10 ms | A few same-datacenter calls: remote cache or indexed database reads |
+| < 100 ms | Dozens of same-datacenter calls and queries; no cross-continent round trip |
+| < 500 ms | One or two cross-continent round trips (~150 ms each) plus processing |
+| < 1 second | Several cross-continent round trips, or heavier computation |
 | > 1 second | Must be async, show loading state to user |
 
 ---

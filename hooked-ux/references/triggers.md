@@ -27,7 +27,7 @@ External triggers are embedded with information that tells the user what to do n
 
 **3. Tie to internal trigger**
 - Bad: "We miss you!" (your need, not theirs)
-- Good: "5 friends posted while you were away" (FOMO trigger)
+- Good: "5 friends posted while you were away" (names a real event)
 
 **4. Respect attention**
 - Bad: Daily notifications for everything

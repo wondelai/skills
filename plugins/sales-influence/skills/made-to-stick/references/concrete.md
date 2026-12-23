@@ -102,7 +102,7 @@ Vague claims feel like marketing. Specific numbers feel like truth.
 
 ### The Specificity Principle
 
-The more specific a number, the more believable it is — even if the audience does not verify it. "We have helped 2,347 companies" is more believable than "We have helped thousands of companies," even though both could be equally true or false.
+The more specific a number, the more believable it is — even if the audience does not verify it. "We have helped 2,347 companies" is more believable than "We have helped thousands of companies," even though both could be equally true or false. That is why precision carries a duty: use an exact figure only when it was measured, and ask the user for it rather than supply one.
 
 | Vague Claim | Specific Claim | Why It Works |
 |------------|---------------|-------------|
@@ -116,7 +116,7 @@ The more specific a number, the more believable it is — even if the audience d
 
 - **Round numbers** for vision and scale: "We want to help 1 million small businesses"
 - **Precise numbers** for credibility and proof: "We have helped 14,832 small businesses so far"
-- **Never use round numbers** when claiming results: "Saves about 50%" feels like a guess. "Saves 47%" feels like a measurement.
+- **Use the measured number** when claiming results: "Saves 47%" reads as a measurement, "Saves about 50%" as a guess. If nobody measured it, say "about" or get the data; never add false precision.
 
 ## Demonstrations and Before/After Comparisons
 

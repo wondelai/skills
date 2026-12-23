@@ -67,8 +67,6 @@ Humans have primal drives to:
 - **Rank** themselves against standards
 - **Improve** and optimize continuously
 
-This is evolutionary - ancestors who didn't measure and improve didn't survive.
-
 ### The Power of Quantification
 
 When you ask "On a scale of 1-10, how satisfied are you with [X]?":
@@ -90,7 +88,7 @@ Scorecard results provide the feedback loop people crave.
 ## Warming Up Leads
 
 ### Google's ZMOT (Zero Moment of Truth)
-People consume ~11 pieces of content before purchasing.
+Shoppers in Google's 2011 ZMOT study used an average of 10.4 sources of information before buying.
 
 ### Dunbar's Research
 Multiple quality interactions over time accelerate trust.
@@ -140,14 +138,11 @@ The scorecard earns the right to recommend.
 
 ## Personalization Statistics
 
-Key data points supporting this approach:
+Cite these with their source and year. The surveys record what people say, not what they do:
 
-- 91% of consumers more likely to buy from brands with relevant offers
-- 83% willing to share data for personalized experience  
-- 72% only engage with personalized messaging
-- 71% frustrated when experience is impersonal
-- 67% expect automatic content adjustment
-- 202% better conversion with personalized CTAs
+- 91% of consumers say they are more likely to shop with brands that provide relevant offers and recommendations (Accenture Interactive, 2018)
+- 83% say they are willing to share data for a personalized experience, if the brand is transparent about its use (Accenture Interactive, 2018)
+- Personalized CTAs converted 202% better than generic ones across 330,000+ CTAs (HubSpot's analysis of CTAs in its own tool, vendor data)
 
 ---
 
@@ -176,7 +171,7 @@ Key data points supporting this approach:
 
 **Emotion (Visual):** Happy couple reviewing finances together
 
-**Logic (Copy):** "This assessment is based on 15 years of research with 10,000+ households. You'll discover your exact score across 5 key areas."
+**Logic (Copy):** "This assessment is based on [real basis: years of practice, clients assessed, or published research]. You'll discover your exact score across 5 key areas."
 
 **Urgency (CTA):** "Get your free score now - results instantly delivered"
 
@@ -186,4 +181,4 @@ Key data points supporting this approach:
 
 **Logic:** "Your Marketing score of 42% is below the 67% benchmark for businesses at your stage."
 
-**Urgency:** "Book a free strategy call this week and receive our exclusive [bonus] - only 3 spots remaining."
+**Urgency:** "Book a free strategy call this week and turn your lowest score into a 30-day plan." (Mention limited spots only when the calendar really is limited.)

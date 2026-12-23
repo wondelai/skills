@@ -1,6 +1,6 @@
 # Artifact Templates — grow-website
 
-Skeletons this metaskill creates in the user's docs/ folder. Extend-only artifacts are governed by the section headings named in each phase; the three below (MARKETING.md, WEBSITE.md, EXPERIMENTS.md) are the ones grow-website most often authors from scratch, so their full skeletons are copied here. Read before writing, create only if missing, and preserve any sections another journey already wrote.
+Skeletons for every docs/ file this journey writes. If a file exists, extend it under the headings each phase names and preserve everyone else's sections; if it is missing, create it from the skeleton below, copied in full. The headings are shared with other journeys: do not rename or reorder them.
 
 ## Tracker: docs/GROW-WEBSITE-PLAN.md
 
@@ -102,4 +102,113 @@ Roles, sequences, qualification, handoff.
 ## Referral & Invite Mechanics
 
 ## Nurture Sequences
+```
+
+## docs/METRICS.md
+
+Extended in Phases 1 and 8 (and optional lean-analytics).
+
+```markdown
+# Metrics
+
+## Stage & One Metric That Matters
+OMTM · counter-metric · why now.
+
+## KPI Definitions
+| Metric | Definition | Actionable ratio? | Owner |
+|---|---|---|---|
+
+## Baselines & Targets
+| Metric | Baseline (date) | Target | Line in the sand (miss response) |
+|---|---|---|---|
+
+## Funnel
+| Stage | Conversion | Benchmark | Bottleneck? |
+|---|---|---|---|
+
+## Cohort Notes
+```
+
+## docs/POSITIONING.md
+
+Extended in Phases 3 and 4.
+
+```markdown
+# Positioning & Messaging
+
+## Competitive Alternatives
+
+## Unique Attributes → Value Themes
+| Attribute | Value ("so what") | Proof |
+|---|---|---|
+
+## Best-Fit Customer
+
+## Market Category
+Choice (existing / subcategory / new) and rationale.
+
+## One-Liner
+
+## Brand Script (StoryBrand)
+Character · Problem (external/internal/philosophical) · Guide · Plan · Call to action · Failure · Success.
+
+## Key Messages
+| Surface | Message | Status |
+|---|---|---|
+```
+
+## docs/OFFER.md
+
+Extended in Phase 6.
+
+```markdown
+# Offer & Pricing
+
+## Offer Stack
+| Element | Description | Honest value | Objection it kills |
+|---|---|---|---|
+Core offer · Bonuses · Guarantee · Scarcity/urgency (real only) · Name.
+
+## Willingness-to-Pay Evidence
+| Segment | Acceptable | Expensive | Prohibitive | Source |
+|---|---|---|---|---|
+
+## Leader / Filler / Killer Features
+| Feature | Class | Tier placement |
+|---|---|---|
+
+## Tiers (Good / Better / Best)
+
+## Price Metric
+What we charge per, and why.
+```
+
+## docs/PRODUCT.md
+
+Extended by the optional hooked-ux phase.
+
+```markdown
+# Product
+
+## Vision
+One paragraph.
+
+## MVP Definition
+Type, scope, what it deliberately excludes.
+
+## Outcome Roadmap
+| Outcome / problem | Job served | Priority | Status |
+|---|---|---|---|
+
+## Opportunity Solution Tree Notes
+
+## Hook Model
+Trigger → Action → Variable reward → Investment; weakest phase.
+
+## Activation & Retention Plan
+| Friction / moment | Fix | Owner | Status |
+|---|---|---|---|
+
+## Discovery Cadence
+Weekly touchpoint plan.
 ```

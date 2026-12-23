@@ -1,6 +1,6 @@
 # Artifact templates — grow-app
 
-Skeletons this metaskill creates in the user's docs/ folder. Extend-only artifacts (CUSTOMER.md, EXPERIMENTS.md, DESIGN.md, OFFER.md, and the optional MARKETING.md / STRATEGY.md) are governed by the section headings named in each phase — read the existing file, add or update your sections, preserve everyone else's. The two skeletons below (METRICS.md, PRODUCT.md) are the files grow-app most often creates from scratch; copy them verbatim.
+Skeletons for every docs/ file this journey writes. If a file exists, extend it under the headings each phase names and preserve everyone else's sections; if it is missing, create it from the skeleton below, copied in full. The headings are shared with other journeys: do not rename or reorder them.
 
 ## Tracker: docs/GROW-APP-PLAN.md
 
@@ -86,4 +86,171 @@ Trigger → Action → Variable reward → Investment; weakest phase.
 
 ## Discovery Cadence
 Weekly touchpoint plan.
+```
+
+## docs/CUSTOMER.md
+
+Extended in Phase 3 (and optional jobs-to-be-done).
+
+```markdown
+# Customer
+
+## Job Statement
+When [situation], I want to [motivation], so I can [outcome].
+
+## Job Dimensions
+| Dimension | Description |
+|---|---|
+| Functional | |
+| Emotional | |
+| Social | |
+
+## Competing Alternatives
+| Alternative (incl. non-consumption) | Why hired today | Weakness |
+|---|---|---|
+
+## Interview Evidence
+| Date | Who | Concrete facts (past behavior) | Commitment given |
+|---|---|---|---|
+
+## Validation Verdict
+Decision (proceed / revise / stop) and reasoning.
+
+## Segments & Best-Fit Customer
+```
+
+## docs/EXPERIMENTS.md
+
+Extended in Phase 4.
+
+```markdown
+# Experiments
+
+## Experiment Cards
+### EXP-001 — [name]
+- Hypothesis: We believe [outcome] if [who] [does what] because [reason]
+- Type: sprint / smoke test / concierge / painted door / A-B
+- Primary metric & threshold (pre-committed):
+- Guardrail metric:
+- Decision rule (pivot / persevere / iterate):
+- Result & verdict:
+
+## Experiment Backlog
+| Idea | ICE (impact/confidence/ease) | Status |
+|---|---|---|
+```
+
+## docs/DESIGN.md
+
+Extended in Phase 7 (Microinteraction Inventory).
+
+```markdown
+# Design System
+
+## Design Direction
+Signature moment, personality, references.
+
+## Typography
+Typefaces, scale, measure, line height, loading strategy.
+
+## Tokens
+Spacing scale · color palette (shades, tinted grays) · shadows.
+
+## Components
+| Component | Decision | Status |
+|---|---|---|
+
+## UX Audit Findings
+| Issue | Heuristic | Severity (0-4) | Fix | Status |
+|---|---|---|---|---|
+
+## Microinteraction Inventory
+| Interaction | Trigger/Rules/Feedback/Loops | Fix | Status |
+|---|---|---|---|
+```
+
+## docs/OFFER.md
+
+Extended by the optional monetizing-innovation phase.
+
+```markdown
+# Offer & Pricing
+
+## Offer Stack
+| Element | Description | Honest value | Objection it kills |
+|---|---|---|---|
+Core offer · Bonuses · Guarantee · Scarcity/urgency (real only) · Name.
+
+## Willingness-to-Pay Evidence
+| Segment | Acceptable | Expensive | Prohibitive | Source |
+|---|---|---|---|---|
+
+## Leader / Filler / Killer Features
+| Feature | Class | Tier placement |
+|---|---|---|
+
+## Tiers (Good / Better / Best)
+
+## Price Metric
+What we charge per, and why.
+```
+
+## docs/MARKETING.md
+
+Extended by the optional contagious phase.
+
+```markdown
+# Marketing
+
+## Target Market & Avatar
+PVP niche choice · one-paragraph avatar.
+
+## Before / During / After Grid
+| Phase | Square | Current state | Plan |
+|---|---|---|---|
+
+## Channels
+| Channel | Approach | Owner | Status |
+|---|---|---|---|
+
+## Word-of-Mouth (STEPPS)
+| Lever | Idea | Status |
+|---|---|---|
+
+## Outbound Process
+Roles, sequences, qualification, handoff.
+
+## Referral & Invite Mechanics
+
+## Nurture Sequences
+```
+
+## docs/STRATEGY.md
+
+Extended by the optional crossing-the-chasm phase.
+
+```markdown
+# Strategy
+
+## Diagnosis
+The single critical challenge.
+
+## Guiding Policy
+
+## Coherent Actions
+| Action | Owner | Due | Status |
+|---|---|---|---|
+
+## No-List
+What we explicitly will not do.
+
+## Strategy Canvas & ERRC Grid
+| Factor | Eliminate | Reduce | Raise | Create |
+|---|---|---|---|---|
+
+## Beachhead
+Target segment, scoring rationale.
+
+## Whole-Product Checklist
+- [ ] gap (owner, priority)
 ```

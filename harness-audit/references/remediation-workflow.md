@@ -113,8 +113,7 @@ alwaysApply: false
       "Bash(git log *)"
     ],
     "deny": [
-      "Bash(npm run deploy)",
-      "Bash(npm run deploy:*)",
+      "Bash(npm run deploy*)",
       "Bash(wrangler deploy*)",
       "Bash(npm publish*)"
     ]
@@ -125,7 +124,7 @@ alwaysApply: false
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'INPUT=$(cat); echo \"$INPUT\" | grep -q \"\\\"stop_hook_active\\\":true\" && exit 0; git diff --quiet && exit 0; npm test 2>&1 | tail -n 60 >&2; exit ${PIPESTATUS:-$?}'",
+            "command": "sh -c 'grep -q \"\\\"stop_hook_active\\\": *true\" && exit 0; [ -z \"$(git status --porcelain)\" ] && exit 0; OUT=$(npm test 2>&1) && exit 0; echo \"npm test failed\"; printf \"%s\\n\" \"$OUT\" | tail -n 60 >&2; exit 2'",
             "timeout": 120
           }
         ]
@@ -137,8 +136,10 @@ alwaysApply: false
 
 Why the Stop hook is written this way:
 - **Checks `stop_hook_active` first:** Prevents infinite blocking loops when the suite stays red after a retry.
-- **Skips when working tree is clean:** A Stop hook fires after every turn, including a Q&A response that edited no files.
-- **Sends bounded stderr on failure:** Returning exit code 2 (or wrapping failure into exit 2) shows the tail of the failure output directly to the model so it can fix the root cause instead of guessing. Always test the exact shell snippet on your target shell (POSIX `sh` / `bash`) before committing.
+- **Skips when the working tree is clean:** A Stop hook fires after every turn, including a Q&A response that edited no files. `git status --porcelain` also sees staged and new files, which `git diff --quiet` misses.
+- **Exits 2 on failure, with bounded stderr:** Only exit code 2 blocks the stop and shows stderr to the model; any other non-zero code is a non-blocking error the model never sees, so never pass on the exit code of `npm test` or of a pipe through `tail`.
+- **Prints one line on stdout:** With empty stdout, Claude Code reads "No such file" in stderr as a missing hook script and does not block.
+- Always test the exact shell snippet on your target shell (POSIX `sh` / `bash`) before committing.
 
 ### Valid `.codex/config.toml`
 

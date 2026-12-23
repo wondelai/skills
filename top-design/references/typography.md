@@ -83,16 +83,16 @@ Body Options:
 /* Fluid scale using clamp() */
 :root {
   /* Base: 16px at 320px → 20px at 1440px */
-  --text-base: clamp(1rem, 0.857rem + 0.714vw, 1.25rem);
+  --text-base: clamp(1rem, 0.929rem + 0.357vw, 1.25rem);
   
   /* Scale ratio: 1.25 (Major Third) */
-  --text-sm: clamp(0.8rem, 0.686rem + 0.571vw, 1rem);
-  --text-lg: clamp(1.25rem, 1.071rem + 0.893vw, 1.563rem);
-  --text-xl: clamp(1.563rem, 1.339rem + 1.116vw, 1.953rem);
-  --text-2xl: clamp(1.953rem, 1.674rem + 1.395vw, 2.441rem);
-  --text-3xl: clamp(2.441rem, 2.092rem + 1.744vw, 3.052rem);
-  --text-4xl: clamp(3.052rem, 2.616rem + 2.18vw, 3.815rem);
-  --text-5xl: clamp(3.815rem, 3.27rem + 2.725vw, 4.768rem);
+  --text-sm: clamp(0.8rem, 0.743rem + 0.286vw, 1rem);
+  --text-lg: clamp(1.25rem, 1.161rem + 0.447vw, 1.563rem);
+  --text-xl: clamp(1.563rem, 1.452rem + 0.557vw, 1.953rem);
+  --text-2xl: clamp(1.953rem, 1.814rem + 0.697vw, 2.441rem);
+  --text-3xl: clamp(2.441rem, 2.266rem + 0.873vw, 3.052rem);
+  --text-4xl: clamp(3.052rem, 2.834rem + 1.090vw, 3.815rem);
+  --text-5xl: clamp(3.815rem, 3.543rem + 1.361vw, 4.768rem);
   
   /* Hero sizes - dramatic scale */
   --text-hero: clamp(4rem, 2rem + 8vw, 12rem);
@@ -260,7 +260,7 @@ Body Options:
   background-size: 300% 100%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradient-shift 8s ease infinite;
+  animation: gradient-shift 8s cubic-bezier(0.37, 0, 0.63, 1) infinite;
 }
 
 @keyframes gradient-shift {
@@ -296,10 +296,20 @@ Body Options:
 .bold { font-variation-settings: 'wght' 700; }
 .black { font-variation-settings: 'wght' 900; }
 
-/* Animating weight */
+/* Animating weight. Bold is wider, so a hidden bold copy reserves its width.
+   Markup: <a class="hover-weight" data-text="Work">Work</a> */
 .hover-weight {
+  display: inline-grid;
   font-variation-settings: 'wght' 400;
-  transition: font-variation-settings 0.3s ease;
+  transition: font-variation-settings 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.hover-weight::after {
+  content: attr(data-text) / "";
+  font-variation-settings: 'wght' 700;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
 }
 
 .hover-weight:hover {
@@ -372,7 +382,7 @@ pyftsubset "Font.ttf" \
 @font-face {
   font-family: 'Body Font';
   src: url('/fonts/body.woff2') format('woff2');
-  font-display: optional; /* Only use if already cached */
+  font-display: optional; /* Use it only if it arrives within ~100ms; never swaps later */
 }
 ```
 

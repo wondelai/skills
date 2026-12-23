@@ -25,7 +25,7 @@ The Circuit Breaker is the single most important stability pattern. It prevents 
 ### State Machine
 
 ```
-     success                  failure count
+     success                  failure rate
     ┌───────┐              exceeds threshold
     │       │                    │
     ▼       │                    ▼
@@ -51,7 +51,7 @@ The Circuit Breaker is the single most important stability pattern. It prevents 
 
 | State | Behavior | Transitions |
 |-------|----------|-------------|
-| **Closed** | Requests pass through normally; failures are counted | Transitions to Open when failure count exceeds threshold within time window |
+| **Closed** | Requests pass through normally; failures are counted | Transitions to Open when the failure rate exceeds the threshold within the time window |
 | **Open** | All requests fail immediately without calling downstream | Transitions to Half-Open after a recovery timeout expires |
 | **Half-Open** | A limited number of trial requests are allowed through | Transitions to Closed if trials succeed; back to Open if trials fail |
 
@@ -59,11 +59,11 @@ The Circuit Breaker is the single most important stability pattern. It prevents 
 
 | Parameter | Description | Typical Range |
 |-----------|-------------|---------------|
-| **Failure threshold** | Number of failures before opening | 5-20 failures |
-| **Time window** | Period over which failures are counted | 30-120 seconds |
+| **Failure rate threshold** | Share of calls in the window that must fail before opening | 50% |
+| **Minimum calls** | Calls needed in the window before the rate counts, so a few failures at low traffic do not open it. Below this count the breaker never opens, so set it lower for rarely called dependencies | 20-100 calls |
+| **Time window** | Period over which the failure rate is measured | 30-120 seconds |
 | **Recovery timeout** | Time to wait in Open state before trying Half-Open | 15-60 seconds |
-| **Trial requests** | Number of requests allowed in Half-Open | 1-5 requests |
-| **Success threshold** | Consecutive successes needed to close | 3-5 successes |
+| **Trial requests** | Requests allowed in Half-Open; all must succeed to close | 1-5 requests |
 
 ### What Counts as a Failure
 
@@ -88,36 +88,55 @@ Not every error should trip the circuit breaker. Configure what counts:
 ### Code Pattern (Pseudocode)
 
 ```
-class CircuitBreaker:
+class CircuitBreaker:                        # guard state changes with a lock
     state = CLOSED
-    failure_count = 0
-    last_failure_time = null
+    calls = SlidingWindow(time_window)       # outcomes of recent calls
+    opened_at = null
 
     function call(operation):
         if state == OPEN:
-            if now() - last_failure_time > recovery_timeout:
-                state = HALF_OPEN
-            else:
+            if now() - opened_at < recovery_timeout:
                 raise CircuitOpenException()
+            state = HALF_OPEN
+            trials = 0
+            trial_successes = 0
+
+        if state == HALF_OPEN:
+            if trials >= trial_requests:
+                raise CircuitOpenException()
+            trials += 1
 
         try:
-            result = operation()
-            on_success()
-            return result
-        catch Exception:
-            on_failure()
+            result = operation()             # needs its own timeout: a hung trial blocks recovery
+        catch error:
+            if counts_as_failure(error):     # see the table above
+                on_failure()
+            else if state == HALF_OPEN:
+                trials -= 1                  # says nothing about health; allow another trial
             raise
+        on_success()
+        return result
 
     function on_success():
         if state == HALF_OPEN:
-            state = CLOSED
-        failure_count = 0
+            trial_successes += 1
+            if trial_successes >= trial_requests:
+                state = CLOSED
+                calls.clear()
+        else:
+            calls.record(success)
 
     function on_failure():
-        failure_count += 1
-        last_failure_time = now()
-        if failure_count >= threshold:
-            state = OPEN
+        if state == HALF_OPEN:
+            open()
+            return
+        calls.record(failure)
+        if calls.count >= minimum_calls and calls.failure_rate >= failure_rate_threshold:
+            open()
+
+    function open():
+        state = OPEN
+        opened_at = now()
 ```
 
 ---
@@ -235,7 +254,7 @@ Retries are necessary because transient failures are real -- network blips, mome
 
 ### Retry Budget
 
-A retry budget limits the total percentage of retried requests across your entire fleet. Without a budget, a fleet of 100 instances each retrying 3 times can amplify load on a struggling downstream by 300x.
+A retry budget limits the total percentage of retried requests across your entire fleet. Without a budget, 3 retries per call put up to 4x load on a struggling downstream, whatever the fleet size. The factor multiplies across layers: three layers making 4 attempts each send up to 64 requests. Retry at one layer only, the one directly above the failure.
 
 **Implementation:**
 - Track the ratio of retries to original requests over a sliding window (e.g., 1 minute)
@@ -348,10 +367,10 @@ Readiness considers:
 - Thread pool utilization < 80%
 - Connection pool utilization < 80%
 - Response latency < SLO threshold
-- No critical dependency failures
+- No critical dependency failures (only if the load balancer fails open; see observability.md)
 ```
 
-This allows load balancers and service meshes to route traffic away from overloaded instances before they fail, rather than after.
+This allows load balancers and service meshes to route traffic away from overloaded instances before they fail, rather than after. At peak the whole fleet can cross 80% together, so make the load balancer fail open when most instances report 503, and shed excess requests inside the instance instead.
 
 ## Pattern Combinations
 

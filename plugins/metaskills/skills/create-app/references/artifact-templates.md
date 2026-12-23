@@ -1,6 +1,6 @@
 # create-app artifact templates
 
-Skeletons this metaskill creates in the user's docs/ folder. Extend-only artifacts (CUSTOMER.md, STRATEGY.md, TECH-DEBT.md) are governed by the section headings named in each phase, not skeletons here.
+Skeletons for every docs/ file this journey writes. If a file exists, extend it under the headings each phase names and preserve everyone else's sections; if it is missing, create it from the skeleton below, copied in full. The headings are shared with other journeys: do not rename or reorder them.
 
 ## docs/CREATE-APP-PLAN.md (tracker)
 
@@ -151,4 +151,89 @@ Spacing scale · color palette (shades, tinted grays) · shadows.
 ## Microinteraction Inventory
 | Interaction | Trigger/Rules/Feedback/Loops | Fix | Status |
 |---|---|---|---|
+```
+
+## docs/TECH-DEBT.md
+
+Extended in Phases 6 and 10; a new app rarely has one, so create it here.
+
+```markdown
+# Technical Debt
+
+## Debt Ledger
+| Item | Location | Type | Risk | Effort | Priority | Status |
+|---|---|---|---|---|---|---|
+
+## Smell Inventory
+| Smell | Location | Refactoring | Status |
+|---|---|---|---|
+
+## Sprout / Wrap Register
+Code added beside legacy (to fold back in later).
+
+## Debt Budget & Broken-Windows Policy
+Time per iteration; what gets fixed now vs boarded up with a ticket.
+
+## Adopted Conventions
+```
+
+## docs/STRATEGY.md
+
+Extended in Phase 9 (No-List); create it if no business journey ran first.
+
+```markdown
+# Strategy
+
+## Diagnosis
+The single critical challenge.
+
+## Guiding Policy
+
+## Coherent Actions
+| Action | Owner | Due | Status |
+|---|---|---|---|
+
+## No-List
+What we explicitly will not do.
+
+## Strategy Canvas & ERRC Grid
+| Factor | Eliminate | Reduce | Raise | Create |
+|---|---|---|---|---|
+
+## Beachhead
+Target segment, scoring rationale.
+
+## Whole-Product Checklist
+- [ ] gap (owner, priority)
+```
+
+## docs/CUSTOMER.md
+
+Created by the optional jobs-to-be-done phase; extended by mom-test and continuous-discovery.
+
+```markdown
+# Customer
+
+## Job Statement
+When [situation], I want to [motivation], so I can [outcome].
+
+## Job Dimensions
+| Dimension | Description |
+|---|---|
+| Functional | |
+| Emotional | |
+| Social | |
+
+## Competing Alternatives
+| Alternative (incl. non-consumption) | Why hired today | Weakness |
+|---|---|---|
+
+## Interview Evidence
+| Date | Who | Concrete facts (past behavior) | Commitment given |
+|---|---|---|---|
+
+## Validation Verdict
+Decision (proceed / revise / stop) and reasoning.
+
+## Segments & Best-Fit Customer
 ```

@@ -1,10 +1,10 @@
 ---
 name: drive-motivation
-description: 'Design motivation systems using Autonomy, Mastery, and Purpose (AMP) for products and teams. Use when the user mentions "intrinsic motivation", "gamification isnt working", "rewards arent working", "autonomy", "mastery", "purpose-driven", "my team is disengaged", or "how do I motivate people". Also trigger when designing onboarding progression, fixing broken gamification, or building team structures that sustain high performance. Covers why carrot-and-stick fails and how to build progress systems. For habit-forming product loops, see hooked-ux. For retention behavior design, see improve-retention.'
+description: 'Fix motivation in teams and products. Use when a team is disengaged, a bonus or commission plan backfires, points and badges stopped working, or someone asks how to motivate people without paying more. For product loops that build a daily habit, see hooked-ux.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Drive Motivation Framework
@@ -13,15 +13,16 @@ Design motivation systems for products, teams, and organizations using the scien
 
 ## Core Principle
 
-**The secret to high performance isn't rewards and punishment — it's the deeply human need to direct our own lives, learn and create new things, and do better for ourselves and our world.** For any task requiring even rudimentary cognitive effort, external rewards either don't work or actively worsen performance. Intrinsic motivation — Autonomy, Mastery, Purpose (AMP) — drives lasting engagement.
+**The secret to high performance isn't rewards and punishment — it's the deeply human need to direct our own lives, learn and create new things, and do better for ourselves and our world.** Pink's claim is that for any task requiring even rudimentary cognitive effort, "if-then" rewards either don't work or do harm. A 40-year meta-analysis (Cerasoli, Nicklin & Ford, 2014) narrows it: incentives predict quantity better, intrinsic motivation predicts quality better, and the two can coexist. Intrinsic motivation — Autonomy, Mastery, Purpose (AMP) — drives lasting engagement.
 
 ## Scoring
 
-**Goal: 10/10.** Score any motivation system (product features, team incentives, gamification, engagement loops) against the [Quick Diagnostic](#quick-diagnostic): start at 5, add 1 for each of the first five rows answered "yes," then **subtract 2 if the sixth row is also "yes"** — an "if-then" reward doing the motivating crowds out the rest. Bands:
+**Goal: 10/10.** Score any motivation system (product features, team incentives, gamification, engagement loops) against the [Quick Diagnostic](#quick-diagnostic): `score = 2 × (rows 1-5 answered "yes")`, then **subtract 2 if row six is "no"** (floor 0) — an "if-then" reward doing the motivating crowds out the rest. Bands:
 
 - **9-10** — autonomy, mastery, and purpose all present; no if-then crowding-out.
-- **5-6** — one pillar carries the system; the other two are weak or extrinsic.
-- **≤3** — relies on rewards, mandates, or controlling behaviors; intrinsic motivation absent.
+- **7-8** — one gap: a single failed row, or an if-then reward sitting on top of a sound system.
+- **5-6** — some pillars carry the system; others are weak or extrinsic.
+- **≤4** — relies on rewards, mandates, or controlling behaviors; intrinsic motivation absent.
 
 Always state the current score, which diagnostic rows failed, and the specific fixes to reach 10/10.
 
@@ -39,7 +40,7 @@ Always state the current score, which diagnostic rows failed, and the specific f
 
 | Flaw | Mechanism | Example |
 |------|-----------|---------|
-| **1. Extinguish intrinsic motivation** | Turns play into work | Kids paid to draw stopped drawing when payments stopped |
+| **1. Extinguish intrinsic motivation** | Turns play into work | Children promised a certificate for drawing later drew about half as much |
 | **2. Diminish performance** | Narrow focus, reduce creativity | Candle problem: rewarded group performed worse |
 | **3. Crush creativity** | Reward focus replaces exploration | Commissioned art rated less creative |
 | **4. Crowd out good behavior** | Financial framing replaces moral framing | Day-care late fee: lateness increased (became a "service") |
@@ -47,7 +48,7 @@ Always state the current score, which diagnostic rows failed, and the specific f
 | **6. Become addictive** | Bigger rewards needed over time | Last year's bonus = this year's expectation |
 | **7. Foster short-term thinking** | Optimize for the reward period | Quarterly bonuses → quarterly thinking |
 
-**The boundary:** extrinsic rewards work only for routine, algorithmic tasks with no intrinsic interest. For creative work, complex problem-solving, or long-term engagement, they backfire.
+**The boundary:** if-then rewards suit routine, algorithmic tasks with little intrinsic interest, where volume is the goal. For creative work, complex problem-solving, or long-term engagement they risk lower quality and lost interest; the tighter the reward is tied to the result, the stronger the crowding-out.
 
 See [references/extrinsic-rewards.md](references/extrinsic-rewards.md) when a reward or incentive scheme is backfiring — the named studies behind each flaw and a decision rule for when rewards are safe to use.
 
@@ -94,7 +95,7 @@ See [references/autonomy.md](references/autonomy.md) when designing onboarding, 
 
 | Context | Mastery Design | Example |
 |---------|---------------|---------|
-| **Progress** | Visible skill development | GitHub contribution graph, Duolingo levels |
+| **Progress** | Visible skill development | GitHub contribution graph, Duolingo learning path |
 | **Difficulty** | Adaptive challenge | Games that adjust to player skill |
 | **Feedback** | Immediate, clear signals | Grammarly real-time writing analysis |
 
@@ -110,7 +111,7 @@ See [references/mastery.md](references/mastery.md) when designing progress, diff
 
 | Expression | How It Manifests | Example |
 |-----------|-----------------|---------|
-| **Goals** | Purpose-driven objectives | TOMS: every purchase helps a person in need |
+| **Goals** | Purpose-driven objectives | TOMS: a share of profits funds community grants |
 | **Words** | Language of purpose, not profit | "Associates" not "employees", "community" not "users" |
 | **Policies** | Actions that demonstrate purpose | Patagonia: "Don't Buy This Jacket" |
 
@@ -136,7 +137,7 @@ See [references/purpose.md](references/purpose.md) when wiring impact, community
 | **Mastery** | Points for everything, trivial badges | Skill-based progression, meaningful milestones |
 | **Purpose** | Pointless competition, discouraging leaderboards | Community contribution, personal growth |
 
-**Example — Duolingo:** autonomy (choose language, pace, topics), mastery (adaptive difficulty, skill levels), purpose ("learn a language to connect with people"). Caution: streaks can shift from intrinsic mastery to extrinsic loss aversion.
+**Example — Duolingo:** autonomy (choose language and pace; topic order is fixed since the 2022 linear path), mastery (adaptive difficulty, visible progress along the path), purpose ("learn a language to connect with people"). Caution: streaks can shift from intrinsic mastery to extrinsic loss aversion.
 
 ### Team Motivation
 
@@ -186,7 +187,7 @@ Audit any motivation system:
 | Is challenge matched to skill? | Boredom or anxiety | Implement adaptive difficulty |
 | Is there immediate feedback? | Can't improve | Add real-time response to actions |
 | Does the user know WHY this matters? | No purpose | Connect to mission, show impact |
-| Are we using "if-then" rewards? | Extrinsic crowding-out | Switch to "now-that" or intrinsic design |
+| Is the system free of "if-then" rewards? | Extrinsic crowding-out | Switch to "now-that" or intrinsic design |
 
 ## Further Reading
 

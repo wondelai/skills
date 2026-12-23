@@ -39,15 +39,14 @@ class OrderController:
     def __init__(self, place_order: PlaceOrderInput):
         self._place_order = place_order
 
-    def create(self, http_request: dict) -> None:
+    def create(self, http_request: dict, customer_id: str) -> None:
         # Translate HTTP data to Use Case request
         request = PlaceOrderRequest(
-            customer_id=http_request["customer_id"],
+            customer_id=customer_id,  # From the verified login, never from the body
             items=[
                 OrderItemRequest(
                     product_id=item["product_id"],
                     quantity=item["quantity"],
-                    unit_price=item["unit_price"],
                 )
                 for item in http_request["items"]
             ],
@@ -79,6 +78,10 @@ class PlaceOrderOutput(ABC):
         pass
 
     @abstractmethod
+    def present_validation_error(self, errors: list[str]) -> None:
+        pass
+
+    @abstractmethod
     def present_failure(self, message: str) -> None:
         pass
 
@@ -98,6 +101,10 @@ class JsonOrderPresenter(PlaceOrderOutput):
                 "estimated_delivery": response.estimated_delivery,
             }
         }
+
+    def present_validation_error(self, errors: list[str]) -> None:
+        self.status_code = 400
+        self.view_model = {"error": {"message": "Invalid order", "details": errors}}
 
     def present_failure(self, message: str) -> None:
         self.status_code = 400
@@ -128,10 +135,13 @@ class PostgresOrderRepository(OrderRepository):
 
     def save(self, order: Order) -> None:
         with self._pool.connection() as conn:
+            # Upsert: save() is also called for orders that already exist
             conn.execute(
-                "INSERT INTO orders (id, customer_id, total, status) VALUES (%s, %s, %s, %s)",
+                "INSERT INTO orders (id, customer_id, total, status) VALUES (%s, %s, %s, %s) "
+                "ON CONFLICT (id) DO UPDATE SET total = EXCLUDED.total, status = EXCLUDED.status",
                 (order.id, order.customer_id, str(order.calculate_total()), order.status.value),
             )
+            conn.execute("DELETE FROM order_items WHERE order_id = %s", (order.id,))
             for item in order.items:
                 conn.execute(
                     "INSERT INTO order_items (order_id, product_id, quantity, price) VALUES (%s, %s, %s, %s)",
@@ -148,8 +158,13 @@ class PostgresOrderRepository(OrderRepository):
 
     def _to_domain(self, row, item_rows) -> Order:
         # Map database rows back to domain entity
-        items = [OrderItem(r["product_id"], r["quantity"], Money(r["price"])) for r in item_rows]
-        return Order(order_id=row["id"], items=items, customer_id=row["customer_id"])
+        items = [OrderItem(r["product_id"], Money(r["price"]), r["quantity"]) for r in item_rows]
+        return Order(
+            order_id=row["id"],
+            items=items,
+            customer_id=row["customer_id"],
+            status=OrderStatus(row["status"]),  # without it every loaded order is PENDING
+        )
 ```
 
 Notice the `_to_domain` method: it maps between the persistence format (database rows) and the domain format (entity objects). This mapping is the gateway's core responsibility.
@@ -278,26 +293,23 @@ Main is the dirtiest, most concrete component in the system. It knows about ever
 def create_app():
     # Concrete infrastructure
     db_pool = create_connection_pool(os.environ["DATABASE_URL"])
-    email_client = SendGridClient(os.environ["SENDGRID_API_KEY"])
 
-    # Gateways (implement interfaces)
+    # Gateways (implement interfaces); stateless, so one instance serves all requests
     order_repo = PostgresOrderRepository(db_pool)
-    email_service = SendGridEmailService(email_client)
+    price_catalog = PostgresPriceCatalog(db_pool)
 
-    # Presenters
-    order_presenter = JsonOrderPresenter()
-
-    # Use Cases (wired with concrete dependencies)
-    place_order = PlaceOrderInteractor(order_repo, order_presenter)
-    cancel_order = CancelOrderInteractor(order_repo, email_service, order_presenter)
-
-    # Controllers (wired with use cases)
-    order_controller = OrderController(place_order, cancel_order)
+    def place_order_endpoint():
+        # The presenter holds one response, so build it per request.
+        # A shared one would leak data between concurrent users.
+        presenter = JsonOrderPresenter()
+        place_order = PlaceOrderInteractor(order_repo, price_catalog, presenter)
+        # authenticated_customer_id() reads the verified session or token
+        OrderController(place_order).create(request.get_json(), authenticated_customer_id())
+        return presenter.view_model, presenter.status_code
 
     # Framework wiring
     app = Flask(__name__)
-    app.route("/orders", methods=["POST"])(order_controller.create)
-    app.route("/orders/<id>/cancel", methods=["POST"])(order_controller.cancel)
+    app.add_url_rule("/orders", view_func=place_order_endpoint, methods=["POST"])
 
     return app
 ```
@@ -333,7 +345,7 @@ class Clock(ABC):
 # Wrapper in outer circle
 class SystemClock(Clock):
     def now(self) -> datetime:
-        return datetime.utcnow()
+        return datetime.now(timezone.utc)
 
 # Test double
 class FakeClock(Clock):
@@ -344,7 +356,7 @@ class FakeClock(Clock):
         return self._time
 ```
 
-Now your business logic depends on `Clock` (an interface you control), not on `datetime.utcnow()` (a library call you don't control). You can test time-dependent logic deterministically.
+Now your business logic depends on `Clock` (an interface you control), not on `datetime.now()` (a library call you don't control). You can test time-dependent logic deterministically.
 
 ### When NOT to Wrap
 

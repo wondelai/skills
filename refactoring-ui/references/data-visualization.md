@@ -67,7 +67,7 @@ Sometimes a simple number is better:
 /* Bar appearance */
 .bar {
   fill: var(--primary);
-  border-radius: 2px 2px 0 0; /* Slight rounding on top only */
+  rx: 2px; /* SVG ignores border-radius; rx rounds all four corners */
 }
 
 /* Hover state */
@@ -76,8 +76,10 @@ Sometimes a simple number is better:
 }
 
 /* Spacing */
-.bar-gap: 8px;
-.bar-width: 32px;
+:root {
+  --bar-width: 32px;
+  --bar-gap: 16px; /* 50-100% of bar width */
+}
 ```
 
 ---
@@ -192,9 +194,9 @@ Dark:    #1d4ed8 (high values)
 For data with meaningful center (positive/negative, above/below average):
 
 ```
-Negative:  #ef4444 (red)
+Negative:  #ea580c (orange)
 Neutral:   #f3f4f6 (gray)
-Positive:  #22c55e (green)
+Positive:  #2563eb (blue)
 ```
 
 ### Colorblind-Safe Palettes
@@ -348,8 +350,8 @@ thead th {
   font-weight: 600;
 }
 
-.change.positive { color: #22c55e; }
-.change.negative { color: #ef4444; }
+.change.positive { color: #15803d; }
+.change.negative { color: #dc2626; }
 ```
 
 ---
@@ -403,11 +405,11 @@ Revenue ──────────────────────
 ### Screen Reader Support
 
 ```html
-<figure role="img" aria-label="Bar chart showing monthly revenue">
+<figure>
   <figcaption class="sr-only">
     Revenue by month: January $10,000, February $12,000...
   </figcaption>
-  <svg>...</svg>
+  <svg role="img" aria-label="Bar chart showing monthly revenue">...</svg>
 </figure>
 ```
 
@@ -475,9 +477,13 @@ What do you want to show?
 }
 
 /* Data */
-.bar, .line, .point {
+.bar, .point {
   fill: #3b82f6;
+}
+.line {
+  fill: none;
   stroke: #3b82f6;
+  stroke-width: 2px;
 }
 
 /* Labels */

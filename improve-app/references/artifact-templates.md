@@ -1,11 +1,6 @@
 # improve-app artifact templates
 
-Skeletons this metaskill creates in the user's docs/ folder. This journey mostly *extends* files another
-journey created (CUSTOMER.md is created by create-app / create-business); for those, the section headings
-named in each phase are the contract — read the file before writing, add or update your sections, and
-preserve everyone else's. The skeletons below are the files this journey most often creates from scratch
-when they are missing; copy them verbatim only then, since the headings are a cross-metaskill contract —
-do not rename or reorder them.
+Skeletons for every docs/ file this journey writes. If a file exists, extend it under the headings each phase names and preserve everyone else's sections; if it is missing, create it from the skeleton below, copied in full. The headings are shared with other journeys: do not rename or reorder them.
 
 ## Tracker: docs/IMPROVE-APP-PLAN.md
 
@@ -145,4 +140,35 @@ Trigger → Action → Variable reward → Investment; weakest phase.
 
 ## Discovery Cadence
 Weekly touchpoint plan.
+```
+
+## docs/CUSTOMER.md
+
+Extended in Phase 1, the GATE, so it is the first file this journey writes.
+
+```markdown
+# Customer
+
+## Job Statement
+When [situation], I want to [motivation], so I can [outcome].
+
+## Job Dimensions
+| Dimension | Description |
+|---|---|
+| Functional | |
+| Emotional | |
+| Social | |
+
+## Competing Alternatives
+| Alternative (incl. non-consumption) | Why hired today | Weakness |
+|---|---|---|
+
+## Interview Evidence
+| Date | Who | Concrete facts (past behavior) | Commitment given |
+|---|---|---|---|
+
+## Validation Verdict
+Decision (proceed / revise / stop) and reasoning.
+
+## Segments & Best-Fit Customer
 ```

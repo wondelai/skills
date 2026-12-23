@@ -1,8 +1,8 @@
 # Positioning Case Studies
 
-These case studies illustrate how companies have used positioning to transform their market perception, growth trajectory, and competitive standing. Each case follows the structure: the situation before repositioning, the process used, the positioning after, and the measurable results. While some details are composited or anonymized for clarity, the strategic patterns are drawn from real-world positioning transformations.
+These case studies illustrate how companies have used positioning to transform their market perception, growth trajectory, and competitive standing. Each case follows the structure: the situation before repositioning, the process used, the positioning after, and the results. They are illustrative composites: use them to see how each step leads to the next, and never quote their numbers as evidence or as a forecast.
 
-## Case Study 1: From CRM to Revenue Intelligence — Chorus.ai / Gong
+## Case Study 1: From Call Recording to Revenue Intelligence
 
 ### Before Positioning
 
@@ -241,7 +241,7 @@ An email marketing tool offered standard email campaign capabilities — templat
 
 Analysis revealed that their most successful customers used the product for far more than email. They had built behavioral triggers that worked across email, in-app messages, push notifications, and SMS. Their best customers used these cross-channel capabilities to orchestrate entire customer journeys.
 
-**Category decision:** Repositioned from "email marketing platform" to "customer engagement platform." This was a subcategory move — keeping the word "platform" from the understood category while adding "customer engagement" to broaden the scope and shift evaluation criteria from "email features and price" to "cross-channel engagement capabilities and customer lifetime value impact."
+**Category decision:** Repositioned from "email marketing platform" to "customer engagement platform." This was a move to a different, broader category that buyers already understood, not a subcategory. It shifted evaluation criteria from "email features and price" to "cross-channel engagement capabilities and customer lifetime value impact."
 
 ### After Positioning
 

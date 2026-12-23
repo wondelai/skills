@@ -80,6 +80,8 @@ For each competitor (or strategic group), rate the offering level on each factor
 | 4 (Medium-High) | Above industry average |
 | 5 (High) | Industry-leading investment in this factor |
 
+**Price:** Plot the price level itself: 5 = most expensive, 1 = cheapest. A low point on price is good for the buyer.
+
 **Important:** Rate based on the actual offering level, not what the company claims. Use customer perception, not internal metrics.
 
 ### Step 5: Plot the Canvas
@@ -91,7 +93,7 @@ Draw the canvas with factors on the x-axis and offering levels (1-5) on the y-ax
 ```
 Factor              | Player A | Player B | Player C | Blue Ocean
 --------------------|----------|----------|----------|----------
-Price               |    3     |    4     |    2     |    4
+Price               |    3     |    2     |    4     |    2
 Feature depth       |    4     |    3     |    5     |    1
 Ease of use         |    2     |    2     |    2     |    5
 Customer support    |    3     |    4     |    3     |    2
@@ -130,7 +132,7 @@ A player scores high on some factors and low on others without a clear strategic
 One player's curve has a fundamentally different shape: low where others are high, high where others are low, and peaks on factors others do not even have. This is the signature of a blue ocean strategy.
 
 **Characteristics of a strong divergent curve:**
-- **Focus:** High on only 3-4 factors (not trying to be good at everything)
+- **Focus:** Effort goes to selected factors that target buyers would pay for, funded by cuts on the others (not trying to be good at everything)
 - **Divergence:** Clear difference from industry norm
 - **Compelling tagline:** The strategy can be summarized in one memorable phrase
 
@@ -201,7 +203,7 @@ Typical competing factors:
 ```
 Factor              | Economy Hotels | Mid-Range Hotels | Motels
 --------------------|----------------|------------------|--------
-Price               |      4         |       2          |   5
+Price               |      2         |       4          |   1
 Room quality        |      2         |       4          |   1
 Restaurant          |      1         |       4          |   1
 Lobby aesthetics    |      1         |       4          |   1
@@ -213,12 +215,12 @@ Hygiene             |      3         |       4          |   2
 Quietness           |      2         |       3          |   2
 ```
 
-**After (Blue Ocean: Formule 1 / citizenM-style):**
+**After (Blue Ocean: citizenM-style):**
 
 ```
 Factor              | Industry Avg | Blue Ocean Hotel
 --------------------|--------------|------------------
-Price               |      3       |       4
+Price               |      3       |       2
 Room quality        |      2       |       2
 Restaurant          |      2       |       1
 Lobby aesthetics    |      2       |       5
@@ -241,7 +243,7 @@ Design / Instagram  |      1       |       5
 ```
 Factor              | Traditional LMS | MOOC Platforms | Bootcamps
 --------------------|-----------------|----------------|----------
-Price               |      1          |      5         |    2
+Price               |      5          |      1         |    4
 Content depth       |      4          |      4         |    3
 Certification value |      4          |      2         |    3
 Interactivity       |      2          |      1         |    4
@@ -257,7 +259,7 @@ Content freshness   |      2          |      3         |    4
 ```
 Factor              | Industry Avg | Cohort-Based Course
 --------------------|--------------|---------------------
-Price               |      3       |       2
+Price               |      3       |       4
 Content depth       |      4       |       2
 Certification value |      3       |       1
 Interactivity       |      2       |       5
@@ -302,7 +304,7 @@ When in doubt, teams default to rating everything as 3 out of 5. This produces f
 
 Teams jump to "raise everything and create new factors" without eliminating or reducing anything. This produces a "more for more" curve that is not value innovation.
 
-**Fix:** Enforce the rule: for every factor you raise or create, you must eliminate or reduce at least one factor.
+**Fix:** Enforce the cost rule: the savings from what you eliminate and reduce must exceed the cost of what you raise and create.
 
 ### Mistake 6: Confusing Strategy Groups with Individual Companies
 
@@ -382,7 +384,7 @@ Before finalizing your strategy canvas, verify:
 - [ ] At least 3 competitors or strategic groups are plotted
 - [ ] Ratings are validated by customer-facing team members
 - [ ] Your proposed curve is divergent (not parallel) to competitors
-- [ ] Your proposed curve is focused (high on 3-4 factors, not everything)
+- [ ] Your proposed curve is focused (high on selected factors, not everything; cuts below the industry level fund the peaks)
 - [ ] You can describe your strategy in one compelling tagline
 - [ ] The canvas has been reviewed by someone outside the team for blind spots
 - [ ] The ERRC grid is consistent with the curve (eliminate = low, create = high)

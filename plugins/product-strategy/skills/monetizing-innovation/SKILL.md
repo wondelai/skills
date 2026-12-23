@@ -1,10 +1,10 @@
 ---
 name: monetizing-innovation
-description: 'Design products and pricing around validated willingness to pay, from Ramanujam & Tacke''s "Monetizing Innovation". Use when the user mentions "pricing", "how much should we charge", "willingness to pay", "pricing page", "packaging", "freemium vs free trial", "are we leaving money on the table", "nobody buys at this price", "price increase", or "good-better-best". Also trigger when designing or auditing pricing and packaging, validating willingness to pay before building, segmenting customers by value, or choosing between subscription, usage-based, and freemium models. Covers price-before-product, willingness-to-pay talks, the four failures (feature shock, minivation, hidden gem, undead), leader/filler/killer packaging, and behavioral pricing. For offers and guarantees, see hundred-million-offers. For what customers value, see jobs-to-be-done.'
+description: 'Set prices, plans and packaging by what customers will pay. Use for "how much should we charge", "which features go in which tier", "freemium or free trial", "should we raise prices", or testing a price early. For guarantees, bonuses and offer wording, see hundred-million-offers.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Monetizing Innovation
@@ -17,7 +17,7 @@ A framework for designing the product around the price, distilled from Simon-Kuc
 
 ## Scoring
 
-**Goal: 10/10.** Rate pricing and packaging decisions 0-10 against the principles below. Report the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Score pricing and packaging decisions by the eight [Quick Diagnostic](#quick-diagnostic) rows: `score = round(rows passed / 8 × 10)`. Report the score, the rows that failed, and the changes needed to reach 10/10.
 
 - **9-10:** WTP validated at concept stage; segments built on value; leader-led tiers with killers unbundled; price metric tracks delivered value; launch monitored against pre-agreed triggers
 - **7-8:** Real WTP research, but it arrived late or packaging still carries a killer feature; monetization model chosen deliberately
@@ -127,7 +127,7 @@ See [references/wtp-conversations.md](references/wtp-conversations.md) (the "Bui
 | New feature | Classify before you slot it | Audit log tests as an enterprise leader → Best tier only |
 | Bundle review | Pull killers out as add-ons | White-label reporting becomes a $49 add-on; Pro price drops, conversion rises |
 
-**Ethical boundary:** Fence tiers on value added, never on essentials held hostage — security, privacy, and data export belong in every tier.
+**Ethical boundary:** Fence tiers on value added, never on essentials held hostage — baseline security, privacy controls, and export of the customer's own data belong in every tier. SSO, audit logs, and ERP integrations serve larger buyers and may separate a higher tier.
 
 See [references/packaging-tiers.md](references/packaging-tiers.md) when you are slotting features into tiers: the leader/filler/killer scoring procedure, good-better-best design rules, a feature-allocation matrix, tier naming, upgrade paths, the bundling checklist, and pricing-page implications.
 
@@ -218,4 +218,4 @@ See [references/case-studies.md](references/case-studies.md) to watch the whole 
 
 ## About the Authors
 
-**Madhavan Ramanujam** is a board member and partner at Simon-Kucher & Partners who has led hundreds of monetization projects and advised many of Silicon Valley's unicorns on pricing. **Georg Tacke** was co-CEO of Simon-Kucher, the world's largest pricing and monetization consultancy, with three decades advising executives worldwide. Together they distilled the firm's methodology into *Monetizing Innovation*.
+**Madhavan Ramanujam** is a general partner and co-founder of 49 Palms Ventures; as a partner at Simon-Kucher & Partners he led hundreds of monetization projects and advised many of Silicon Valley's unicorns on pricing. **Georg Tacke** was co-CEO of Simon-Kucher, the world's largest pricing and monetization consultancy, with three decades advising executives worldwide. Together they distilled the firm's methodology into *Monetizing Innovation*.

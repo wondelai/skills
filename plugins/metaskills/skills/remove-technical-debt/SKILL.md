@@ -1,10 +1,10 @@
 ---
 name: remove-technical-debt
-description: 'Guided journey from a large aged codebase everyone fears to touch to one that is safe to change, legible, bounded, and resilient - paid down in place without a rewrite. Orchestrates eight skills phase by phase - working-with-legacy-code, refactoring-patterns, clean-code, software-design-philosophy, clean-architecture, pragmatic-programmer, release-it, domain-driven-design - asking the user questions at every decision point and recording results in the project docs/ folder (TESTING.md, TECH-DEBT.md, REMOVE-TECHNICAL-DEBT-PLAN.md) so the journey resumes across sessions. Use when the user wants to tame a legacy codebase, pay down technical debt safely, avoid a big-bang rewrite, or says ''we are afraid to touch this code''. For a fresh vibe-coded prototype, improve-code-quality; for greenfield structure, design-code-architecture; for a product-and-UX pass, improve-app; to optimize a working codebase for speed, architecture-optimization. For one framework in isolation, invoke that skill directly.'
+description: 'Pay down technical debt in an old, large codebase without a rewrite. Use when the team is afraid to touch the code, every change breaks something, there are no tests around legacy modules, or someone proposes rewriting from scratch. For a young AI-built prototype, use improve-code-quality.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.2"
+  version: "1.1.0"
 ---
 
 # Remove Technical Debt
@@ -197,7 +197,7 @@ Exit checklist — every box tied to an artifact:
 - [ ] Changed modules have characterization tests that run green (TESTING.md Safety Net Map complete for the paths you touched).
 - [ ] Every outbound call has a timeout and critical dependencies have circuit breakers and bulkheads (RELIABILITY.md Integration-Point Audit clear).
 - [ ] The Dependency Rule holds for reworked modules — business logic imports no framework or ORM (ARCHITECTURE.md Layer Map, violations closed).
-- [ ] The monolith has a current context map and at least one clean context behind an anti-corruption layer (ARCHITECTURE.md Bounded Contexts & Context Map).
+- [ ] The monolith has a current context map and a first target context with its anti-corruption layer defined (ARCHITECTURE.md Bounded Contexts & Context Map); `n/a` when Phase 8 was skipped.
 - [ ] No untracked hacks remain; the debt budget and broken-windows policy are written down (TECH-DEBT.md Debt Budget & Broken-Windows Policy).
 
-Close the tracker: every phase `done` or `skipped: reason`, with remaining Next Actions carried into the TECH-DEBT.md Debt Ledger so nothing is lost. Then route forward: when the starting point was a younger prototype and you want the production-readiness variant of this journey, continue with the `improve-code-quality` skill; when code health is restored and the product experience is next, continue with the `improve-app` skill.
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, with remaining Next Actions carried into the TECH-DEBT.md Debt Ledger so nothing is lost. Then route forward: when the starting point was a younger prototype and you want the production-readiness variant of this journey, continue with the `improve-code-quality` skill; when code health is restored and the product experience is next, continue with the `improve-app` skill.

@@ -197,3 +197,61 @@ Spacing scale · color palette (shades, tinted grays) · shadows.
 | Interaction | Trigger/Rules/Feedback/Loops | Fix | Status |
 |---|---|---|---|
 ```
+
+## docs/WEBSITE.md
+
+Written only by the optional scorecard-marketing phase, which fills `## Lead Capture`.
+
+```markdown
+# Website
+
+## Sitemap
+
+## Page Briefs
+### / (home)
+- Purpose & primary conversion action:
+- Message (from POSITIONING.md):
+- CTA (direct + transitional):
+- Copy blocks:
+
+## Conversion Elements
+| Objection (Big 5) | Counter | Placement | Status |
+|---|---|---|---|
+
+## Audit Findings
+| Issue | Severity (0-4) | Fix | Status |
+|---|---|---|---|
+
+## Lead Capture
+Scorecard/quiz funnel design.
+```
+
+## docs/PRODUCT.md
+
+Written only by the optional hooked-ux phase, which fills `## Hook Model`.
+
+```markdown
+# Product
+
+## Vision
+One paragraph.
+
+## MVP Definition
+Type, scope, what it deliberately excludes.
+
+## Outcome Roadmap
+| Outcome / problem | Job served | Priority | Status |
+|---|---|---|---|
+
+## Opportunity Solution Tree Notes
+
+## Hook Model
+Trigger → Action → Variable reward → Investment; weakest phase.
+
+## Activation & Retention Plan
+| Friction / moment | Fix | Owner | Status |
+|---|---|---|---|
+
+## Discovery Cadence
+Weekly touchpoint plan.
+```

@@ -107,7 +107,7 @@ A fully synchronous 5-day sprint is impractical. Use compressed schedules (see b
 - Notes phase (20 min, everyone reviews the Miro board on their own)
 - Ideas phase (20 min, individual work)
 - Crazy 8s (8 min, individual work, upload photos of paper sketches)
-- Solution Sketch (60-90 min, individual work)
+- Solution Sketch (30-90 min, individual work)
 
 **How to handle sketches remotely:**
 1. Sketch on paper with a thick marker (same as in-person)
@@ -287,7 +287,7 @@ This structure limits total sync time to approximately 3.5 hours per day while m
 ### The Decider Is Not Fully Engaged
 
 **Problem:** The Decider joins for 10 minutes and then drops off, leaving key decisions hanging.
-**Fix:** Before the sprint, get the Decider's explicit commitment to attend all voting and decision sessions. Create a "Decider schedule" showing the specific times they are needed (typically 30-60 minutes per day, not the full day). If the Decider cannot commit, postpone the sprint.
+**Fix:** Before the sprint, get the Decider's explicit commitment to attend all voting and decision sessions. Create a "Decider schedule" showing the specific times they are needed (typically 30-60 minutes per day, not the full day) and name a delegate with authority to decide in between. If the Decider cannot commit to those times, postpone the sprint.
 
 ### Time Zone Conflicts Kill Participation
 

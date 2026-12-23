@@ -165,11 +165,13 @@ transition: transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
 ```css
 .modal {
   opacity: 0;
+  visibility: hidden; /* keeps the closed modal out of the tab order */
   transform: scale(0.95) translateY(-10px);
-  transition: opacity 200ms ease-out, transform 200ms ease-out;
+  transition: opacity 200ms ease-out, transform 200ms ease-out, visibility 200ms;
 }
 .modal.open {
   opacity: 1;
+  visibility: visible;
   transform: scale(1) translateY(0);
 }
 ```
@@ -179,7 +181,7 @@ transition: transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
 .modal.closing {
   opacity: 0;
   transform: scale(0.95);
-  transition: opacity 150ms ease-in, transform 150ms ease-in;
+  transition: opacity 150ms ease-in, transform 150ms ease-in, visibility 150ms;
 }
 ```
 
@@ -189,13 +191,13 @@ transition: transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
 .dropdown {
   opacity: 0;
   transform: translateY(-8px);
-  pointer-events: none;
-  transition: opacity 150ms ease-out, transform 150ms ease-out;
+  visibility: hidden; /* blocks clicks and focus while closed */
+  transition: opacity 150ms ease-out, transform 150ms ease-out, visibility 150ms;
 }
 .dropdown.open {
   opacity: 1;
   transform: translateY(0);
-  pointer-events: auto;
+  visibility: visible;
 }
 ```
 
@@ -204,14 +206,17 @@ transition: transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
 ```css
 .toast {
   transform: translateX(100%);
-  transition: transform 300ms ease-out;
+  visibility: hidden; /* keeps its buttons out of the tab order while closed */
+  transition: transform 300ms ease-out, visibility 300ms;
 }
 .toast.visible {
   transform: translateX(0);
+  visibility: visible;
 }
 .toast.exiting {
   transform: translateX(100%);
-  transition: transform 200ms ease-in;
+  visibility: hidden;
+  transition: transform 200ms ease-in, visibility 200ms;
 }
 ```
 

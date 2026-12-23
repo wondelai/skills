@@ -1,10 +1,10 @@
 ---
 name: technical-documentation
-description: 'Audit, write, and improve developer documentation using Google''s Developer Documentation Style Guide and Technical Writing courses. Use this skill for any documentation work, even when the user names no style guide: "audit our docs", "review this README", "write a README", "getting started guide", "how-to or tutorial", "API reference", "docstrings", "CLI help text", "changelog or release notes", "migration guide", or "our docs are confusing". Also use it when writing docs from code, rewriting a doc for clarity, fixing headings, procedures, or code samples, or enforcing consistent voice and terminology across a docs set — prefer it over editing documentation unaided. Covers reader and doc-type fit, second person and active voice, procedures, headings, lists and tables, code samples and placeholders, link text, notices, the word list, timeless docs, and accessibility. For code comments and naming, see clean-code. For marketing or landing-page copy, see storybrand-messaging.'
+description: 'Write, audit or fix developer docs: README, how-to, tutorial, API reference, docstrings, CLI help, changelog, migration guide. Use for "write a README", "review our docs", or "our docs are confusing", even with no style guide named. For marketing copy, see storybrand-messaging.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Technical Documentation
@@ -22,7 +22,7 @@ Rules come in two layers. Structural and content rules (headings, procedures, co
 
 ## Scoring
 
-**Goal: 10/10.** Score = number of Quick Diagnostic rows passed (10 rows, 1 point each; the `[EN]` row auto-passes for non-English docs). Bands: **9-10** = ships as is; **7-8** = word- and voice-level edits only; **5-6** = restructure sections, then re-edit; **≤4** = rewrite from the doc-type skeleton. Blocking findings — wrong or unverifiable facts, a procedure that can't be completed, information that exists only in an image or in an image without alt text — are a separate gate: the doc is **not shippable** at any score until they're fixed. Report the score, the failed rows, and the exact edits that reach 10/10.
+**Goal: 10/10.** Score = number of Quick Diagnostic rows passed (10 rows, 1 point each; the `[EN]` row auto-passes for non-English docs). Bands: **9-10** = ships as is; **7-8** = word- and voice-level edits only; **5-6** = restructure sections, then re-edit; **≤4** = rewrite from the doc-type skeleton. Blocking findings — wrong or unverifiable facts, a procedure that can't be completed, information that exists only in an image or in an informative image without alt text — are a separate gate: the doc is **not shippable** at any score until they're fixed. Report the score, the failed rows, and the exact edits that reach 10/10.
 
 ## Framework
 
@@ -54,7 +54,7 @@ See [references/document-types.md](references/document-types.md) when choosing o
 
 **Key insights:**
 - "We" hides who acts; "the user" turns the reader into a third party — both weaken an instruction
-- Passive voice is allowed only when the actor is unknown or irrelevant ("The file is encrypted at rest")
+- Passive voice is allowed only when the actor is unknown or irrelevant, or the object is the point ("The file is encrypted at rest")
 - "Will" belongs only to genuinely later effects: "The server sends an ack", not "will send"
 - Contractions are fine — Google prefers "isn't" over "is not" for negations `[EN]`
 - Software doesn't want, see, or think: "The API detects", not "the API sees"
@@ -75,7 +75,7 @@ See [references/voice-and-words.md](references/voice-and-words.md) when a doc's 
 - "To delete the document, click **Delete**" — readers decide whether a step applies before they act, not after
 - Spell out an abbreviation on first use with the short form in parentheses; skip only universally known ones (URL, HTML)
 - Latin abbreviations translate and scan poorly: "for example", not "e.g."; "that is", not "i.e."; omit "etc." or finish the list `[EN]`
-- "can" = ability, "may" = permission, "might" = possibility `[EN]`
+- "can" = ability, permission, or a possible outcome, "might" = possibility; keep "may" for official policy or legal terms `[EN]`
 - Word list samples `[EN]`: sign in (not log in) · set up as a verb · lets you (not allows you to) · through or by using (not via) · after (not once) · use (not leverage or utilize) · checkbox · email
 - Jargon is fine for the stated reader and a defect for anyone else — define it or link it
 

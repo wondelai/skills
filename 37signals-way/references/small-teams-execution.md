@@ -13,7 +13,7 @@
 
 ## The Three-Person Team
 
-The fundamental unit of work at 37signals is a team of three: one designer and two programmers, or one designer and one programmer for smaller bets. No project manager. No dedicated QA person. No scrum master. Three people who build the entire thing together.
+The fundamental unit of work at 37signals is a team of three: one designer and two programmers, or one designer and one programmer for smaller bets. No project manager. No scrum master. No QA gate, though a QA person joins late in the cycle to hunt for edge cases. Three people who build the entire thing together.
 
 **Why three:**
 
@@ -28,7 +28,7 @@ The fundamental unit of work at 37signals is a team of three: one designer and t
 |------|-----------------|-----------------|
 | Project manager | Shaped pitches eliminate ambiguity; small teams self-organize | The team manages itself using hill charts |
 | Product manager (during the cycle) | Shaping happens before the cycle; the PM shapes, not manages | The shaper hands off the pitch; the team builds |
-| QA engineer | Three people test as they build; scope is small enough to verify | Integrated testing by the building team |
+| QA engineer (full-time on the team) | Designers and programmers own basic quality and test as they build | A shared QA person joins late in the cycle for edge cases; findings are nice-to-have until the team promotes them |
 | Scrum master | No sprints, no ceremonies, no process to facilitate | No process overhead — the team just builds |
 | Tech lead (separate from the team) | The senior programmer on the team makes technical decisions | Technical leadership comes from within the team |
 

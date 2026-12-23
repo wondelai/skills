@@ -12,9 +12,9 @@ Control over what you spend your time and energy on.
 
 | Implementation | Description | Real-World Example |
 |---------------|-------------|-------------------|
-| 20% time | Dedicate a portion of work to self-directed projects | Google (Gmail, AdSense, Google News emerged from 20% time) |
+| 20% time | Dedicate a portion of work to self-directed projects | Google (AdSense and Google News grew out of 20% time) |
 | ShipIt days | 24-hour hack events where employees choose their projects | Atlassian's ShipIt (formerly FedEx days) |
-| Choice boards | Let users/employees pick from a menu of tasks | Basecamp's "choose your own project" for non-core work |
+| Choice boards | Let users/employees pick from a menu of tasks | A backlog of non-core tasks that people pull from |
 | Self-selected goals | Individuals propose their own OKRs | W.L. Gore & Associates: "commitments" chosen by employees |
 
 ### Time Autonomy: When Do I Work?
@@ -24,7 +24,7 @@ Control over scheduling, pacing, and rhythm.
 | Implementation | Description | Real-World Example |
 |---------------|-------------|-------------------|
 | ROWE | Results-Only Work Environment -- no required hours | Best Buy corporate (before reversal); many remote-first startups |
-| Flexible core hours | Required overlap window, flexible otherwise | Buffer: 4-hour overlap, rest is flexible |
+| Flexible core hours | Required overlap window, flexible otherwise | A remote team with a 4-hour daily overlap, rest is flexible |
 | No-meeting days | Protected blocks for deep work | Shopify's "no meeting Wednesdays" |
 | Self-paced deadlines | User chooses their own timeline | Coursera: set your own course schedule |
 
@@ -46,7 +46,7 @@ Control over collaborators, mentors, and group composition.
 | Implementation | Description | Real-World Example |
 |---------------|-------------|-------------------|
 | Self-forming teams | People choose their project teams | Valve's "desks on wheels" -- move to any project |
-| Mentor selection | Choose your own mentor or coach | Deloitte's self-selected mentorship program |
+| Mentor selection | Choose your own mentor or coach | A mentor directory where mentees make the request |
 | Collaboration choice | Opt into working groups | Open-source communities: contribute to any project |
 | Peer hiring | Team members interview and approve new members | Whole Foods: teams vote on new hires after trial period |
 
@@ -97,13 +97,13 @@ Developed by Cali Ressler and Jody Thompson at Best Buy headquarters.
 4. Work happens anywhere, anytime
 5. The only thing that matters is results
 
-**Results at Best Buy:** Productivity increased 35%. Voluntary turnover dropped 90% in participating departments. Employee satisfaction scores increased significantly.
+**Results at Best Buy:** The company and ROWE's creators reported productivity up 35% on average and voluntary turnover down 52-90% by department. An independent study found a smaller effect: 6% of ROWE staff left over eight months versus 11% of a comparison group.
 
 **Why it eventually ended:** New CEO Hubert Joly reversed ROWE in 2013, favoring in-office collaboration. The reversal itself demonstrated a key tension: autonomy requires sustained organizational commitment.
 
 ### 20% Time and FedEx Days
 
-**Google's 20% time:** Engineers could spend one day per week on self-directed projects. Products that emerged: Gmail, Google News, AdSense, Google Suggest. Not all employees used it (some were too busy with core work), but its existence signaled trust and autonomy.
+**Google's 20% time:** Engineers could spend one day per week on self-directed projects. Products that emerged: Google News, AdSense, Google Suggest (not Gmail, often credited: its creator says it was never a 20% project). Not all employees used it (some were too busy with core work), but its existence signaled trust and autonomy.
 
 **Atlassian's ShipIt (FedEx Days):** Quarterly 24-hour sprints where employees work on anything they want, provided they "deliver" something by the next day (like FedEx). Results are presented to the entire company. Many ShipIt projects have become actual Atlassian features.
 
@@ -128,8 +128,6 @@ Developed by Cali Ressler and Jody Thompson at Best Buy headquarters.
 
 **Results:**
 - Dozens of features shipped to customers originated from ShipIt projects
-- Employee engagement scores consistently high
-- Recruitment advantage: candidates cite ShipIt as a reason they want to work at Atlassian
 - Cultural signal: "We trust you to know what's worth building"
 
 ### Best Buy ROWE
@@ -139,10 +137,9 @@ Developed by Cali Ressler and Jody Thompson at Best Buy headquarters.
 **Implementation:** Gradual department-by-department rollout of ROWE. No required hours, no required presence, purely results-based evaluation.
 
 **Results:**
-- 35% productivity increase in ROWE departments
-- 90% reduction in voluntary turnover
-- Employees reported higher satisfaction, less stress, better work-life balance
-- Demonstrated that autonomy, not perks, drives retention
+- Self-reported: 35% average productivity increase and 52-90% lower voluntary turnover, by department
+- Independent study: 6% of ROWE staff left over eight months versus 11% of a comparison group
+- Suggests that control over time helps retention
 
 ### Zappos Holacracy
 

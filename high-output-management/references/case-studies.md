@@ -1,5 +1,7 @@
 # Case Studies: High Output Management in Practice
 
+> These scenarios are illustrative: no source backs the companies or the figures. Use them as models to follow, never as evidence to cite.
+
 ## Table of Contents
 
 - [Case Study 1: The Manager Drowning in Meetings](#case-study-1-the-manager-drowning-in-meetings)
@@ -23,7 +25,7 @@ Dana, a strong backend engineer at a 120-person fintech, was promoted to enginee
 
 ### The Intervention
 
-**Week 1: Log and classify.** Dana logged five days at 30-minute granularity, then classified each block (information gathering / giving, decision-making, nudging, role model, *doing*) and scored leverage. Results: 11% high-leverage, 31% doing, 12% negative leverage (stalled decisions, meddling, unprepared meetings), the rest neutral. The three stalled decisions alone were blocking an estimated 30 engineer-days.
+**Week 1: Log and classify.** Dana logged five days at 30-minute granularity, then classified each block (information gathering / giving, decision-making, nudging, role model, *doing*) and scored leverage. Results: 11% high-leverage, 25% doing, 12% negative leverage (stalled decisions, meddling, unprepared meetings), the rest neutral. The three stalled decisions alone were blocking an estimated 30 engineer-days.
 
 **Week 2: Install the process meetings.** Weekly 60-minute 1:1s with all seven reports (everyone was effectively new to *her*, and two were new to their tasks), each with a subordinate-owned agenda template and a hold list; one weekly 75-minute staff meeting with a metrics minute, a round, and two debated topics. She cleared the three stalled decisions in the first staff meeting using the six-question brief — two she delegated outright with a named decider.
 
@@ -140,7 +142,7 @@ The interim review rated the migration work "exceeds" — and contained, verbati
 
 ### Lessons Learned
 
-1. **A surprise in a review is always the supervisor's failure.** The review is where accumulated, already-delivered feedback is consolidated — never where it debuts.
+1. **A surprise in a review is the supervisor's failure — and still has to be said.** The review should consolidate feedback already delivered; when something unsaid surfaces anyway, deliver it and own the delay, as Lena did.
 2. **Assess, don't blend.** Write the full assessment first, then choose the few messages that change next year's output. Blending to make delivery comfortable makes the message incoherent.
 3. **TRM is task-specific, and promotions reset it.** The org's best engineer was a beginner at the new task; structured management there was coaching, not condescension.
 4. **Your ace deserves the most review effort, not the least.** "Keep it up" robs the top performer of their next level — and the coasting ace is usually a structure problem before it is an attitude problem.

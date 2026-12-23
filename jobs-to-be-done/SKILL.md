@@ -1,10 +1,10 @@
 ---
 name: jobs-to-be-done
-description: 'Discover what customers truly need by analyzing the "job" they hire your product to do. Use when the user mentions "customer discovery", "why customers churn", "what job does this solve", "competing against luck", "product-market fit", "switching behavior", "milkshake moment", or "functional vs emotional jobs". Also trigger when investigating why users choose competitors, designing features around real customer needs, or reframing a value proposition. Covers JTBD interviews, competition analysis, and jobs-oriented roadmaps. For product positioning, see obviously-awesome. For rapid validation, see design-sprint. For non-leading interview technique, see mom-test.'
+description: 'Find out why customers really buy, switch or leave, and what they use instead of you. Use for "why do people churn", "why did they pick a competitor", "what need does this solve", or features nobody uses. For how to word interview questions, see mom-test.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Jobs to Be Done Framework
@@ -22,17 +22,17 @@ Key elements of the definition:
 
 ## Scoring
 
-**Goal: 10/10.** Score 1 point per satisfied row in the Quick Diagnostic (7 rows) plus up to 3 points for depth: +1 if all three job dimensions are evidenced, +1 if the job statement avoids any product/solution name, +1 if competition includes non-consumption. Bands: **9-10** = job stated without the product, all four forces mapped, three dimensions evidenced, non-obvious competition and Little Hire tracked; **5-6** = job named but one or two diagnostic rows fail (usually missing forces or emotional/social dimensions); **<=3** = product-first framing, demographic segmentation, or Pull-only thinking. Always state the current score and the specific diagnostic rows to fix.
+**Goal: 10/10.** Count the Quick Diagnostic rows (7) that pass, then `score = round(rows passed / 7 × 10)`. A row passes only on evidence: the competitor row needs non-consumption on the list, and the emotional/social row needs something customers said or did. Bands: **9-10** (6-7 rows) = job stated without the product, forces and dimensions evidenced, Little Hire tracked; **7-8** (5 rows) = sound job, two gaps to close; **5-6** (4 rows) = job named, but forces or emotional/social dimensions are guesses; **<=4** (0-3 rows) = product-first framing, demographic segmentation, or Pull-only thinking. Always state the current score and the specific diagnostic rows to fix.
 
 ## Three Dimensions of Every Job
 
 Every job has three inseparable dimensions -- omitting any means failure:
 
-| Dimension | Question | Example (milkshake) |
+| Dimension | Question | Example (the afternoon milkshake, bought for a child) |
 |-----------|----------|---------------------|
-| **Functional** | What does the customer need to do? | Occupy myself during a boring commute |
-| **Emotional** | How do they want to feel? | Have a small treat for myself |
-| **Social** | How do they want to be perceived? | As a sensible parent (not buying donuts) |
+| **Functional** | What does the customer need to do? | Give my child a treat after school |
+| **Emotional** | How do they want to feel? | Like a generous parent, without the guilt |
+| **Social** | How do they want to be perceived? | As a parent who says yes without overdoing it |
 
 ## Framework
 
@@ -113,7 +113,7 @@ See [references/competitive-strategy.md](references/competitive-strategy.md) whe
 - Little Hire copy sells ease: "One click and you're done"
 - Re-engagement copy addresses the failure: "We've made [specific friction] easier"
 
-See [references/case-studies.md](references/case-studies.md) when you need a worked precedent to reason from -- full Big Hire / Little Hire breakdowns of SNHU, American Girl, and Intuit.
+See [references/case-studies.md](references/case-studies.md) when you need a worked precedent to reason from -- job statements, dimensions, and non-obvious competition for the milkshake, SNHU, American Girl, QuickBooks, and Airbnb.
 
 ### 4. Competitive Landscape (Non-Obvious Competition)
 
@@ -166,6 +166,8 @@ See [references/case-studies.md](references/case-studies.md) when you need a wor
 - Use exact customer language from interviews in marketing copy
 - "We heard you say [verbatim quote] -- so we built [feature]"
 - Frame benefits in the circumstances and emotions customers actually described
+
+See the Job Discovery Interview Guide at the end of [references/innovation-process.md](references/innovation-process.md) when writing an interview script -- timed questions for each timeline stage; for churned customers, use the firing interview in [references/diagnostics.md](references/diagnostics.md).
 
 ### 6. Designing for the Job
 

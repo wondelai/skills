@@ -10,13 +10,13 @@ Consider this: Rebecca Black's "Friday" — widely considered one of the worst s
 
 **The core insight:** Products that are linked to frequent environmental triggers get more word-of-mouth than products that are more exciting but lack triggers. Frequency of trigger beats strength of association.
 
-This is why Kit Kat linking itself to coffee breaks was genius — not because coffee and Kit Kat are a natural pairing, but because coffee breaks happen multiple times per day, every day. Each break is a trigger.
+This is why Kit Kat linking itself to coffee breaks was genius — not only because coffee and chocolate go together, but because coffee breaks happen multiple times per day, every day. Each break is a trigger.
 
 ## The Kit Kat + Coffee Case Study
 
 In 2007, Kit Kat was struggling. Sales had been declining. The brand needed a new approach.
 
-**What they did:** Kit Kat repositioned itself as the companion to coffee. "Have a break, have a Kit Kat" was paired with coffee in every ad, display, and message. The idea was simple: link Kit Kat to something people already do frequently — drink coffee.
+**What they did:** Kit Kat repositioned itself as the companion to coffee. "Have a break, have a Kit Kat" was paired with coffee in a low-budget radio campaign. The idea was simple: link Kit Kat to something people already do frequently — drink coffee.
 
 **Why it worked:**
 - Coffee is consumed 2-3 times per day by most adults
@@ -205,7 +205,7 @@ The trigger is the same (rain), but the product link depends on the context you 
 
 | Metric | How to Measure | Target |
 |--------|---------------|--------|
-| **Aided recall** | Survey: "When you think of [trigger], what brands come to mind?" | Top 3 mention |
+| **Unaided recall** | Survey: "When you think of [trigger], what brands come to mind?" | Top 3 mention |
 | **Conversation spikes** | Monitor social mentions around trigger events | Consistent spike within 1 hour of trigger |
 | **Search correlation** | Track search volume against trigger frequency | Correlated search patterns |
 | **Sales correlation** | Track sales against trigger occurrence | Sales lift on trigger days/times |

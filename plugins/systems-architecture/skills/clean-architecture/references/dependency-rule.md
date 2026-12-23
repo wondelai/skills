@@ -28,11 +28,11 @@ class LoanApplication:
         self.requested_amount = requested_amount
         self.credit_score = credit_score
 
-    def debt_to_income_ratio(self) -> float:
+    def loan_to_income_ratio(self) -> float:
         return self.requested_amount / (self.applicant_income * 12)
 
     def is_creditworthy(self) -> bool:
-        return self.credit_score >= 680 and self.debt_to_income_ratio() < 0.43
+        return self.credit_score >= 680 and self.loan_to_income_ratio() < 0.43
 ```
 
 This entity knows nothing about databases, HTTP, or frameworks. It encapsulates the business rule that determines creditworthiness.
@@ -102,12 +102,12 @@ class PlaceOrderInteractor:
     def execute(self, request: PlaceOrderRequest) -> None:
         order = Order.create(request.items, request.customer_id)
         self.order_repo.save(order)
-        self.presenter.present_success(OrderResponse(order.id, order.total))
+        self.presenter.present_success(OrderResponse(order.id, str(order.calculate_total()), order.status.value))
 
 # Defined in the Adapters circle -- implements the Use Case's interface
 class JsonOrderPresenter(PlaceOrderOutputPort):
     def present_success(self, response: OrderResponse) -> None:
-        self.view_model = {"order_id": response.id, "total": str(response.total)}
+        self.view_model = {"order_id": response.order_id, "total": response.total}
 
     def present_failure(self, error: str) -> None:
         self.view_model = {"error": error}
@@ -164,7 +164,7 @@ The Controller in the outer circle is responsible for translating the HTTP reque
 
 ## How Frameworks Violate the Dependency Rule
 
-Frameworks want to be the center of your universe. They ask you to subclass their base classes, decorate your code with their annotations, and structure your project according to their conventions. Every such demand is a dependency pointing outward-to-inward -- a violation.
+Frameworks want to be the center of your universe. They ask you to subclass their base classes, decorate your code with their annotations, and structure your project according to their conventions. Every such demand makes an inner circle depend on an outer one -- a dependency pointing outward, which is a violation.
 
 ### Common Framework Violations
 

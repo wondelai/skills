@@ -86,28 +86,32 @@ Purchase:         150 visitors (50% of checkout starts)
 
 ```
 Homepage → Product:     30%
-Product → Cart:         20% ← Potential blocked artery
+Product → Cart:         20%
 Cart → Checkout:        50%
 Checkout → Purchase:    50%
 ```
 
-**Step 3: Compare to benchmarks**
+**Step 3: Compare to your own best rate**
 
-| Stage | Your Rate | Industry Benchmark | Opportunity |
+Use your best past month or your best segment for each stage. Published averages mix industries, prices, and traffic sources, so they rarely fit one site.
+
+| Stage | Your Rate | Your Best Rate (example) | Opportunity |
 |-------|-----------|-------------------|-------------|
-| Home → Product | 30% | 25-35% | On track |
-| Product → Cart | 20% | 5-10% | Actually good |
-| Cart → Checkout | 50% | 60-70% | **Blocked artery** |
-| Checkout → Purchase | 50% | 70-80% | **Blocked artery** |
+| Home → Product | 30% | 31% | On track |
+| Product → Cart | 20% | 21% | On track |
+| Cart → Checkout | 50% | 65% | **Blocked artery** |
+| Checkout → Purchase | 50% | 75% | **Blocked artery** |
 
 **Step 4: Prioritize by impact**
 
-Impact = Traffic Volume × Conversion Gap
+Impact = Traffic Volume × Conversion Gap × Conversion Rate of All Later Steps
 
 ```
-Cart → Checkout: 600 × (0.65 - 0.50) = 90 potential conversions
-Checkout → Purchase: 300 × (0.75 - 0.50) = 75 potential conversions
+Cart → Checkout: 600 × (0.65 - 0.50) × 0.50 = 45 extra purchases
+Checkout → Purchase: 300 × (0.75 - 0.50) = 75 extra purchases ← Fix first
 ```
+
+Always convert to final purchases. The first fix adds 90 checkout starts, but only half of them go on to buy.
 
 ### Common Blocked Arteries
 
@@ -188,9 +192,9 @@ Visit → Browse → Product → Wishlist/Email → Retarget → Cart → Checko
 ```
 
 **Key metrics:**
-- Cart abandonment rate (benchmark: 70%)
-- Checkout abandonment rate (benchmark: 25%)
-- Repeat purchase rate (benchmark: 25-40%)
+- Cart abandonment rate (about 70% on average in Baymard Institute's roundup of studies)
+- Checkout abandonment rate
+- Repeat purchase rate
 
 ### SaaS Funnels
 
@@ -205,9 +209,9 @@ Visit → Content → Lead magnet → Nurture → Trial → Onboarding → Activ
 ```
 
 **Key metrics:**
-- Trial-to-paid conversion (benchmark: 3-5% freemium, 15-25% free trial)
+- Trial-to-paid conversion (track freemium and free trial separately)
 - Activation rate (varies by product)
-- Expansion revenue % (benchmark: 30%+ of revenue)
+- Expansion revenue as a share of revenue
 
 ### Lead Generation Funnels
 
@@ -222,9 +226,9 @@ Visit → Lead magnet → Nurture → Scorecard/Quiz → MQL → SDR qualify →
 ```
 
 **Key metrics:**
-- Lead-to-MQL conversion (benchmark: 20-30%)
-- MQL-to-SQL conversion (benchmark: 30-50%)
-- SQL-to-close rate (benchmark: 20-40%)
+- Lead-to-MQL conversion
+- MQL-to-SQL conversion
+- SQL-to-close rate
 
 ### Subscription/Membership Funnels
 
@@ -239,9 +243,9 @@ Visit → Free content → Email opt-in → Free trial → Subscribe → Onboard
 ```
 
 **Key metrics:**
-- Free-to-paid conversion (benchmark: 2-5%)
-- Monthly churn rate (benchmark: 3-7%)
-- Annual vs. monthly mix (benchmark: 30%+ annual)
+- Free-to-paid conversion
+- Monthly churn rate
+- Annual vs. monthly mix
 
 ---
 
@@ -252,7 +256,7 @@ Visit → Free content → Email opt-in → Free trial → Subscribe → Onboard
 For each potential improvement:
 
 ```
-Opportunity = (Current Volume) × (Conversion Gap) × (Revenue per Conversion)
+Opportunity = (Current Volume) × (Conversion Gap) × (Conversion Rate of All Later Steps) × (Revenue per Conversion)
 ```
 
 **Example:**
@@ -274,10 +278,7 @@ Opportunity value: $1,000/month = $12,000/year
 
 ### The 80/20 Rule in Funnels
 
-Typically:
-- 80% of revenue comes from 20% of the funnel stages
-- 80% of drop-off happens at 20% of the steps
-- 80% of improvement potential is in 20% of the pages
+A few steps usually account for most of the recoverable loss. Rank every step by the opportunity value above and start with the top one or two.
 
 **Focus ruthlessly on the high-impact stages before optimizing everything.**
 
@@ -326,7 +327,7 @@ Product Page (3,000 visitors)
 - [ ] Do you have baseline conversion rates at each stage?
 - [ ] Have you identified the biggest blocked arteries?
 - [ ] Have you audited for missing links?
-- [ ] Do you know your industry benchmarks?
+- [ ] Do you know your best past rate for each stage?
 - [ ] Have you calculated opportunity values?
 
 ### During Optimization

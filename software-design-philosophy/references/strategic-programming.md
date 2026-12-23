@@ -97,7 +97,7 @@ Ousterhout recommends spending roughly 10-20% of development time on design impr
 
 ### Why 10-20% Is Enough
 
-You don't need massive refactoring projects. Small, continuous improvements compound:
+You don't need massive refactoring projects. Small, continuous improvements compound. The figures below illustrate the shape of the curve; they aren't measurements:
 
 ```
 Month 1:  Codebase quality: ████████░░ (80%)
@@ -184,7 +184,7 @@ Ousterhout contrasts two engineering cultures to illustrate the strategic vs tac
 | Aspect | Details |
 |--------|---------|
 | **Motto** | "Move fast and break things" (later changed to "Move fast with stable infrastructure") |
-| **Incentive** | Ship features quickly; promotions based on launch velocity |
+| **Incentive** | Ship features quickly |
 | **Design investment** | Minimal; design happens incidentally during implementation |
 | **Result** | Large codebase with significant complexity; Facebook eventually had to invest heavily in infrastructure to manage the mess |
 | **Lesson** | Tactical culture produces speed early but creates compounding problems |
@@ -198,12 +198,12 @@ Note: Facebook later changed their motto because the approach became unsustainab
 | **Emphasis** | Design quality, readability reviews, code health |
 | **Incentive** | Readability reviewers, design documents for significant changes |
 | **Design investment** | Substantial; design documents and reviews before implementation |
-| **Result** | Engineers reported being more productive on complex systems; easier to understand and modify unfamiliar code |
+| **Result** | A strong technical culture that attracted strong engineers |
 | **Lesson** | Strategic culture costs more upfront but compounds into higher long-term productivity |
 
 ### The Lesson
 
-Neither extreme is right for every organization. But the evidence suggests that investing in design produces better outcomes over any timeframe longer than a few weeks. The key is not to choose between speed and quality but to recognize that strategic design **is** the fastest path when measured over months, not days.
+Neither extreme is right for every organization. Ousterhout's judgment, which he offers as opinion rather than measured data, is that design investment pays for itself in roughly 6-18 months. The key is not to choose between speed and quality but to recognize that strategic design **is** the fastest path when measured over months, not days.
 
 ## When to Invest Strategically
 
@@ -266,4 +266,4 @@ For your next code review, add these questions:
 
 ## Summary
 
-The strategic vs tactical distinction is ultimately about whether you view design as an investment or a cost. Tactical programmers see design as overhead that slows them down. Strategic programmers see design as an investment that speeds them up. The evidence -- from individual careers, team productivity, and company outcomes -- overwhelmingly favors the strategic approach. The 10-20% investment in design is the highest-return activity in software engineering.
+The strategic vs tactical distinction is ultimately about whether you view design as an investment or a cost. Tactical programmers see design as overhead that slows them down. Strategic programmers see design as an investment that speeds them up. Ousterhout argues for the strategic approach from experience, not controlled data, so present the 10-20% figure as a rule of thumb.

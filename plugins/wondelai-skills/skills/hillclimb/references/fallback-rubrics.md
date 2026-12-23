@@ -19,7 +19,7 @@ Built-in lenses for runs where no installed skill covers the medium, or where th
 
 - **No relevant skill is installed.** Use the rubric for the medium as the job lens.
 - **The tier wants more lenses than exist.** Fill the count from here.
-- **A lens came out thin** (fewer than four rows after clean-up). Replace it with the rubric for the medium.
+- **A lens came out thin** (fewer than four rows after clean-up). Fold its rows into the nearest lens, and use the rubric for the medium if no other candidate skill is left.
 
 A rubric counts as one lens. Its rows go on the scorecard before the freeze like any others, and they are cleaned up the same way: drop what cannot apply, merge exact duplicates.
 
@@ -138,7 +138,7 @@ A blocker caps the artifact score until it is fixed, so it is always the first m
 | Email | Wrong recipient or name; a broken primary link; a missing attachment; an unintended audience |
 | Data artifact | Wrong totals; mislabelled units or period; a chart that contradicts its own numbers |
 
-A blocker found after the freeze is the one case where a row is added. Add it, re-score the baseline with it, and fix it first.
+A blocker found after the freeze is added as a row, one of the few cases where the scorecard may still grow. Add it, re-score the baseline with it, and fix it first.
 
 ## Where the thresholds come from
 

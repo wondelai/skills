@@ -24,6 +24,15 @@ A code smell is a surface indication that usually corresponds to a deeper struct
 - Smells cluster: fixing one often reveals others nearby
 - The "smell → refactoring" mapping is many-to-many; one smell may require several refactorings
 
+**Names:** this catalog uses the first-edition names. The second edition renames Long Method → Long Function, Switch Statements → Repeated Switches, Lazy Class → Lazy Element, and Inappropriate Intimacy → Insider Trading; among the refactorings, Extract Method → Extract Function, Move Method → Move Function, Replace Method with Method Object → Replace Function with Command, and Introduce Null Object → Introduce Special Case. It also adds four smells:
+
+| Smell | Signal | First refactoring to try |
+|-------|--------|--------------------------|
+| Mysterious Name | You must read the body to know what it does | Change Function Declaration, Rename Variable |
+| Global Data | Any code can modify it, so a bad value has no obvious source | Encapsulate Variable |
+| Mutable Data | An update in one place breaks an expectation elsewhere | Split Variable, Separate Query from Modifier |
+| Loops | A loop that only filters, maps, or sums | Replace Loop with Pipeline |
+
 ---
 
 ## Family 1: Bloaters

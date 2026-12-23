@@ -127,16 +127,18 @@ Most Grand Slam Offers benefit from 2-3 tiers. Each tier serves a different cust
 - Each tier must feel complete (no one should feel cheated at any level)
 - Higher tiers add speed, ease, and personal attention -- not content
 - Price jumps between tiers should feel proportional to the value added
-- The middle tier is typically where most customers land (the "decoy effect" drives this)
+- The middle tier is typically where most customers land (the "compromise effect" drives this)
 
-### The Decoy Effect in Offer Tiers
+### The Compromise Effect in Offer Tiers
 
-When you present three options, the middle option becomes the most popular because:
+When you present three options, the middle option often becomes the most popular because:
 - The low tier feels "too basic"
 - The high tier feels "too expensive"
 - The middle tier feels "just right"
 
 You can use this deliberately by making the middle tier your ideal customer outcome and pricing the other tiers to push people toward it.
+
+The decoy effect is a different tool: a decoy is an option your target tier clearly beats (same price, fewer features), added only to make the target look better. Prefer three tiers that each fit a real buyer.
 
 ## Assembling the Final Offer
 
@@ -169,7 +171,7 @@ YOUR INVESTMENT: $[Price]
 
 ### Value Stack Arithmetic
 
-The sum of all individually priced components should be at least 10x the asking price:
+Aim for about 10x the price in value to the buyer, counting the outcome as well as the components. Show the ratio you can defend; never raise a component's value to reach it. Example:
 
 | Component | Assigned Value |
 |-----------|---------------|

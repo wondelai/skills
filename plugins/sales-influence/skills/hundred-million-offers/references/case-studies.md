@@ -93,7 +93,7 @@ A business coach helping service-based entrepreneurs grow from $10K to $50K mont
 
 ### Grand Slam Redesign
 
-**New offer name:** "The $50K Month Accelerator: From Overworked Service Provider to Scalable CEO in 120 Days"
+**New offer name:** "The Scale Without Staff Accelerator for Service Providers: Add $10K a Month in 120 Days"
 
 **Target starving crowd:** Service-based entrepreneurs (consultants, designers, coaches) earning $8K-$15K/month, working 60+ hours, wanting to scale without hiring a large team.
 
@@ -119,7 +119,7 @@ A business coach helping service-based entrepreneurs grow from $10K to $50K mont
 
 **Key lessons:**
 - Moving from 1-on-1 ($500/month) to group coaching ($5,000/cohort) increased revenue capacity from $4,000/month to $75,000/cohort
-- The specific outcome ($50K months) attracted the right clients and repelled tire-kickers
+- The specific outcome (+$10K a month, the same number the guarantee covers) attracted the right clients and repelled tire-kickers
 - The conditional guarantee filtered for serious participants
 - The 120-day timeframe created a defined endpoint (vs. open-ended monthly coaching)
 
@@ -181,7 +181,7 @@ A digital marketing agency selling "social media management" at $2,000/month. Co
 
 ### Grand Slam Redesign
 
-**New offer name:** "The Revenue-Driven Social System: 50 Qualified Leads Per Quarter or You Don't Pay"
+**New offer name:** "The Revenue-Driven Social System: 50 Qualified Leads Per Quarter, or We Work Free Until You Have Them"
 
 **Target starving crowd:** B2B professional services firms (law firms, accounting firms, consulting firms) with $1M-$10M revenue wanting to generate leads from LinkedIn and other social channels.
 
@@ -224,7 +224,7 @@ A personal training studio in a mid-size city. Selling individual training sessi
 
 ### Grand Slam Redesign
 
-**New offer name:** "The 90-Day Body Transformation Challenge: Lose 20 Pounds and Keep It Off -- Guaranteed"
+**New offer name:** "The 90-Day Body Transformation Challenge: Lose 15 Pounds, or We Train You Free for Another 30 Days"
 
 **Target starving crowd:** Professionals ages 30-50 who have gained weight since their 20s, tried dieting alone, and want structured accountability without extreme measures.
 
@@ -268,7 +268,7 @@ An online course teaching freelance copywriters how to get clients. Current prod
 
 ### Grand Slam Redesign
 
-**New offer name:** "The Client Magnet System for Freelance Copywriters: Land Your First 5 Clients in 60 Days"
+**New offer name:** "The Client Magnet System for Freelance Copywriters: Land Your First 3 Clients in 60 Days"
 
 **Target starving crowd:** Aspiring freelance copywriters who have learned the craft but cannot find paying clients. They know how to write but not how to sell themselves.
 
@@ -285,14 +285,14 @@ An online course teaching freelance copywriters how to get clients. Current prod
 4. "The Objection Handler Cheat Sheet" -- how to respond to "you're too expensive," "I need to think about it," and "send me a sample." $150 value.
 5. Partner Bonus: "3 months free of [Freelance CRM tool]" for tracking prospects and clients. $87 value.
 
-**Guarantee:** "The 5-Client Guarantee: Complete all 8 modules, attend at least 6 live calls, and send at least 50 outreach messages. If you don't land at least 3 paying clients within 60 days, we'll refund your investment in full."
+**Guarantee:** "The 3-Client Guarantee: Complete all 8 modules, attend at least 6 live calls, and send at least 50 outreach messages. If you don't land at least 3 paying clients within 60 days, we'll refund your investment in full."
 
 **Scarcity:** "We run 6 cohorts per year, limited to 30 per cohort. Next cohort: May 1."
 
 ### Results and Lessons
 
 **Key lessons:**
-- Narrowing the promise from "learn copywriting" to "land 5 clients" addressed the actual pain point
+- Narrowing the promise from "learn copywriting" to "land your first 3 clients" addressed the actual pain point
 - The conditional guarantee (complete modules + attend calls + send outreach) filtered for action-takers
 - The portfolio review bonus addressed the "but I don't have a portfolio" objection
 - The cold outreach swipe file was the highest-rated bonus because it eliminated the blank-page problem
@@ -309,4 +309,5 @@ Across all six case studies, the same patterns emerge:
 | Used a guarantee to reverse risk | 6/6 | Reduced purchase hesitation |
 | Applied real (not fake) scarcity | 6/6 | Created urgency to act now |
 | Used the MAGIC naming formula | 6/6 | Improved self-selection and memorability |
-| Increased price while increasing conversions | 5/6 | Proved that value, not low price, drives sales |
+| Raised the price along with the value | 6/6 | Shows the design choice; these are composites, so test it before you quote it as evidence |
+| Put the guaranteed result itself in the name | 4/6 | Keeps the name honest and the guarantee enforceable |

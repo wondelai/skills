@@ -168,36 +168,6 @@ Choosing a profitable niche you hate leads to burnout, low-quality work, and eve
 
 **Fix:** Define your niche by who you serve and what problem you solve for them, not by what you sell.
 
-## Exercises
-
-### Exercise 1: PVP Index Scoring
-
-List five potential market segments you could serve. Score each on Personal Fulfillment, Value to Marketplace, and Profitability (1-10). Total them up. Which segment wins? Does the result surprise you?
-
-### Exercise 2: Avatar Deep Dive
-
-Pick your highest-scoring segment. Complete the full Ideal Customer Avatar Worksheet above. Do not stop at demographics — go deep into psychographics, pain points, and watering holes. If you do not know the answers, that is a sign you need to talk to more customers.
-
-### Exercise 3: The Narrowing Sequence
-
-Take your chosen segment and apply the 5-step narrowing sequence. At each level, ask the four "Too Narrow?" test questions. How narrow can you go before a question becomes "no"? That boundary is your sweet spot.
-
-### Exercise 4: Competitor Audit
-
-Search for businesses that currently serve your chosen niche. How many are there? How specific is their marketing? If the market is saturated with specialists, consider narrowing further or finding an adjacent niche. If there are no specialists, you have found a potential goldmine — or a market that does not exist (verify with the PVP Index).
-
-### Exercise 5: Customer Interview Script
-
-Contact five people in your chosen niche and ask:
-
-1. "What is the biggest challenge you face with [problem area] right now?"
-2. "What have you tried to solve it? What worked? What didn't?"
-3. "If you could wave a magic wand and fix one thing about [problem area], what would it be?"
-4. "How much is this problem costing you (in money, time, stress)?"
-5. "Where do you go for advice and information about [problem area]?"
-
-These conversations will refine your avatar, validate your niche, and give you the exact language to use in your marketing.
-
 ## Checklist: Target Market Selection Complete
 
 - [ ] Scored at least 3 market segments using the PVP Index

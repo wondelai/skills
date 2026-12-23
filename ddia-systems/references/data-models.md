@@ -60,6 +60,8 @@ Document databases (MongoDB, CouchDB, Firestore) store data as self-contained do
 
 ### Document Example
 
+Embed lists that stay small, such as addresses. Orders are embedded here only to show the shape: they grow without limit, so keep them in their own collection and reference them.
+
 ```json
 {
   "user_id": "u-4829",
@@ -173,6 +175,8 @@ Strengths: Pattern matching for relationships, readable path expressions.
 Weaknesses: Limited ecosystem, fewer tools and integrations.
 
 ### MapReduce (Batch)
+
+Shown for the idea. MongoDB has deprecated map-reduce since 5.0; use the aggregation pipeline there.
 
 ```javascript
 // Word count in MapReduce

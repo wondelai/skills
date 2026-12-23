@@ -1,5 +1,7 @@
 # Case Studies: Monetizing Innovation in Practice
 
+The companies below are unnamed and unsourced: reuse the reasoning, and never cite their figures as benchmarks or evidence.
+
 ## Table of Contents
 
 - [Case Study 1: From Flat Rate to Value Tiers](#case-study-1-from-flat-rate-to-value-tiers)
@@ -163,4 +165,4 @@ A collaborative moodboard and asset-review tool for design teams: 380,000 regist
 
 **4. Repricing is survivable when communication leads with value and migration preserves dignity.** Grandfathering, read-only (never deleted) data, and value-first announcements turned feared revolts into footnotes.
 
-**5. Decide reactions before launch.** Both launches that could have triggered panic (cases 1 and 3) had pre-agreed thresholds — so temporary dips were monitored instead of "fixed" with permanent discounts.
+**5. Decide reactions before launch.** Case 3 launched with pre-agreed thresholds — so a temporary dip was monitored instead of "fixed" with permanent discounts. A repricing like case 1 needs the same.

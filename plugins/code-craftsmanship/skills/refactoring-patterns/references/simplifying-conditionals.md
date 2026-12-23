@@ -34,7 +34,7 @@ A long `if` statement with a compound condition and multi-line branches forces t
 ```javascript
 function calculateCharge(date, quantity, plan) {
   let charge;
-  if (date.getMonth() >= 6 && date.getMonth() <= 8) {
+  if (date.getMonth() >= 5 && date.getMonth() <= 7) { // getMonth() is 0-based: June-August
     charge = quantity * plan.summerRate;
   } else {
     charge = quantity * plan.regularRate + plan.regularServiceCharge;
@@ -54,7 +54,7 @@ function calculateCharge(date, quantity, plan) {
 }
 
 function isSummer(date) {
-  return date.getMonth() >= 6 && date.getMonth() <= 8;
+  return date.getMonth() >= 5 && date.getMonth() <= 7; // June-August
 }
 
 function summerCharge(quantity, plan) {
@@ -70,7 +70,7 @@ function regularCharge(quantity, plan) {
 
 | Condition Expression | Good Name |
 |---------------------|-----------|
-| `date.getMonth() >= 6 && date.getMonth() <= 8` | `isSummer(date)` |
+| `date.getMonth() >= 5 && date.getMonth() <= 7` | `isSummer(date)` |
 | `user.age >= 18 && user.hasConsent` | `isEligible(user)` |
 | `cart.total > 100 && !cart.hasPromo` | `qualifiesForDiscount(cart)` |
 | `retries < MAX && !response.ok` | `shouldRetry(retries, response)` |
@@ -244,14 +244,23 @@ class Bird:
         raise NotImplementedError
 
 class EuropeanSwallow(Bird):
+    def __init__(self, voltage=0):
+        self.voltage = voltage
+
     def speed(self):
         return 35 - (self.voltage / 10)
 
 class AfricanSwallow(Bird):
+    def __init__(self, coconut_count=0):
+        self.coconut_count = coconut_count
+
     def speed(self):
         return 40 - (2 * self.coconut_count)
 
 class NorwegianBlueParrot(Bird):
+    def __init__(self, voltage=0):
+        self.voltage = voltage
+
     def speed(self):
         return 0 if self.voltage > 100 else 10 + (self.voltage / 10)
 ```

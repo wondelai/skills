@@ -100,15 +100,17 @@ Best,
 - Provide a clear reason why you're reaching out to them specifically
 - Follow up once after 3-5 days, then stop
 
-**Response rates by channel:**
+**Which channel for whom:**
 
-| Channel | Typical Response Rate | Best For |
-|---------|----------------------|----------|
-| LinkedIn DM | 5-15% | B2B professionals |
-| Cold email | 3-10% | Anyone with a public email |
-| Twitter/X DM | 10-25% | Thought leaders, indie makers |
-| Community forum post | 15-30% | Niche communities |
-| Reddit comment/DM | 5-20% | Consumer insights |
+| Channel | Best For |
+|---------|----------|
+| LinkedIn DM | B2B professionals |
+| Cold email | Anyone with a public email |
+| Twitter/X DM | Thought leaders, indie makers |
+| Community forum post | Niche communities |
+| Reddit comment/DM | Consumer insights |
+
+Most cold messages go unanswered. Send a first batch of 20, measure your own reply rate, and size the rest from that.
 
 ### 4. Landing Pages and Signups
 

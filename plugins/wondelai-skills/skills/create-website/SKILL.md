@@ -1,10 +1,10 @@
 ---
 name: create-website
-description: 'Guided journey from a blank page to a live, high-converting website, built message-first, then design, then conversion. Orchestrates ten skills phase by phase - one-page-marketing, storybrand-messaging, made-to-stick, top-design, web-typography, refactoring-ui, ux-heuristics, cro-methodology, scorecard-marketing, steve-jobs-design-review - asking the user questions at every decision point and recording results in the project docs/ folder (POSITIONING.md, WEBSITE.md, CREATE-WEBSITE-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a new website or landing page from scratch, turn a validated idea into a page that converts, or says ''build me a landing page for my SaaS''. Site already exists: use improve-website site-wide, conversion-optimization for one flow, or grow-website for traffic; building a software product, not a marketing site: create-app; no positioning yet: create-business first, or the positioning phase here. For one framework in isolation, invoke that skill directly.'
+description: 'Build a new website or landing page from nothing, step by step: message first, then design, then conversion. Use for ''build me a landing page'', ''we have no site yet'', launching a product page, or turning an idea into a page that sells. Site already exists: improve-website.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.2"
+  version: "1.1.0"
 ---
 
 # Create a Website
@@ -48,7 +48,7 @@ Ask these before creating the tracker:
 1. What is the product or service, and who is it for? (Gates Phase 1's niche and avatar, and every word of the message.)
 2. Do `docs/POSITIONING.md` or `docs/CUSTOMER.md` already exist from a create-business run? (If yes, lighten Phases 1-2 and reuse them; if positioning is thin, add the obviously-awesome optional phase.)
 3. What is the single primary conversion goal — start a trial, book a demo, purchase, or take a quiz? (Gates every CTA decision in Phases 1, 8, 9.)
-4. Full multi-page site or a single landing page? (Gates sitemap scope and whether Phases 8-9 apply.)
+4. Full multi-page site or a single landing page? (Gates sitemap scope and whether Phase 9 applies.)
 5. What is the tech stack and where does the code live? (So design and copy land in real files, not a hand-off doc.)
 6. What proof assets exist today — testimonials, results, logos, guarantees? (Gates the Phase 8 persuasion audit and Rule 8.)
 7. How much does craft matter — competing on design, or a functional site? (Gates whether Phases 4-5 run fully or lightly.)
@@ -109,11 +109,11 @@ Done when `docs/CREATE-WEBSITE-PLAN.md` exists with every phase statused and the
 
 **Invoke:** Use the `top-design` skill with POSITIONING.md and the WEBSITE.md page briefs. Ask for the signature hero design, a custom color system (no AI purple-to-blue gradient), and a scored audit across typography, composition, motion, color, and details.
 
-**Decide with the user:** What is the signature moment worth screenshotting? Approve the color system. Custom cursor — yes, or native (recommend native unless craft is the product)?
+**Decide with the user:** What is the signature moment worth screenshotting? Approve the color direction (mood, one accent, light or dark); the exact palette is locked in Phase 6. Custom cursor — yes, or native (recommend native unless craft is the product)?
 
 **Artifact:** Create docs/DESIGN.md with `## Design Direction` (signature moment, personality, references). Update the tracker.
 
-**Done when:** DESIGN.md names the signature moment and color system, the top-design audit scores are recorded, and the user approved the direction.
+**Done when:** DESIGN.md names the signature moment and color direction, the top-design audit scores are recorded, and the user approved the direction.
 
 ### Phase 5 — Choose and tune the type (web-typography)
 
@@ -133,15 +133,15 @@ Done when `docs/CREATE-WEBSITE-PLAN.md` exists with every phase statused and the
 
 **Purpose:** Add the consistency that keeps the wow from collapsing on the second and third sections.
 
-**Brief (fallback):** Design in grayscale first, add color last. Systems over talent: constrained scales for spacing (4, 8, 16, 24, 32, 48, 64), type, color, and shadow. Hierarchy from combining levers (large OR bold OR dark), saving all three for one element. Space between groups exceeds space within. Near-black (`#111827`) not pure `#000`, tinted grays. Two-layer shadows mapped to elevation. Run the blur test.
+**Brief (fallback):** Check hierarchy in grayscale first, then turn the Phase 4 color direction into the final palette. Systems over talent: constrained scales for spacing (4, 8, 16, 24, 32, 48, 64), type, color, and shadow. Hierarchy from combining levers (large OR bold OR dark), saving all three for one element. Space between groups exceeds space within. Near-black (`#111827`) not pure `#000`, tinted grays. Two-layer shadows mapped to elevation. Run the blur test.
 
-**Invoke:** Use the `refactoring-ui` skill with DESIGN.md. Ask for a grayscale hierarchy audit, a constrained token set (spacing, a 9-shade palette with tinted grays, a type scale, a shadow scale), and refactored button/form/card components with one primary action per section.
+**Invoke:** Use the `refactoring-ui` skill with DESIGN.md. Ask for a grayscale hierarchy audit, a constrained token set (spacing, a 9-shade palette with tinted grays, a type scale, a shadow scale), and refactored button/form/card components with one primary action per section. Then build every page in the WEBSITE.md sitemap in the codebase from intake, using the approved copy, type, and tokens — Phases 7-10 audit the built pages.
 
-**Decide with the user:** Approve the token scales; confirm the primary/secondary/tertiary button hierarchy.
+**Decide with the user:** Approve the token scales and the final palette; confirm the primary/secondary/tertiary button hierarchy.
 
 **Artifact:** Extend docs/DESIGN.md `## Tokens` (spacing, palette, shadows) and `## Components` (per-component decisions). Update the tracker.
 
-**Done when:** DESIGN.md defines the token scales and component decisions, buttons show one clear primary per section, and the user approved the tokens.
+**Done when:** DESIGN.md defines the token scales and component decisions, buttons show one clear primary per section, the user approved the tokens, and every page in the sitemap is built and viewable.
 
 ### Phase 7 — Make it effortless to use (ux-heuristics)
 
@@ -175,7 +175,7 @@ Done when `docs/CREATE-WEBSITE-PLAN.md` exists with every phase statused and the
 
 **Purpose:** Capture the ~97% not ready to buy today with a lower-commitment offer.
 
-**Brief (fallback):** Everything is downstream from lead generation; a quiz converts 30-50% versus 3-10% for a static PDF. Four steps: a landing page (concept hook + the 3 Cs — Clarity, Credibility, Connection), a questionnaire that captures the email *before* the questions, a tiered results page, and a segmented follow-up. "Moving toward" hooks beat fear-based ones. Keep it to 8-15 questions for cold traffic.
+**Brief (fallback):** Everything is downstream from lead generation; a quiz usually out-converts a static PDF because each visitor gets a personal result; measure your own baseline before promising a rate. Four steps: a landing page (concept hook + the 3 Cs — Clarity, Credibility, Connection), a questionnaire that captures the email *before* the questions, a tiered results page, and a segmented follow-up. "Moving toward" hooks beat fear-based ones. Keep it to 8-15 questions for cold traffic.
 
 **Invoke:** Use the `scorecard-marketing` skill with the primary goal and avatar. Ask for a concept hook and landing page, 10-12 scored questions in 3-4 categories, three result tiers with dynamic copy and a CTA each, and a follow-up sequence segmented by tier.
 
@@ -231,4 +231,4 @@ Exit checklist:
 - [ ] The Steve Jobs review returned INSANELY GREAT — not "pretty good" — and the cut list is applied
 - [ ] Every scarcity claim, testimonial, and guarantee on the page is true
 
-Close the tracker: every phase `done` or `skipped: reason`, with any remaining Next Actions carried into the artifacts as checkboxes. Then route forward: when the site is live and conversion data starts arriving, continue with the `improve-website` skill to turn today's assumptions into tested wins. When the website sells a product that now needs building, continue with the `create-app` skill.
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, with any remaining Next Actions carried into the artifacts as checkboxes. Then route forward: when the site is live and conversion data starts arriving, continue with the `improve-website` skill to turn today's assumptions into tested wins. When the website sells a product that now needs building, continue with the `create-app` skill.

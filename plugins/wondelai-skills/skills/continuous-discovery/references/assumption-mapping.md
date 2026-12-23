@@ -9,6 +9,7 @@ Every product decision rests on a stack of assumptions. When a team says "let's 
 - Customers can figure out how to use it (usability)
 - We can build it with acceptable effort (feasibility)
 - The business can sustain it (viability)
+- Offering it harms no one (ethical)
 
 Most teams never make these assumptions explicit. They build first and discover their assumptions were wrong after investing weeks or months. Assumption mapping inverts this: make assumptions explicit, identify the riskiest ones, and test them cheaply before committing resources.
 
@@ -60,17 +61,28 @@ These are the most common and most dangerous assumptions because teams often bel
 | "Users can complete the workflow" | "Users can set up an automation in under 5 minutes" | Task-based usability test |
 | "The mental model matches" | "Users think of this as a 'project,' not a 'folder'" | Card sort or tree test |
 
+### Ethical Assumptions
+
+**Question:** Could offering this harm anyone, including people who never chose to use it?
+
+| Assumption Pattern | Example | Test Approach |
+|-------------------|---------|---------------|
+| "People are fine with how we use their data" | "Users expect us to scan their contacts to suggest teammates" | Show the exact data use in plain words; ask what they would tell a colleague about it |
+| "The people we leave out aren't hurt by it" | "Applicants without a credit history can still get through" | Run the flow with the excluded group first |
+| "Nobody will use this against someone else" | "Managers won't use activity stats to discipline people" | Interview the people being measured, not only the buyer |
+
 ## The Assumption Mapping Technique
 
 ### Step 1: Generate Assumptions
 
-For each solution the team is considering, brainstorm all the assumptions that must be true for it to succeed. Use the four categories as prompts:
+For each solution the team is considering, brainstorm all the assumptions that must be true for it to succeed. Use the five categories as prompts:
 
 **Facilitator prompts:**
 - "For this solution to work, what must be true about what customers want?" (desirability)
 - "For this to be viable, what must be true about our business model?" (viability)
 - "For us to build this, what must be true about our technology and team?" (feasibility)
 - "For customers to succeed with this, what must be true about the experience?" (usability)
+- "For this to do no harm, what must be true about who it affects and what data it uses?" (ethical)
 
 **Tips for generating assumptions:**
 - Write each assumption as a statement that could be true or false: "Users will share reports at least once per week"
@@ -185,8 +197,8 @@ Test in this order:
 
 ### Choosing Thresholds
 
-| Factor | Lower Threshold | Higher Threshold |
-|--------|----------------|-----------------|
+| Factor | What It Asks For | Example Threshold |
+|--------|------------------|-------------------|
 | High-cost solution | Need stronger signal before investing | 20%+ engagement |
 | Low-cost solution | Moderate signal is sufficient | 10%+ engagement |
 | Many alternatives exist | Need to be clearly better | Above baseline by 2x |

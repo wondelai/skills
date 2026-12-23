@@ -180,7 +180,7 @@ Error messages are the most neglected and most important copy in any application
 |-----|------|
 | "Error 422: Unprocessable Entity" | "That email address is already in use. Try signing in instead?" |
 | "An unexpected error occurred" | "Something went wrong on our end. Try again in a few minutes." |
-| "Invalid input" | "Names can only contain letters and spaces." |
+| "Invalid input" | "Enter a date after today, like 14 March." |
 | "Request failed" | "We couldn't reach the server. Check your connection and try again." |
 
 ### Empty States as Onboarding

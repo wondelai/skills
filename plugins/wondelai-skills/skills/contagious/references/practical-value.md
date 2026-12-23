@@ -47,7 +47,7 @@ Daniel Kahneman and Amos Tversky's Prospect Theory explains how people perceive 
 |--------------------------|---------------------------|---------|
 | Reference point dependence | Frame value against smallest relevant reference | "That's less than your daily coffee" instead of "That's $4.50/day" |
 | Loss aversion | Lead with what people lose by not acting | "You're losing $200/month by not..." |
-| Diminishing sensitivity | Break large values into per-unit costs | "$1 per meal" instead of "$365/year" |
+| Diminishing sensitivity | Break large values into per-unit costs | "$1 per day" instead of "$365/year" |
 | Endowment effect | Give something first, then threaten removal | Free trial that expires, credits that vanish |
 
 ## The Rule of 100
@@ -80,24 +80,13 @@ People evaluate the number itself, not just what it represents. A bigger number 
 | Exactly $100 | Either (they're equal) | 10% off = $10 off (same number) |
 | Over $100 | Dollar amount ($ off) | The dollar number will be larger than the percentage number |
 
-### Applying the Rule of 100 Beyond Discounts
-
-The Rule of 100 applies to any quantified value, not just discounts:
-
-| Context | Under 100 (Use %) | Over 100 (Use Absolute) |
-|---------|-------------------|------------------------|
-| Speed improvement | "40% faster loading" | "Saves 3 hours per week" |
-| Growth metrics | "25% more leads" | "500 additional leads per month" |
-| Efficiency gains | "60% less manual work" | "Eliminates 200 hours of manual work" |
-| Cost savings | "35% lower costs" | "Save $10,000 annually" |
-
 ## Knowledge Packaging: Making Useful Information Shareable
 
 Having useful information is necessary but not sufficient. The information must be packaged in a format that is easy to consume, easy to remember, and easy to share.
 
 ### The Knowledge Packaging Hierarchy
 
-Formats ranked by shareability (most shareable to least):
+Formats for practical information, ordered by how easily they get forwarded (a working order, not measured data):
 
 | Rank | Format | Why It's Shareable | Best For |
 |------|--------|-------------------|----------|
@@ -112,7 +101,7 @@ Formats ranked by shareability (most shareable to least):
 
 ### Why Numbered Lists Dominate
 
-Lists are the most shared content format for several reasons:
+Lists travel well for several reasons:
 
 1. **The number sets expectations.** "7 ways to..." tells you exactly what you'll get and how much time it'll take.
 2. **Lists are scannable.** Even if you don't read the whole thing, you can get value from scanning.
@@ -177,9 +166,9 @@ A deal that's good enough to share follows this pattern:
 
 ### Deal Framing Checklist
 
-- [ ] Is the original price clearly visible as an anchor?
+- [ ] Is the original price one you really charged, and clearly visible as an anchor?
 - [ ] Are you using the Rule of 100 correctly (% for under $100, $ for over)?
-- [ ] Is there a deadline or scarcity element creating urgency?
+- [ ] If there is a deadline or stock limit, is it real and is the reason stated?
 - [ ] Is the deal simple enough to explain in one sentence?
 - [ ] Would someone forward this deal to a specific person they know?
 - [ ] Does the deal feel exceptional compared to typical offers?
@@ -219,4 +208,4 @@ For your next piece of content, before publishing, show it to 5 people and ask: 
 
 ### Exercise 4: Deal Perception Audit
 
-Take your current best offer. Apply all seven deal perception levers. Create an improved version that feels like a dramatically better deal (even if the actual value hasn't changed). Test both versions and measure sharing rate and conversion.
+Take your current best offer. Apply all seven deal perception levers. Create a version that makes the real value easier to see, using only true prices, savings, and deadlines. Test both versions and measure sharing rate and conversion.

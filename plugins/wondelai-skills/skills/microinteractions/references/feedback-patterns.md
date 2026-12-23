@@ -41,7 +41,7 @@ Visual feedback is the primary feedback channel for nearly every microinteractio
 | **Button press** | 50-100ms | ease-out | Every button interaction | Scale down to 0.97, then back |
 | **Toggle slide** | 150-250ms | ease-in-out | Binary state change | Thumb slides from left to right |
 | **Expand/collapse** | 200-300ms | ease-in-out | Revealing or hiding content | Accordion section opens smoothly |
-| **Fade in/out** | 150-300ms | ease-in (in), ease-out (out) | Elements appearing/disappearing | Toast notification fades in |
+| **Fade in/out** | 150-300ms | ease-out (in), ease-in (out) | Elements appearing/disappearing | Toast notification fades in |
 | **Slide in/out** | 200-400ms | ease-out (in), ease-in (out) | Panels, drawers, sheets | Side panel slides from right edge |
 | **Skeleton to content** | 200-400ms | ease-in-out | Content loading | Gray placeholders crossfade to real content |
 | **Checkmark draw** | 300-500ms | ease-out | Success confirmation | SVG checkmark animates stroke from left to right |
@@ -131,10 +131,10 @@ Haptic feedback uses vibration or force feedback to communicate through touch. I
 | **Light tap** | .light impact | HapticFeedbackConstants.CLOCK_TICK | Toggle, checkbox, minor selection |
 | **Medium tap** | .medium impact | HapticFeedbackConstants.CONTEXT_CLICK | Button press, drag snap |
 | **Heavy tap** | .heavy impact | HapticFeedbackConstants.LONG_PRESS | Confirmation of significant action |
-| **Success** | .success notification | Custom pattern: short-pause-long | Action completed successfully |
+| **Success** | .success notification | HapticFeedbackConstants.CONFIRM (API 30+) | Action completed successfully |
 | **Warning** | .warning notification | Custom pattern: two short bursts | Approaching limit, caution needed |
-| **Error** | .error notification | Custom pattern: three rapid bursts | Action failed, attention needed |
-| **Selection tick** | .selection changed | HapticFeedbackConstants.KEYBOARD_TAP | Scrolling through picker values |
+| **Error** | .error notification | HapticFeedbackConstants.REJECT (API 30+) | Action failed, attention needed |
+| **Selection tick** | .selection changed | HapticFeedbackConstants.SEGMENT_TICK (API 34+), CLOCK_TICK before | Scrolling through picker values |
 
 ### Haptic Design Rules
 

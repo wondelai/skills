@@ -1,10 +1,10 @@
 ---
 name: top-design
-description: 'Create award-winning, immersive web experiences at the level of Awwwards-featured agencies. Use when the user mentions "Awwwards quality", "make my site stunning", "scroll animations", "parallax storytelling", "cinematic web design", "portfolio site", or "brand experience". Also trigger when elevating a standard landing page into a memorable digital experience. Covers dramatic typography, purposeful motion, scroll-based composition, and performance-optimized animation. For foundational UI, see refactoring-ui. For type selection, see web-typography.'
+description: 'Design and build award-level websites: bold type, scroll animation, page transitions, WebGL. Use for "make it look like an Awwwards site", an agency portfolio, an immersive landing page, or a site that feels generic and needs a wow factor. For everyday product UI, use refactoring-ui.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # Top-Design: Award-Winning Digital Experiences
@@ -19,7 +19,7 @@ Create websites and applications at the level of world-class digital agencies. T
 
 ## Scoring
 
-**Goal: 10/10.** Rate any digital experience 0-10 using the rubric below -- a 10/10 would be featured on Awwwards. Always state the current score and the specific improvements needed to reach 10/10.
+**Goal: 10/10.** Rate any digital experience 0-10 using the rubric below -- a 10/10 would be featured on Awwwards. The [Quick Diagnostic](#quick-diagnostic) count sets the band; the weighted category total below picks the number inside that band. Always state that one score and the specific improvements needed to reach 10/10.
 
 ### Scoring Rubric
 
@@ -88,10 +88,10 @@ Total = (Typography x 0.25) + (Composition x 0.25) + (Motion x 0.20) + (Color x 
 **Why it works:** Dramatic scale contrast creates hierarchy that communicates even when blurred or seen from across the room. The tension between monumental display type and intimate body text is what makes people stop scrolling.
 
 **Key insights:**
-- Massive scale contrast is non-negotiable -- minimum 10:1 between display and body (e.g., 180px / 14px); viewport-filling type at the extreme
+- Massive scale contrast is non-negotiable -- minimum 10:1 between display and body (e.g., 180px / 16px); viewport-filling type at the extreme
 - Negative tracking on large type (-0.02em to -0.05em) tightens display into cohesive units; body needs generous line-height (1.5-1.7)
 - Font selection defines tier -- premium foundries (Pangram Pangram, Dinamo, Grilli Type, Klim, Commercial Type) or quality Google alternatives (Space Grotesk, Instrument Serif, Fraunces); never Inter, Roboto, Arial, or system-ui for hero experiences
-- Variable fonts enable weight animation on hover without layout shift
+- Variable fonts let weight animate on hover, but heavier weights are wider: use a grade (GRAD) axis or reserve the bold width so the line does not jump
 - Optical alignment beats mathematical alignment -- adjust visually, not just numerically
 - Control every line break on headlines -- beautiful breaks require manual intervention at key breakpoints
 
@@ -119,12 +119,12 @@ See [references/layout-systems.md](references/layout-systems.md) when laying out
 
 ### 3. Motion & Animation
 
-**Core concept:** Every animation must answer "Why does this move?" The three laws of elite motion: purpose over decoration, custom curves (never linear), orchestration over isolation.
+**Core concept:** Every animation must answer "Why does this move?" The three laws of elite motion: purpose over decoration, custom curves over browser defaults, orchestration over isolation.
 
 **Why it works:** Choreographed motion guides attention, communicates hierarchy, and creates emotional resonance. Custom easing curves give movement a physical quality default browser easing cannot achieve.
 
 **Key insights:**
-- Custom easing is mandatory -- `ease`, `ease-in`, `ease-out`, `linear` are banned; use `cubic-bezier(0.16, 1, 0.3, 1)` (expo out), `cubic-bezier(0.25, 1, 0.5, 1)` (quart out), `cubic-bezier(0.87, 0, 0.13, 1)` (expo in-out)
+- Custom easing on all time-based motion -- replace `ease`, `ease-in`, `ease-out`, `linear` with `cubic-bezier(0.16, 1, 0.3, 1)` (expo out), `cubic-bezier(0.25, 1, 0.5, 1)` (quart out), `cubic-bezier(0.87, 0, 0.13, 1)` (expo in-out); keep linear only where something else sets the pace: scroll-scrubbed, progress, and endless motion
 - Page load follows a strict choreography -- structure (0-200ms), hero title words staggered (200-600ms), subtitle (400-800ms), navigation cascade (600-900ms), supporting elements (800-1200ms); reference holds the canonical per-element stagger values
 - Animate in relationship, not isolation -- elements that move together feel cohesive and intentional
 - 60fps is non-negotiable -- if an animation drops frames, simplify or remove it
@@ -144,13 +144,13 @@ See [references/animation-patterns.md](references/animation-patterns.md) when im
 **Key insights:**
 - Never use pure black or pure white -- #0a0a0a and #fafaf9 have a physical quality that #000/#fff lack
 - Build a functional hierarchy -- text-primary, text-secondary (60% opacity), text-tertiary (40%), surface, border (10%) for consistent depth
-- One strong accent used sparingly (#ff4d00 or similar) beats a complex multi-color palette
+- One strong accent used sparingly, taken from the brand or subject, beats a complex multi-color palette
 - Contextual color shifts between sections create visual chapters
 - Design the system for both light and dark contexts, not individual instances
 
 **Applications:** monochromatic with signature accent (Locomotive: cream + black + orange spark); contextual shifting per case study (AREA 17); dark mode with one vibrant accent (Stripe: navy + purple). Drive everything from CSS custom properties (`--color-dark/-light/-accent` plus functional `--color-text-primary/-surface`); the accent appears only on CTAs, links, and single-detail moments.
 
-See [references/case-studies.md](references/case-studies.md) when you need a worked example of any pillar -- agency-by-agency breakdowns of real color systems, type treatments, and micro-interactions to reverse-engineer.
+See [references/case-studies.md](references/case-studies.md) when you need a worked example of any pillar -- agency-by-agency breakdowns of color systems in each studio's style (approximations, not sampled values), type treatments, and micro-interactions to reverse-engineer.
 
 ### 5. Scroll-Based Design
 
@@ -159,7 +159,7 @@ See [references/case-studies.md](references/case-studies.md) when you need a wor
 **Why it works:** Default scroll is mechanical and treats all content as equally important. When scroll position drives reveals and transitions, moving through content becomes participatory rather than passive.
 
 **Key insights:**
-- Smooth scroll is the foundation -- implement Lenis or Locomotive Scroll for the weighted, physical feel every award-winning site uses
+- Smooth scroll is the foundation -- implement Lenis or Locomotive Scroll for a weighted, physical feel on showpiece pages; keep native touch, keyboard, and anchor scrolling working
 - Parallax must be purposeful -- sparing, and only on decorative elements; never on text or critical content
 - Pinned sections create storytelling beats -- lock a section while content transforms within it
 - Horizontal scroll galleries need clear visual affordance
@@ -196,7 +196,7 @@ See [references/technical-stack.md](references/technical-stack.md) when choosing
 
 **Core concept:** Craft lives in the 1% most designers skip: branded selection colors, magnetic buttons, designed focus states, considered loading states, crafted error pages, correct micro-typography.
 
-**IMPORTANT: Custom cursors are OPT-IN only.** Never replace the native cursor unless the user explicitly requests or confirms one -- misapplied custom cursors hurt usability and feel gimmicky. Always ask first.
+**Custom cursors are opt-in.** Keep the native cursor until the user requests or confirms a custom one -- misapplied, they hurt usability and feel gimmicky.
 
 **Why it works:** Micro-interactions signal that every pixel was considered. Individually subtle, collectively transformative -- users feel the care embedded in the experience.
 
@@ -241,13 +241,14 @@ Each fix points to the pillar that defines the rule -- do not re-derive values h
 |---------|-------------|-----|
 | Inter, Roboto, Arial, or system-ui as primary typeface | Application fonts signal generic, not premium | Premium foundry or quality Google alternative (Pillar 1) |
 | Uniform type scale (everything within 2x) | No hierarchy, no gasping moments | Hit the display-to-body ratio (Pillar 1) |
-| `ease`, `ease-in`, `ease-out`, or `linear` easing | Mechanical, lifeless -- instantly signals amateur | Banned -- use a custom cubic-bezier (Pillar 3) |
+| `ease`, `ease-in`, `ease-out`, or `linear` easing | Mechanical, lifeless -- instantly signals amateur | Custom cubic-bezier; linear only for scrubbed or endless motion (Pillar 3) |
 | Animating everything simultaneously | Visual noise, no hierarchy or narrative | Stagger and sequence by importance (Pillar 3) |
 | Center-aligning everything | Safe but boring -- no tension or energy | Asymmetry, grid offsets, bleeding elements (Pillar 2) |
 | Equal spacing everywhere | Monotony -- the eye has nowhere to rest | Vary density: dense sections, then breathing room (Pillar 2) |
 | Pure #000000 / #ffffff | Lifeless and harsh | Warm variants (Pillar 4) |
 | Default browser scroll | Mechanical, treats all content equally | Smooth-scroll library (Pillar 5) |
 | Purple-to-blue gradient hero | The "AI gradient" -- generic trend-following | Signature color approach specific to the project (Pillar 4) |
+| Cream background, serif headline with one italic word, orange or terracotta accent, 01/02/03 labels, monospace labels, pill buttons -- chosen by default | The current AI house style; as recognizable as the gradient | Use one of these only when the brand essence calls for it; otherwise derive palette and type from the subject (Pillars 1, 4) |
 | No signature moment | Competent but forgettable | Design the screenshot-worthy moment FIRST (Process step 2) |
 | Any emoji in professional interfaces | Signals casual/amateur craft | Custom iconography or typographic treatments |
 | Parallax on text or critical content | Motion sickness, accessibility failures | Parallax only on decorative background elements (Pillar 5) |
@@ -257,14 +258,14 @@ Each fix points to the pillar that defines the rule -- do not re-derive values h
 
 ## Quick Diagnostic
 
-Score 1 point per row answered "yes", then map the count to the Scoring Rubric band: 11-12 -> 9-10, 8-10 -> 7-8, 5-7 -> 5-6, below 5 -> 0-4. State that score.
+Score 1 point per row answered "yes", then map the count to the Scoring Rubric band: 11-12 -> 9-10, 8-10 -> 7-8, 5-7 -> 5-6, below 5 -> 0-4. The weighted category total then picks the number inside the band; if it falls outside, use the nearest number in the band.
 
 | Question | If No | Fix (see) |
 |----------|-------|--------|
 | Does the hero typography make someone pause mid-scroll? | Display type not commanding | Pillar 1 -- scale, distinctive typeface, viewport-filling |
 | Would someone screenshot any section? | No signature moment | Process step 2 -- make one section extraordinary |
 | Does the design still read when you blur your eyes? | Hierarchy too flat | Bigger headlines, more white space, stronger accents |
-| Are all easing curves custom (no `ease`/`linear`)? | Motion feels default | Pillar 3 -- custom cubic-bezier |
+| Does all time-based motion use custom easing (linear only when scrubbed or endless)? | Motion feels default | Pillar 3 -- custom cubic-bezier |
 | Is there asymmetric tension in the composition? | Layout feels safe | Pillar 2 -- offset, bleed, vary density |
 | Do the colors feel invented for THIS project? | Generic palette | Pillar 4 -- monochromatic tension, signature, or contextual |
 | Is the page load choreographed? | Elements pop in at once | Pillar 3 -- staggered reveal sequence |

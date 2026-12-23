@@ -1,23 +1,23 @@
 ---
 name: hundred-million-offers
-description: 'Create irresistible offers using the Value Equation, bonus stacking, risk-reversing guarantees, and ethical scarcity. Use when the user mentions "grand slam offer", "make my offer more compelling", "what bonuses should I add", "guarantee strategy", "offer naming", or "people say its too expensive". Also trigger when packaging a product for higher perceived value, justifying premium pricing instead of discounting, designing a money-back guarantee, or structuring tiers to maximize conversions. Covers the MAGIC naming formula and starving-crowd targeting. For product positioning, see obviously-awesome. For outbound sales, see predictable-revenue.'
+description: 'Build an offer people want to say yes to. Use for ''it''s too expensive'', bonuses, money-back guarantees, package names, deadlines, or when a good product isn''t selling. To decide what price to charge, use monetizing-innovation.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Grand Slam Offer Creation Framework
 
-Framework for creating offers so good people feel stupid saying no. What you sell (the offer) matters more than how you sell it or who you sell it to.
+Framework for creating offers so good people feel stupid saying no. What you sell (the offer) matters more than how you sell it, and who you sell it to matters more than both: starving crowd first, then offer, then persuasion.
 
 ## Core Principle
 
-**The offer is the #1 lever in any business: a Grand Slam Offer sells despite mediocre marketing, while the best marketing in the world cannot save a bad offer.** Before optimizing funnels, running more ads, or hiring salespeople, fix the offer. A Grand Slam Offer maximizes Dream Outcome and Perceived Likelihood of Achievement while minimizing Time Delay and Effort & Sacrifice — becoming a category of one with no comparable alternative.
+**Once the market is right, the offer is the biggest lever: a Grand Slam Offer sells despite mediocre marketing, while the best marketing in the world cannot save a bad offer.** Before optimizing funnels, running more ads, or hiring salespeople, check that the crowd is starving, then fix the offer. A Grand Slam Offer maximizes Dream Outcome and Perceived Likelihood of Achievement while minimizing Time Delay and Effort & Sacrifice — becoming a category of one with no comparable alternative.
 
 ## Scoring
 
-**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — award ~1.4 points per row answered "yes," rounding to a 0-10 scale. Bands: **9-10** = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, named dollar-valued bonuses, a category-of-one bundle, a MAGIC name); **5-6** = value and market are right but risk, bonuses, or scarcity are missing; **<=3** = a commodity priced on cost with no guarantee or reason to act now. Always report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10.
+**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, named dollar-valued bonuses, a category-of-one bundle, a MAGIC name); **7-8** (5 rows) = strong, with two gaps to close; **4-6** (3-4 rows) = value and market are right but risk, bonuses, or scarcity are missing; **<=3** (0-2 rows) = a commodity priced on cost with no guarantee or reason to act now. Always report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10.
 
 ## The Grand Slam Offer Framework
 
@@ -61,7 +61,7 @@ See [references/value-equation.md](references/value-equation.md) when scoring an
 - List every problem and obstacle between the customer and the Dream Outcome; create a solution and delivery vehicle for each
 - Trim & Stack: cut low-value/high-cost solutions, stack high-value/low-cost ones
 - Each component should be nameable, independently valuable, and dollar-valued
-- The sum of component values should be at least 10x the price
+- Aim for about 10x the price in value to the buyer, counting the outcome as well as the components. Show the ratio you can defend; never raise a component's value to reach it.
 
 **Product applications:**
 
@@ -168,10 +168,10 @@ See [references/bonuses-stacking.md](references/bonuses-stacking.md) when design
 
 **Core concept:** Guarantees transfer risk from buyer to seller. The prospect's biggest fear isn't losing money — it's making a bad decision; a strong guarantee makes "yes" psychologically safe.
 
-**Why it works:** Every purchase carries financial, time, reputation, and identity risk, and guarantees neutralize them. Counterintuitively, stronger guarantees reduce refund rates — they signal confidence and attract committed buyers.
+**Why it works:** Every purchase carries financial, time, reputation, and identity risk, and guarantees neutralize them. A stronger guarantee may bring more refunds, but it usually brings more sales still, so judge it on net sales after refunds, never on the refund rate alone.
 
 **Key insights:**
-- Five types: unconditional, conditional, anti-guarantee, implied, performance-based
+- Hormozi's four types: unconditional, conditional, anti-guarantee, implied (you are paid on performance); the reference adds a fifth, trust-based, for offers with no formal guarantee
 - Unconditional (full refund, no questions) is simplest and strongest for low-ticket
 - Conditional ("do X steps, or we refund") attracts better clients; anti-guarantees ("all sales final") work when demand exceeds supply
 - Performance-based ("we hit [metric] or you don't pay") is the ultimate risk reversal
@@ -235,7 +235,7 @@ See [references/scarcity-urgency.md](references/scarcity-urgency.md) when adding
 - **G** = Goal (the Dream Outcome in concrete terms)
 - **I** = Indicate a time frame (how fast)
 - **C** = Container word (challenge, blueprint, accelerator, bootcamp, system, formula, masterclass)
-- Use only the elements that serve clarity; test 3-5 names — a name change alone can double conversion
+- Use only the elements that serve clarity; test 3-5 names on conversion, not clicks
 
 **Product applications:**
 
@@ -277,7 +277,7 @@ See [references/offer-creation-checklist.md](references/offer-creation-checklist
 |---------|-------------|-----|
 | **Selling a commodity** | Commodities compete on price; you lose | Bundle unique value to become a category of one |
 | **Pricing based on cost** | Leaves value on the table, signals low quality | Price on Dream Outcome value (10:1 rule) |
-| **No guarantee** | Prospect bears all the risk and hesitates | Reverse risk — stronger guarantees reduce refunds |
+| **No guarantee** | Prospect bears all the risk and hesitates | Reverse risk, then check net sales after refunds |
 | **Vague bonuses** | "Access to community" means nothing | Name each bonus, describe value, assign a dollar amount |
 | **Fake scarcity** | Destroys trust when caught | Only 100% real, verifiable scarcity |
 | **Generic naming** | "Business Growth Program" could be anything | Apply the MAGIC formula |
@@ -289,12 +289,12 @@ Use this table to audit any existing offer:
 
 | Question | If No | Action |
 |----------|-------|--------|
-| Does the offer deliver 10x the price in perceived value? | Feels overpriced | Add bonuses or raise the Dream Outcome |
+| Does the buyer get about 10x the price in value you can defend? | Feels overpriced | Raise the outcome, speed, or ease; never inflate bonus values |
 | Is the market a starving crowd (pain + money + targetable + growing)? | Hard to sell regardless | Switch markets or narrow further |
 | Does the guarantee reverse the prospect's risk? | Fear blocks the sale | Add a guarantee that makes yes feel safe |
 | Are there at least 3 named bonuses with dollar values? | Offer feels thin | Create objection-killing bonuses |
 | Is there a real reason to act now? | "I'll think about it" | Add ethical scarcity/urgency with a real deadline |
-| Could a competitor offer the exact same thing? | Commodity; price war | Bundle elements that defy comparison |
+| Is it hard for a competitor to match this like for like? | Commodity; price war | Bundle elements that defy comparison |
 | Does the name say who it's for and what they get? | No self-selection | Rename using MAGIC |
 
 ## Further Reading
@@ -303,7 +303,8 @@ Based on Alex Hormozi's offer creation framework:
 
 - [*"$100M Offers: How to Make Offers So Good People Feel Stupid Saying No"*](https://www.amazon.com/100M-Offers-People-Stupid-Saying/dp/1737475731?tag=wondelai00-20) by Alex Hormozi
 - [*"$100M Leads: How to Get Strangers to Want to Buy Your Stuff"*](https://www.amazon.com/100M-Leads-Strangers-Want-Stuff/dp/1737475774?tag=wondelai00-20) by Alex Hormozi
+- [*"$100M Money Models: How To Make Money"*](https://www.amazon.com/dp/1963349687?tag=wondelai00-20) by Alex Hormozi
 
 ## About the Author
 
-**Alex Hormozi** is an entrepreneur, investor, and founder of Acquisition.com, a portfolio of companies generating over $200 million per year. *$100M Offers*, his actionable playbook for creating irresistible offers, has become one of the most widely recommended business books among entrepreneurs and marketers.
+**Alex Hormozi** is an entrepreneur, investor, and founder of Acquisition.com, whose portfolio companies generate over $200 million per year by its own account. *$100M Offers*, his actionable playbook for creating irresistible offers, has become one of the most widely recommended business books among entrepreneurs and marketers.

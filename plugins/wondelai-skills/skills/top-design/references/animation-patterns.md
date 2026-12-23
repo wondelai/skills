@@ -33,7 +33,7 @@
   
   /* Bouncy/Elastic */
   --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --ease-out-elastic: cubic-bezier(0.68, -0.6, 0.32, 1.6);
+  --ease-in-out-back: cubic-bezier(0.68, -0.6, 0.32, 1.6);
   
   /* Duration standards */
   --duration-fast: 150ms;
@@ -192,6 +192,11 @@ document.querySelectorAll('[data-reveal]').forEach(el => {
 
 ```css
 /* Accompanying CSS */
+/* JavaScript disabled: show everything. A script that fails to load is not covered. */
+@media (scripting: none) {
+  [data-reveal], [data-reveal="stagger"] > * { opacity: 1 !important; transform: none !important; }
+}
+
 [data-reveal] {
   opacity: 0;
   transform: translateY(60px);
@@ -257,7 +262,8 @@ gsap.to('.parallax-bg', {
 });
 
 // Horizontal scroll section
-gsap.to('.horizontal-panels', {
+const panels = gsap.utils.toArray('.horizontal-panels > *'); // each panel is 100vw wide
+gsap.to(panels, {
   xPercent: -100 * (panels.length - 1),
   ease: "none",
   scrollTrigger: {
@@ -285,7 +291,7 @@ gsap.timeline({
 ### Lenis Smooth Scroll + GSAP
 
 ```javascript
-import Lenis from '@studio-freight/lenis';
+import Lenis from 'lenis';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -293,8 +299,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 const lenis = new Lenis({
   duration: 1.2,
   easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-  direction: 'vertical',
-  smooth: true,
+  orientation: 'vertical',
+  smoothWheel: true,
 });
 
 // Connect Lenis to GSAP ScrollTrigger
@@ -547,9 +553,16 @@ function animateText(element) {
   const text = element.textContent;
   const words = text.split(' ');
   
-  element.innerHTML = words.map(word => 
-    `<span class="word-wrapper"><span class="word">${word}</span></span>`
-  ).join(' ');
+  element.replaceChildren(...words.flatMap((word) => {
+    const wrapper = document.createElement('span');
+    wrapper.style.cssText = 'display:inline-block; overflow:hidden; vertical-align:top';
+    const inner = document.createElement('span');
+    inner.className = 'word';
+    inner.style.display = 'inline-block';
+    inner.textContent = word;
+    wrapper.append(inner);
+    return [wrapper, ' '];
+  }));
   
   gsap.from(element.querySelectorAll('.word'), {
     y: '100%',

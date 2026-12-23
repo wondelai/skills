@@ -75,7 +75,7 @@ These thresholds, established by usability research (Miller 1968, Card et al. 19
 | Interaction | Expected Response Time | Feedback Strategy |
 |-------------|:---------------------:|-------------------|
 | Button click | < 100ms | Instant visual state change |
-| Form field validation | < 300ms after typing stops | Inline validation message |
+| Form field validation | < 300ms after the user leaves the field | Inline validation message |
 | Page navigation | < 1s | Skeleton screen or loading bar |
 | Search results | < 2s | Skeleton screen with animated placeholder |
 | File upload (small) | 1-5s | Progress bar |

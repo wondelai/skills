@@ -1,5 +1,7 @@
 # Case Studies: Good Strategy Bad Strategy in Practice
 
+The companies, quotes, and results below are illustrative: no source backs them. Use them to see each step applied; never quote their numbers as evidence.
+
 ## Table of Contents
 
 - [Case Study 1: Auditing a SaaS Annual Plan](#case-study-1-auditing-a-saas-annual-plan)
@@ -93,7 +95,7 @@ A 200-person payments scale-up prepared for its Series C with an offsite that pr
 
 ### Applying the Skill
 
-**Step 1 — Honest classification.** The group labeled every slide. Pillars were categories, not choices — each one passed the negation test into absurdity ("we will not pursue Excellence"). The 23 initiatives mapped 1:1 to org-chart departments: the deck was the org chart wearing a costume, the signature of unwillingness to choose.
+**Step 1 — Honest classification.** The group labeled every slide. Pillars were categories, not choices — each one failed the negation test: its opposite is absurd ("we will not pursue Excellence"). The 23 initiatives mapped 1:1 to org-chart departments: the deck was the org chart wearing a costume, the signature of unwillingness to choose.
 
 **Step 2 — Force candidate diagnoses.** Instead of debating pillars, each of five leaders wrote a one-paragraph diagnosis of the single critical challenge. Three candidates emerged: (a) enterprise deals stall in security review; (b) unit economics depend on interchange fees that regulators in two core markets have signaled they will cap; (c) product breadth has outrun reliability.
 

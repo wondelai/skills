@@ -110,7 +110,7 @@ Constraints are rules that prevent errors by limiting what users can do. Well-de
 | **Sequence** | Enforce step order | Payment flow: shipping before payment before confirm |
 | **Dependency** | One option enables/disables others | "Ship to different address" checkbox reveals address form |
 | **Capacity** | Limit quantity or selection count | File upload: maximum 5 files, 10MB each |
-| **Temporal** | Restrict timing of actions | "Undo send": available for 30 seconds only |
+| **Temporal** | Restrict timing of actions | "Undo send": available for a short window (Gmail offers 5-30 seconds) |
 
 ### Implementing Constraints Gracefully
 

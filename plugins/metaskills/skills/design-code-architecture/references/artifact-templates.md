@@ -1,6 +1,6 @@
 # Artifact Templates — design-code-architecture
 
-Skeletons this metaskill creates in the user's `docs/` folder. Extend-only artifacts (TECH-DEBT.md, TESTING.md, OPERATIONS.md) are governed by the section headings named in each phase, not duplicated here. Copy a skeleton verbatim the first time you create its file; on later phases, extend the existing file — add or update your own sections, preserve everyone else's.
+Skeletons this metaskill creates in the user's `docs/` folder. OPERATIONS.md (optional phase) is governed by the section heading named there, not duplicated here. Copy a skeleton verbatim the first time you create its file; on later phases, extend the existing file — add or update your own sections, preserve everyone else's.
 
 ## docs/DESIGN-CODE-ARCHITECTURE-PLAN.md (tracker)
 
@@ -83,4 +83,48 @@ Deep health checks · RED metrics · symptom-based alerts.
 
 ## Deploy vs Release
 Feature flags, expand-contract migrations, rollback plan.
+```
+
+## docs/TECH-DEBT.md
+
+Created in Phase 5; extended in Phases 7 and 8. The debt ledger — single queue for all code-quality work.
+
+```markdown
+# Technical Debt
+
+## Debt Ledger
+| Item | Location | Type | Risk | Effort | Priority | Status |
+|---|---|---|---|---|---|---|
+
+## Smell Inventory
+| Smell | Location | Refactoring | Status |
+|---|---|---|---|
+
+## Sprout / Wrap Register
+Code added beside legacy (to fold back in later).
+
+## Debt Budget & Broken-Windows Policy
+Time per iteration; what gets fixed now vs boarded up with a ticket.
+
+## Adopted Conventions
+```
+
+## docs/TESTING.md
+
+Created in Phase 7. The safety net — what behavior is pinned, where the gaps are.
+
+```markdown
+# Testing
+
+## Test Strategy
+Pyramid, tooling, what "green" gates.
+
+## Safety Net Map
+| Module | Pinned behaviors | Test files | Gaps |
+|---|---|---|---|
+
+## Characterization Backlog
+- [ ] module (risk, priority)
+
+## CI Gates
 ```

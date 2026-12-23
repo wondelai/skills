@@ -27,13 +27,13 @@ Dark patterns are user interface designs that trick users into doing things they
 
 ### 1. Forced Continuity
 
-**Definition:** Making it easy to sign up for a free trial but difficult to cancel.
+**Definition:** A free trial or one-off purchase silently turns into a recurring charge, without clear disclosure or a reminder. (Making it hard to cancel is the Roach Motel, below.)
 
 **Examples:**
-- Require phone call to cancel (but signup was online)
-- Bury cancellation in settings maze
-- Show "Are you sure?" modals repeatedly
-- Require cancellation 30 days before renewal
+- Take card details for a "free" trial and state the later charge only in small print
+- Charge at the end of the trial with no reminder
+- Renew an annual plan without notice
+- Pre-select a subscription on a one-off purchase
 
 **Why it's harmful:**
 - Users pay for services they don't want
@@ -54,6 +54,7 @@ Dark patterns are user interface designs that trick users into doing things they
 - Account creation takes 1 minute, deletion takes 30 days and support tickets
 - Subscribing to emails requires one click, unsubscribing requires login + multiple confirmations
 - Joining is free, but exported data costs money
+- Signup is online, but cancelling needs a phone call or a hunt through settings
 
 **Why it's harmful:**
 - Traps users against their will
@@ -255,6 +256,12 @@ The FTC has taken action against:
 - Misleading "free trial" offers
 - Fake urgency and scarcity
 
+The FTC's 2024 click-to-cancel rule was vacated in July 2025. The agency asked for comments on a new rule in March 2026 and has not issued one. ROSCA and Section 5 still apply: in September 2025 Amazon agreed to pay $2.5 billion over Prime enrollment and cancellation. (Status at December 2026; check before relying on it.)
+
+### Digital Services Act (EU)
+
+Article 25 bars online platforms from designing interfaces that deceive or manipulate users or impair their free choice.
+
 ### California Privacy Rights Act (CPRA)
 
 Specifically prohibits:
@@ -304,6 +311,8 @@ If the answer is no, it's probably a dark pattern.
 **Business goal:** Retain subscribers
 
 **Ethical approach:**
+- Before asking for card details, state the later price and the date of the first charge
+- Send a reminder before the trial ends or the plan renews
 - Make the product so good they don't want to cancel
 - Offer pause option instead of cancel
 - Win-back campaigns for churned users
@@ -367,7 +376,7 @@ If the answer is no, it's probably a dark pattern.
 
 Several major companies have eliminated dark patterns after backlash:
 - LinkedIn simplified privacy controls after criticism
-- Amazon made "Subscribe & Save" more transparent
+- Amazon must offer a clear way to decline Prime and an easy way to cancel, under its 2025 FTC settlement
 - Apple added App Store subscription management
 
 The pattern: Short-term thinking creates dark patterns; long-term thinking removes them.

@@ -9,7 +9,7 @@ The standard hypothesis statement links four elements into a single testable pre
 ```
 We believe [outcome]
 will happen if [persona]
-achieves [action]
+attains [benefit]
 with [feature].
 ```
 
@@ -207,7 +207,7 @@ ASSUMPTIONS (top 3 from prioritization)
 HYPOTHESIS #1
 We believe _______________
 will happen if _______________
-achieves _______________
+attains _______________
 with _______________.
 
 Success metric: _______________
@@ -218,7 +218,7 @@ Time box: _______________
 HYPOTHESIS #2
 We believe _______________
 will happen if _______________
-achieves _______________
+attains _______________
 with _______________.
 
 Success metric: _______________

@@ -75,10 +75,10 @@ Widgets provide **glanceable information** on the Home Screen, Lock Screen, and 
 ```
 
 **Guidelines:**
-- One tap target (entire widget)
+- Tapping the widget opens the app
 - Essential info only
 - Clear visual hierarchy
-- No buttons or complex interactions
+- A button or toggle can act in place through an App Intent (iOS 17+), such as checking off a task; keep targets few and easy to tap
 
 ### Medium Widget Design
 
@@ -95,7 +95,7 @@ Widgets provide **glanceable information** on the Home Screen, Lock Screen, and 
 **Guidelines:**
 - Can have multiple tap targets
 - Show 2-4 pieces of information
-- Actions should be quick (open to specific view)
+- Actions should be quick: complete in place with a button or toggle, or open a specific view
 
 ### Large Widget Design
 
@@ -118,6 +118,8 @@ Widgets provide **glanceable information** on the Home Screen, Lock Screen, and 
 - Show a collection or dashboard
 - Include clear visual grouping
 - Optional: Edit configuration
+
+**All sizes:** people can switch Home Screen widgets to tinted or clear, which removes your colors and background. Never carry meaning by color alone, and mark key views with `.widgetAccentable()`.
 
 ### Lock Screen Widget Design
 
@@ -191,7 +193,7 @@ struct MyWidget: Widget {
 
 ### What App Clips Are
 
-App Clips are lightweight versions of your app (<10MB) for quick, focused tasks without full installation.
+App Clips are lightweight versions of your app (15 MB uncompressed on iOS 16, 25 MB on iOS 27.3 and later, up to 100 MB from iOS 17 when Apple's conditions are met, such as digital-only invocation) for quick, focused tasks without full installation.
 
 **Invocation points:**
 - NFC tags

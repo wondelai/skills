@@ -205,7 +205,7 @@ Before finalizing your bonus stack, run through this checklist:
 - [ ] Does each bonus have a clear, defensible dollar value?
 - [ ] Are the bonuses high-value/low-cost to deliver?
 - [ ] Does the total bonus value exceed the price of the offer?
-- [ ] Does the total bonus value plus core offer value equal at least 10x the price?
+- [ ] Is the value-to-price ratio one you can defend line by line? (About 10x is the aim, counting the outcome; never inflate a value to reach it)
 - [ ] Is each bonus named distinctively?
 - [ ] Are there 3-7 bonuses (not too few, not overwhelming)?
 - [ ] Do the bonuses cover different objection categories (time, skill, support, proof)?

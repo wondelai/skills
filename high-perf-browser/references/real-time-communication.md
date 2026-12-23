@@ -21,6 +21,7 @@ When data must flow continuously between client and server, the standard HTTP re
 | Bidirectional, low-latency messaging | WebSocket | Full-duplex, minimal per-message overhead |
 | Server-to-client push (unidirectional) | SSE | Simpler API, auto-reconnect, works over HTTP |
 | Periodic data updates | HTTP polling or `stale-while-revalidate` | Simplest; no persistent connection needed |
+| Unreliable or multi-stream client-server data (games, live media) | WebTransport | HTTP/3 streams and datagrams without head-of-line blocking; Baseline since March 2026, so keep a WebSocket fallback |
 | Peer-to-peer audio/video/data | WebRTC | Direct peer connection, media-optimized |
 | Fallback for restricted networks | Long polling | Works everywhere HTTP works |
 
@@ -90,7 +91,9 @@ class WebSocketClient {
     };
 
     this.ws.onclose = (event) => {
-      if (!event.wasClean) {
+      // A graceful server restart arrives as a clean close (1000, 1001, 1012),
+      // so wasClean is not the test. Stop only when we closed, or on 1008 (policy).
+      if (!this.closedByClient && event.code !== 1008) {
         this.scheduleReconnect();
       }
     };
@@ -115,11 +118,19 @@ class WebSocketClient {
   }
 
   scheduleReconnect() {
-    setTimeout(() => this.connect(), this.reconnectDelay);
+    // Full jitter, so clients do not all return at once after a deploy
+    const delay = Math.random() * this.reconnectDelay;
+    this.reconnectTimer = setTimeout(() => this.connect(), delay);
     this.reconnectDelay = Math.min(
       this.reconnectDelay * 2,
       this.maxReconnectDelay
     );
+  }
+
+  close() {
+    this.closedByClient = true;
+    clearTimeout(this.reconnectTimer);
+    this.ws.close();
   }
 
   handleMessage(data) {
@@ -154,13 +165,20 @@ class HeartbeatWebSocket extends WebSocketClient {
 
   connect() {
     super.connect();
+    const { onopen, onclose } = this.ws;
 
-    this.ws.onopen = () => {
+    this.ws.onopen = (event) => {
+      onopen(event);  // keeps the backoff reset and the queue flush
       this.startHeartbeat();
+    };
+    this.ws.onclose = (event) => {
+      clearInterval(this.heartbeatTimer);
+      onclose(event);
     };
   }
 
   startHeartbeat() {
+    this.pongReceived = true;
     this.heartbeatTimer = setInterval(() => {
       if (!this.pongReceived) {
         // Server did not respond to last ping
@@ -184,21 +202,19 @@ class HeartbeatWebSocket extends WebSocketClient {
 
 **Server-side heartbeat timing:**
 - 30 seconds is a common interval for most use cases
-- Mobile apps may use longer intervals (60-90s) to save battery
+- On mobile, save battery by pausing heartbeats in the background, not by stretching the interval past the shortest idle timeout on the path (nginx `proxy_read_timeout` defaults to 60s)
 - Trading and gaming may use shorter intervals (5-10s) for faster dead connection detection
 
 ### WebSocket and HTTP/2
 
-An important caveat: **WebSocket connections bypass HTTP/2 multiplexing.** Each WebSocket connection is a separate TCP connection, not a stream on an existing HTTP/2 connection. For applications that open many WebSocket connections to the same origin, this can create connection overhead.
-
-RFC 8441 defines WebSocket over HTTP/2, but browser support is limited.
+By default each WebSocket is its own TCP connection, outside HTTP/2 multiplexing. RFC 8441 lets a WebSocket run as one stream of an existing HTTP/2 connection; Chrome, Edge, and Firefox can use it, but only when the server or proxy enables extended CONNECT. Check yours before counting on it, and multiplex channels over one WebSocket instead of opening many.
 
 ### Binary vs. text frames
 
 For high-throughput applications, binary frames with a compact serialization format (Protocol Buffers, MessagePack, CBOR) significantly reduce message size:
 
 ```javascript
-// Text (JSON) - 84 bytes
+// Text (JSON) - 58 bytes
 ws.send(JSON.stringify({ type: 'position', x: 123.456, y: 789.012, t: 1679000000 }));
 
 // Binary (Protocol Buffers) - ~20 bytes
@@ -215,8 +231,10 @@ SSE provides a simple, HTTP-based protocol for server-to-client push. The server
 - **Simpler:** Works over standard HTTP; no upgrade handshake
 - **Auto-reconnect:** The `EventSource` API reconnects automatically with configurable retry delay
 - **Event IDs:** Built-in support for resuming from the last received event
-- **Works through HTTP proxies:** Standard HTTP, so no proxy configuration needed
+- **Works through HTTP proxies:** Standard HTTP, but turn response buffering off: nginx buffers by default, so send `X-Accel-Buffering: no` or set `proxy_buffering off`
 - **HTTP/2 compatible:** SSE connections are HTTP/2 streams (multiplexed with other requests)
+
+**Serve SSE over HTTP/2 or HTTP/3.** On HTTP/1.1 a browser allows 6 connections per domain across all tabs, so a user with 6 tabs open hangs every other request to your site.
 
 ### When SSE is sufficient
 
@@ -277,7 +295,8 @@ eventSource.addEventListener('notification', (event) => {
 // Connection management
 eventSource.onerror = (event) => {
   if (eventSource.readyState === EventSource.CLOSED) {
-    console.log('Connection closed by server');
+    // Fatal: wrong status or content type. The browser will not retry.
+    console.log('Stream failed, reconnect manually if needed');
   } else {
     console.log('Connection error, will auto-reconnect');
   }
@@ -314,13 +333,16 @@ async function streamWithHeaders(url, headers) {
   const response = await fetch(url, { headers });
   const reader = response.body.getReader();
   const decoder = new TextDecoder();
+  let buffer = '';
 
   while (true) {
     const { done, value } = await reader.read();
     if (done) break;
-    const text = decoder.decode(value);
-    // Parse SSE format manually
-    processSSEText(text);
+    // Chunks can split a character or an event, so decode as a stream and buffer
+    buffer += decoder.decode(value, { stream: true });
+    const events = buffer.split(/\r?\n\r?\n/);
+    buffer = events.pop();  // the last piece may be incomplete
+    events.forEach(processSSEEvent);
   }
 }
 ```
@@ -346,11 +368,13 @@ async function longPoll(url, lastEventId = null) {
         signal: AbortSignal.timeout(60000),  // 60s timeout
       });
 
-      if (response.ok) {
-        const data = await response.json();
-        lastEventId = data.id;
-        handleUpdate(data);
-      }
+      // Throw on 4xx/5xx so the backoff below applies
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      if (response.status === 204) continue;  // server timeout, no data
+
+      const data = await response.json();
+      lastEventId = data.id;
+      handleUpdate(data);
     } catch (error) {
       if (error.name === 'TimeoutError') {
         // Normal timeout, reconnect immediately
@@ -432,9 +456,8 @@ When reconnecting after a failure, exponential backoff prevents thundering herd 
 function getReconnectDelay(attempt, baseDelay = 1000, maxDelay = 30000) {
   const exponentialDelay = baseDelay * Math.pow(2, attempt);
   const cappedDelay = Math.min(exponentialDelay, maxDelay);
-  // Add random jitter (0-100% of delay) to prevent synchronized reconnects
-  const jitter = cappedDelay * Math.random();
-  return cappedDelay + jitter;
+  // Full jitter: pick a random point in the window to spread reconnects
+  return Math.random() * cappedDelay;
 }
 ```
 
@@ -480,7 +503,7 @@ Mobile connections face unique challenges:
 
 Strategies:
 - Detect visibility changes with `document.visibilitychange` and reconnect when returning to foreground
-- Use shorter heartbeat intervals on mobile to detect dead connections faster
+- Run heartbeats only while the app is in the foreground, below the shortest idle timeout on the path
 - Implement message ID tracking so the server can resume from the last acknowledged message
 
 ```javascript
@@ -521,7 +544,7 @@ Practical limits:
 
 ### Load balancing considerations
 
-- **Sticky sessions:** Required for WebSocket and long polling (the same client must reach the same server)
+- **Sticky sessions:** Needed for long polling with per-server state and for libraries that start on polling (Socket.IO). A plain WebSocket stays on the server it connected to; keep session state in a shared store so a reconnect can land anywhere
 - **Connection draining:** When scaling down, drain connections gracefully before terminating a server instance
 - **Health checks:** Exclude servers with too many connections or high latency from the load balancer pool
 

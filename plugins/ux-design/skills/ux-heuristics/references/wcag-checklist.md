@@ -1,6 +1,6 @@
-# WCAG 2.1 AA Checklist
+# WCAG 2.2 AA Checklist
 
-Complete checklist for WCAG 2.1 Level AA compliance with testing guidance.
+Checklist for WCAG 2.2 Level A and AA with testing guidance. Rows marked "new in 2.2" are not needed for a 2.1 audit.
 
 
 ## Table of Contents
@@ -38,6 +38,7 @@ Content must be presentable in ways users can perceive.
 | 1.2.1 Audio/Video (prerecorded) | Captions and/or transcripts | Check video player for captions |
 | 1.2.2 Captions | Synchronized captions for video | Watch with captions on |
 | 1.2.3 Audio Description | Description of visual content | Check for AD track |
+| 1.2.4 Captions, Live (AA) | Captions for live audio in video | Check a live stream or webinar |
 | 1.2.5 Audio Description (AA) | Audio description for all video | Verify AD available |
 
 **Pass criteria:**
@@ -71,9 +72,9 @@ Content must be presentable in ways users can perceive.
 |-----------|-------------|-------------|
 | 1.4.1 Use of Color | Color not sole means of info | View in grayscale |
 | 1.4.2 Audio Control | Auto-playing audio can be stopped | Check for controls |
-| 1.4.3 Contrast (Minimum) | 4.5:1 text, 3:1 large text | Use contrast checker |
-| 1.4.4 Resize Text | Readable at 200% zoom | Zoom browser |
-| 1.4.5 Images of Text | Use real text, not images | Inspect for text images |
+| 1.4.3 Contrast, Minimum (AA) | 4.5:1 text, 3:1 large text | Use contrast checker |
+| 1.4.4 Resize Text (AA) | Readable at 200% zoom | Zoom browser |
+| 1.4.5 Images of Text (AA) | Use real text, not images | Inspect for text images |
 | 1.4.10 Reflow (AA) | No horizontal scroll at 320px | Test at narrow width |
 | 1.4.11 Non-text Contrast (AA) | 3:1 for UI components | Check buttons, inputs |
 | 1.4.12 Text Spacing (AA) | Survives increased text spacing | Apply spacing override |
@@ -81,7 +82,7 @@ Content must be presentable in ways users can perceive.
 
 **Pass criteria:**
 - [ ] Normal text has 4.5:1 contrast ratio minimum
-- [ ] Large text (18pt+) has 3:1 contrast ratio minimum
+- [ ] Large text (18pt+, or 14pt+ bold) has 3:1 contrast ratio minimum
 - [ ] UI components have 3:1 contrast
 - [ ] Text resizes to 200% without loss
 - [ ] No horizontal scrolling at 320px width
@@ -100,7 +101,7 @@ Users must be able to operate the interface.
 |-----------|-------------|-------------|
 | 2.1.1 Keyboard | All functionality works with keyboard | Navigate with Tab, Enter, Space |
 | 2.1.2 No Keyboard Trap | Focus can always move away | Tab through everything |
-| 2.1.4 Character Key Shortcuts (AA) | Single-key shortcuts can be disabled | Check for shortcut conflicts |
+| 2.1.4 Character Key Shortcuts | Single-key shortcuts can be disabled | Check for shortcut conflicts |
 
 **Pass criteria:**
 - [ ] All interactive elements are focusable
@@ -143,6 +144,7 @@ Users must be able to operate the interface.
 | 2.4.5 Multiple Ways (AA) | Multiple ways to find pages | Check nav, search, sitemap |
 | 2.4.6 Headings and Labels (AA) | Headings and labels are descriptive | Review all headings |
 | 2.4.7 Focus Visible (AA) | Focus indicator is visible | Tab through interface |
+| 2.4.11 Focus Not Obscured (AA, new in 2.2) | Focused element is not fully hidden by sticky headers, banners, or chat widgets | Tab through with sticky elements open |
 
 **Pass criteria:**
 - [ ] Skip link present at top of page
@@ -157,10 +159,12 @@ Users must be able to operate the interface.
 
 | Criterion | Requirement | How to Test |
 |-----------|-------------|-------------|
-| 2.5.1 Pointer Gestures (AA) | Complex gestures have simple alternatives | Check for alternatives |
-| 2.5.2 Pointer Cancellation (AA) | Actions on up-event, cancelable | Test click/drag behavior |
-| 2.5.3 Label in Name (AA) | Accessible name contains visible label | Compare visible/accessible names |
-| 2.5.4 Motion Actuation (AA) | Motion-based actions have alternatives | Check for non-motion options |
+| 2.5.1 Pointer Gestures | Complex gestures have simple alternatives | Check for alternatives |
+| 2.5.2 Pointer Cancellation | Actions on up-event, cancelable | Test click/drag behavior |
+| 2.5.3 Label in Name | Accessible name contains visible label | Compare visible/accessible names |
+| 2.5.4 Motion Actuation | Motion-based actions have alternatives | Check for non-motion options |
+| 2.5.7 Dragging Movements (AA, new in 2.2) | Anything done by dragging also works with single taps or clicks | Reorder, resize, and move sliders without dragging |
+| 2.5.8 Target Size, Minimum (AA, new in 2.2) | Targets are at least 24x24 CSS px, or spaced enough to compensate | Measure small icons and dense lists |
 
 **Pass criteria:**
 - [ ] Pinch, swipe have tap alternatives
@@ -194,6 +198,7 @@ Content must be understandable to users.
 | 3.2.2 On Input | Input doesn't cause unexpected changes | Fill forms without submitting |
 | 3.2.3 Consistent Navigation (AA) | Navigation is consistent across pages | Compare pages |
 | 3.2.4 Consistent Identification (AA) | Same functions have same labels | Compare repeated elements |
+| 3.2.6 Consistent Help (new in 2.2) | Help links sit in the same relative order on every page | Compare pages |
 
 **Pass criteria:**
 - [ ] Focus doesn't trigger context changes
@@ -209,6 +214,8 @@ Content must be understandable to users.
 | 3.3.2 Labels or Instructions | Labels and instructions provided | Review all forms |
 | 3.3.3 Error Suggestion (AA) | Suggestions for fixing errors | Trigger errors |
 | 3.3.4 Error Prevention (AA) | Confirmation for legal/financial actions | Test critical submissions |
+| 3.3.7 Redundant Entry (new in 2.2) | Data already given in a process is filled in or selectable | Walk a multi-step form |
+| 3.3.8 Accessible Authentication (AA, new in 2.2) | Login needs no memory or puzzle test without an alternative; paste and password managers work | Paste a password; look for puzzle CAPTCHAs |
 
 **Pass criteria:**
 - [ ] Errors are clearly described in text
@@ -227,7 +234,7 @@ Content must work with assistive technologies.
 
 | Criterion | Requirement | How to Test |
 |-----------|-------------|-------------|
-| 4.1.1 Parsing | Valid HTML | Run HTML validator |
+| 4.1.1 Parsing | Removed in WCAG 2.2, and W3C counts it as always met for HTML in 2.1 | Don't report it; log duplicate IDs or broken nesting under 1.3.1 or 4.1.2 when they break assistive technology |
 | 4.1.2 Name, Role, Value | ARIA used correctly | Inspect with accessibility tools |
 | 4.1.3 Status Messages (AA) | Status updates announced | Test with screen reader |
 

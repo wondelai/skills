@@ -17,7 +17,7 @@ Observation revealed that 40% of milkshakes were bought in the morning, by solo 
 - Afternoon job: ice cream, candy, toy, parental attention
 
 ### Solution
-- **Morning milkshake:** thicker (takes longer to drink), with chunks (more interesting), larger, easier to buy (drive-through kiosk)
+- **Morning milkshake:** thicker (takes longer to drink), with chunks (more interesting), larger, easier to buy
 - **Afternoon milkshake:** smaller (sense of moderation), faster to drink (child doesn't get bored)
 
 ### Lesson
@@ -92,24 +92,23 @@ American Girl sells an experience-ritual, not a doll. That's why $100+ price mak
 ## 4. Intuit QuickBooks
 
 ### Situation
-QuickBooks dominated among small businesses. Attempts to enter the "even smaller" segment (freelancers, single-person) by simplifying the product didn't work.
+Intuit sold Quicken for personal finances and noticed that small business owners were making do with it to run their companies.
 
 ### Job Discovery
-Freelancers have a different job than small businesses.
+The obvious reading was "they need accounting software." The workaround said otherwise: owners were avoiding accounting software, not failing to find it.
 
-**Small business job:** "Manage company finances professionally and in compliance with regulations"
+**Job:** "When I'm running my business, I want the books taken care of, so I can get back to work without learning bookkeeping."
 
-**Freelancer job:** "When I send an invoice to a client, I want to know I'll get paid, and I don't want to feel like an amateur"
+### Competition Through Job Lens
+- Quicken, stretched beyond its purpose (the workaround)
+- Professional accounting packages, which demanded bookkeeping knowledge
+- Paper, spreadsheets, or handing it to someone else
 
-### Breakthrough: Mint.com → QuickBooks Self-Employed
-Instead of "stripped-down QuickBooks" - a completely new product:
-- Automatic expense tracking (not manual bookkeeping)
-- Bank account integration
-- Simple split: business vs personal
-- Real-time tax estimation
+### Solution
+QuickBooks: roughly half the functionality of professional accounting packages at about twice the price. It won because the missing functions were the ones owners did not want to deal with.
 
 ### Lesson
-"Simpler version of the same thing" isn't innovation. Different job requires different product, not a simplified old one.
+A workaround by the "wrong" customers is a job without a product. Serving it can mean fewer features at a higher price.
 
 ---
 

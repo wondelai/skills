@@ -62,7 +62,7 @@ Software faults are systematic and correlated. A bug that crashes one node is li
 
 ### Human Errors
 
-Humans are the leading cause of outages. Studies show that configuration errors cause the majority of production incidents -- not hardware or software failures.
+Humans are the leading cause of outages. A study of three large internet services found operator error, mostly misconfiguration, to be the leading cause of failure in two of them.
 
 **Mitigations:**
 - **Design systems that minimize opportunity for error:** Well-designed APIs, admin interfaces, and configurations make it hard to do the wrong thing. Sensible defaults, validation, and dry-run modes.
@@ -97,8 +97,8 @@ Availability = Uptime / (Uptime + Downtime)
 
 Durability is the probability that data, once written, will not be lost:
 
-- **S3 Standard:** 99.999999999% (11 nines) durability -- designed to sustain the loss of data in two facilities simultaneously
-- **Single-disk:** ~99.5% over 5 years (depending on disk failure rate)
+- **S3 Standard:** 99.999999999% (11 nines) durability -- designed to survive the loss of an entire Availability Zone
+- **Single-disk:** ~94% over 5 years at the ~1.3% annual failure rate seen in large fleets
 - **RAID-1:** ~99.99% over 5 years
 - **Replicated across 3 data centers:** Approaches 11+ nines
 
@@ -205,6 +205,12 @@ In distributed systems, you can always guarantee safety properties, but liveness
 - Safety: At most one leader at any time (must always hold)
 - Liveness: A leader is eventually elected (may be temporarily violated during an election)
 
+**Fencing tokens: a lock alone does not give you safety.** A client can take a lock, pause for garbage collection or a slow network past the lease expiry, and then write while another client holds the lock.
+- Have the lock service return a number that grows with every grant (etcd revision, ZooKeeper `zxid`)
+- Send that number with every write to the protected resource
+- Have the resource reject any write whose number is lower than the highest it has seen
+- If the resource cannot check a number, use the lock only to avoid duplicate work, never for correctness. The usual Redis lock (`SET NX PX`) and Redlock issue no such number
+
 ### Practical Implications
 
 When designing distributed systems, prioritize safety over liveness:
@@ -270,11 +276,11 @@ Instead of trying to prevent all failures, optimize for fast recovery:
 
 ```python
 def retry_with_backoff(operation, max_retries=3, base_delay=1.0):
-    for attempt in range(max_retries):
+    for attempt in range(max_retries + 1):  # first try + max_retries retries
         try:
             return operation()
         except TransientError:
-            if attempt == max_retries - 1:
+            if attempt == max_retries:
                 raise
             delay = base_delay * (2 ** attempt)
             jitter = random.uniform(0, delay * 0.5)
@@ -330,4 +336,6 @@ Every service should expose a health check endpoint that reports:
 }
 ```
 
-Load balancers and orchestrators (Kubernetes) use health checks to route traffic away from unhealthy instances and restart failing ones.
+Use this detailed report for dashboards and alerts, and wire the orchestrator's probes more narrowly:
+- **Liveness (restart)** checks only the process itself. If it checks the database, a database outage restarts every instance
+- **Readiness (routing)** covers problems local to the instance by default. A shared dependency that is down makes every instance fail at once and leaves no one to serve cached or degraded responses. Check a dependency here only if no request can be served without it, and make the load balancer fail open

@@ -77,7 +77,7 @@ Signals derived from observing other people's behavior.
 | Signifier Element | Purpose | Best Practice |
 |------------------|---------|---------------|
 | Field label | Identifies the field permanently | Always visible, above or beside the field |
-| Placeholder text | Shows format or example | Disappears on focus; never replace a label with a placeholder |
+| Placeholder text | Shows format or example | Disappears once the user types; never replace a label with a placeholder |
 | Helper text | Provides constraints or guidance | Below the field, always visible |
 | Character counter | Shows remaining capacity | "23 / 280" for length-limited fields |
 | Required indicator | Marks mandatory fields | Asterisk (*) or "(required)" text |
@@ -282,7 +282,7 @@ Each statement identifies a signifier failure.
 
 **Before**: A toolbar with 8 monochrome icons and no text. New users hover over each icon one by one to discover tooltips. Many icons are ambiguous (what does the diamond icon do?).
 
-**After**: Each icon has a small text label beneath it. The most-used 5 icons are always visible; 3 less-used icons are grouped under a "More" menu. Users find features 3x faster.
+**After**: Each icon has a small text label beneath it. The most-used 5 icons are always visible; 3 less-used icons are grouped under a "More" menu. Users find features without hovering.
 
 ### Example 2: Invisible Toggle
 

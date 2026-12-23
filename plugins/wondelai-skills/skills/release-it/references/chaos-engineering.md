@@ -2,7 +2,7 @@
 
 Chaos engineering is the discipline of experimenting on a system in order to build confidence in its ability to withstand turbulent conditions in production. It is not about breaking things for fun -- it is a rigorous, scientific approach to discovering weaknesses before they cause outages.
 
-> **Safety note:** This reference describes chaos engineering *concepts and planning patterns*. All failure injection experiments must be performed by authorized engineers using dedicated chaos tooling (e.g., Gremlin, Litmus, AWS Fault Injection Simulator) with proper approvals, blast radius controls, monitoring, and rollback plans. Commands shown are for reference only -- never run them without authorization and safeguards.
+> **Safety note:** This reference describes chaos engineering *concepts and planning patterns*. All failure injection experiments must be performed by authorized engineers using dedicated chaos tooling (e.g., Gremlin, Litmus, AWS Fault Injection Service) with proper approvals, blast radius controls, monitoring, and rollback plans. Commands shown are for reference only -- never run them without authorization and safeguards.
 
 The fundamental insight is simple: you cannot know how your system handles failure until it actually fails. Waiting for production incidents to discover weaknesses is reactive and expensive. Chaos engineering is proactive and controlled.
 
@@ -69,7 +69,7 @@ Chaos experiments should simulate failures that actually happen in production, n
 | **Network** | Latency, packet loss, DNS failure | Toxiproxy, Istio fault injection, tc (traffic control) |
 | **Application** | Memory pressure, CPU saturation, thread contention | stress-ng (controlled), Gremlin resource attacks |
 | **Dependency** | Service unavailable, slow response, corrupt response | Toxiproxy, Envoy fault injection, mock services |
-| **Cloud** | AZ failure, region degradation, API throttling | AWS FIS, GCP Fault Injection, Azure Chaos Studio |
+| **Cloud** | AZ failure, region degradation, API throttling | AWS FIS, Google Cloud Service Mesh fault injection, Azure Chaos Studio |
 
 ### 4. Run in Production
 
@@ -164,8 +164,8 @@ Blast radius is the scope of impact if the experiment causes unexpected damage. 
 
 | Technique | What It Simulates | Chaos Tooling |
 |-----------|-------------------|--------------|
-| Instance termination | Crash | Gremlin process attack, Kubernetes pod disruption budget, Litmus ChaosEngine |
-| Process freeze | Hang/unresponsive | Gremlin process attack (pause), Litmus pod-cpu-hog |
+| Instance termination | Crash | Gremlin process attack, Litmus pod-delete (a Kubernetes pod disruption budget limits evictions; it does not cause them) |
+| Process freeze | Hang/unresponsive | SIGSTOP to one process, then SIGCONT (authorized) |
 | CPU saturation | Compute pressure | Gremlin CPU attack, Litmus cpu-hog, stress-ng (controlled, authorized) |
 | Memory pressure | Memory exhaustion | Gremlin memory attack, Litmus pod-memory-hog |
 | Process flood | Process table exhaustion | Gremlin process attack with controlled parameters |
@@ -178,7 +178,7 @@ Blast radius is the scope of impact if the experiment causes unexpected damage. 
 | Packet loss | Unreliable network | Gremlin packet loss attack, Toxiproxy, tc netem (authorized) |
 | Network partition | Network split | Gremlin blackhole attack, Litmus pod-network-partition |
 | DNS failure | DNS outage | Gremlin DNS attack, Litmus pod-dns-error |
-| Bandwidth limit | Constrained network | Toxiproxy bandwidth limit, Gremlin bandwidth attack |
+| Bandwidth limit | Constrained network | Toxiproxy bandwidth limit |
 
 ### Dependency-Level Failures
 
@@ -186,7 +186,7 @@ Blast radius is the scope of impact if the experiment causes unexpected damage. 
 |-----------|-------------------|--------------|
 | Error injection proxy | Downstream errors | Toxiproxy, Envoy fault injection |
 | Latency injection | Slow dependency | Toxiproxy, Istio fault injection |
-| Connection limit | Pool exhaustion | Toxiproxy connection limit, Gremlin blackhole |
+| Connection limit | Pool exhaustion | Toxiproxy `timeout` toxic set to 0 (drops data, holds connections open), with a small test pool |
 | Response corruption | Data integrity issues | Custom fault injection proxy |
 | Certificate expiration | TLS failures | Expired test certificate in staging |
 
@@ -196,7 +196,7 @@ Blast radius is the scope of impact if the experiment causes unexpected damage. 
 |-----------|-------------------|--------------|
 | Disk pressure | Disk full | Gremlin disk attack, Litmus disk-fill |
 | Slow I/O | Storage degradation | Gremlin IO attack, dm-delay (authorized) |
-| Read-only filesystem | Mount failure | Gremlin disk attack (read-only mode) |
+| Read-only filesystem | Mount failure | Remount a test volume read-only (authorized) |
 | Data corruption | Integrity issues | Controlled corruption of test data in staging |
 
 ---

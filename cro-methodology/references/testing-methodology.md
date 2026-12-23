@@ -11,7 +11,7 @@ Deep-dive into experiment design, statistical rigor, and test prioritization fro
 5. [Test Documentation](#test-documentation)
 6. [When Tests Fail](#when-tests-fail)
 7. [CRO Team Dynamics](#cro-team-dynamics)
-8. [Testing Platform Comparison](#testing-platform-comparison)
+8. [Choosing a Testing Platform](#choosing-a-testing-platform)
 
 ---
 
@@ -27,9 +27,9 @@ Most A/B tests fail because they're too small to detect. Button color changes, m
 
 **Rule: Test big changes that could double conversion, not small changes that might move it 5%.**
 
-### The 10x Mindset
+### The Bold-Change Screen
 
-Before any test, ask: "Could this 10x our results?" If not, is it worth testing?
+Before any test, ask: "Could this plausibly double conversion?" If not, is it worth testing?
 
 - **Worth testing:** Complete page redesign, new value proposition, fundamentally different offer
 - **Not worth testing:** Button color, font size, image swap
@@ -74,7 +74,8 @@ Test multiple elements simultaneously to find optimal combination.
 
 **A/B Test:**
 ```
-Minimum sample per variant = 250-500 conversions
+With a target effect: use Sample Size Calculation below
+Without one: plan for 250-500 conversions per variant
 For 2 variants with 5% conversion: 10,000-20,000 visitors needed
 ```
 
@@ -82,7 +83,8 @@ For 2 variants with 5% conversion: 10,000-20,000 visitors needed
 ```
 Combinations = (Options for Element 1) × (Options for Element 2) × ...
 Example: 3 headlines × 3 images × 2 CTAs = 18 combinations
-Each combination needs 250+ conversions = 90,000+ conversions total
+Each combination needs 250+ conversions = 4,500+ conversions total
+At 5% conversion, that is 90,000+ visitors
 ```
 
 **Recommendation:** Start with A/B tests. Only move to MVT when you have:
@@ -96,11 +98,11 @@ Each combination needs 250+ conversions = 90,000+ conversions total
 
 ### What It Means
 
-Statistical significance tells you: "How likely is this result due to chance vs. a real effect?"
+Statistical significance tells you: "If the two versions truly performed the same, how often would a difference at least this big show up by chance?"
 
 **Industry standard:** 95% confidence (p-value < 0.05)
-- 95% confident the difference is real
-- 5% chance it's random noise
+- If there is no real difference, a test run to its planned sample still declares a winner about 5% of the time
+- It is not a 95% probability that the variant is better, so don't report it that way
 
 ### Common Mistakes
 
@@ -113,11 +115,11 @@ Checking results daily and stopping when you see a winner leads to false positiv
 
 **2. Calling tests with insufficient data**
 
-| Visitors | Conversions | Can you call it? |
-|----------|-------------|------------------|
-| 500 | 15 vs 20 | No |
-| 5,000 | 150 vs 200 | Possibly |
-| 50,000 | 1,500 vs 2,000 | Yes |
+| Visitors per variant | Conversions | p-value | Can you call it? |
+|----------------------|-------------|---------|------------------|
+| 500 | 15 vs 20 | 0.39 | No |
+| 5,000 | 150 vs 200 | 0.007 | Only if 5,000 was the planned sample |
+| 50,000 | 1,500 vs 2,000 | <0.001 | Yes, once the planned duration is complete |
 
 **3. Ignoring practical significance**
 
@@ -137,13 +139,14 @@ Before testing, calculate required sample size:
 - Statistical power (typically 80%)
 - Significance level (typically 95%)
 
-**Rule of thumb:**
+**Rule of thumb** (80% power, 95% significance):
 ```
-For 5% baseline, 20% relative lift detection:
-~25,000 visitors per variant needed
+Visitors per variant ≈ 16 × p × (1 - p) / d²
+p = average of the two conversion rates, d = absolute difference between them
 
-For 5% baseline, 50% relative lift detection:
-~4,000 visitors per variant needed
+5% → 6%   (20% relative lift):  ~8,200 per variant
+5% → 7.5% (50% relative lift):  ~1,500 per variant
+5% → 10%  (100% relative lift): ~430 per variant
 ```
 
 **Key insight:** The smaller the effect you want to detect, the more traffic you need. This is why bold changes are better—they're detectable with less traffic.
@@ -323,14 +326,15 @@ Every test should add to organizational knowledge:
 
 ---
 
-## Testing Platform Comparison
+## Choosing a Testing Platform
 
-| Platform | Best For | Limitations |
+Vendors merge and change plans often, so choose the type first, then check current products against the feature list below.
+
+| Type | Best For | Limitations |
 |----------|----------|-------------|
-| Google Optimize | Beginners, free tier | Sunsetting, limited features |
-| VWO | Mid-market, visual editor | Can be slow, limited targeting |
-| Optimizely | Enterprise, complex tests | Expensive, learning curve |
-| LaunchDarkly | Dev-centric, feature flags | Not optimized for marketing |
+| Marketing suite with a visual editor | Page and copy tests without developers | Page-speed cost, flicker, limited targeting |
+| Enterprise experimentation platform | Many parallel or complex tests | Price, learning curve |
+| Feature-flag platform | Tests inside the product, run by developers | Weak for marketing pages |
 | Custom | Full control | Development cost |
 
 ### Key Features to Look For

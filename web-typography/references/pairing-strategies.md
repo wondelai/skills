@@ -50,7 +50,7 @@ The most reliable approach. Structural contrast is automatic.
 
 | Serif | Sans-Serif | Character |
 |-------|------------|-----------|
-| Playfair Display | Source Sans Pro | Elegant editorial |
+| Playfair Display | Source Sans 3 | Elegant editorial |
 | Lora | Inter | Warm modern |
 | Merriweather | Open Sans | Friendly, readable |
 | Freight Text | Freight Sans | Matched DNA |
@@ -65,7 +65,7 @@ Typefaces by one designer often share underlying proportions and philosophy, cre
 |----------|-------|-------|
 | Erik Spiekermann | FF Meta + FF Meta Serif | Near-perfect pairing |
 | Matthew Carter | Georgia + Verdana | Designed for screens together |
-| Mark Simonson | Proxima Nova + Proxima Serif | Superfamily |
+| Mark Simonson | Proxima Nova + Proxima Sera | Same proportions, drawn as companions |
 | ParaType | PT Sans + PT Serif | Free, designed as pair |
 | Christian Schwartz | Graphik + Produkt | Contemporary pair |
 
@@ -77,15 +77,15 @@ Typefaces designed from the start to work together. Safest pairing option.
 |-------------|----------|----------|
 | **Roboto** | Sans, Serif, Slab, Condensed, Mono | Google ecosystem, apps |
 | **IBM Plex** | Sans, Serif, Mono | Tech, documentation |
-| **Source** | Sans Pro, Serif Pro, Code Pro | Versatile, readable |
+| **Source** | Sans 3, Serif 4, Code Pro | Versatile, readable |
 | **Noto** | Sans, Serif (many scripts) | Internationalization |
 | **FF Meta** | Sans, Serif | Corporate, editorial |
 
-### 4. Same Era Pairing
+### 4. Shared Construction Pairing
 
-Typefaces from the same historical period share proportional assumptions.
+Typefaces built on the same model share proportions even when drawn centuries apart.
 
-| Era | Characteristics | Example Pairing |
+| Model | Characteristics | Example Pairing |
 |-----|-----------------|-----------------|
 | **Renaissance** | Old-style serifs, humanist sans | Garamond + Gill Sans |
 | **Neoclassical** | Transitional serifs, rational sans | Baskerville + Univers |
@@ -110,10 +110,10 @@ Assign different jobs to create natural separation:
 
 | Headline | Body | Vibe |
 |----------|------|------|
-| Playfair Display | Source Serif Pro | Classic elegance |
+| Playfair Display | Source Serif 4 | Classic elegance |
 | Merriweather | Merriweather Sans | Unified, friendly |
 | Cormorant Garamond | Proza Libre | Literary, refined |
-| Libre Baskerville | Source Sans Pro | Traditional news |
+| Libre Baskerville | Source Sans 3 | Traditional news |
 
 ### Tech/Modern
 
@@ -129,7 +129,7 @@ Assign different jobs to create natural separation:
 | Headline | Body | Vibe |
 |----------|------|------|
 | Lora | Open Sans | Approachable editorial |
-| Nunito | Source Sans Pro | Rounded, friendly |
+| Nunito | Source Sans 3 | Rounded, friendly |
 | Fraunces | Commissioner | Playful yet readable |
 | DM Serif Display | DM Sans | Google pairing |
 
@@ -139,7 +139,7 @@ Assign different jobs to create natural separation:
 |----------|------|------|
 | Montserrat | Open Sans | Clean, neutral |
 | Raleway | Roboto | Geometric modern |
-| Work Sans | Source Serif Pro | Business editorial |
+| Work Sans | Source Serif 4 | Business editorial |
 | Outfit | Lora | Contemporary warmth |
 
 ## When One Typeface Is Enough
@@ -162,7 +162,7 @@ A single well-chosen typeface often works better than a poor pairing:
 
 **Great single-family choices:**
 - Inter (9 weights, highly readable)
-- Source Sans Pro (6 weights, workhorse)
+- Source Sans 3 (weights 200-900, workhorse)
 - Roboto (extensive family)
 - IBM Plex Sans (complete, professional)
 - Nunito (friendly, many weights)
@@ -174,7 +174,7 @@ A single well-chosen typeface often works better than a poor pairing:
 ```
 ❌ Helvetica + Arial
 ❌ Garamond + Times New Roman
-❌ Open Sans + Source Sans Pro
+❌ Open Sans + Source Sans 3
 
 → Looks like an accident, not a choice
 ```
@@ -196,7 +196,6 @@ One face can have personality; the other should be neutral.
 ### Era Clash
 
 ```
-⚠️ Bodoni (1798) + Futura (1927)
 ⚠️ Garamond (1530s) + Helvetica (1957)
 
 → Can work with intent, but often feels "off"

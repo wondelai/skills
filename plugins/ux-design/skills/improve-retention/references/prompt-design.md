@@ -12,19 +12,18 @@ Prompts are the most overlooked element in behavior design. Without a prompt, be
 
 **Product implications:**
 - You cannot directly create Person Prompts
-- You create them indirectly by pairing external prompts with consistent contexts
-- Person Prompts are the goal — they mean the habit is formed
-- When users act without any external prompt, Person Prompts are driving behavior
+- They are the least reliable type: people forget. Never design a flow that depends on one
+- To replace a notification, tie the behavior to an Action Prompt (type 3), not to memory
 
-**Measurement:** Track organic sessions (sessions without a preceding notification or email). Rising organic sessions = Person Prompts forming.
+**Measurement:** Track organic sessions (sessions without a preceding notification or email). Rising organic sessions mean users now act from memory or from their own routine.
 
 ---
 
 ### 2. Context Prompts (Environmental)
 
-**What they are:** Cues in the user's environment that trigger behavior. A badge on an app icon. A browser tab that's always open. A physical location associated with a task.
+**What they are:** Anything in the user's environment that cues the behavior: a badge on an app icon, a tab that's always open, and everything the product sends or shows (push notifications, emails, tooltips, CTAs, banners).
 
-**How they work:** The environment reminds the user to act. The cue doesn't come from the product's notification system — it comes from the user's existing context.
+**How they work:** The environment reminds the user to act. You control timing, content, and frequency of the prompts you send, but each one spends attention, and too many weaken all later ones.
 
 **Product implications:**
 - Design for environmental persistence (widgets, browser tabs, badges, status bar items)
@@ -40,17 +39,16 @@ Prompts are the most overlooked element in behavior design. Without a prompt, be
 
 ---
 
-### 3. Action Prompts (Designed)
+### 3. Action Prompts (Anchors)
 
-**What they are:** Prompts deliberately designed and sent by the product. Push notifications, emails, in-app tooltips, CTAs, banners, and modals.
+**What they are:** Something the user already does that cues the new behavior. Finishing standup, opening the laptop, or closing a ticket.
 
-**How they work:** The product actively tells the user to do something at a specific moment.
+**How they work:** The existing routine is the reminder, so nothing has to be sent or remembered. Fogg prefers this type for building habits.
 
 **Product implications:**
-- You have full control over timing, content, and frequency
-- But Action Prompts are expensive — each one uses up attention capital
-- Prompt fatigue is real: too many Action Prompts degrades all future prompts
-- Action Prompts should feel like helpful reminders, not interruptions
+- Find the routine that already happens just before the moment your product is useful
+- Ask users to pick their own anchor during setup ("After I ___, I will ___")
+- Trigger in-app cues from the completed action, not from the clock
 
 ---
 
@@ -171,9 +169,9 @@ As habits form, reduce external prompts:
 
 | Week | Prompt Strategy | Goal |
 |------|----------------|------|
-| 1-2 | Daily action prompts | Establish the behavior |
+| 1-2 | One or two a day at most, sent on a real event or at an anchor time the user chose | Establish the behavior |
 | 3-4 | Reduce to every other day | Test if habit is forming |
-| 5-8 | Weekly summary only | Shift to context/person prompts |
+| 5-8 | At most one a week, only when there is something to report | Shift to the user's own anchor |
 | 9+ | No external prompts | Habit formed (monitor organic sessions) |
 
 ### The Prompt-Value Ratio

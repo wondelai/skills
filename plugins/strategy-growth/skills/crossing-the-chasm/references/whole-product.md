@@ -307,8 +307,8 @@ After every lost deal, ask:
 
 Track these responses. When the same gap appears in 3+ lost deals from your beachhead segment, it is a Priority 1 gap.
 
-### The 80% Rule
+### Complete for One Use Case
 
-You do not need to fill every gap before selling to pragmatists. You need to fill the gaps that matter to 80% of your beachhead segment. The remaining 20% are either edge cases or can be handled with workarounds that pragmatists will accept if the core value proposition is strong enough.
+Pragmatists buy when everything their use case needs is there. A product that covers 80-90% of the needs of many customers gives each of them a reason to wait. Pick the one use case with the compelling reason to buy, and fill 100% of its gaps, using partners or manual service where the product is not ready.
 
-**The danger of perfectionism:** Waiting until the whole product is "perfect" means you never sell to pragmatists. Ship the 80% whole product, win your first 5-10 pragmatist customers, and iterate based on their feedback.
+**If that takes too long, narrow the use case or the segment, not the completeness.** Gaps outside the use case can wait: write them down, say so openly to prospects, and win your first 5-10 pragmatist customers on the one job you finish.

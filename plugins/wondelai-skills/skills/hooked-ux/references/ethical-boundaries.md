@@ -230,14 +230,17 @@ Product doesn't improve life AND maker doesn't use it.
 - Parental consent for under-13 data collection
 - Restrictions on marketing to children
 - Special protections for children's data
+- Amended COPPA rule: general compliance date April 22, 2026
 
 **Dark patterns (FTC, EU):**
 - False urgency is deceptive advertising
 - Hidden fees violate consumer protection
-- Difficult cancellation processes under scrutiny
+- Hard cancellation: the FTC's 2024 click-to-cancel rule was vacated in July 2025 and the FTC reopened rulemaking in March 2026; ROSCA and Section 5 still apply. Amazon settled over Prime enrollment and cancellation for $2.5 billion in September 2025
 
-**Addiction (emerging):**
-- Some jurisdictions regulating "addictive" app features
+**Addictive design (status at December 2026; check before relying on it):**
+- EU: in December 2026 the Commission fined TikTok €1.91 billion under the Digital Services Act for failing to assess and limit the risks of its addictive design (infinite scroll among them); TikTok says it will appeal
+- New York: SAFE for Kids Act rules on algorithmic feeds for minors take effect January 25, 2027
+- California: SB 976 covers addictive feeds for minors; litigation is ongoing
 - Loot box regulations in games
 - Proposals for "attention protection" laws
 

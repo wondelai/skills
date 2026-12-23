@@ -31,9 +31,9 @@ Smoke test MVP using a product demonstration video.
 ### Experiments Run
 
 **Experiment 1: The Video MVP**
-Houston created a 3-minute screencast demonstrating how Dropbox would work. The video showed the actual product experience (drag files, they appear on other devices) even though the underlying technology was minimal. The video was deliberately targeted at tech-savvy early adopters and included inside jokes that would resonate with the Hacker News audience.
+Houston created a 3-minute screencast demonstrating how Dropbox would work. The video showed the actual product experience (drag files, they appear on other devices) even though the underlying technology was minimal. The video was deliberately targeted at tech-savvy early adopters and included inside jokes that would resonate with the Digg audience.
 
-The video was posted to Hacker News with a link to a beta signup page.
+The video was posted to Digg in March 2008 with a link to a beta signup page.
 
 **Metrics and results:**
 - Beta waitlist went from 5,000 to 75,000 overnight
@@ -284,7 +284,7 @@ Aardvark launched a working product in 2009 and was acquired by Google for $50 m
 
 ### Situation
 
-Webvan launched in 1999 as an online grocery delivery service. The company raised $375 million before launch and invested in building a massive infrastructure: automated warehouses, a fleet of delivery trucks, and custom logistics software. They planned to roll out to 26 cities within 3 years.
+Webvan launched in 1999 as an online grocery delivery service. The company raised more than $396 million in venture capital plus $375 million in a November 1999 IPO, and invested in building a massive infrastructure: automated warehouses, a fleet of delivery trucks, and custom logistics software. They planned to roll out to 26 cities within 3 years.
 
 ### What Went Wrong
 
@@ -312,7 +312,7 @@ The demand for online grocery delivery was real (as Amazon Fresh and Instacart l
 
 ### Situation
 
-Dean Kamen developed the Segway personal transporter in secrecy over 10 years. The project, codenamed "Ginger," was rumored to be revolutionary. Steve Jobs reportedly said it was "as big a deal as the PC." Kamen predicted Segway would reach $1 billion in sales faster than any company in history and would "be to the car what the car was to the horse and buggy."
+Dean Kamen developed the Segway personal transporter in secrecy over 10 years. The project, codenamed "Ginger," was rumored to be revolutionary. Steve Jobs reportedly said it was "as big a deal as the PC." Investor John Doerr predicted Segway would reach $1 billion in sales faster than any company in history, and Kamen said it would "be to the car what the car was to the horse and buggy."
 
 ### What Went Wrong
 
@@ -326,7 +326,7 @@ Dean Kamen developed the Segway personal transporter in secrecy over 10 years. T
 
 ### Result
 
-Segway sold 30,000 units in its first 2 years, falling catastrophically short of the 50,000 units projected for the first 13 weeks. The company was eventually sold for a fraction of its invested capital. The product found niche uses (mall security, warehouse workers, tourist tours) but never achieved mainstream adoption.
+Segway had sold about 6,000 units by 2003 and 30,000 by 2007, falling catastrophically short of the 50,000-100,000 units projected for the first 13 months. The company was eventually sold for a fraction of its invested capital. The product found niche uses (mall security, warehouse workers, tourist tours) but never achieved mainstream adoption.
 
 ### Lesson
 
@@ -338,7 +338,7 @@ Technological brilliance does not validate market demand. A lean approach would 
 
 ### Pattern 1: Validate Demand Before Building Technology
 
-Every successful case study validated demand before significant technology investment. Every failure case built technology first and sought demand second.
+All but one of the successful cases validated demand before significant technology investment; IMVU built interoperability for six months first and had to throw it away. Every failure case built technology first and sought demand second.
 
 | Company | Demand Validation Method | Technology Investment Before Validation |
 |---------|------------------------|---------------------------------------|
@@ -346,12 +346,12 @@ Every successful case study validated demand before significant technology inves
 | Zappos | Manual fulfillment | Zero (website with store photos) |
 | Groupon | WordPress blog | Zero |
 | Food on the Table | Manual service delivery | Zero |
-| Webvan (failure) | None | $375 million |
+| Webvan (failure) | None | Hundreds of millions |
 | Segway (failure) | None | $100+ million |
 
 ### Pattern 2: Manual Before Automated
 
-Five of six success cases started with entirely manual operations. Automation came after the process was validated and understood.
+Four of six success cases (Zappos, Groupon, Food on the Table, Aardvark) started with manual operations. Automation came after the process was validated and understood.
 
 ### Pattern 3: One Customer Before One Thousand
 

@@ -1,10 +1,10 @@
 ---
 name: high-output-management
-description: 'Manage for output using Grove''s "High Output Management": a manager''s output is their organization''s output, raised by high-leverage activities. Use when the user mentions "high output management", "managerial leverage", "one-on-ones", "1:1 agenda", "OKRs", "performance review", "task-relevant maturity", "delegation", "meeting overload", "new manager", "how do I run a 1:1", or "just got promoted to manager". Also trigger when structuring a manager''s calendar and meeting cadence, designing team metrics, running planning, coaching delegation, or preparing performance reviews. Covers leverage, production principles, meetings as the medium of management, decisions, OKRs, and task-relevant maturity. For intrinsic motivation, see drive-motivation. For a company operating system, see traction-eos.'
+description: 'Run your team as its manager: one-on-ones, performance reviews, delegation, OKRs, team metrics. Use when someone just became a manager, is drowning in meetings, dreads a hard review, or can''t let go of work. To run a whole company, see traction-eos.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # High Output Management
@@ -17,7 +17,7 @@ Manage teams the way Andy Grove ran Intel: a manager's output is not what the ma
 
 ## Scoring
 
-**Goal: 10/10.** Rate management practices, calendars, and processes 0-10 against the principles below. State the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Run management practices, calendars, and processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / rows the input can answer × 10)`, all 8 rows for a full management audit. State the score, the failed rows, and the change that would pass each one; list rows the input cannot answer as open questions, not failures. The bands describe the typical picture:
 
 - **9-10:** Output indicators with quality pairs, subordinate-owned 1:1s on a TRM-based cadence, delegation with task-level monitoring, OKRs that stretch without driving pay, calendar built around forecasted key events
 - **7-8:** Process meetings run well, but a few activity metrics, ad hoc decision meetings, or skipped training sessions remain
@@ -103,7 +103,7 @@ See: [references/leverage-and-calendar.md](references/leverage-and-calendar.md) 
 
 ### 4. Meetings Are the Medium of Management
 
-**Core concept:** A meeting is not a symptom of bad management; it is where managerial work — gathering information, imparting it, deciding, nudging — actually happens. Process-oriented meetings (one-on-ones, staff meetings, operation reviews) run on a regular cadence and should carry the bulk of that work, roughly a quarter of the calendar. Mission-oriented meetings are ad hoc and exist solely to produce a decision.
+**Core concept:** A meeting is not a symptom of bad management; it is where managerial work — gathering information, imparting it, deciding, nudging — actually happens. Process-oriented meetings (one-on-ones, staff meetings, operation reviews) run on a regular cadence and should carry the bulk of that work: when they run well, about 80% of issues get handled there. Mission-oriented meetings are ad hoc and exist solely to produce a decision.
 
 **Why it works:** Regularity makes meetings cheap — standing agendas, shared expectations, zero setup cost — and starves the expensive kind: issues get caught small in 1:1s and staff meetings instead of exploding into emergency decision meetings. Grove's malorganization test: ad hoc mission-oriented meetings eating more than about a quarter of managerial time means the process is broken.
 
@@ -111,7 +111,7 @@ See: [references/leverage-and-calendar.md](references/leverage-and-calendar.md) 
 - The 1:1 is the subordinate's meeting: they own the agenda and bring it; the supervisor's job is to listen and learn what is really going on
 - Set 1:1 frequency by task-relevant maturity, not seniority or affection: new-to-task weekly, veterans every few weeks — never less than monthly
 - Both sides keep a "hold" list of non-urgent items for the next 1:1 — it batches interruptions away
-- The supervisor takes the notes: writing down agreed actions signals commitment and forces follow-up
+- Both take notes: the subordinate writing down an agreed action is the commitment; the supervisor's copy drives follow-up next time
 - "One more thing": after the agenda is done, ask what else is on their mind — the real issue often surfaces in the last five minutes
 - Staff meetings are controlled free discussion — the manager moderates as a Socratic prodder, not a lecturer; a recurring "ad hoc" meeting is a process meeting in denial
 
@@ -161,7 +161,8 @@ See: [references/decisions-planning-okrs.md](references/decisions-planning-okrs.
 - A star promoted into management is high-TRM on engineering and low-TRM on managing — structure the new task even for your best person
 - The performance review is the single most important form of task-relevant feedback a supervisor gives; its only purpose is improving the recipient's performance
 - Assess, don't blend: complete the written assessment first, then separately decide which three messages will actually change next year's output
-- No surprises: anything that startles the recipient in a review is the supervisor's failure, logged in public
+- Deliver the review by levelling (frank, with specific examples), listening until you can see each message has landed, and leaving your own feelings out; rate the performance shown, not the potential you see
+- Aim for no surprises: one in a review is the supervisor's failure. But if you uncover one while preparing, raise it anyway and own the delay — leaving it out is the worse failure
 - The ace who is coasting deserves the most review effort — "keep it up" robs your best performer of their next level
 - Once lower needs are met, only an ever-rising, self-set bar motivates (the athlete mindset) — and training is the manager's highest-leverage way to raise that bar: deliver it yourself, because outsourcing training outsources standards
 
@@ -195,7 +196,7 @@ See: [references/case-studies.md](references/case-studies.md) when preparing a r
 | Can you state your team's output in one sentence? | You are managing activity | Define output; build 4-6 indicators around it |
 | Does every quantity metric have a quality pair? | The number is being gamed already | Pair it: throughput with escapes, closes with reopens |
 | Do you know your team's limiting step? | Flow is built around the wrong constraint | Find where work queues longest; schedule around it |
-| Did your reports set the agendas of their last 1:1s? | You ran status meetings instead | Hand the agenda to the subordinate; you take the notes |
+| Did your reports set the agendas of their last 1:1s? | You ran status meetings instead | Hand the agenda to the subordinate; both take notes |
 | Is 1:1 frequency set by task-relevant maturity? | Someone is over- or under-managed | Weekly for new-to-task, monthly for veterans |
 | Was your last big decision made at the lowest competent level? | Rank decided; knowledge watched | Name decider, consulted, and ratifier before the meeting |
 | Would your team set the same OKRs if pay weren't attached? | Objectives are sandbagged | Decouple OKRs from the compensation formula |

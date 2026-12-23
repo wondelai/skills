@@ -1,10 +1,10 @@
 ---
 name: harness-audit
-description: 'Audit and harden a repository''s AI coding agent harness across the 6 Software Factory Stations (Intent, Harness, Loop, Graph, Verification, Release) and place it on the Autonomy Ladder (Level 0–5). Use when you need to: (1) audit a repo''s readiness for Claude Code, Codex, or Cursor using `@wondelai/harness-audit` or manual inspection, (2) diagnose why agents drift, loop, break tests, or stall in PR review, (3) fix duplicated AGENTS.md/CLAUDE.md, broken MCP configs, retired Codex settings, unguarded Stop hooks, or weak test oracles, (4) generate a verified remediation plan or scaffold starter harness files safely, or (5) climb from Level 2 paired prompting to Level 3–4 spec-driven verified loops.'
+description: 'Audit how well a repository is set up for AI coding agents such as Claude Code, Codex, or Cursor, and fix it. Use for messy AGENTS.md or CLAUDE.md, broken hooks, MCP or permissions, or agents that loop, drift, and break tests. For the quality of the code itself, use improve-code-quality.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Harness Audit
@@ -29,7 +29,7 @@ Two framing rules govern every audit and remediation:
 - **5–6:** Level 2 paired ceiling — consolidate instructions, harden permissions/hooks/MCP hygiene, and establish a single fast verification loop before scaling agent autonomy.
 - **≤4:** Level 0–1 ad-hoc state — establish canonical `AGENTS.md`, deterministic local `typecheck` + `lint` + `test`, and PR-triggered CI before delegating multi-file tasks.
 
-**Hard gating caps (blocking regardless of raw score):** hardcoded credentials or retired/bypassed permission policies cap a repo at **Level 2**; missing CI or tautological/broken tests cap it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**.
+**Hard gating caps (blocking regardless of raw score):** no instruction file and no verify command cap a repo at **Level 1**; missing CI, missing unit tests, hardcoded credentials, or retired/bypassed permission policies cap it at **Level 2**; partial CI, tautological or `.only()` tests, or a Loop or Verification station below 70 cap it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**. Exact conditions: [references/stations-and-checks.md](references/stations-and-checks.md).
 
 ## Framework
 
@@ -61,10 +61,10 @@ See [references/stations-and-checks.md](references/stations-and-checks.md) when 
 
 **Core concept:** One concise canonical brief (`AGENTS.md`, target ≤ 150 lines) owns project-wide commands and invariants; tool adapters stay paper-thin; directory-specific rules load only when matching paths are touched.
 
-**Why it works:** Verbose instruction files padded with generic advice ("write clean code", "follow best practices") measurably lower agent task success and raise token cost by over 20%. Parallel `AGENTS.md` and `CLAUDE.md` files drift the first time anyone updates a command in only one file.
+**Why it works:** In a 2026 benchmark, repository instruction files raised inference cost by over 20% without generally improving task success (Gloaguen et al., [arXiv 2602.11988](https://arxiv.org/abs/2602.11988)), so every line must carry something the agent cannot read from the code; generic advice ("write clean code", "follow best practices") never does. Parallel `AGENTS.md` and `CLAUDE.md` files drift the first time anyone updates a command in only one file.
 
 **Key insights:**
-- Codex, Cursor, and GitHub Copilot read root `AGENTS.md` directly. Claude Code loads it via a 1-line `CLAUDE.md` containing a bare `@AGENTS.md` line — never wrap `@AGENTS.md` in backticks or a code fence, or Claude Code treats it as inert text.
+- Codex, Cursor, and GitHub Copilot read root `AGENTS.md` directly. Claude Code (v2.1.277+) reads it too, but only when no `CLAUDE.md` or `CLAUDE.local.md` exists in or above the working directory. When one exists, or older versions are in use, `CLAUDE.md` must contain a bare `@AGENTS.md` line — never wrap `@AGENTS.md` in backticks or a code fence, or Claude Code treats it as inert text.
 - Codex silently truncates project docs past `project_doc_max_bytes` (32 KiB default); keep root `AGENTS.md` crisp and push domain rules down into `.claude/rules/*.md` (with `paths:` YAML frontmatter) and `.cursor/rules/*.mdc` (with `globs:` comma-separated string; plain `.md` files in `.cursor/rules/` are ignored).
 - Extract repeatable workflows into skills (`.claude/skills/` or `.agents/skills/`) and commit real standards/spec artifacts (`TESTING.md`, `CODING_STANDARDS.md`, ADRs, PR/issue templates).
 
@@ -85,7 +85,7 @@ See [references/stations-and-checks.md](references/stations-and-checks.md) when 
 **Key insights:**
 - Every Level 3–4 loop needs a machine-checkable stop condition: strict static types (`strict: true` in `tsconfig.json`, `pyright`/`mypy`, or native Go/Rust), fast deterministic formatter/linter (`oxlint`, `Biome`, `dprint`, `Ruff`, `golangci-lint`), committed lockfile, pinned runtime version (`.node-version`, `.python-version`, `rust-toolchain.toml`), and exact verify commands mirrored identically in `AGENTS.md` and CI.
 - Parallel agents in one working tree overwrite each other's edits and collide on port 3000 or a shared local database. Provide a git worktree helper (plus `.worktreeinclude` for untracked local config), parameterized port env vars, and ephemeral local state (Miniflare, SQLite, Testcontainers, `os.tmpdir()`).
-- Document module boundaries (`ARCHITECTURE.md` or a "Read before you touch" table in `AGENTS.md`) and separate planner/builder/reviewer roles under `.claude/agents/` or a `loops.yaml` register before running unattended tasks.
+- Document module boundaries (`ARCHITECTURE.md` or a "Read before you touch" table in `AGENTS.md`) and register unattended loops in `loops.yaml` before running them. Define a subagent under `.claude/agents/` only for a named constraint: work that runs in parallel with its own context, narrower permissions, or an independent check of the finished result. A planner/builder/reviewer split on work that fits one context adds handoffs and cost.
 
 ### 5. Station 5 — Verification & Station 6 — Release: Oracles You Can Trust
 

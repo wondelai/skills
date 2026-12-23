@@ -174,7 +174,7 @@ Every case study for pragmatist buyers should follow this structure:
 - Named individual with title
 - Specific, credible statement
 
-**Target:** Create 5-10 case studies from your beachhead segment before attempting to cross the chasm.
+**Target:** 3+ case studies from the beachhead segment before launch (see the Launch Playbook below), growing to 10+ in-segment references by the time you call the segment won.
 
 ### ROI Calculator Framework
 
@@ -249,6 +249,8 @@ Channel partners become important when:
 - Clear feature differentiation between tiers
 - Volume discounts for segment-specific needs
 
+**Set the level first:** price at or near the market leader in the segment. Pragmatists expect to pay for the leader and read a low price as risk. If partners sell for you, build in a higher margin than they earn elsewhere, and reduce it once the product is established.
+
 **Pricing principles for pragmatists:**
 1. **Make it easy to say yes:** Offer a low-commitment entry point (pilot, starter tier)
 2. **Make it easy to compare:** Align your tiers with competitor pricing structures
@@ -260,7 +262,7 @@ Channel partners become important when:
 
 | Tier | Target | Includes | Price Point Strategy |
 |------|--------|----------|---------------------|
-| **Starter** | Individual/small team trial | Core features, limited usage | Below competitor entry point |
+| **Starter** | Individual/small team trial | Core features, limited usage | Low commitment (small scope, short term), not a low unit price |
 | **Professional** | Beachhead segment primary | Whole product for segment, standard support | At segment willingness-to-pay |
 | **Enterprise** | Large organizations in segment | Everything + SSO, SLAs, dedicated support | Premium for reduced risk and white glove |
 

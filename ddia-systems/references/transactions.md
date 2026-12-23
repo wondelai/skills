@@ -42,7 +42,7 @@ Almost never used in practice. A transaction can read another transaction's in-p
 ### Read Committed
 
 **Prevents:** Dirty reads, dirty writes.
-**Allows:** Non-repeatable reads (reading the same row twice in one transaction yields different values because another transaction committed between the two reads).
+**Allows:** Non-repeatable reads (reading the same row twice in one transaction yields different values because another transaction committed between the two reads), phantoms, lost updates, and write skew.
 
 **How it works:** Reads see only committed data. Writes only overwrite committed data. Implemented with row-level locks for writes and returning the old committed value for reads.
 
@@ -64,11 +64,11 @@ COMMIT;
 ### Snapshot Isolation (Repeatable Read)
 
 **Prevents:** Dirty reads, dirty writes, non-repeatable reads.
-**Allows:** Write skew, phantoms.
+**Allows:** Write skew, and phantoms in read-write transactions (a repeated plain read sees the same snapshot).
 
 **How it works:** Each transaction sees a consistent snapshot of the database as of the transaction's start time. Implemented with Multi-Version Concurrency Control (MVCC): the database maintains multiple versions of each row, and each transaction sees the version that was committed before the transaction started.
 
-**Default in:** MySQL (InnoDB calls it "repeatable read"), PostgreSQL (as "repeatable read", which is actually snapshot isolation).
+**Default in:** MySQL (InnoDB calls it "repeatable read"). In PostgreSQL it is opt-in: its default is read committed, and `REPEATABLE READ` gives snapshot isolation.
 
 ```sql
 -- Transaction 1 sees a frozen snapshot
@@ -81,6 +81,11 @@ COMMIT;
 ```
 
 **Key benefit:** Long-running reads (analytics, backups) don't block writes, and writes don't block reads.
+
+**Watch for lost updates.** Two transactions read a value, change it in application code, and write it back; the second overwrites the first. PostgreSQL at `REPEATABLE READ` aborts the second one (retry it), but MySQL at the same level does not. In order of preference:
+1. Let the database do the arithmetic: `UPDATE ... SET n = n - 1 WHERE id = ? AND n > 0`
+2. Compare and set on a version column: `UPDATE ... WHERE id = ? AND version = ?`, and retry when no row changed
+3. Lock the row before reading it: `SELECT ... FOR UPDATE`
 
 ### Serializable
 
@@ -133,7 +138,7 @@ An optimistic approach: transactions execute without blocking, and the database 
 
 ### Write Skew
 
-Write skew occurs when two transactions read the same data, make decisions based on it, and write to different records. No single row is written by both transactions, so row-level locks don't prevent it.
+Write skew occurs when two transactions read the same data, make decisions based on it, and write to different records. No single row is written by both transactions, so the row locks that the writes take don't prevent it.
 
 **Classic example: On-call doctors**
 
@@ -182,7 +187,7 @@ COMMIT;                                 COMMIT;
 | **Serializable isolation** | Database detects and prevents all conflicts | Performance overhead |
 | **SELECT FOR UPDATE** | Locks the rows that the decision is based on | Only works if there are existing rows to lock (doesn't prevent phantoms on non-existent rows) |
 | **Materializing conflicts** | Pre-create rows that can be locked (e.g., create booking slots for every room-time combination) | Ugly, application-specific, error-prone |
-| **Application-level locks** | Use an external lock service (Redis, ZooKeeper) | Moves complexity out of the database; risk of lock contention |
+| **Application-level locks** | Use an external lock service (Redis, ZooKeeper) | Moves complexity out of the database; unsafe without a fencing token (see fault-tolerance.md) |
 | **Unique constraints** | Database-enforced uniqueness prevents phantom inserts | Only works for simple cases |
 
 ---
@@ -212,7 +217,7 @@ If any node votes "no" in phase 1, the coordinator sends "abort" to all nodes.
 ### 2PC Problems
 
 - **Blocking:** If the coordinator crashes after sending "prepare" but before sending "commit/abort," participants are stuck holding locks, unable to commit or abort, potentially forever
-- **Performance:** Two network round-trips plus lock holding time; 10-100x slower than single-node transactions
+- **Performance:** At least two extra network round-trips and forced disk writes, with locks held throughout; measure the cost on your own network and workload
 - **Single point of failure:** The coordinator is a critical dependency; its failure blocks all participants
 - **In-doubt transactions:** Participants that voted "yes" in phase 1 cannot safely commit or abort without hearing from the coordinator
 
@@ -260,7 +265,7 @@ Most applications don't implement consensus directly. Instead, they use consensu
 The CAP theorem states that in the presence of a network partition (P), a system must choose between consistency (C) and availability (A). In practice:
 
 - **CP systems:** Sacrifice availability during partitions; refuse to serve requests if they can't guarantee consistency (e.g., ZooKeeper, HBase, Spanner)
-- **AP systems:** Sacrifice consistency during partitions; continue serving requests with potentially stale data (e.g., Cassandra, DynamoDB, CouchDB)
+- **AP systems:** Sacrifice consistency during partitions; continue serving requests with potentially stale data (e.g., Cassandra, Riak, CouchDB)
 
 **Important nuance:** CAP is about the behavior during a network partition, which is a rare event. During normal operation, you can have both consistency and availability. The question is: what happens when the network fails?
 

@@ -1,13 +1,15 @@
 # StoryBrand One-Liners
 
-A one-liner is a single, memorable sentence that explains what you do. It should pass the "cocktail party test"—can someone repeat it after hearing it once?
+A one-liner is one or two short, memorable sentences that explain what you do. It should pass the "cocktail party test"—can someone repeat it after hearing it once?
 
 ## The Formula
 
 ```
-We help [CHARACTER] who struggle with [PROBLEM]
-[SOLUTION/PROCESS] so they can [RESULT].
+Most [CHARACTER] struggle with [PROBLEM].
+We [SOLUTION], so they can [RESULT].
 ```
+
+Open with the problem: it is the hook. The single-sentence form, "We help [CHARACTER] who struggle with [PROBLEM] [SOLUTION] so they can [RESULT]", also works and fits a bio or a single line. The industry examples below use it to show the four parts; for a website header, pitch, or sales call, put the problem first.
 
 ### Breaking it down:
 

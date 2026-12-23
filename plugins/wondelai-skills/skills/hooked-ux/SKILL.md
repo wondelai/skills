@@ -1,10 +1,10 @@
 ---
 name: hooked-ux
-description: 'Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions "users arent coming back", "habit formation", "engagement loops", "habit zone", or "the manipulation matrix". Also trigger when designing notification or re-engagement strategies, building streaks or progress systems, or analyzing why users stop after signup. Covers ethics evaluation and onboarding for habits. For friction reduction and B=MAP, see improve-retention. For viral sharing, see contagious.'
+description: 'Design a product loop people return to on their own. Use when planning notifications, streaks, feeds, or rewards, when users come back only if reminded, or when asking if an engagement mechanic is manipulative. For users who quit in signup or their first days, see improve-retention.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Hook Model Framework
@@ -23,7 +23,7 @@ Trigger → Action → Variable Reward → Investment
 
 ## Scoring
 
-**Goal: 10/10.** When reviewing or creating product engagement mechanics, score the loop by the four Quick Diagnostic rows (internal trigger, dead-simple action, variable reward, investment loads next trigger): each row earns 2 (fully satisfied), 1 (partial), or 0 (absent), then `score = round(total / 8 × 10)`. Then apply the ethics gate: if the Manipulation Matrix places the product as Dealer (or it hits any "When NOT to Use" condition), cap the score at 3 regardless of mechanics. Bands: 9-10 = complete loop, internal trigger identified, ethics clear; 5-6 = loop runs but leans on external triggers or predictable rewards; <=3 = broken loop or extractive design. Always state the current score and the specific diagnostic rows blocking 10/10.
+**Goal: 10/10.** When reviewing or creating product engagement mechanics, score the loop by the four Quick Diagnostic rows (internal trigger, dead-simple action, variable reward, investment loads next trigger): each row earns 2 (fully satisfied), 1 (partial), or 0 (absent), then `score = round(total / 8 × 10)`. Then apply the ethics gate: if the Manipulation Matrix places the product as Dealer (or it hits any "When NOT to Use" condition), cap the score at 3 regardless of mechanics. Bands: 9-10 = complete loop, internal trigger identified, ethics clear; 7-8 = two rows partial, or one missing and the rest full; 5-6 = loop runs but leans on external triggers or predictable rewards; <=4 = broken loop or extractive design. Always state the current score and the specific diagnostic rows blocking 10/10.
 
 ## The Four Phases
 
@@ -36,7 +36,7 @@ Trigger → Action → Variable Reward → Investment
 **Key insights:**
 - Map your product to the specific negative emotion it resolves (boredom, loneliness, confusion, FOMO)
 - Effective external triggers are well-timed, actionable, and lead to the simplest possible next action
-- If users still need external prompts after ~30 days, no internal trigger has formed
+- If users still need external prompts after about two months of regular use, suspect that no internal trigger has formed (one study put habit formation at roughly 66 days, range 18-254)
 
 **Product applications:**
 
@@ -47,7 +47,7 @@ Trigger → Action → Variable Reward → Investment
 | **Re-engagement** | External triggers bridge gaps until habit forms | Push: "Your friend just posted a photo" |
 
 **Copy patterns:**
-- "Don't miss what happened while you were away" (FOMO trigger)
+- "3 teammates replied while you were away" (names a real event)
 - "Your friend just..." (social trigger bridging to internal)
 - "Pick up where you left off" (routine trigger)
 
@@ -85,9 +85,9 @@ See [references/product-applications.md](references/product-applications.md) whe
 
 ### 3. Variable Reward
 
-**Core concept:** The phase that keeps users coming back. Anticipation of reward — not the reward itself — creates dopamine, and rewards must be variable (unpredictable) to sustain engagement.
+**Core concept:** The phase that keeps users coming back. Rewards must be variable (unpredictable) to sustain engagement: a reward the user fully expects stops pulling.
 
-**Why it works:** The brain's dopamine system responds most strongly to anticipation of uncertain rewards — the slot machine effect. Three reward types — tribe (social), hunt (resources), self (mastery) — tap fundamental human drives.
+**Why it works:** Dopamine neurons signal the gap between the reward expected and the reward received; uncertain rewards keep that gap open — the slot machine effect. Three reward types — tribe (social), hunt (resources), self (mastery) — tap fundamental human drives.
 
 **Key insights:**
 - Tribe = social validation; Hunt = search for resources/information; Self = personal mastery
@@ -99,7 +99,7 @@ See [references/product-applications.md](references/product-applications.md) whe
 | Context | Application | Example |
 |---------|-------------|---------|
 | **Social features (Tribe)** | Variable social validation | Instagram likes — you never know how many |
-| **Content feeds (Hunt)** | Unpredictable resource stream | Infinite scroll with algorithmically varied content |
+| **Content feeds (Hunt)** | Unpredictable resource stream | Algorithmically varied feed that ends ("You're all caught up") |
 | **Gamification (Self)** | Accomplishment with variable difficulty | Duolingo streaks + surprise bonus challenges |
 
 **Copy patterns:**
@@ -109,7 +109,7 @@ See [references/product-applications.md](references/product-applications.md) whe
 
 **Ethical boundary:** If users consistently feel worse after engaging (regret, time loss, anxiety), the reward system is extractive — avoid infinite scroll without natural stopping points.
 
-See [references/rewards.md](references/rewards.md) when designing a reward — tribe/hunt/self patterns, the four reinforcement schedules, and reward timing. For the dopamine/anticipation mechanism behind variable rewards, see [references/neuroscience-foundations.md](references/neuroscience-foundations.md).
+See [references/rewards.md](references/rewards.md) when designing a reward — tribe/hunt/self patterns, the four reinforcement schedules, and reward timing. For the dopamine prediction-error mechanism behind variable rewards, see [references/neuroscience-foundations.md](references/neuroscience-foundations.md).
 
 ### 4. Investment
 
@@ -144,13 +144,13 @@ Two axes determine if a product can become a habit:
 | | Low Frequency | High Frequency |
 |--|---------------|----------------|
 | **High Perceived Value** | Viable product (needs ads/marketing) | **HABIT ZONE** |
-| **Low Perceived Value** | Failure | Failure |
+| **Low Perceived Value** | Failure | Weak: enough repetition can still form a habit, but a better alternative displaces it easily |
 
 Ask: how often do users need to engage, what's the perceived value of each engagement, and is frequency high enough to form automatic behavior?
 
 ## Habit Testing
 
-The 5% rule: a habit has formed when at least 5% of users show unprompted, habitual usage.
+The 5% rule: when at least 5% of users show unprompted, habitual usage, a habit may be forming. It is a rule of thumb for when to start studying those users, not proof of a healthy product.
 
 **Three questions:**
 1. **Who are the habitual users?** Which users engage most frequently, and what do they share?
@@ -172,7 +172,7 @@ Ask: would I use this myself? Does it genuinely help users achieve their goals? 
 
 ### When NOT to Use the Hook Model
 
-- Your product doesn't genuinely improve lives
+- You're a Dealer: the product doesn't improve lives and you wouldn't use it yourself (honest entertainment is an Entertainer and passes)
 - You're targeting vulnerable populations (children, addiction-prone users)
 - The business model depends on user regret
 - Engagement conflicts with user wellbeing
@@ -181,7 +181,7 @@ See [references/ethical-boundaries.md](references/ethical-boundaries.md) when th
 
 ### Regulatory Context
 
-Watch emerging regulation: children's apps (COPPA, GDPR-K), dark patterns (rising FTC enforcement), "addictive" notification practices, and loot boxes (expanding gaming rules).
+Engagement mechanics are now regulated directly: addictive design such as infinite scroll (EU Digital Services Act), algorithmic feeds for minors (New York, California), children's data (COPPA), and hard cancellation (FTC). See the dated list in [references/ethical-boundaries.md](references/ethical-boundaries.md) and check current status before relying on it.
 
 ## Onboarding Audit Checklist
 
@@ -211,9 +211,9 @@ Optimizing onboarding for habit formation:
 
 | Mistake | Why It Fails | Fix |
 |---------|-------------|------|
-| **Relying on external triggers indefinitely** | You're renting attention, not building habits | Map product to an emotion; transition to internal triggers within 30 days |
+| **Relying on external triggers indefinitely** | You're renting attention, not building habits | Map product to an emotion; cut external triggers step by step as unprompted sessions rise |
 | **Making the core action too complex** | Users drop off before the reward | Simplify to minimum viable action; apply the six ability factors |
-| **Using predictable rewards** | Dopamine response fades with novelty | Add variability across tribe, hunt, and self rewards |
+| **Using predictable rewards** | The response fades once the reward is expected | Add variability across tribe, hunt, and self rewards |
 | **Asking for investment before reward** | Users haven't received value yet | Sequence: trigger, action, reward, THEN investment |
 | **Ignoring the ethics of your hook** | User regret, backlash, regulatory risk | Use the Manipulation Matrix; be a Facilitator, not a Dealer |
 

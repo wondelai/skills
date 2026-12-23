@@ -176,7 +176,7 @@ Where:
 
 1. **Measure throughput** at 1, 2, 4, 8, 16 resources
 2. **Fit the USL curve** to find σ and κ
-3. **Predict the scalability ceiling:** the point where adding more resources stops helping (or hurts)
+3. **Predict the scalability ceiling:** throughput peaks at N* = sqrt((1 − σ) / κ); adding resources beyond that hurts
 4. **Identify the bottleneck:** high σ means contention (locks, serialization); high κ means coherence costs (cache invalidation, distributed consensus)
 
 ---
@@ -274,7 +274,7 @@ Load testing tools that wait for a response before sending the next request unde
 
 **Detection:** Load test shows consistent throughput even as the system degrades. Real users report much worse latency than load tests measure.
 
-**Fix:** Use load testing tools that support coordinated omission correction (e.g., wrk2, Gatling with constant throughput mode). Measure latency independently of throughput. Use open-loop load generators that send requests at a fixed rate regardless of response time.
+**Fix:** Use load testing tools that support coordinated omission correction (e.g., wrk2, k6 `constant-arrival-rate`, Gatling open-model injection such as `constantUsersPerSec`). Measure latency independently of throughput. Use open-loop load generators that send requests at a fixed rate regardless of response time.
 
 ### N+1 Query Problem
 

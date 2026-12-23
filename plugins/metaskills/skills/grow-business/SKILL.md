@@ -1,10 +1,10 @@
 ---
 name: grow-business
-description: 'Guided journey from a business with lucky months to a repeatable growth engine that produces a forecast. Orchestrates nine skills phase by phase - one-page-marketing, hundred-million-offers, predictable-revenue, contagious, influence-psychology, crossing-the-chasm, cold-start-problem, lean-analytics, negotiation - asking the user questions at every decision point and recording results in the project docs/ folder (MARKETING.md, OFFER.md, METRICS.md, GROW-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a marketing and sales system, manufacture predictable pipeline, engineer word-of-mouth and referrals, or says ''revenue is real but lumpy and I need growth that repeats''. If the offer, retention, or operations underneath are broken, run improve-business first; with no paying customers yet, start with create-business; when the product itself must carry the growth loops, use grow-app. For one framework in isolation, invoke that skill directly.'
+description: 'Build repeatable sales and marketing for a business that already has customers. Use for ''revenue is lumpy'', ''we depend on referrals'', finding new customers every month, setting up outreach, or a referral program. Sales flat or falling and nobody knows why: improve-business.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Grow a Business
@@ -50,13 +50,13 @@ The tracker `docs/GROW-BUSINESS-PLAN.md` is private to this journey and never sh
 
 Ask these before creating the tracker:
 
-1. Current revenue, customer count, and what "lumpy" looks like month to month (baselines feed Phase 8; volume sizes the Phase 3 pipeline math).
+1. Current revenue, customer count, and what "lumpy" looks like month to month, plus the revenue goal, average deal size, and win rate (baselines feed Phase 8; the last three drive the Phase 3 pipeline math).
 2. Where does new business come from today, and which single channel carries most of it (reveals the empty marketing square in Phase 1; over-reliance is your risk).
 3. Which segments could you focus on (feeds the Phase 1 PVP Index and the Phase 6 beachhead).
 4. Current offer and price — and was pricing ever tested against willingness to pay (gates Phase 2; if never tested, add the monetizing-innovation optional phase).
 5. Does the product get better as more people or teams use it — shared workspaces, referrals, a directory (gates Phase 7; skip it if there is no network dimension).
 6. Existing `docs/` artifacts from a prior journey — CUSTOMER.md, POSITIONING.md, STRATEGY.md — to read and reuse (avoids re-deriving; sets extend vs create).
-7. The single most painful growth constraint right now (lets you reorder — if the offer is the constraint, lead with Phase 2).
+7. The single most painful growth constraint right now, and whether customers stay — monthly churn or repeat-purchase rate (lets you reorder — if the offer is the constraint, lead with Phase 2; if customers leave as fast as they arrive, run improve-business first).
 
 Skip heuristics: skip Phase 3 when the motion is pure self-serve and no sales-assisted motion is wanted; skip Phase 6 when you already sell to the mainstream pragmatist majority; skip Phase 7 when the product has no multiplayer or network dimension; skip Phase 9 when pricing is fixed self-serve checkout with no negotiated deals.
 
@@ -76,7 +76,7 @@ Run the phases in order unless intake reordered them. Each phase's Invoke reads 
 
 **Decide with the user:** Which niche to dominate first (the PVP winner — this becomes the Phase 6 beachhead candidate)? Which weakest square to attack first? Confirm the avatar is one named persona, not "everyone".
 
-**Artifact:** Create docs/MARKETING.md with `## Target Market & Avatar` (PVP niche + avatar), `## Before / During / After Grid` (phase | square | current state | plan), and `## Channels`. Update the tracker.
+**Artifact:** Create docs/MARKETING.md with `## Target Market & Avatar` (PVP niche + avatar + USP), `## Before / During / After Grid` (phase | square | current state | plan), and `## Channels`. Update the tracker.
 
 **Done when:** MARKETING.md exists, the grid is filled and scored, the PVP niche and avatar are recorded, and the user chose the niche and the weakest square.
 
@@ -112,7 +112,7 @@ Run the phases in order unless intake reordered them. Each phase's Invoke reads 
 
 **Purpose:** Manufacture Seeds on purpose — design shareability into a feature or campaign instead of hoping referrals happen.
 
-**Brief (fallback):** STEPPS — Social Currency (sharing makes them look good), Triggers (everyday cues that keep you top-of-mind), Emotion (high-arousal: awe, anger, excitement drive sharing; contentment suppresses it), Public (visible usage others imitate), Practical Value (useful enough to pass on), Stories (a narrative retold with the brand baked in). Only ~7% of word-of-mouth is online. Trojan Horse test: if the story survives without your brand named, it failed. Triggers and Practical Value are usually highest-leverage for an existing business.
+**Brief (fallback):** STEPPS — Social Currency (sharing makes them look good), Triggers (everyday cues that keep you top-of-mind), Emotion (high-arousal: awe, anger, excitement drive sharing; contentment suppresses it), Public (visible usage others imitate), Practical Value (useful enough to pass on), Stories (a narrative retold with the brand baked in). Most word-of-mouth is spoken, not posted (Keller Fay research from around 2010 put about 7% online). Trojan Horse test: if the story survives without your brand named, it failed. Triggers and Practical Value are usually highest-leverage for an existing business.
 
 **Invoke:** Use the `contagious` skill with a candidate campaign, feature, or the quarterly customer email, plus the niche and avatar from MARKETING.md. Ask for a STEPPS audit scored out of 10 and a redesign that engineers the two weakest-but-highest-leverage drivers.
 
@@ -223,9 +223,9 @@ Exit checklist:
 - [ ] OFFER.md: a scored Grand Slam Offer, a persuasion audit, and the price-holding playbook
 - [ ] STRATEGY.md names a beachhead with a whole-product checklist; CUSTOMER.md records the pragmatist segment
 - [ ] METRICS.md names the OMTM, its counter-metric, and the line in the sand
-- [ ] GROW-BUSINESS-PLAN.md: every phase `done` or `skipped: reason`, with Key Decisions logged
+- [ ] GROW-BUSINESS-PLAN.md: every phase `done`, `skipped: reason`, or `deferred: reason`, with Key Decisions logged
 
-Close the tracker: every phase `done` or `skipped: reason`, and Next Actions carried into the artifacts as owned checkboxes. Growth without retention is a leaky bucket — before pouring more pipeline in, confirm Phase 8's stickiness metric is holding. Then route forward:
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, and Next Actions carried into the artifacts as owned checkboxes. Growth without retention is a leaky bucket — before pouring more pipeline in, confirm Phase 8's stickiness metric is holding. Then route forward:
 
 - When growth stalls because the fundamentals underneath it are broken — retention, churn, operational drag — continue with the `improve-business` skill.
 - When the product itself must carry the growth loops — in-app referrals, network features, instrumentation — continue with the `grow-app` skill.

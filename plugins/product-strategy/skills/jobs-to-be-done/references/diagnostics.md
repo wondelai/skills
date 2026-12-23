@@ -51,7 +51,7 @@ Questions for customers who left:
 2. "What changed that made you start looking for alternatives?"
 3. "What ultimately convinced you to leave?"
 4. "What do you do now instead of us? Does it do the job better?"
-5. "If we could change one thing, what would it be?"
+5. "What was the last thing that happened before you cancelled?"
 
 ### "Hiring" Interview (New Customer Interview)
 
@@ -137,7 +137,7 @@ Customers fire products when:
 | The turn | "When did you start thinking about leaving?" |
 | Alternatives | "What will you do instead? How did you find it?" |
 | The switch | "What ultimately convinced you to leave?" |
-| Retrospective | "If we could change one thing, what would make you stay?" |
+| Retrospective | "What did you try before deciding to leave? Who did you talk to about it?" |
 
 ### Churn Patterns to Watch
 

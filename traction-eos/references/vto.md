@@ -294,7 +294,7 @@ PAGE 2: TRACTION
     What it looks like: Regional leader in 3 metros, NPS 65+, 600 active accounts, two product lines above $5M, Best Places to Work
   1-Year Plan — Date: Dec 31, 2026  Revenue: $6.5M  Profit: $650K (10%)
     Goals: 1. 200 active accounts  2. Launch enterprise tier  3. Hire VP Sales  4. Achieve SOC 2 Type II  5. 95% gross retention
-  Quarterly Rocks: 1. Close 15 new accounts (CRO)  2. Ship enterprise SSO (VP Eng)  3. Hire 3 SDRs (VP Sales)
+  Quarterly Rocks: 1. Close 15 new accounts (CRO)  2. Ship enterprise SSO (VP Eng)  3. Hire 3 SDRs (CRO)
     4. Launch partner program (CEO)  5. Reduce onboarding time to 14 days (CS Lead)  6. Publish SOC 2 report (CTO)
   Issues List: 1. Churn in SMB segment  2. Competitor launched free tier  3. Need senior backend engineer
     4. Support ticket volume growing 20% MoM  5. Pricing model under pressure from enterprise prospects
@@ -312,7 +312,7 @@ PAGE 2: TRACTION
 
 ### During the Session
 
-- [ ] Spend Day 1 on Vision (questions 1-4), Day 2 on Traction (questions 5-8)
+- [ ] Spend Day 1 on questions 1-3 (values, focus, 10-year target), Day 2 on questions 4-8 (marketing strategy through issues)
 - [ ] Allow healthy debate but enforce time limits per question
 - [ ] Use the "fist to five" technique for consensus (0 = strongly disagree, 5 = fully support)
 - [ ] If the team cannot agree after 20 minutes, the Integrator makes the call

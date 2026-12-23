@@ -1,10 +1,10 @@
 ---
 name: predictable-revenue
-description: 'Build a scalable outbound B2B sales machine with specialized roles (SDR, AE, CSM). Use when the user mentions "outbound sales", "Cold Calling 2.0", "cold email sequences", "sales pipeline", "SDR process", "sales development", "build an outbound sales team", or "fill my pipeline". Also trigger when setting up a B2B SaaS sales team from scratch or building a lead-qualification framework to improve close rates. Covers the three lead types (seeds/nets/spears), role specialization, the referral-email method, ANUM qualification, and pipeline math. For offer design, see hundred-million-offers. For persuasion science, see influence-psychology.'
+description: 'Build an outbound B2B sales team and process: who prospects, who closes, what to send, how many reps to hire. Use for "fill my pipeline", "set up an SDR team", "cold email sequence", or "how many leads do we need to hit $2M". For persuasion principles, see influence-psychology.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Predictable Revenue Framework
@@ -17,7 +17,7 @@ A systematic approach to building a scalable, predictable B2B sales machine — 
 
 ## Scoring
 
-**Goal: 10/10.** Score a sales process 0-10 by awarding 2 points for each of the five [Quick Diagnostic](#quick-diagnostic) rows it satisfies (prospecting/closing separated, defined outbound process, 3-month pipeline predictability, known lead-type mix, standardized SDR→AE handoff). Bands: **9-10** = role separation plus a repeatable process that predicts pipeline; **5-6** = some specialization but ad-hoc prospecting or unpredictable pipeline; **≤3** = one person prospects and closes, revenue depends on heroics. Always give the current score and the specific diagnostic rows blocking 10/10.
+**Goal: 10/10.** Score a sales process 0-10 by awarding 2 points for each of the five [Quick Diagnostic](#quick-diagnostic) rows it satisfies (prospecting/closing separated, defined outbound process, 3-month pipeline predictability, known lead-type mix, standardized SDR→AE handoff). Bands: **9-10** = role separation plus a repeatable process that predicts pipeline; **7-8** = one row still open; **5-6** = some specialization but ad-hoc prospecting or unpredictable pipeline; **≤4** = one person prospects and closes, revenue depends on heroics. Always give the current score and the specific diagnostic rows blocking 10/10.
 
 ## The Three Types of Leads
 
@@ -70,11 +70,11 @@ See [references/roles.md](references/roles.md) when defining a new role or org c
 
 ### Step 1: Build Target Account List
 
-Define your Ideal Customer Profile (company size, industry, tech stack, geography, pain points), then build the list via LinkedIn Sales Navigator, ZoomInfo/Apollo/Clearbit, or industry directories. Target 200-500 accounts per SDR per quarter.
+Define your Ideal Customer Profile (company size, industry, tech stack, geography, pain points), then build the list via LinkedIn Sales Navigator, ZoomInfo/Apollo, or industry directories. Target 200-500 accounts per SDR per quarter.
 
 ### Step 2: The Referral Email
 
-**The core innovation: don't email the decision maker — email above them and ask for a referral down.** Senior people forward emails, and referrals get 3-5x higher response because the introduction comes from inside the company. The email asks one thing — "who is the right person?" — under 100 words, no pitch, no attachments, no links, easy to forward. Response rate: 9-15% vs. 1-3% for traditional cold emails. For the verbatim template, subject-line open-rate table, and the full Day 1/3/7/14/30 sequence bodies, open [references/cold-calling-2.md](references/cold-calling-2.md).
+**The core innovation: don't email the decision maker — email above them and ask for a referral down.** Senior people forward emails, and referrals get 3-5x higher response because the introduction comes from inside the company. The email asks one thing — "who is the right person?" — under 100 words, no pitch, no attachments, no links, easy to forward. Published accounts of the method give a 7-12% response rate; expect less from today's crowded inboxes and plan on your own rate. For the verbatim template, subject-line open-rate table, and the full Day 1/3/7/14/30 sequence bodies, open [references/cold-calling-2.md](references/cold-calling-2.md).
 
 ### Step 3: Follow Up
 
@@ -103,7 +103,7 @@ Call structure: rapport (2 min) → set agenda ("understand your situation, see 
 
 Include account background and ICP match, contact details and role, pain points, ANUM notes, agreed next steps, and competitive intel. SDR introduces AE on a brief 3-way call or email, then drops off.
 
-**Ethical boundary:** Comply with spam laws (CAN-SPAM, GDPR) and honor opt-outs immediately — including removing a hostile "stop emailing me" from the sequence on the spot, not at the next scheduled touch.
+**Ethical boundary:** Comply with spam laws (CAN-SPAM, GDPR, and national consent rules: Germany, for example, requires prior consent even for B2B email) and honor opt-outs immediately — including removing a hostile "stop emailing me" from the sequence on the spot, not at the next scheduled touch.
 
 See [references/qualification.md](references/qualification.md) when running the ANUM discovery call — it has the full discovery question bank per criterion.
 
@@ -114,17 +114,17 @@ Work backward from the revenue goal:
 ```
 Revenue Goal ÷ Average Deal Size = Deals Needed
 Deals Needed ÷ Win Rate = Opportunities Needed
-Opportunities Needed ÷ SDR Conversion = Prospects Needed
-Prospects Needed ÷ Response Rate = Emails Needed
+Opportunities Needed ÷ Reply-to-Qualified Rate = Replies Needed
+Replies Needed ÷ Response Rate (per prospect, full sequence) = Prospects to Sequence
 ```
 
-**Example:** $1M ARR ÷ $20K deals = 50 deals; ÷ 25% win rate = 200 opportunities; at 10% response rate and 10% response-to-qualified conversion = 20,000 emails ≈ 2-3 SDRs (each sends 300-500/month).
+**Example:** $1M ARR ÷ $20K deals = 50 deals; ÷ 25% win rate = 200 opportunities; at 10% response rate and 10% response-to-qualified conversion = 20,000 prospects to sequence in the year ≈ 5-6 SDRs (each starts 300-400 new prospects a month).
 
 | Metric | Benchmark |
 |--------|-----------|
 | Emails per SDR per day | 50-100 |
-| Response rate | 9-15% |
-| Qualified opportunities per SDR per month | 10-20 |
+| Response rate (per prospect, full sequence) | 7-12% in accounts of the book; often lower today |
+| Qualified opportunities per SDR per month | 10-20 when an AE accepts the opportunity after the qualification call; fewer under a stricter, later-stage definition |
 | AE demo-to-close rate | 20-30% |
 | Average sales cycle | 30-90 days |
 
@@ -132,7 +132,7 @@ See [references/pipeline-math.md](references/pipeline-math.md) when sizing the S
 
 ## Building the Sales Development Team
 
-See [references/case-studies.md](references/case-studies.md) when you want a worked precedent for standing up or scaling the machine — it walks through Salesforce, HubSpot, and other implementations with starting state, results, and failure modes.
+See [references/case-studies.md](references/case-studies.md) when you want a worked precedent for standing up or scaling the machine — it walks through Salesforce and several illustrative implementations with starting state, results, and failure modes.
 
 ### Hiring SDRs
 
@@ -167,7 +167,7 @@ Revenue closed, win rate, average deal size, sales cycle length, customer acquis
 
 ### Efficiency Metrics
 
-Cost per qualified opportunity, SDR:AE ratio (typically 2-3 SDRs per AE), LTV:CAC (target >3:1), payback period.
+Cost per qualified opportunity, SDR:AE ratio (typically 1 SDR per 2-3 AEs), LTV:CAC (target >3:1), payback period.
 
 **Cadence:** daily activity metrics → weekly pipeline → monthly revenue → quarterly efficiency.
 
@@ -190,7 +190,7 @@ Audit any B2B sales process:
 
 | Question | If No | Action |
 |----------|-------|--------|
-| Are prospecting and closing separated? | SDRs doing both = bottleneck | Create dedicated SDR role |
+| Are prospecting and closing separated? | AEs doing both = feast-or-famine pipeline | Create dedicated SDR role |
 | Is there a defined outbound process? | Ad-hoc prospecting | Implement Cold Calling 2.0 |
 | Can you predict pipeline 3 months out? | Revenue is unpredictable | Build pipeline math model |
 | Do you know your lead type mix? | Over-reliance on one source | Balance seeds, nets, spears |

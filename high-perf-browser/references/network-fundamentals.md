@@ -43,8 +43,8 @@ TCP Fast Open allows data to be sent in the SYN packet itself, eliminating one R
 
 - First connection: normal three-way handshake (no savings)
 - Subsequent connections: data sent with SYN, saving one RTT
-- Server support required; not universally deployed
-- Works best for short, repeated connections to the same server
+- Do not plan page loads around it: Firefox removed it in version 87, it is off by default elsewhere, and middleboxes may drop SYN data
+- Useful between servers you control; for browsers, TLS 1.3 0-RTT or QUIC saves a round trip instead
 
 ## Congestion Control
 
@@ -52,7 +52,7 @@ TCP is a reliable, ordered, congestion-controlled protocol. It does not know the
 
 ### Slow Start
 
-A new TCP connection begins by sending a small number of segments (typically 10, or ~14KB). For each acknowledged segment, the sender doubles its congestion window. This exponential growth continues until packet loss occurs or a threshold is reached.
+A new TCP connection begins by sending a small number of segments (typically 10, or ~14KB). For each acknowledged segment, the sender grows its congestion window by one segment, which doubles the window every round trip. This exponential growth continues until packet loss occurs or a threshold is reached.
 
 **The 14KB rule:** Because the initial congestion window is typically 10 segments (~14KB), the first round trip can deliver at most 14KB of data. This is why keeping the critical rendering payload (HTML + inline critical CSS) under 14KB is a high-leverage optimization -- it enables first paint in a single round trip after the TCP handshake.
 
@@ -75,7 +75,7 @@ After slow start reaches a threshold (typically set by the first packet loss eve
 - **Cubic** (Linux default): More aggressive window growth, optimized for high-BDP links
 - **BBR** (Bottleneck Bandwidth and Round-trip propagation time): Google's algorithm that models bandwidth and RTT explicitly rather than relying on packet loss as a signal. BBR can significantly improve throughput on high-latency, lossy links
 
-**Server-side optimization:** Increasing the initial congestion window (`initcwnd`) to 10 segments is now standard. Some operators increase it further. Enabling BBR on servers serving global traffic can improve throughput by 5-15%.
+**Server-side optimization:** Increasing the initial congestion window (`initcwnd`) to 10 segments is now standard. Some operators increase it further. Enabling BBR on servers serving global traffic can improve throughput: Google measured 4% more on YouTube globally and over 14% in some countries.
 
 ## Head-of-Line Blocking
 
@@ -122,7 +122,9 @@ Both TLS 1.2 and 1.3 support session resumption, which allows returning clients 
 
 ### OCSP Stapling
 
-Certificate validation normally requires the browser to contact the Certificate Authority's OCSP responder -- another DNS lookup and HTTP request. **OCSP stapling** lets the server attach (staple) a signed, time-stamped OCSP response to the TLS handshake, eliminating this extra round trip.
+**Check your CA first:** Let's Encrypt shut down its OCSP service on August 6, 2025, so its certificates have nothing to staple. If `openssl x509 -noout -ocsp_uri -in cert.pem` prints no URL, leave stapling off.
+
+Where the CA still runs OCSP, checking a certificate can require the browser to contact the Certificate Authority's OCSP responder -- another DNS lookup and HTTP request. **OCSP stapling** lets the server attach (staple) a signed, time-stamped OCSP response to the TLS handshake, eliminating this extra round trip.
 
 Configuration (Nginx):
 ```nginx
@@ -167,9 +169,9 @@ A DNS lookup adds **20-120ms** depending on cache state and resolver distance. F
 | Optimization | Impact | Implementation |
 |-------------|--------|----------------|
 | Enable TLS 1.3 | Save 1-2 RTTs per new connection | Server TLS configuration |
-| Enable OCSP stapling | Eliminate 1 RTT for cert validation | Server TLS configuration |
+| Enable OCSP stapling, only if your CA still runs OCSP | Avoid a separate OCSP lookup | Server TLS configuration |
 | Increase initial cwnd to 10+ | More data in first RTT | `ip route change ... initcwnd 10` (Linux) |
-| Enable TCP Fast Open | Save 1 RTT on repeat connections | Kernel parameter + server config |
+| Enable TCP Fast Open between your own servers | Save 1 RTT on repeat connections (not used by browsers) | Kernel parameter + server config |
 | Use `preconnect` for critical origins | Eliminate handshake latency at request time | `<link rel="preconnect">` in HTML |
 | Use `dns-prefetch` for third-party domains | Overlap DNS with other work | `<link rel="dns-prefetch">` in HTML |
 | Consolidate to fewer origins | Fewer handshakes overall | Migrate resources to primary domain or CDN |

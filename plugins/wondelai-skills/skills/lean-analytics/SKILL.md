@@ -1,10 +1,10 @@
 ---
 name: lean-analytics
-description: 'Choose and audit startup metrics using Croll and Yoskovitz''s "Lean Analytics". Use when the user mentions "what metrics should we track", "KPIs", "north star metric", "One Metric That Matters (OMTM)", "vanity metrics", "analytics dashboard", "DAU/MAU", "churn benchmark", or "measure product-market fit". Also trigger when choosing metrics for a startup or feature, auditing a dashboard for vanity metrics, setting metric targets and baselines, or instrumenting a product by business model and stage. Covers good-vs-vanity metrics, the One Metric That Matters, metrics by business model, the five startup stages, and benchmarks. For the build-measure-learn loop, see lean-startup. For fixing activation and retention, see improve-retention.'
+description: 'Choose the one number a startup should focus on, set its target, and clean up dashboards. Use for "which KPIs should we track", "north star metric", "is our churn or DAU/MAU good", or "do we have product-market fit". To fix weak retention itself, see improve-retention.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Lean Analytics
@@ -17,7 +17,7 @@ A data discipline for startups distilled from Alistair Croll and Benjamin Yoskov
 
 ## Scoring
 
-**Goal: 10/10.** Rate metric choices, dashboards, and instrumentation plans 0-10 against these principles. Report the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Score metric choices, dashboards, and instrumentation plans by the eight [Quick Diagnostic](#quick-diagnostic) rows: `score = round(rows passed / 8 × 10)`. Report the score, the rows that failed, and the changes needed to reach 10/10.
 
 - **9-10:** One OMTM matched to model and stage, paired counter-metric, a line in the sand with a pre-committed miss response, cohorted and segmented data
 - **7-8:** Mostly actionable ratios and a plausible OMTM, but no explicit target, weak cohorting, or too many "key" metrics
@@ -133,8 +133,8 @@ See references/five-stages.md when locating your stage or deciding whether you'v
 
 **Key insights:**
 - Early SaaS: ~5% monthly customer churn is the upper bound of viable; healthy companies push toward ~2% or lower
-- Habitual and social apps: DAU/MAU around 20%+ signals real engagement; casual mobile apps average roughly 14% day-30 retention, so plan for steep decay
-- Conversion: e-commerce typically converts ~1-3% of visitors; landing pages on good paid traffic usually convert low single digits — 25-30% is exceptional, not a planning number
+- Habitual and social apps: DAU/MAU around 20%+ signals real engagement; mobile apps keep roughly 4-7% of installs at day 30 and the median game under 1% (2025-26 data), so plan for steep decay
+- Conversion: e-commerce typically converts ~1-3% of visitors; landing pages convert at a median of about 6.6% (3.8% for SaaS, 11%+ for the top quarter; Unbounce, 2023-24 data) — 25-30% is exceptional, not a planning number
 - A viral coefficient above 1 is rare and fleeting; treat virality as CAC reduction and optimize cycle time before coefficient
 - No benchmark for your case? Measure your current value, improve relative to it, and watch the derivative — 5% weekly improvement compounds into category-leading numbers
 - Benchmarks shift by market, channel, price point, and era — always re-derive against your own cohorts before adopting someone else's number

@@ -1,5 +1,7 @@
 # Case Studies: Team Topologies in Practice
 
+> These scenarios are illustrative: no source backs the companies or the figures. Use them as models to follow, never as evidence to cite.
+
 ## Table of Contents
 
 - [Case Study 1: A Scale-Up Drowning in Cross-Team Dependencies](#case-study-1-a-scale-up-drowning-in-cross-team-dependencies)
@@ -77,7 +79,7 @@ A 120-engineer fintech runs a central operations team of nine. All infrastructur
 
 **Step 3: Staff it like a product (week 3).** A product manager was assigned from the product org — the single most contested decision, and later rated the most important. She ran user interviews with eight teams in the first month. Two ops engineers moved into a temporary enabling duo focused on teaching streams to own their own on-call.
 
-**Step 4: Collaborate with first consumers (weeks 4-10).** Two pilot streams adopted environments-as-a-service in a declared six-week collaboration; their friction reports drove daily fixes. After the pilots, the capability went org-wide as X-as-a-Service — docs, office hours, versioned CLI.
+**Step 4: Collaborate with first consumers (weeks 4-10).** Two pilot streams adopted environments-as-a-service one after the other, each in a declared three-week collaboration; their friction reports drove daily fixes. After the pilots, the capability went org-wide as X-as-a-Service — docs, office hours, versioned CLI.
 
 **Step 5: Make adoption optional, visibly (week 11).** The deployment-tool mandate was revoked. Teams could use anything that passed the security baseline. This was the platform team's forcing function: capabilities now survived only if chosen.
 

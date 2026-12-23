@@ -280,7 +280,7 @@ The chasm exists because pragmatists need peer references. Community is the most
 
 **Whole product for pragmatists:** App directory (1,500+ integrations), Enterprise Grid, Workflow Builder, SSO/SCIM, message retention policies, eDiscovery compliance.
 
-**Where they almost got stuck:** Slack initially resisted building features for IT admins (SSO, compliance, admin controls). This delayed enterprise pragmatist adoption until approximately 2017-2018.
+**Where the gap was:** The team product strained in organizations above roughly 500 people, which needed central administration, security, and compliance controls. Enterprise Grid (January 2017) closed it.
 
 ### Notion: From Power-User Tool to Team Workspace
 
@@ -316,7 +316,7 @@ The chasm exists because pragmatists need peer references. Community is the most
 - Keyboard-first design appealed specifically to engineering teams
 - Integration with existing developer tools (GitHub, Slack, Sentry)
 
-**Chasm challenge ahead:** Linear is strong with tech startups and mid-market engineering teams. Crossing to enterprise engineering organizations requires: advanced permissions, compliance features, cross-team workflows, and integrations with enterprise tools (ServiceNow, Salesforce). This is their current chasm.
+**Chasm challenge ahead:** Linear is strong with tech startups and mid-market engineering teams. Crossing to enterprise engineering organizations requires: advanced permissions, compliance features, cross-team workflows, and integrations with enterprise tools (ServiceNow, Salesforce). It has been adding these on its Enterprise plan, so check the current state before using it as an unfinished crossing.
 
 ## The Modern SaaS Chasm-Crossing Playbook
 

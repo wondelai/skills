@@ -8,14 +8,16 @@ A loop is a cycle that a microinteraction goes through repeatedly. The key quest
 
 ### Open Loops vs. Closed Loops
 
-| Type | Behavior | Ends When | Example |
-|------|----------|-----------|---------|
-| **Open loop** | Repeats indefinitely until manually stopped | User or system explicitly stops it | Repeating alarm clock, auto-save every 5 minutes |
-| **Closed loop** | Runs a fixed number of times or for a fixed duration | Completion condition is met | Countdown timer (reaches zero), 3-retry limit |
+| Type | Behavior | Choose It When | Example |
+|------|----------|----------------|---------|
+| **Open loop** | Runs as set, without reacting to feedback | The right behavior is the same every time | Alarm at 7am, countdown timer, auto-save every 30 seconds |
+| **Closed loop** | Senses a result and adjusts itself | The right behavior depends on conditions | Brightness that follows room light, thermostat, retry that backs off while the server is down |
 
-### Designing Open Loops
+Decide separately how the loop ends: some repeat until stopped, others finish after a count, a duration, or a condition.
 
-Open loops run continuously and need careful management to avoid becoming annoying or resource-wasteful.
+### Designing Loops That Repeat Until Stopped
+
+Endless loops need careful management to avoid becoming annoying or resource-wasteful.
 
 **Design considerations:**
 
@@ -27,9 +29,9 @@ Open loops run continuously and need careful management to avoid becoming annoyi
 | **Resource impact** | Minimize battery, network, and CPU usage | Poll for updates every 60s, not every second; use WebSockets when available |
 | **Failure handling** | Degrade gracefully if a cycle fails | Skip failed auto-save; retry next cycle; show warning after 3 failures |
 
-### Designing Closed Loops
+### Designing Loops That Finish
 
-Closed loops have a natural endpoint. The design challenge is communicating progress and handling completion.
+Finite loops have a natural endpoint. The design challenge is communicating progress and handling completion.
 
 **Design considerations:**
 
@@ -158,7 +160,7 @@ Mode errors occur when users perform the correct action in the wrong mode. They 
 
 | Strategy | How It Works | Example |
 |----------|-------------|---------|
-| **Spring-loaded modes** | Mode exists only while holding trigger | Caps Lock as long as Shift is held (not toggled) |
+| **Spring-loaded modes** | Mode exists only while holding trigger | Capitals only while Shift is held, unlike Caps Lock, which stays on |
 | **Undo on mode exit** | Offer to undo all actions on mode exit | "Discard changes?" dialog when exiting edit mode |
 | **Mode confirmation** | Show a brief confirmation when entering mode | "Edit mode" banner flashes for 2 seconds on entry |
 | **Preemptive warning** | Warn before an action that depends on mode | "You are in eraser mode. Switch to pen to draw." |
@@ -218,7 +220,7 @@ Loops and modes can interact. A mode might change the loop behavior, or a loop m
 
 | Aspect | Design |
 |--------|--------|
-| **Loop type** | Temperature check loop: every 5 minutes |
+| **Loop type** | Closed loop: checks the temperature every 5 minutes and adjusts heating |
 | **Long loop** | Learns schedule over 2 weeks; adapts set-points automatically |
 | **Modes** | Home, Away, Eco, Manual override |
 | **Mode indicator** | Leaf icon (eco), "Away" text, temperature display |
@@ -239,9 +241,9 @@ Loops and modes can interact. A mode might change the loop behavior, or a loop m
 ## Loop and Mode Checklist
 
 ### Loops
-- [ ] Is this an open or closed loop? Is that the right choice?
-- [ ] For open loops: can users stop or adjust the loop?
-- [ ] For closed loops: is progress shown? What happens at completion?
+- [ ] Should the loop react to feedback (closed) or run as set (open)?
+- [ ] If it repeats until stopped: can users stop or adjust it?
+- [ ] If it finishes on its own: is progress shown? What happens at completion?
 - [ ] Have you designed the long loop (behavior at 1st, 10th, 100th use)?
 - [ ] Does the interaction use progressive reduction for experienced users?
 - [ ] Can users resurface removed scaffolding if they need help?

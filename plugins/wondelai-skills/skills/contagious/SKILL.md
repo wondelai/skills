@@ -1,10 +1,10 @@
 ---
 name: contagious
-description: 'Engineer word-of-mouth and virality using the STEPPS framework (Social Currency, Triggers, Emotion, Public, Practical Value, Stories). Use when the user mentions "go viral", "word of mouth", "shareable content", "social currency", "why people share", "referral program", "nobody is sharing it", or "make this spread". Also trigger when designing shareable features, crafting social campaigns, or building products that spread through peer recommendation. Covers environmental triggers and high-arousal emotional content. For sticky messaging, see made-to-stick. For persuasion tactics, see influence-psychology.'
+description: 'Make a product, feature, or campaign spread by word of mouth. Use for ''how do we go viral'', ''nobody is sharing it'', ''make this shareable'', referral or invite programs, and share cards. If people hear the message but forget it, use made-to-stick.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Word-of-Mouth & Virality Framework
@@ -13,16 +13,17 @@ A framework for engineering word-of-mouth and making products, ideas, and conten
 
 ## Core Principle
 
-**Virality is not born — it is engineered.** Products spread because they were designed — consciously or not — to be shared. Only 7% of word-of-mouth happens online; the other 93% happens in offline conversations, so virality is about the psychology of sharing, not social media mechanics. Those psychological patterns are predictable and can be engineered into anything using the STEPPS framework.
+**Virality is not born — it is engineered.** Products spread because they were designed — consciously or not — to be shared. Most word-of-mouth is spoken, not posted: Keller Fay's US research from around 2010, which Berger cites, put only about 7% of it online. That predates messaging apps and short video, so don't quote it as today's split, but the lesson holds: virality is about the psychology of sharing, not social media mechanics. Those psychological patterns are predictable and can be engineered into anything using the STEPPS framework.
 
 See: [references/word-of-mouth.md](references/word-of-mouth.md) when the brief over-indexes on social media — it makes the offline-vs-online case, lists conversation triggers, and gives a WOM measurement/audit method.
 
 ## Scoring
 
-**Goal: 10/10.** Score each of the six STEPPS drivers (the six Quick Diagnostic rows) — **0** absent, **1** present but weak, **2** strong and deliberate — for a raw 0-12, then map: 11-12 -> 10, 9-10 -> 8-9, 6-8 -> 6-7, 3-5 -> 4-5, 0-2 -> <=3. Bands:
-- **9-10** — three or more drivers at strength 2, at least one of them Public or Social Currency (the self-propagating ones), and the brand survives the Trojan Horse test.
-- **6-8** — two drivers genuinely strong, but spread still leans on paid reach or product quality alone.
-- **<=5** — at most one weak driver; sharing is incidental, not engineered.
+**Goal: 10/10.** Score each of the six STEPPS drivers (the six Quick Diagnostic rows) — **0** absent, **1** present but weak, **2** strong and deliberate — for a raw 0-12, then `score = round(raw / 12 × 10)`. Cap the score at 8 if neither Public nor Social Currency (the self-propagating drivers) is at 2, or if the brand fails the Trojan Horse test. Bands:
+- **9-10** (raw 11-12, no cap) — nearly every driver is deliberate and the brand travels with the story.
+- **7-8** (raw 8-10, or higher but capped) — at least two drivers are strong; weak or missing ones still cost spread.
+- **5-6** (raw 6-7) — drivers are mostly weak, or a few strong ones carry it alone; spread leans on paid reach or product quality.
+- **<=4** (raw 0-5) — sharing is incidental, not engineered.
 
 Report the raw count, the mapped score, and the specific driver(s) to raise next to reach 10/10.
 
@@ -108,7 +109,7 @@ See: [references/triggers.md](references/triggers.md) when picking a cue to atta
 **Key insights:**
 - High-arousal drives sharing: awe, excitement, amusement, inspiration, anger, anxiety
 - Low-arousal suppresses it: contentment and relaxation feel no urgency; sadness makes people withdraw
-- **Awe is the most powerful sharing emotion** — feeling small before something vast or surprising spreads furthest
+- **Awe and anger spread furthest** — in Berger and Milkman's study of *New York Times* articles, one standard deviation more awe raised the odds of making the most-emailed list by 30%, and more anger by 34%; awe is the positive one
 - **Emotional framing** — the same facts can be framed for different arousal levels; facts inform, framing motivates sharing
 
 **Product applications:**
@@ -212,7 +213,7 @@ See: [references/practical-value.md](references/practical-value.md) when framing
 
 **Ethical boundary:** Stories must be true or clearly fictional — fabricated testimonials and invented origins eventually surface and poison future word-of-mouth.
 
-See: [references/stories-trojan-horse.md](references/stories-trojan-horse.md) when shaping the narrative — it has the brand-integration test and four story templates (demo, stunt, origin, customer-hero).
+See: [references/stories-trojan-horse.md](references/stories-trojan-horse.md) when shaping the narrative — it has the brand-integration test and five story templates (demo, stunt, origin, customer-hero, unexpected use case).
 
 ## Engineering Word of Mouth
 
@@ -224,7 +225,7 @@ STEPPS principles compound when combined. See: [references/case-studies.md](refe
 |-------|-------------------|---------|
 | Pre-launch | Social Currency + Public | Invite-only beta with visible waitlist |
 | Launch day | Emotion + Stories | Founder narrative + awe-inducing demo |
-| First week | Triggers + Practical Value | Tie to daily workflow + share-to-unlock features |
+| First week | Triggers + Practical Value | Tie to daily workflow + invite-to-unlock features (a personal invite link, never a forced public post) |
 | Sustained growth | Public + Social Currency | Visible usage signals + achievement sharing |
 
 ### Content Strategy
@@ -251,7 +252,7 @@ See: [references/viral-content-patterns.md](references/viral-content-patterns.md
 
 | Mistake | Why It Fails | Fix |
 |---------|-------------|-----|
-| Focusing only on online sharing | 93% of WOM is offline | Design conversation triggers, not just share buttons |
+| Focusing only on online sharing | Much of WOM is spoken and never shows up in share counts | Design conversation triggers, not just share buttons |
 | Shareable but not brand-linked | People share the joke, forget who made it | Apply the Trojan Horse test |
 | Using low-arousal emotions | Sadness and contentment don't activate sharing | Reframe for awe, excitement, amusement, or anger |
 | Invisible product usage | No one imitates what they can't see | Add behavioral residue and observable signals |

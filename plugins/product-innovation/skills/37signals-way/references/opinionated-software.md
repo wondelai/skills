@@ -17,11 +17,11 @@ Opinionated software makes choices on behalf of the user. Instead of offering 15
 
 This is the opposite of the "platform" mindset, where the goal is maximum flexibility. The 37signals mindset is: flexibility is complexity. Every option you add is a decision the user must make. Every configuration is a potential source of confusion. Opinionated software trades flexibility for clarity.
 
-**Examples of opinionated decisions in Basecamp:**
+**What opinionated decisions can look like in a project tool** (illustrative, not a description of Basecamp, which has offered project templates, a choice of tools per project, folders, and notification hours):
 
-| Area | Opinionated Choice | What They Did Not Build |
+| Area | Opinionated Choice | What It Leaves Out |
 |------|-------------------|----------------------|
-| Project structure | All projects have a message board, to-do lists, schedule, docs, and campfire chat | Custom project templates, configurable modules |
+| Project structure | All projects have the same message board, to-do lists, schedule, docs, and chat | Custom project templates, configurable modules |
 | Notifications | Sensible defaults with one toggle (on/off) per project | Per-event notification rules, notification schedules, do-not-disturb windows |
 | Permissions | Simple owner/member model | Role-based access control, custom permission levels |
 | File organization | Flat list with search | Folder hierarchies, tagging systems, metadata |
@@ -100,7 +100,7 @@ Saying no is the most important skill in product development. Every feature requ
 - **Be direct.** "We're not going to build this" is clearer and kinder than "We'll add it to the backlog" (which is a lie).
 - **Do not apologize.** You are making a product decision, not committing a wrong. "Thanks for the suggestion. We've decided not to include this." is sufficient.
 - **Explain your reasoning (briefly).** "We want to keep the notification system simple, and this would add a level of complexity we're not comfortable with." One sentence, not a paragraph.
-- **Do not promise a future.** "Not now" implies "later." If you mean no, say no.
+- **Do not promise a future.** "Not now" is a fine first answer: a request that matters will come back. Never attach a date or a backlog slot to it, and if you mean never, say no.
 - **Acknowledge the need.** "I understand this would be useful for your workflow" shows empathy without creating commitment.
 
 **When to say yes:** Say yes when a request solves a problem that many users share, aligns with the product's opinion, can be built simply, and fits within a cycle's appetite. That combination is rare — which is why no is the default.
@@ -183,9 +183,9 @@ Every business produces by-products — knowledge, processes, tools, and methods
 | Main Product | By-Product | Outcome |
 |-------------|-----------|---------|
 | Basecamp (project management) | Ruby on Rails (web framework) | World's most popular Ruby framework; massive community |
-| Building Basecamp | Getting Real, Rework, Shape Up (books) | Millions of copies; established thought leadership |
+| Building Basecamp | Getting Real, Rework, Shape Up (books) | Rework alone passed 1 million copies in 2024; established thought leadership |
 | Running a remote company | Remote (book) | Influenced the global remote work movement |
-| Product development process | Shape Up methodology | Adopted by thousands of companies |
+| Product development process | Shape Up methodology | Used by product teams outside 37signals |
 | Building HEY | Blog posts about email philosophy | Generated massive launch buzz |
 
 **How to identify your by-products:**

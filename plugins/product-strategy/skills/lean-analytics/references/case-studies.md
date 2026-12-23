@@ -1,5 +1,7 @@
 # Case Studies: Lean Analytics in Practice
 
+The companies below are unnamed and unsourced: reuse the reasoning, and never cite their figures as benchmarks or evidence.
+
 ## Table of Contents
 
 - [Case Study 1: From 34 Widgets to One Number](#case-study-1-from-34-widgets-to-one-number)
@@ -87,7 +89,7 @@ A two-sided marketplace for renting camera and film gear between owners and work
 | Total listings | 8,400 | 5,200 |
 | Repeat renters per month | 6% | 19% |
 | Owner 90-day dormancy | 71% | 44% |
-| GMV | flat, then +12%/quarter | compounding from repeat usage |
+| GMV | +19%/quarter, mostly from one city | flat, then +12%/quarter from repeat usage |
 
 ### Lessons Learned
 
@@ -103,7 +105,7 @@ A free mobile habit-tracking app with premium subscriptions. A seed round just c
 
 ### The Problems
 
-**Retention was catastrophic and unexamined.** D1 retention: 38%. D7: 12%. D30: 4%. DAU/MAU: 9%. Against the ~14% D30 average for casual apps, the product sat well below par — but the deck quoted total installs.
+**Retention was leaky and unexamined.** D1 retention: 38%. D7: 12%. D30: 4%. DAU/MAU: 9%. A D30 of 4% is about average for mobile apps, and average is too leaky to buy traffic into — but the deck quoted total installs.
 
 **The UA plan multiplied a leak.** At those curves, paid installs would be 96% gone within a month. Modeled honestly, the $60K/month bought a treadmill: spend stops, "growth" stops, cash gone.
 

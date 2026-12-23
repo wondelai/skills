@@ -18,7 +18,7 @@ The moment you mention your idea, the conversation shifts from honest sharing to
 | "Would a dashboard that shows all your metrics be helpful?" | "How do you currently check how your business is doing?" |
 | "We have this new feature that automates reporting. Does that sound useful?" | "Tell me about the last report you had to create. What was involved?" |
 
-**Key principle:** If you can replace your product name with any competitor's name and the question still works, it's a bad question. Good questions are product-agnostic.
+**Key principle:** If a question names your product or describes your solution, rewrite it. Naming a tool they already use is fine: "You mentioned Asana. How's that working for you?"
 
 ### Rule 2: Ask About Specifics in the Past
 
@@ -73,7 +73,7 @@ These reveal pain points tied to real events.
 - "Why was that hard?"
 - "What didn't work about the solutions you tried?"
 - "When you couldn't solve it, what happened? What was the consequence?"
-- "How often does this actually come up?"
+- "When did this last come up? And the time before that?"
 
 ### Tier 3: Motivation Questions (Reliable with Care)
 These reveal why people do what they do, but require anchoring to specific events.
@@ -111,8 +111,7 @@ These predict future behavior and are almost always wrong.
 **Understanding buying behavior:**
 - "Who approved the budget for your current tool?"
 - "How long did it take from 'we need something' to 'we're paying for it'?"
-- "What would make you switch away from what you're using now?"
-- "Have you tried switching tools before? What happened?"
+- "Have you tried switching tools before? What set it off, and what happened?"
 
 ### For Consumer Apps
 
@@ -138,7 +137,7 @@ These predict future behavior and are almost always wrong.
 **Demand side:**
 - "How did you find your current [service provider]?"
 - "What made you choose them over others?"
-- "What would make you switch to someone new?"
+- "When did you last switch providers, or nearly switch? What happened?"
 - "When was the last time you needed this and couldn't find it?"
 
 ## Question Formulation Exercises

@@ -24,7 +24,7 @@ Every ad, regardless of channel, must follow these rules:
 
 1. **It must be trackable.** Use unique phone numbers, URLs, promo codes, or UTM parameters per channel and campaign.
 2. **It must be measurable.** You must be able to calculate cost per lead, cost per acquisition, and return on ad spend.
-3. **It must use a compelling headline.** The headline is responsible for 80% of the ad's effectiveness. Lead with the outcome the prospect desires.
+3. **It must use a compelling headline.** Ogilvy's rule of thumb was that five times as many people read the headline as the body copy, so it does most of the work. Lead with the outcome the prospect desires.
 4. **It must target a specific audience.** Speak to one person with one problem, not the general public.
 5. **It must make a specific offer.** "Learn more" is not an offer. "Download the free 7-step checklist" is an offer.
 6. **It must demand a response.** Give people a reason to act now — a deadline, limited availability, or a fast-action incentive.
@@ -204,28 +204,6 @@ Attribution is the process of determining which marketing activities produced wh
 - Use a CRM to track lead source through to closed deal
 - Add "How did you hear about us?" to every form and sales script
 - Review attribution data monthly and reallocate budget accordingly
-
-## Exercises
-
-### Exercise 1: Channel Evaluation
-
-Complete the Channel Selection Framework scoring table for your business. Which channel scores highest? Is it the channel you are currently spending the most on? If not, why?
-
-### Exercise 2: CAC Audit
-
-Calculate your current CAC per channel using the formula and tracking table. Do you know these numbers? If not, set up tracking this week.
-
-### Exercise 3: Direct Response Audit
-
-Take your current best-performing ad or marketing piece. Score it against the 7 Rules of Direct Response Advertising. Which rules does it follow? Which does it break? Rewrite it to follow all seven.
-
-### Exercise 4: The 90-Day Single Channel Plan
-
-Choose your highest-scoring channel from Exercise 1. Create a 90-day plan: What is your budget? What offers will you test? How will you track results? What is your target CAC? At what point will you scale or abandon?
-
-### Exercise 5: Organic-Paid Integration Map
-
-Draw a simple diagram showing how your paid and organic channels work together. Where does paid drive traffic? Where does organic capture long-term interest? How do they feed into the same lead capture and nurture system?
 
 ## Checklist: Advertising Media Complete
 

@@ -83,7 +83,7 @@ Return value (or not found)
 
 - Cassandra, ScyllaDB, HBase (size-tiered)
 - RocksDB, LevelDB (leveled)
-- CockroachDB, TiKV (RocksDB-based)
+- TiKV (RocksDB), CockroachDB (Pebble, its own RocksDB-inspired engine)
 
 ---
 
@@ -196,7 +196,7 @@ WHERE sale_date BETWEEN '2024-01-01' AND '2024-12-31'
 GROUP BY product_category;
 ```
 
-In a row-oriented store, this query reads entire rows (all columns) even though it only needs three columns. With 100 columns and 1 billion rows, you read 100x more data than necessary.
+In a row-oriented store, this query reads entire rows (all columns) even though it only needs three columns. With 100 columns and 1 billion rows, you read about 33x more data than necessary.
 
 ### How Column Storage Works
 
@@ -245,7 +245,7 @@ The performance advantage of in-memory databases is not simply "RAM is faster th
 | **VoltDB** | Relational | Durable (WAL + replication) | High-throughput OLTP with serializability |
 | **SAP HANA** | Relational + column | Durable | Mixed OLTP/OLAP |
 
-### Anti-Heap: Persistence for In-Memory Databases
+### Persistence for In-Memory Databases
 
 In-memory databases that need durability use several techniques:
 

@@ -61,9 +61,9 @@ Pull these from existing systems rather than asking:
 From the book, used as hard defaults rather than aspirations:
 
 1. **One team per domain.** A domain split across two teams produces shared ownership of the seam; both teams slow down.
-2. **A team can hold 2-3 simple domains** alongside its main work — but beware: simple domains still cost context-switches.
+2. **A team can hold 2-3 simple domains** as its whole allocation. Next to a complicated domain, treat one simple domain as comfortable and two as the limit (an extension of the book, used in the example below): simple domains still cost context-switches.
 3. **At most one complicated domain per team.** Two complicated domains do not fit in one collective working memory, even when each looks "only medium-sized" — and do not split one complicated domain across two teams to compensate; transfer one whole domain instead.
-4. **A complex domain gets a dedicated team** — and that team should hold *at most* one simple domain besides, preferably none.
+4. **A complex domain gets a dedicated team** — and nothing else, not even one simple domain: predictable work gets done first and keeps delaying the hard problem.
 5. **Don't allocate a complex and a complicated domain to the same team.** The complicated domain's deadlines will always win, and the complex domain's experimentation will quietly stop.
 
 **Worked example.** A 4-team group owns 9 domains: checkout (complex — new market), payments (complicated), catalog (simple), search (complicated), promotions (simple), the legacy ERP bridge (complicated), invoicing (simple), notifications (simple), and an internal admin portal (simple).

@@ -36,7 +36,7 @@ Actionable metrics directly inform decisions. If the metric changes, you change 
 | Total revenue | Revenue per user by cohort | Shows whether product improvements increase monetization |
 | Page views | Pages per session by user segment | Shows engagement depth and content effectiveness |
 | App downloads | Day-7 retention rate by cohort | Shows whether users find lasting value |
-| Email subscribers | Email open rate by campaign type | Shows content relevance and audience engagement |
+| Email subscribers | Email click rate by campaign type | Shows content relevance and audience engagement |
 
 ## The Three A's of Metrics
 
@@ -92,7 +92,7 @@ Select the metric that best reflects the hypothesis you are testing.
 
 | Goal | Metric | Measurement |
 |------|--------|-------------|
-| Product stickiness | Retention rate | % of users active in period N who return in period N+1 |
+| Product stickiness | Retention rate | % of the original cohort active in period N |
 | Monetization | Revenue per user | Total cohort revenue divided by cohort size |
 | Engagement | Core actions per user | Average number of key actions per active user per period |
 | Growth | Referral rate | Number of invites sent that convert, per cohort member |
@@ -123,7 +123,7 @@ Select the metric that best reflects the hypothesis you are testing.
 |---------|--------------|--------|
 | Newer cohorts retain better | Product improvements are working | Continue current strategy; double down on winning changes |
 | Newer cohorts retain worse | Product or acquisition quality is declining | Investigate recent changes; audit acquisition channels |
-| Retention flattens at a certain week | Product has a natural engagement ceiling | Focus on deepening value for retained users |
+| Retention flattens at a certain week | The cohort has a retained core, the shape a sticky product needs | Raise the plateau: learn what the retained users do and lead new users to it |
 | Retention drops sharply in Week 1 | Onboarding or first-use experience is broken | Redesign activation flow |
 | Later cohorts are larger but retain worse | Growth is outpacing product quality | Slow growth; fix retention before scaling |
 
@@ -157,19 +157,15 @@ Dave McClure's Pirate Metrics framework maps cleanly to lean startup stages:
 
 | Metric | Formula | Good Benchmark |
 |--------|---------|----------------|
-| Day 1 / Day 7 / Day 30 retention | Active on Day N / Cohort size | Varies by category (see below) |
-| Weekly active / Monthly active ratio | WAU / MAU | 25%+ is healthy |
+| Day 1 / Day 7 / Day 30 retention | Active on Day N / Cohort size | Your own earlier cohorts (see below) |
+| Daily active / Monthly active ratio | DAU / MAU | 20%+ indicates a habit |
 | Churn rate | Users lost / Total users per period | Under 5% monthly for SaaS |
 
-**Retention benchmarks by category:**
+**Judging retention:** Compare each cohort with your own earlier cohorts, and look for a curve that flattens instead of falling to zero. Rates differ too much between categories, and between definitions of "active", for one table to fit your product. One dated reference point shows how low normal can be:
 
 | Category | Day 1 | Day 7 | Day 30 |
 |----------|-------|-------|--------|
-| Social/messaging | 50-70% | 30-50% | 20-35% |
-| E-commerce | 25-40% | 10-20% | 5-15% |
-| SaaS (B2B) | 80-95% | 70-85% | 60-80% |
-| Mobile gaming | 35-50% | 15-25% | 5-15% |
-| Productivity tools | 40-60% | 25-40% | 15-30% |
+| Mobile gaming (2025 median; top quarter) | 22%; 30% | 4%; 6-7% | 0.7-0.8%; 1.6-1.8% |
 
 ### Revenue
 
@@ -178,7 +174,7 @@ Dave McClure's Pirate Metrics framework maps cleanly to lean startup stages:
 | Metric | Formula | Good Benchmark |
 |--------|---------|----------------|
 | Average revenue per user (ARPU) | Total revenue / Active users | Depends on pricing model |
-| Lifetime value (LTV) | ARPU multiplied by average lifespan | 3x+ CAC |
+| Lifetime value (LTV) | ARPU multiplied by gross margin % and average lifespan | 3x+ CAC |
 | Conversion to paid | Paid users / Total active users | 2-5% freemium; 15-30% free trial |
 | Net revenue retention | (Starting MRR + expansion - contraction - churn) / Starting MRR | 100%+ for B2B SaaS |
 

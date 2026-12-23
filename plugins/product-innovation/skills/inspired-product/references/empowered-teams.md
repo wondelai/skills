@@ -133,7 +133,7 @@ Every empowered product team has three essential roles:
 **Optimal team size:** 5-10 people (1 PM, 1 designer, 3-8 engineers).
 
 **Why small:**
-- Communication overhead grows exponentially with team size
+- Communication overhead grows roughly with the square of team size (5 people have 10 pairs to keep in sync; 10 people have 45)
 - Small teams move faster and make decisions more quickly
 - Accountability is clearer in small groups
 - Trust develops more naturally in small teams

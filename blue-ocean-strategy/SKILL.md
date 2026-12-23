@@ -1,10 +1,10 @@
 ---
 name: blue-ocean-strategy
-description: 'Create uncontested market space using value innovation instead of competing head-to-head. Use when the user mentions "blue ocean", "red ocean", "strategy canvas", "ERRC framework", "value innovation", "non-customers", "buyer utility map", "the market is too crowded", "how do we stand out", or "escape the price war". Also trigger when exploring a new market category, or finding underserved or non-customers. Covers the Four Actions Framework, Six Paths, buyer utility map, and value-cost trade-offs. For real strategy formulation and bad-strategy detection, see good-strategy-bad-strategy. For tech adoption strategy, see crossing-the-chasm. For product positioning, see obviously-awesome.'
+description: 'Find new market space instead of fighting rivals on price: decide what to cut, add and charge, and win people who buy from nobody today. Use for "our market is too crowded", "everyone offers the same thing", "stuck in a price war". To position an existing product, use obviously-awesome.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # Blue Ocean Strategy Framework
@@ -19,7 +19,7 @@ Strategic framework for creating uncontested market space that makes the competi
 
 **Goal: 10/10.** Score a strategy by how many of the five Quick Diagnostic rows it satisfies, mapped to the bands below:
 
-- **9-10** — divergent strategy-canvas curve, eliminates AND creates factors, breaks the value-cost trade-off, converts non-customers, and delivers a 10x utility leap (all 5 rows).
+- **9-10** — divergent strategy-canvas curve, eliminates AND creates factors, breaks the value-cost trade-off, converts non-customers, and lifts at least one weak utility-map cell from 1-2 to 4-5 (all 5 rows).
 - **7-8** — value innovation is real but one gate is weak (e.g. strong divergence and cost cuts, but still chasing existing customers rather than non-customers).
 - **5-6** — differentiation without cost cuts, or cost cuts without a value leap: better than rivals on the same factors, not yet value innovation (2-3 rows).
 - **<=3** — competes on the same factors as rivals with a look-alike canvas curve: a red ocean (0-1 rows).
@@ -54,7 +54,7 @@ See [references/blue-ocean-examples.md](references/blue-ocean-examples.md) when 
 | Differentiate OR cut costs | Differentiate AND cut costs |
 | Better performance on established factors | New factors; eliminate old factors |
 
-**Example — Cirque du Soleil:** eliminated animal shows, star performers, multiple arenas (cost down); reduced thrill and humor; raised venue quality, artistic music and dance; created theme, refined environment, multiple productions. Outcome: priced above circus, costs below theater, a new market.
+**Example — Cirque du Soleil:** eliminated animal shows, star performers, multiple arenas (cost down); reduced thrill and humor; raised venue quality; created theme, refined environment, multiple productions, artistic music and dance. Outcome: priced above circus, costs below theater, a new market.
 
 See [references/value-innovation.md](references/value-innovation.md) when testing whether an idea is genuine value innovation — the Utility x Price x Cost formula with all three terms and the test questions for each.
 
@@ -71,7 +71,8 @@ See [references/value-innovation.md](references/value-innovation.md) when testin
 
 | Factor | Industry Average | Yellow Tail |
 |--------|-----------------|-------------|
-| Price, prestige, aging quality | Medium-High | LOW |
+| Price | Premium high, budget low | Above budget, well below premium |
+| Prestige, aging quality | Medium-High | LOW |
 | Vineyard legacy, complexity, range | High | LOW |
 | Easy drinking | Low | HIGH |
 | Fun/adventure, accessibility | Low | HIGH |
@@ -88,7 +89,7 @@ See [references/strategy-canvas.md](references/strategy-canvas.md) when plotting
 |--------|----------|----------|--------|
 | **Eliminate** | Which taken-for-granted factors add no buyer value? | Cirque: animals, stars; Southwest: meals, seat assignments; IKEA: sales staff, assembly | Cost down; friction removed |
 | **Reduce** | What can go well below industry standard? | Yellow Tail: prestige, complexity; Salesforce v1: customization | Cost down; over-serving stops |
-| **Raise** | What should go well above industry standard? | Cirque: artistic value; Dyson: suction, design; Apple: UX | Value up; hard to match |
+| **Raise** | What should go well above industry standard? | Cirque: unique venue; Dyson: suction, design; Apple: UX | Value up; hard to match |
 | **Create** | What has the industry never offered? | Netflix: unlimited streaming, no late fees; Uber: live tracking, cashless payment | New demand; attracts non-customers |
 
 **Ethical boundary:** Don't eliminate factors buyers truly value (especially safety or accessibility) — test assumptions before cutting.
@@ -117,8 +118,8 @@ See [references/six-paths.md](references/six-paths.md) when hunting for opportun
 | Tier | Who they are | Opportunity | Example |
 |------|--------------|-------------|---------|
 | **1. Soon-to-be** | Edge of your market, minimally using, ready to jump ship | Small shifts win them over | Pret A Manger: professionals who wanted fast AND healthy |
-| **2. Refusing** | Considered the industry and consciously rejected it | Remove the barrier behind the refusal | JCDecaux: cities refused outdoor ads until bus shelters came free |
-| **3. Unexplored** | Distant markets that never considered you an option | Reframe the offering for their needs | Callaway Big Bertha: beginners and occasional golfers |
+| **2. Refusing** | Considered the industry and consciously rejected it | Remove the barrier behind the refusal | JCDecaux: companies refused billboards seen only in passing; ads on bus shelters reach people who wait |
+| **3. Unexplored** | Distant markets that never considered you an option | Reframe the offering for their needs | Nintendo Wii: families and seniors who never considered a console |
 
 **Process:** map all three tiers → find commonalities across tiers → identify what would unlock massive demand → build the offering to convert them.
 
@@ -145,7 +146,7 @@ See [references/sequence.md](references/sequence.md) when validating an idea gat
 |---------|-------------|------|
 | **Competing on the same factors** | Stuck in the red ocean | Use ERRC to eliminate and create factors |
 | **Differentiation without cost focus** | Not value innovation | Eliminate/reduce while raising/creating |
-| **Incrementalism** | No leap in value | Aim for 10x improvement on key factors |
+| **Incrementalism** | No leap in value | Target the utility-map cells buyers rate 1-2, not the ones already at 3-4 |
 | **Imitating competitors** | Red ocean thinking | Look across the six paths for alternatives |
 | **Ignoring adoption** | Great idea, no execution | Plan for adoption hurdles upfront |
 
@@ -157,7 +158,7 @@ See [references/sequence.md](references/sequence.md) when validating an idea gat
 | Are we eliminating AND creating? | Not value innovation | Use all four actions |
 | Are we breaking the value-cost trade-off? | Traditional competition | Identify over-served factors to cut |
 | Are we converting non-customers? | Fighting for existing share | Map the three tiers of non-customers |
-| Is there a leap in buyer utility? | Incremental improvement | Aim for 10x on key utility levers |
+| Is there a leap in buyer utility (at least one utility-map cell goes from 1-2 to 4-5)? | Incremental improvement | Fill in the buyer utility map in references/sequence.md and redesign for its weakest cells |
 
 ## Further Reading
 

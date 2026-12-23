@@ -1,10 +1,10 @@
 ---
 name: working-with-legacy-code
-description: 'Safely change and test untested codebases using Feathers'' "Working Effectively with Legacy Code". Use when the user mentions "legacy code", "no tests", "untested codebase", "how do I test this", "seams", "characterization tests", "golden master", "sprout method", "afraid to change this code", "monster method", "dependency breaking", or "inherited a messy codebase". Also trigger when changing code without tests safely, getting a class under test when constructors, statics, or singletons block it, adding features to tangled modules, or planning incremental test coverage for an old codebase. Covers the legacy-code change algorithm, seams, characterization tests, sprout/wrap, and dependency-breaking techniques. For refactoring code that already has tests, see refactoring-patterns. For day-to-day code quality, see clean-code.'
+description: 'Change code that has no tests without breaking it: pin what it does now, isolate its dependencies, then edit. Use for "legacy code", "no tests", "afraid to touch this", or "how do I test this class". For restructuring code that already has tests, see refactoring-patterns.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Working Effectively with Legacy Code
@@ -17,7 +17,7 @@ A field manual for changing code that has no tests, distilled from Michael C. Fe
 
 ## Scoring
 
-**Goal: 10/10.** Rate changes to untested code 0-10 against the principles below. Report the current score and the specific steps needed to reach 10/10.
+**Goal: 10/10.** Score a change by how many of the eight [Quick Diagnostic](#quick-diagnostic) rows pass: `score = round(passed / 8 × 10)`. Report the score, the failed rows, and the specific steps needed to reach 10/10. Bands:
 
 - **9-10:** Change points covered by characterization tests before any edit; behavior changes and refactoring shipped as separate verified steps; dependencies broken with the least invasive technique
 - **7-8:** Tests at most change points, but occasional mixed refactor-plus-behavior commits or heavier dependency surgery than needed
@@ -139,7 +139,7 @@ See [references/characterization-tests.md](references/characterization-tests.md)
 | Context | Application | Example |
 |---------|-------------|---------|
 | Constructor opens a DB connection | Parameterize Constructor | `def __init__(self, conn=None): self.conn = conn or connect()` |
-| Static `Billing.charge()` called everywhere | Introduce Instance Delegator | Instance `charge()` delegates to the static; tests override it |
+| Static `Billing.charge()` called everywhere | Introduce Instance Delegator | Instance `chargeInstance()` delegates to the static; tests override it |
 | 900-line method hoarding locals | Break Out Method Object | `new RateCalculation(order, rates).run()` — locals become fields |
 
 See [references/dependency-breaking.md](references/dependency-breaking.md) when a specific blocker stops instantiation or sensing — before/after code for each technique plus a decision table mapping blockers to the right move.

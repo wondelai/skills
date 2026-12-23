@@ -204,28 +204,6 @@ If your annual retention rate improves from 80% to 90%, your average customer li
 | Community | Peer connections, shared learning, belonging | Creates social switching costs |
 | Success milestones | Celebrate customer achievements visibly | Reinforces value received |
 
-## Exercises
-
-### Exercise 1: LTV Calculation
-
-Calculate your LTV using the appropriate formula for your business model. Then calculate it by segment (channel, product tier, persona). Where are your most valuable customers coming from? What do they have in common?
-
-### Exercise 2: Ascension Model Design
-
-Map your current product/service ladder. Then design the ideal 4-tier ascension model. What would your Entry, Core, Premium, and Ultra-Premium tiers look like? What would trigger a customer to move from one tier to the next?
-
-### Exercise 3: Pricing Audit
-
-Review your current pricing against the "When to Raise Prices" signals. How many signals apply to your business? If two or more apply, plan a price increase and draft the communication using the framework.
-
-### Exercise 4: Reactivation Campaign
-
-Identify all customers who have been inactive for 30+ days. Create a 5-email reactivation sequence using the templates. Launch it this month and track the win-back rate.
-
-### Exercise 5: Retention Rate Calculation
-
-Calculate your current annual retention rate. Use the Retention Equation table to see how much LTV would improve if you increased retention by 5% and 10%. Identify the top three retention tactics from the table that you could implement this quarter.
-
 ## Checklist: Lifetime Value Complete
 
 - [ ] LTV is calculated using the appropriate formula for your business model

@@ -39,12 +39,12 @@ Cirque du Soleil blended circus arts with theater and dance, targeting adults an
 |--------|---------|
 | **Eliminate** | Animal shows, star performers, aisle concession sales, multiple show arenas |
 | **Reduce** | Fun and humor (less slapstick), thrill and danger |
-| **Raise** | Unique venue atmosphere, artistic music and dance |
-| **Create** | Theme-based storylines, refined watching environment, multiple distinct productions, artistic choreography |
+| **Raise** | Unique venue |
+| **Create** | Theme, refined watching environment, multiple productions, artistic music and dance |
 
 ### Results
 
-- Revenue exceeded Ringling Bros. within 20 years of founding
+- Reached in under 20 years a revenue level that took Ringling Bros. over 100 years
 - Ticket prices 2-3x higher than traditional circus
 - Operates in over 60 countries
 - Lower cost structure (no animals, no star performer salaries)
@@ -78,13 +78,13 @@ Casella Wines (Australia) launched Yellow Tail as a simple, fun, easy-to-drink w
 |--------|---------|
 | **Eliminate** | Enological terminology, aging qualities, prestige marketing |
 | **Reduce** | Wine complexity, vineyard prestige, wine range (started with two: red and white) |
-| **Raise** | Easy drinking, retail store involvement, fun and adventure in branding |
+| **Raise** | Price versus budget wines, easy drinking, retail store involvement, fun and adventure in branding |
 | **Create** | Sweet, fruity taste profile accessible to non-wine-drinkers; kangaroo branding with bold colors; simplified selection |
 
 ### Results
 
 - Became the fastest-growing wine brand in U.S. history
-- Reached 6.5 million cases within two years
+- U.S. sales grew by more than 3 million cases from 2002 to 2003
 - Became the number-one imported wine in the U.S. by volume
 - Created new demand from beer and cocktail drinkers
 
@@ -161,7 +161,8 @@ Southwest Airlines competed against car travel, not other airlines. They offered
 
 ### Results
 
-- Consistently profitable every year for over 45 consecutive years
+- Profitable for 47 consecutive years, until the 2020 pandemic loss
+- Kept open seating until January 2026, when it moved to assigned seats: the grid above is the original move, not the current airline
 - Became the largest domestic carrier in the U.S. by passengers
 - Stock ticker: LUV (reflecting their culture)
 - Spawned imitators worldwide (Ryanair, EasyJet, AirAsia)
@@ -176,7 +177,7 @@ Your real competitor may not be who you think. Southwest did not try to beat Uni
 
 ### Industry Context
 
-In the late 1990s, video rental was dominated by Blockbuster with over 9,000 physical stores. Customers drove to stores, browsed shelves, rented physical media, and faced late fees if they forgot to return on time.
+In the late 1990s, video rental was dominated by Blockbuster, which peaked at about 9,000 stores in 2004. Customers drove to stores, browsed shelves, rented physical media, and faced late fees if they forgot to return on time.
 
 ### Red Ocean Conditions
 
@@ -212,7 +213,7 @@ Netflix launched DVD-by-mail with no late fees and a subscription model, then pi
 ### Results
 
 - Blockbuster filed for bankruptcy in 2010
-- Over 230 million subscribers worldwide by 2023
+- Passed 325 million paid memberships in the fourth quarter of 2025
 - Fundamentally changed how entertainment is produced and consumed
 - Created the "streaming wars" category
 
@@ -289,7 +290,7 @@ Curves created women-only fitness centers with a simple 30-minute circuit traini
 
 ### Results
 
-- Grew to over 10,000 locations worldwide
+- Grew to over 10,000 locations worldwide by 2006, then shrank sharply (U.S. locations fell by about a third by the end of 2009). Fast growth alone does not show that a blue ocean will last; see the imitation barriers in implementation.md
 - Became the largest fitness franchise in the world by location count
 - Attracted women who had never joined a gym before
 - Average location: 1,500 square feet (vs. 35,000+ for traditional gyms)
@@ -329,7 +330,7 @@ Apple's iTunes Store offered legal music downloads at $0.99 per song with a simp
 ### Results
 
 - Sold 1 million songs in the first week
-- Became the world's largest music retailer by 2008
+- Became the largest music retailer in the U.S. in 2008
 - Sold over 25 billion songs
 - Gave the music industry a viable digital business model
 

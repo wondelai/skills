@@ -39,7 +39,7 @@ The behavior itself is temporary — you attend a rally, you visit a store, you 
 | **Digital artifacts** | Permanent | High online | "Sent from my iPhone," GitHub contribution graph |
 | **Environmental marks** | Variable | High in specific contexts | Bumper stickers, yard signs, window decals |
 | **Social artifacts** | Variable | Medium | Profile badges, LinkedIn certifications |
-| **Output branding** | Per-use | High per interaction | "Made with Canva," "Powered by Shopify" |
+| **Output branding** | Per-use | High per interaction | "Powered by Calendly," "Powered by Shopify" |
 
 ### Designing for Behavioral Residue
 
@@ -63,11 +63,11 @@ The behavior itself is temporary — you attend a rally, you visit a store, you 
 
 ## The Apple Logo Story: Designing for the Observer
 
-One of the most instructive examples of Public design is Apple's decision about the MacBook logo orientation.
+One of the most instructive examples of Public design is Apple's decision about the orientation of the logo on its laptops.
 
 ### The Decision
 
-In the early days of laptops, the Apple logo on the MacBook lid was oriented so that it appeared right-side-up to the user when they opened the laptop. This meant that when the laptop was open and in use, the logo appeared upside-down to everyone looking at it.
+In the early days of laptops, the Apple logo on the lid was oriented so that it appeared right-side-up to the user when they opened the laptop. This meant that when the laptop was open and in use, the logo appeared upside-down to everyone looking at it.
 
 Apple made a deliberate decision to flip the logo. The current design shows the Apple logo right-side-up to observers — the people in the coffee shop, the meeting room, the library — rather than to the user.
 
@@ -101,12 +101,12 @@ The most powerful form of Public design is a product that advertises itself simp
 | Product | Self-Advertising Mechanism | Exposure Per Use |
 |---------|--------------------------|-----------------|
 | **Hotmail** | "Get your free email at Hotmail" in every email signature | Every email recipient |
-| **iPhone** | "Sent from my iPhone" default signature | Every email/text recipient |
+| **iPhone** | "Sent from my iPhone" default signature | Every email recipient |
 | **Apple products** | Distinctive white earbuds, glowing logo | Everyone in visual range |
 | **Beats headphones** | Large, colorful, distinctive design | Everyone in visual range |
 | **Tesla** | Distinctive design, no exhaust, door handles | Every driver and pedestrian nearby |
 | **Zoom** | Watermark on free tier, "Zoom Meeting" in calendar | Every meeting participant |
-| **Canva** | "Made with Canva" on free-tier designs | Every viewer of the design |
+| **Shopify** | "Powered by Shopify" in the default store footer | Every visitor to the store |
 
 ### Designing Self-Advertising Features
 
@@ -133,7 +133,7 @@ The Livestrong yellow wristband is one of the most successful examples of the Pu
 
 ### What They Did
 
-In 2004, Nike and the Lance Armstrong Foundation launched a simple yellow silicone wristband for $1 to raise money for cancer research. The initial goal was to sell 5 million. They sold 85 million.
+In 2004, Nike and the Lance Armstrong Foundation launched a simple yellow silicone wristband for $1 to raise money for people affected by cancer. The initial goal was to sell 5 million. They sold 85 million.
 
 ### Why It Worked (Public Principle Analysis)
 
@@ -145,7 +145,7 @@ In 2004, Nike and the Lance Armstrong Foundation launched a simple yellow silico
 
 **Social proof cascade:** As more people wore them, more people wanted them. Visibility created demand, which created more visibility. The cycle was self-reinforcing.
 
-**Identity signaling:** Wearing the wristband said "I care about cancer research" — a positive identity signal. It was social currency expressed through a public artifact.
+**Identity signaling:** Wearing the wristband said "I support people with cancer" — a positive identity signal. It was social currency expressed through a public artifact.
 
 ### Key Design Elements
 
@@ -161,14 +161,16 @@ In 2004, Nike and the Lance Armstrong Foundation launched a simple yellow silico
 
 A systematic approach to designing products and features for public visibility.
 
-### Principle 1: Default to Visible
+### Principle 1: Brand Outputs by Default, People by Choice
 
-| Decision | Invisible Option | Visible Option | Choose |
+The product's own branding can be visible by default. Anything about the *user* starts private and goes public when they choose it, with sharing one tap away. Under GDPR Article 25(2) that is a legal requirement for personal data in the EU, not just good manners.
+
+| Decision | Invisible Option | Visible Option | Default |
 |----------|-----------------|----------------|--------|
-| User achievements | Private profile | Public profile with opt-out | Visible |
 | Product outputs | Unbranded | Branded with opt-out | Visible |
-| Usage status | Hidden | "Currently using [product]" | Visible |
-| Milestones | Internal notification | Shareable card | Visible |
+| User achievements | Private profile | Public profile | Private; ask at the moment of pride |
+| Usage status | Hidden | "Currently using [product]" | Hidden; user turns it on |
+| Milestones | Internal notification | Shareable card | Card ready, user taps to share |
 
 ### Principle 2: Design for the Bystander
 

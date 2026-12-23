@@ -4,7 +4,7 @@ The reward phase is what keeps users coming back. Predictable rewards lose power
 
 ## The Science of Variable Rewards
 
-**Key insight:** Dopamine is released in anticipation of reward, not upon receiving it. The brain craves the hunt, not the prize.
+**Key insight:** Dopamine neurons respond to prediction error. A reward better than expected raises their activity, a fully expected one leaves it at baseline, and a missing one lowers it. Uncertain rewards keep producing errors; predictable ones stop.
 
 **The slot machine effect:** Variable ratio reinforcement (uncertain outcomes) creates the strongest behavioral response.
 
@@ -30,7 +30,7 @@ Reward after random number of actions.
 
 **Behavior pattern:** High, steady response rate—most powerful for sustained behavior
 **Example:** Slot machines, social media likes
-**Product use:** Feed refresh, message notifications, loot boxes
+**Product use:** Feed refresh, message notifications
 
 ### Fixed Interval
 
@@ -109,7 +109,7 @@ The search for resources—information, money, or material possessions.
 | Email | Important messages | Unknown when/what arrives |
 
 **Design patterns:**
-- Infinite scroll (always more to discover)
+- Varied feed with a natural stopping point (an end-of-feed marker)
 - Variable content feeds
 - Deals and limited offers
 - Personalized recommendations with surprises

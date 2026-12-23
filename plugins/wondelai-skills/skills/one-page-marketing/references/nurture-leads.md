@@ -14,17 +14,7 @@ People buy from businesses they know, like, and trust. Nurturing accelerates thi
 
 ### The Follow-Up Fortune
 
-Research consistently shows that most sales happen after multiple contacts:
-
-| Number of Contacts | Percentage of Sales |
-|-------------------|-------------------|
-| 1st contact | 2% |
-| 2nd contact | 3% |
-| 3rd contact | 5% |
-| 4th contact | 10% |
-| 5th-12th contact | 80% |
-
-Yet 48% of salespeople never follow up after the first contact, and 90% give up after the fourth. A systematic nurture process ensures you never drop the ball on follow-up.
+Few leads are ready to buy at first contact, and many sellers stop after one or two attempts. A systematic nurture process keeps you present until the lead buys, declines, or opts out. To find your own number, record how many contacts preceded each closed sale. Don't quote the popular "80% of sales happen after the 5th contact" table: at best it goes back to a 1942 survey of fewer than 40 people.
 
 ## Email Sequence Templates
 
@@ -161,7 +151,7 @@ Here is how multiple channels work together for a single lead over 14 days:
 | Day 5 | Email | Case study email |
 | Day 5 | Retargeting | Ad featuring the case study result |
 | Day 7 | Email | Education email |
-| Day 7 | SMS | "Hey [Name], did you have a chance to check out [lead magnet]? Reply with any questions!" |
+| Day 7 | SMS (only with prior consent to texts) | "Hey [Name], did you have a chance to check out [lead magnet]? Reply with any questions!" |
 | Day 10 | Email | Address #1 objection |
 | Day 12 | Email | Soft offer or invitation |
 | Day 14 | Retargeting | Ad with offer/CTA |
@@ -202,7 +192,7 @@ Automation makes nurture scalable without sacrificing personalization. Here are 
 | Welcome sequence | Lead opts in | Send 5-7 email welcome series |
 | Lead scoring update | Email open, click, page visit | Update lead score in CRM |
 | Hot lead alert | Lead score exceeds threshold | Notify sales team for personal follow-up |
-| Re-engagement | No opens in 30 days | Send "We miss you" sequence (3 emails) |
+| Re-engagement | No click, reply, or purchase in 30 days | Send "We miss you" sequence (3 emails) |
 | Behavior-triggered content | Visits specific page | Send relevant case study or resource |
 | Post-purchase | Customer makes purchase | Move to customer nurture track |
 | Anniversary/milestone | Date-based trigger | Send personalized celebration or check-in |
@@ -213,29 +203,7 @@ Automation makes nurture scalable without sacrificing personalization. Here are 
 - **Always have an exit.** Every automated sequence should have conditions to stop — for example, stop the nurture sequence if the lead becomes a customer.
 - **Monitor performance.** Review open rates, click rates, and unsubscribe rates monthly. Declining metrics signal content fatigue.
 - **Personalize meaningfully.** Use first name, reference their lead magnet, mention their industry or role. Avoid fake personalization that feels creepy.
-- **Test subject lines.** The subject line determines whether the email gets opened. A/B test every subject line when your list is large enough (100+ per variant).
-
-## Exercises
-
-### Exercise 1: Welcome Sequence Draft
-
-Write your 6-email welcome sequence using the template above. Include actual subject lines, opening lines, and key content for each email. Send it to yourself and read it as if you were a new lead.
-
-### Exercise 2: Content Calendar
-
-Create a 4-week email calendar using the sample monthly calendar as a template. Fill in actual topics relevant to your target market. Schedule it in your email platform.
-
-### Exercise 3: Multi-Channel Mapping
-
-Map your current nurture channels. Which channels are you using? Which are you missing? Pick one new channel to add this month and define how it integrates with email.
-
-### Exercise 4: Segmentation Audit
-
-Look at your current email list. How is it segmented? If it is not segmented at all, identify the three most impactful segments you could create this week and set them up.
-
-### Exercise 5: Automation Setup
-
-If you have no automation, set up your welcome sequence this week. If you already have a welcome sequence, identify the next highest-impact automation from the Essential Automations table and implement it.
+- **Test subject lines.** The subject line determines whether the email gets opened. Judge A/B tests by clicks, because Apple Mail Privacy Protection inflates opens, and only test when the list is big enough: from a 3% click rate, detecting a rise to 4.5% takes about 2,500 recipients per variant.
 
 ## Checklist: Lead Nurture Complete
 

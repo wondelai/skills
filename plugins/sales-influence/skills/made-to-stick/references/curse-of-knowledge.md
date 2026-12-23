@@ -120,7 +120,7 @@ Use this checklist to audit any piece of communication:
 
 4. **The Abstraction Audit:** Highlight every abstract noun (efficiency, optimization, transformation, alignment). Each one is a potential curse symptom.
 
-5. **The Mom Test:** Could your mother (or any non-expert) understand this? If you hesitate, the answer is no.
+5. **The Outsider Test:** Could someone outside your field understand this? If you hesitate, the answer is no.
 
 ### Self-Diagnosis Exercise
 
@@ -211,7 +211,7 @@ Marketers inherit the curse from the product team and add their own layer. They 
 - Campaign messaging that sounds impressive but communicates nothing specific
 - Social media content that performs well internally but poorly externally
 
-**Fix:** Run every piece of external copy through the "Mom Test." If your mother cannot explain what you sell after reading your homepage, rewrite it.
+**Fix:** Run every piece of external copy through the Outsider Test. If someone outside your field cannot explain what you sell after reading your homepage, rewrite it.
 
 ### Sales
 

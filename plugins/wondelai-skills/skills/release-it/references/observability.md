@@ -95,8 +95,8 @@ Total: 412ms
 - Extract trace context from all incoming requests
 - Create a new span for each significant operation (service call, database query, cache lookup)
 - Annotate spans with relevant metadata (query, parameters, result count)
-- Use sampling in production (1-10% of requests) to manage cost and volume
-- Always trace errors at 100% (do not sample error traces)
+- Sample in production with tail-based sampling in the collector: keep every error and slow trace, plus 1-10% of the rest
+- Head sampling is cheaper but decides before the outcome is known, so it cannot keep every error
 
 ---
 
@@ -120,7 +120,7 @@ GET /health
 A deep health check verifies that the instance can actually serve requests by checking connectivity to all critical dependencies.
 
 ```
-GET /health/ready
+GET /health/deep
 200 OK {
   "status": "ready",
   "checks": {
@@ -142,7 +142,9 @@ GET /health/ready
 }
 ```
 
-**Use for:** Readiness probes (can this instance serve traffic?). If this fails, the load balancer should stop routing traffic to this instance -- but should not restart it (the problem might be a downstream dependency, not this process).
+**Use for:** Dashboards, alerts, and deploy gates. Never use it for liveness: restarting the process does not fix a dependency.
+
+**Be careful using it for readiness.** When a shared dependency goes down, every instance fails at once and the load balancer has nowhere to send requests that a cache or fallback could still serve. Fail readiness only for problems this instance has and its peers do not, or configure the load balancer to fail open.
 
 ### Health Check Design Rules
 
@@ -150,8 +152,8 @@ GET /health/ready
 |------|-----------|
 | **Shallow checks should be fast (<100ms)** | Frequent liveness checks should not consume significant resources |
 | **Deep checks should have their own timeout** | A hanging dependency check should not make the health endpoint hang |
-| **Do not cache health check results** | Health checks must reflect current state, not cached state |
-| **Separate liveness from readiness** | A process can be alive but not ready (warming up, dependency down) |
+| **Expire cached deep-check results within seconds** | A stale "healthy" hides a failure |
+| **Separate liveness from readiness** | A process can be alive but not ready (warming up, draining connections) |
 | **Include version information** | Helps verify deployment status: `"version": "2.3.1", "commit": "abc123"` |
 | **Rate-limit deep checks** | Running deep checks every second can stress dependencies |
 
@@ -278,6 +280,18 @@ Cause-based alerts generate noise. CPU can be at 90% and users are fine. CPU can
 | **Critical** | Users actively impacted; error budget burning fast | Page on-call immediately | Error rate > 5% for 5 minutes |
 | **Warning** | Approaching threshold; action needed soon | Notify team during business hours | Error budget burn rate 2x normal |
 | **Info** | Notable but not actionable | Log and dashboard only | Deployment completed; circuit breaker tripped and recovered |
+
+### Burn-Rate Alerts
+
+Burn rate is the current error rate divided by the error budget. At 1 the budget lasts exactly the SLO window. For a 99.9% SLO over 30 days:
+
+| Severity | Long window | Short window | Burn rate | Error rate at 99.9% |
+|----------|-------------|--------------|-----------|---------------------|
+| Page | 1 hour | 5 minutes | 14.4 | 1.44% |
+| Page | 6 hours | 30 minutes | 6 | 0.6% |
+| Ticket | 3 days | 6 hours | 1 | 0.1% |
+
+Fire only when both windows are above the rate: the long one shows that it matters, the short one that it is still happening, so the alert clears soon after recovery.
 
 ### Alerting Anti-Patterns
 

@@ -44,7 +44,7 @@ Experiments are the engine of learning in Lean UX. The right experiment answers 
 
 ### 2. Clickable Prototypes
 
-**What it is:** Interactive mockups built in tools like Figma, Sketch, or InVision. Users click through a realistic-looking interface, but no backend logic exists.
+**What it is:** Interactive mockups built in tools like Figma, Sketch, or Framer. Users click through a realistic-looking interface, but no backend logic exists.
 
 **Best for:** Usability testing, flow validation, stakeholder buy-in, developer communication.
 
@@ -109,7 +109,7 @@ Experiments are the engine of learning in Lean UX. The right experiment answers 
 **When NOT to use:**
 - The hypothesis is about system performance or response time
 - Manual operation cannot replicate the technology's speed
-- Ethical issues arise from deception (always disclose if legally required)
+- Ethical issues arise from deception (tell participants afterwards that a person did the work, and beforehand if they share sensitive data)
 
 **Example:** A "smart" scheduling assistant that appears to use AI but is actually a team member reading requests and sending calendar invites manually.
 
@@ -156,7 +156,7 @@ Experiments are the engine of learning in Lean UX. The right experiment answers 
 - You need high-confidence evidence to justify a significant investment
 
 **When NOT to use:**
-- Traffic is too low for statistical significance (fewer than 1,000 users per variant)
+- Traffic is too low to reach the calculated sample size (see [The 5-User Rule](#the-5-user-rule)) within about 4 weeks
 - The concept is entirely new (test with prototypes first)
 - The change is too small to produce a detectable effect
 
@@ -205,7 +205,7 @@ Experimenter: _______________
 HYPOTHESIS
 We believe _______________
 will happen if _______________
-achieves _______________
+attains _______________
 with _______________.
 
 EXPERIMENT TYPE
@@ -253,7 +253,7 @@ A minimum viable test (MVT) is the simplest possible experiment that can answer 
 | "Do people understand our value proposition?" | Show landing page to 5 people, ask them to explain it back | 2 hours | Free |
 | "Will users find this navigation intuitive?" | Card sort with 10 users using index cards | 3 hours | Free |
 | "Is this onboarding flow clear?" | Clickable prototype with 5 users | 2 days | Free |
-| "Do users prefer layout A or B?" | First-click test on UsabilityHub | 4 hours | $50-100 |
+| "Do users prefer layout A or B?" | First-click test on Lyssna | 4 hours | $50-100 |
 | "Will users pay for this feature?" | Add pricing page with "buy" button that leads to waitlist | 1 day | $50 for ads |
 | "Is this workflow faster than the current one?" | Time-on-task comparison: 5 users on old flow, 5 on prototype | 1 day | Free |
 
@@ -263,7 +263,7 @@ Jakob Nielsen's research shows that 5 users uncover approximately 85% of usabili
 
 - **5 users** for qualitative usability tests (prototype tests, task analysis)
 - **20+ users** for quantitative surveys or preference tests
-- **1,000+ users per variant** for statistically significant A/B tests
+- **A calculated sample per variant** for A/B tests: n ≈ 16 × p × (1 − p) / d², where p is the baseline rate and d is the smallest absolute change worth detecting (80% power, 5% significance). To detect 10% → 12% you need about 3,600 users per variant; 5% → 5.5% needs about 30,000. Fix n before the test starts and do not stop early
 
 Do not over-recruit for qualitative tests. Five users, tested quickly, are better than 50 users tested slowly.
 
@@ -294,7 +294,7 @@ A mature Lean UX team runs experiments every week. Here is a sample cadence:
 |---------|-------|------------|
 | Leading questions | Facilitator hints at the "right" answer | Use neutral prompts: "What would you do next?" not "Would you click here?" |
 | Confirmation bias | Team sees only evidence that supports their idea | Assign a devil's advocate; review raw data before discussing |
-| Too few participants | Results are unreliable | Minimum 5 for qualitative, 1,000+ per variant for A/B |
+| Too few participants | Results are unreliable | Minimum 5 for qualitative; calculate the sample for A/B |
 | No success criteria | Any result is interpreted as success | Define thresholds before running the experiment |
 | Testing too late | Feature is already built; team is reluctant to change | Test early with low-fidelity artifacts; never skip the prototype stage |
 | Wrong audience | Testing with colleagues instead of real users | Recruit external participants matching the target persona |
@@ -309,7 +309,7 @@ Quick reference for choosing and running experiments:
 | Does the flow work? | Paper or clickable prototype | 1-2 days | 5 users |
 | Is the solution valuable? | Concierge MVP | 1-2 weeks | 5-10 users |
 | Does the "smart" feature feel right? | Wizard of Oz | 1-2 weeks | 5-10 users |
-| Which design wins? | A/B test | 2-4 weeks | 1,000+ per variant |
+| Which design wins? | A/B test | 2-4 weeks | Calculated per variant, often thousands |
 | What do users really need? | Customer interview | 1 day | 5-8 users |
 | How do users organize information? | Card sort | 3 hours | 10-15 users |
 | What do users notice first? | First-click or 5-second test | 4 hours | 20+ users |

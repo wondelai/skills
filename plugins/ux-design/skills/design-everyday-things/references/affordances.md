@@ -186,7 +186,7 @@ Use this checklist to evaluate any screen or physical product.
 
 **Before**: A three-line hamburger icon in the top corner. New users do not know it contains navigation. Engagement with secondary pages is low.
 
-**After**: A visible horizontal navigation bar with text labels for the top 4 sections, plus a "More" dropdown for the rest. Engagement with secondary pages increases by 50% or more.
+**After**: A visible horizontal navigation bar with text labels for the top 4 sections, plus a "More" dropdown for the rest. More users find the secondary pages: in an NN/g study, hiding navigation cut discoverability almost in half.
 
 **Principle applied**: Hidden affordance converted to visible affordance.
 

@@ -40,7 +40,7 @@ The betting table is a meeting that happens at the end of each cool-down period,
 - The CEO or product owner (final decision authority)
 - A senior technical person (can assess feasibility)
 - A senior designer or product strategist (can assess solution quality)
-- Optionally, one or two other senior people with relevant context
+- Optionally, one other senior person with relevant context
 
 This is not a democratic process. The betting table is small by design — 2-4 people, never more. Too many voices leads to compromise, and compromise produces mediocre bets.
 
@@ -119,8 +119,12 @@ The circuit breaker is the most important and most controversial element of the 
 
 **When not to invoke it:**
 
-- The work is 90%+ complete and needs only a few days of polish — some flexibility is reasonable
-- External dependencies (not the team's fault) caused delays — address the dependency issue separately
+Only in the rare case where both tests pass, whatever the percentage done:
+
+- Every remaining task is a true must-have that survived repeated scope cutting
+- All remaining work is downhill: no unsolved problems and no open questions
+
+Then finish it in the cool-down, and do not let that become a habit. If either test fails, the work goes back to shaping.
 
 **Common objections and responses:**
 

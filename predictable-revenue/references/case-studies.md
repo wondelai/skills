@@ -1,14 +1,13 @@
 # Predictable Revenue Case Studies
 
-These case studies illustrate how companies at different stages and in different industries have implemented the Predictable Revenue methodology. Each follows the same structure: starting state, system implemented, results, timeline, and key lessons. The final sections cover common patterns in successful implementations and failure modes.
+These case studies illustrate how companies at different stages and in different industries have implemented the Predictable Revenue methodology. Each follows the same structure: starting state, system implemented, results, timeline, and key lessons. The final sections cover common patterns in successful implementations and failure modes. Case 1 follows Aaron Ross's own published account. Cases 2-6 are illustrative: reuse the reasoning, and never cite their figures or timelines as benchmarks.
 
 ## Case Study 1: Salesforce — The Original Playbook
 
 ### Company Profile
 
 - **Company:** Salesforce.com
-- **Stage at implementation:** Post-IPO, ~$30M ARR
-- **Deal size:** $20K-$100K+ ACV
+- **Stage at implementation:** Pre-IPO growth stage (Ross's first outbound email tests date from early 2003; IPO in June 2004)
 - **Industry:** Enterprise SaaS (CRM)
 
 ### Starting State
@@ -21,7 +20,7 @@ Aaron Ross was hired to build an outbound prospecting team from scratch. He impl
 
 | Component | Details |
 |-----------|---------|
-| **Role specialization** | Created dedicated SDR team (initially called "Market Response Reps") separate from AEs |
+| **Role specialization** | Created dedicated SDR team separate from AEs |
 | **Cold Calling 2.0** | Replaced phone-based cold calling with mass personalized referral emails |
 | **ICP targeting** | Focused on specific company sizes and industries where Salesforce had proven product-market fit |
 | **Pipeline math** | Built a model connecting email volume to pipeline to revenue |
@@ -32,49 +31,40 @@ Aaron Ross was hired to build an outbound prospecting team from scratch. He impl
 | Metric | Before | After |
 |--------|--------|-------|
 | Pipeline generation | Inconsistent, AE-dependent | Predictable, SDR-driven |
-| New ARR attributed to outbound | Minimal, unmeasured | $100M+ in incremental recurring revenue |
-| SDR team size | 0 | 12+ SDRs |
-| Response rate | N/A (phone-based) | 9-15% on referral emails |
-| Pipeline predictability | Low | High (could forecast 3-6 months out) |
+| Recurring revenue attributed to outbound | Minimal, unmeasured | $100M+ incremental over a few years, by Ross's account |
+| Response rate | N/A (phone-based) | 7-12% on referral emails, by published accounts |
+| Pipeline predictability | Low | High |
 
-### Timeline
-
-| Phase | Duration |
-|-------|----------|
-| Initial concept and first SDR | Month 1-2 |
-| First results and proof of concept | Month 3-4 |
-| Expanded team to 5 SDRs | Month 5-8 |
-| Full-scale SDR organization | Month 9-18 |
-| $100M in attributable revenue | Over 3-4 years |
+Those response rates date from before the method was widely copied. Don't plan on them today.
 
 ### Key Lessons
 
-1. Separating prospecting from closing unlocked massive, repeatable growth.
-2. The referral email outperformed traditional cold calls by 5-10x.
+1. Separating prospecting from closing made growth repeatable.
+2. A short email asking for a referral got replies where a longer sales email got none (10% versus 0% in Ross's first test).
 3. Pipeline math made revenue predictable for the first time.
 4. SDRs did not need sales experience; coachability and writing skills mattered more.
-5. The system scaled linearly: more SDRs meant proportionally more pipeline.
+5. The system grew by adding SDRs, not by asking AEs to prospect harder.
 
-## Case Study 2: HubSpot — Inbound Meets Outbound
+## Case Study 2: Inbound Meets Outbound (Marketing SaaS)
 
 ### Company Profile
 
-- **Company:** HubSpot
+- **Company:** Illustrative marketing SaaS with a strong inbound engine
 - **Stage at implementation:** Growth stage, ~$50M-$100M ARR
 - **Deal size:** $5K-$30K ACV
 - **Industry:** Marketing and sales SaaS
 
 ### Starting State
 
-HubSpot built its brand on inbound marketing and had a powerful inbound lead generation engine. However, inbound alone could not sustain their growth targets. They needed to add outbound without cannibalizing or conflicting with their inbound philosophy.
+The company built its brand on inbound marketing and had a powerful inbound lead generation engine. However, inbound alone could not sustain their growth targets. They needed to add outbound without cannibalizing or conflicting with their inbound philosophy.
 
 ### System Implemented
 
 | Component | Details |
 |-----------|---------|
 | **Dual-track model** | Separate SDR team (outbound) alongside MDR team (inbound qualification) |
-| **ICP-driven outbound** | Targeted companies that fit their ideal profile but had not discovered HubSpot organically |
-| **Content-led outreach** | SDR emails referenced HubSpot content (reports, tools, blog posts) as value-add |
+| **ICP-driven outbound** | Targeted companies that fit their ideal profile but had not discovered the company organically |
+| **Content-led outreach** | SDR emails referenced the company's own content (reports, tools, blog posts) as value-add |
 | **Tight marketing-sales alignment** | Marketing provided ICP data, content assets, and trigger event intelligence to SDRs |
 | **Career path** | Clear SDR-to-AE pipeline; SDR role positioned as a launching pad |
 
@@ -82,27 +72,24 @@ HubSpot built its brand on inbound marketing and had a powerful inbound lead gen
 
 | Metric | Before (Inbound Only) | After (Inbound + Outbound) |
 |--------|----------------------|---------------------------|
-| Pipeline coverage | 2-2.5x | 3.5-4x |
-| Revenue growth rate | Strong but decelerating | Reaccelerated to 30%+ YoY |
-| New customer segments | Limited to inbound-aware companies | Expanded to companies not yet aware of HubSpot |
-| SDR headcount | 0 outbound SDRs | 40+ SDRs at scale |
+| New customer segments | Limited to inbound-aware companies | Expanded to companies not yet aware of the product |
 | Predictability | Good (inbound is somewhat seasonal) | Excellent (outbound smoothed seasonality) |
 
 ### Timeline
 
 | Phase | Duration |
 |-------|----------|
-| Pilot: 3-5 outbound SDRs | Month 1-3 |
+| Outbound SDR pilot | Month 1-3 |
 | Validated outbound model | Month 4-6 |
-| Scaled to 15+ SDRs | Month 7-12 |
-| Full outbound organization (40+) | Year 2-3 |
+| Scaled the SDR team | Month 7-12 |
+| Full outbound organization | Year 2-3 |
 
 ### Key Lessons
 
 1. Inbound and outbound are complementary, not competing.
 2. Using content in outbound emails bridges the gap between the two approaches.
 3. Having separate MDR (inbound) and SDR (outbound) teams prevented role confusion.
-4. Outbound was essential to reaching companies that would never discover HubSpot through content alone.
+4. Outbound was essential to reaching companies that would never discover the product through content alone.
 
 ## Case Study 3: DataFlow (Mid-Market SaaS)
 

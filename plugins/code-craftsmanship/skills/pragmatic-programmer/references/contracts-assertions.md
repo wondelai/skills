@@ -104,6 +104,8 @@ A postcondition defines what the function guarantees upon successful completion.
 
 **Python:**
 ```python
+from collections import Counter
+
 def sort_list(items: list) -> list:
     result = sorted(items)
 
@@ -112,7 +114,7 @@ def sort_list(items: list) -> list:
     assert all(result[i] <= result[i+1] for i in range(len(result)-1)), (
         "Result must be sorted"
     )
-    assert set(result) == set(items), "Sort must preserve elements"
+    assert Counter(result) == Counter(items), "Sort must preserve elements"
 
     return result
 ```
@@ -128,7 +130,7 @@ func Divide(a, b float64) float64 {
     result := a / b
 
     // Postcondition
-    if math.Abs(result*b - a) > 1e-10 {
+    if math.Abs(result*b-a) > 1e-9*math.Max(1, math.Abs(a)) { // relative tolerance
         panic(fmt.Sprintf("postcondition failed: %f * %f != %f", result, b, a))
     }
 
@@ -312,6 +314,7 @@ def get_day_name(day_number):
 2. **Remove assertions that are performance-critical** -- only after benchmarking proves they matter
 3. **Never remove assertions just because "they slow things down"** -- measure first
 4. **Replace expensive assertions with cheaper approximations** if performance is genuinely impacted
+5. **Check that the language keeps them** -- Python drops every `assert` under `-O`, and Java ignores `assert` unless run with `-ea`; for checks that must survive in production, raise explicitly
 
 ---
 

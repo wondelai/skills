@@ -25,6 +25,7 @@ Complete breakdown of tactical negotiation techniques from Chris Voss's "Never S
 19. [Body Language and Tone](#19-body-language-and-tone)
 20. [Dynamic Silence](#20-dynamic-silence)
 21. [Pronoun Analysis](#21-pronoun-analysis)
+22. [One-Page Prep Sheet](#22-one-page-prep-sheet)
 
 ---
 
@@ -78,7 +79,7 @@ Complete breakdown of tactical negotiation techniques from Chris Voss's "Never S
 - Show you understand even if you disagree
 
 **Example:**
-> "I understand you're under enormous pressure to deliver this quarter, and bringing in a new vendor feels like adding risk to an already difficult situation."
+> "It sounds like you're under enormous pressure to deliver this quarter, and bringing in a new vendor feels like adding risk to an already difficult situation."
 
 **Key insight:** Empathy is not agreement. You can understand their position while still advocating for your own needs.
 
@@ -129,7 +130,7 @@ Complete breakdown of tactical negotiation techniques from Chris Voss's "Never S
 3. Watch them relax as you've addressed the elephant in the room
 
 **Example:**
-> "You probably think I'm being greedy. You may feel like I haven't listened to you in the past. And it might seem like I only care about my own interests. I understand why you might feel that way, and I want to address those concerns..."
+> "You probably think I'm being greedy. You may feel like I haven't listened to you in the past. And it might seem like I only care about my own interests. Those are fair concerns, and I want to address them..."
 
 ---
 
@@ -296,7 +297,7 @@ Now you have their real concern.
 
 ## 15. Ackerman Bargaining Method
 
-Step-by-step monetary negotiation system:
+Step-by-step monetary negotiation system for the buyer, the side that pays:
 
 | Step | Action | Rationale |
 |------|--------|-----------|
@@ -307,9 +308,23 @@ Step-by-step monetary negotiation system:
 | 5 | Final offer at **100%** | Use precise number ($97,350 not $97,000) |
 | 6 | Add non-monetary item | "...and I'll include a 1-year warranty" |
 
+**Between steps 2 and 5, never bid against yourself.** Answer each reply with empathy and a calibrated "no" ("That's a generous price. How am I supposed to do that?") and wait for a counteroffer before you raise.
+
+**If you are the seller,** the ladder runs the other way: open above your target and come down in shrinking steps. A common inversion is 135% -> 115% -> 105% -> 100%.
+
 **Why precise numbers work:** Non-round numbers ($47,235 vs $47,000) feel calculated and final—as if you've truly pushed to your limit.
 
 **Why the final gift:** A small non-monetary add-on signals you're at your absolute maximum and makes it psychologically harder for them to ask for more.
+
+### Salary and raises
+
+You are the seller here, so never open below your target.
+
+1. **Ask about success first:** "What does it take to be successful here?" The answer tells you which results to bring, and it gives your manager a stake in your progress.
+2. **Let them name a number first** when you can. If pressed, give a range you can source, with your target at the low end: "Similar roles at companies this size pay $120K to $140K." Never invent the range.
+3. **Meet a low number with a question, not a counter:** "How am I supposed to accept that, given what the role covers?"
+4. **Trade non-salary terms:** bonus, title, equity, vacation, remote days, training budget, start date. A "no" on one often loosens another, including the salary.
+5. **Close with the next raise:** agree in writing on the results that earn it and the date you will review them.
 
 ---
 
@@ -333,7 +348,7 @@ Leverage is power in negotiation—often perception, not reality.
 
 **What they are:** Hidden, game-changing pieces of information that can transform a negotiation once discovered.
 
-**Assumption:** Every negotiation has approximately 3 Black Swans lurking.
+**Assumption:** Each side holds at least three Black Swans, so you have some to protect too.
 
 **Types of Black Swans:**
 - Secret constraints (their boss said no more than X)
@@ -373,10 +388,7 @@ Leverage is power in negotiation—often perception, not reality.
 
 ## 19. Body Language and Tone
 
-**The 7-38-55 Rule:**
-- 7% of meaning: Words
-- 38% of meaning: Tone
-- 55% of meaning: Body language
+**The 7-38-55 rule, used correctly:** Voss borrows it from Albert Mehrabian, whose experiments covered only feelings and attitudes, and only when words and delivery contradict each other. It does not mean words carry 7% of a message. Use it as a cue: when the words say yes and the tone says no, label the gap ("I heard you say yes, but it seems like something is holding you back").
 
 **What to watch:**
 - Incongruence between words and tone/body (signals hesitation or deception)
@@ -430,3 +442,18 @@ Leverage is power in negotiation—often perception, not reality.
 - If they use "we" heavily, they may have authority—but verify
 
 **Humanize yourself:** Use your name and their name throughout. "Look, Sarah, I really want to make this work" is more disarming than "I want to make this work."
+
+---
+
+## 22. One-Page Prep Sheet
+
+Deliver this when someone asks you to prepare a negotiation. Fill every line with their real facts and words they can say out loud; mark anything you had to guess as a question to ask. One page, no theory.
+
+1. **Target:** one specific, optimistic number or outcome. For a price, add the opening number and each step (section 15).
+2. **No deal:** what happens if they walk away (the BATNA), and the exact terms at which that is better than signing.
+3. **Their side in two or three sentences:** facts, pressures, and feelings, written so they would answer "That's right."
+4. **Accusation audit:** the three to five worst things they could say about you, each turned into an "It seems like..." or "You probably think..." line.
+5. **Calibrated questions:** three to five "How" or "What" questions, at least one aimed at people who are not in the room ("How on board is the rest of your team?").
+6. **Non-cash terms:** what they have that is cheap for them and valuable to you, and the reverse.
+7. **Their likely counters:** the two you expect most, each with the label or question you will answer with, not an argument.
+8. **Unknowns:** three guesses at what they are not telling you, and how you will test each one.

@@ -1,10 +1,10 @@
 ---
 name: ddia-systems
-description: 'Design data systems by understanding storage engines, replication, partitioning, transactions, and consistency models. Use when the user mentions "database choice", "which database should I use", "SQL or NoSQL", "replication lag", "partitioning strategy", "consistency vs availability", "stream processing", "ACID transactions", "eventual consistency", "my queries are slow at scale", or "data is inconsistent across replicas". Also trigger when choosing a datastore, designing data pipelines, or debugging distributed-system consistency issues. Covers data models, batch/stream processing, and distributed consensus. For system design, see system-design. For resilience, see release-it.'
+description: 'Choose and check how an app stores and moves data. Use for ''which database should I use'', SQL or NoSQL, stale or inconsistent reads between replicas, double bookings and other races, splitting a huge table, or syncing data to another system. Sizing the whole architecture: system-design.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Designing Data-Intensive Applications Framework
@@ -17,10 +17,11 @@ A principled approach to building reliable, scalable, and maintainable data syst
 
 ## Scoring
 
-**Goal: 10/10.** Score a data architecture by the seven Quick Diagnostic rows below: award ~1.4 points per row answered "yes" with evidence (deliberate, documented trade-off), 0 where the answer is "no" or unknown.
+**Goal: 10/10.** Score a data architecture by the seven Quick Diagnostic rows below: `score = round(rows passed / 7 × 10)`. A row passes only on a "yes" with evidence (a deliberate, documented trade-off); "no" and "unknown" both fail.
 
-- **9-10:** every domain choice -- data model, storage engine, replication, partitioning, isolation, derived-data, fault handling -- is deliberate, documented, and matched to actual read/write/consistency requirements; failover tested.
-- **5-6:** core choices made but two or three diagnostic rows fail -- e.g. default isolation level unknown, hot-key risk unhandled, or failover untested.
+- **9-10:** at most one row fails: nearly every domain choice -- data model, storage engine, replication, partitioning, isolation, derived-data, fault handling -- is deliberate, documented, and matched to actual read/write/consistency requirements; failover tested.
+- **7-8:** core choices are sound but two rows fail, e.g. failover untested and timeouts left at defaults.
+- **4-6:** three or four rows fail, e.g. default isolation level unknown and hot-key risk unhandled.
 - **<=3:** choices driven by familiarity, not requirements; ignored failure modes (replication lag, write skew, hot partitions) and accidental complexity dominate.
 
 Report the current score, which diagnostic rows failed, and the improvements needed to reach 10/10.
@@ -91,8 +92,8 @@ See [references/storage-engines.md](references/storage-engines.md) when a worklo
 | Context | Pattern | Example |
 |---------|---------|---------|
 | **Read-heavy web app** | Single-leader with read replicas | PostgreSQL primary + read replicas behind pgBouncer |
-| **Multi-region writes** | Multi-leader replication | CockroachDB or Spanner with bounded staleness |
-| **Shopping cart availability** | Leaderless with merge | DynamoDB with last-writer-wins or application-level cart merge |
+| **Multi-region writes** | Multi-leader if conflicts can be merged or a lost write is acceptable; consensus per range if not | DynamoDB global tables (default mode: last writer wins per item); CockroachDB or Spanner for strict consistency |
+| **Shopping cart availability** | Leaderless with merge | Cassandra or Riak with one entry per cart item, or a CRDT; last-writer-wins on the whole cart loses items |
 
 See [references/replication.md](references/replication.md) when choosing single/multi/leaderless or debugging stale reads -- adds lag anomalies, quorum math, conflict resolution, and CRDTs.
 
@@ -126,7 +127,7 @@ See [references/partitioning.md](references/partitioning.md) when sharding or fi
 **Key insights:**
 - Isolation levels are a spectrum: read uncommitted, read committed, snapshot isolation, serializable
 - Most databases default to read committed or snapshot isolation -- NOT serializable -- so you must understand the anomalies this permits
-- Write skew: two transactions read the same data, decide, and write different records -- no row lock prevents it
+- Write skew: two transactions read the same data, decide, and write different records -- snapshot isolation does not detect it; lock the rows the decision reads (`FOR UPDATE`), or use serializable when the decision depends on rows that do not exist yet
 - Serializable snapshot isolation (SSI) gives full serializability optimistically: no blocking, but aborts on conflict; two-phase locking blocks and deadlocks under contention
 - Distributed transactions (two-phase commit) are expensive and fragile; design around single-partition operations instead
 
@@ -134,8 +135,8 @@ See [references/partitioning.md](references/partitioning.md) when sharding or fi
 
 | Context | Pattern | Example |
 |---------|---------|---------|
-| **Account balance transfer** | Serializable transaction | `BEGIN; UPDATE accounts ... -100 WHERE id=1; UPDATE accounts ... +100 WHERE id=2; COMMIT;` |
-| **Inventory reservation** | SELECT FOR UPDATE to prevent write skew | `SELECT stock FROM items WHERE id = X FOR UPDATE` before decrementing |
+| **Account balance transfer** | One atomic transaction | `BEGIN; UPDATE accounts ... -100 WHERE id=1; UPDATE accounts ... +100 WHERE id=2; COMMIT;` |
+| **Inventory reservation** | Atomic conditional update to prevent a lost update | `UPDATE items SET stock = stock - 1 WHERE id = X AND stock > 0`, then check the affected row count |
 | **Cross-service operations** | Saga instead of distributed transaction | Charge card, reserve inventory; on failure, run compensating refund |
 
 See [references/transactions.md](references/transactions.md) when setting isolation levels or chasing a concurrency bug -- adds per-isolation anomaly tables, write-skew examples, 2PL vs SSI, and distributed-transaction pitfalls.
@@ -181,7 +182,7 @@ See [references/batch-stream.md](references/batch-stream.md) when designing a pi
 | Context | Pattern | Example |
 |---------|---------|---------|
 | **Service communication** | Timeouts + retries with backoff | `retry(max=3, backoff=exponential(base=1s, max=30s))` with jitter |
-| **Leader election** | Consensus algorithm (Raft/Paxos) | etcd or ZooKeeper for distributed locks and leader election |
+| **Leader election** | Consensus algorithm (Raft/Paxos) | etcd or ZooKeeper for leader election and locks; check a fencing token on every protected write |
 | **Graceful degradation** | Circuit breaker | Resilience4j: open circuit after 50% failures in 10-second window |
 
 See [references/fault-tolerance.md](references/fault-tolerance.md) when tuning timeouts/retries or adding consensus -- adds fault classification, timeout-tuning math, Raft/Paxos mechanics, and safety/liveness guarantees.
@@ -191,7 +192,7 @@ See [references/fault-tolerance.md](references/fault-tolerance.md) when tuning t
 | Mistake | Why It Fails | Fix |
 |---------|-------------|------|
 | **Choosing a database by popularity** | Engines have fundamentally different trade-offs | Match storage engine to actual read/write patterns |
-| **Ignoring replication lag** | Stale reads, phantom reads, lost updates | Implement read-your-writes and monotonic-read guarantees |
+| **Ignoring replication lag** | Stale reads, values that jump back in time, effects seen before causes | Implement read-your-writes and monotonic-read guarantees |
 | **Distributed transactions everywhere** | 2PC is slow, fragile; coordinator is a SPOF | Design single-partition operations; use sagas across services |
 | **Hash partitioning everything** | Destroys range query ability | Key-range partitioning for time-series; composite keys for locality |
 | **Assuming serializable isolation** | Defaults are weaker; write skew appears in production | Check the actual default; use explicit locking where needed |
@@ -214,8 +215,8 @@ See [references/fault-tolerance.md](references/fault-tolerance.md) when tuning t
 
 For the complete treatment with detailed diagrams and research references:
 
-- [*"Designing Data-Intensive Applications"*](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321?tag=wondelai00-20) by Martin Kleppmann
+- [*"Designing Data-Intensive Applications"*, 2nd edition](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1098119061?tag=wondelai00-20) by Martin Kleppmann and Chris Riccomini
 
 ## About the Author
 
-**Martin Kleppmann** is a distributed-systems researcher at the University of Cambridge and a former engineer at LinkedIn and Rapportive, known for his work on CRDTs and local-first software. His book *Designing Data-Intensive Applications* (2017) is the definitive reference for engineers building data systems, praised for making distributed-systems concepts accessible and practical.
+**Martin Kleppmann** is a distributed-systems researcher at the University of Cambridge and a former engineer at LinkedIn and Rapportive, known for his work on CRDTs and local-first software. His book *Designing Data-Intensive Applications* (2017; second edition with Chris Riccomini, 2026) is the definitive reference for engineers building data systems, praised for making distributed-systems concepts accessible and practical.

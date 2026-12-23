@@ -73,7 +73,7 @@ Reduce: Sum values
 Spark replaces MapReduce with a more general computation model based on Resilient Distributed Datasets (RDDs) and directed acyclic graphs (DAGs) of operators.
 
 **Key improvements over MapReduce:**
-- **In-memory processing:** Intermediate results stay in memory instead of being written to disk between stages
+- **In-memory processing:** Results inside a stage stay in memory and can be cached; a shuffle between stages still writes files to local disk, but not to replicated HDFS
 - **Arbitrary DAGs:** Computations can have multiple stages with various operators (map, filter, join, group, sort), not just map and reduce
 - **Lazy evaluation:** Spark builds a computation plan before executing, enabling the optimizer to eliminate unnecessary steps
 - **Iterative algorithms:** RDDs can be cached in memory and reused across iterations
@@ -148,7 +148,7 @@ Event sourcing (immutable log):
 
 | Technology | Type | Key Feature |
 |-----------|------|-------------|
-| **EventStoreDB** | Purpose-built event store | Projections, subscriptions, optimistic concurrency |
+| **KurrentDB** (formerly EventStoreDB) | Purpose-built event store | Projections, subscriptions, optimistic concurrency |
 | **Apache Kafka** | Distributed log | High throughput, log compaction, exactly-once semantics |
 | **PostgreSQL** | Relational DB as event store | ACID transactions on event writes; LISTEN/NOTIFY for subscribers |
 | **DynamoDB Streams** | Change stream | Automatic change capture from DynamoDB tables |
@@ -185,7 +185,7 @@ Application -> PostgreSQL (source of truth)
 
 | Tool | Source Databases | Sink | Key Feature |
 |------|-----------------|------|-------------|
-| **Debezium** | PostgreSQL, MySQL, MongoDB, SQL Server, Oracle | Kafka | WAL-based; exactly-once; schema registry integration |
+| **Debezium** | PostgreSQL, MySQL, MongoDB, SQL Server, Oracle | Kafka | WAL-based; at-least-once by default; schema registry integration |
 | **Maxwell** | MySQL only | Kafka, RabbitMQ, Redis | Lightweight; MySQL binlog parsing |
 | **AWS DMS** | Most databases | Kafka, S3, Redshift, DynamoDB | Managed service; heterogeneous migration |
 | **Fivetran/Airbyte** | Many sources | Data warehouses | Managed ELT platforms with CDC connectors |
@@ -202,7 +202,7 @@ Problem: If the Elasticsearch write fails after the PostgreSQL write succeeds,
 the systems are now inconsistent. Retrying may cause duplicates.
 ```
 
-**Solution:** Write to one system (PostgreSQL) and use CDC to propagate to the other. The CDC pipeline handles retries, ordering, and exactly-once delivery.
+**Solution:** Write to one system (PostgreSQL) and use CDC to propagate to the other. The CDC pipeline handles retries and per-key ordering. Delivery is at-least-once, so make the sink idempotent (upsert by primary key).
 
 ---
 
@@ -263,7 +263,7 @@ True exactly-once requires coordination between the messaging system and the pro
 | **Idempotent operations** | Design operations so that applying them multiple times has the same effect as applying once | `SET balance = 100` is idempotent; `INCREMENT balance BY 10` is not |
 | **Transactional output** | Write output and update consumer offset in a single atomic transaction | Kafka Streams: transactional producer commits output records and consumer offsets together |
 | **Deduplication** | Assign a unique ID to each message; recipient ignores messages it has already processed | Store processed message IDs in a set; check before processing |
-| **Checkpointing** | Periodically save processing state; on failure, resume from last checkpoint | Flink savepoints: snapshot operator state and input positions |
+| **Checkpointing** | Periodically save processing state; on failure, resume from last checkpoint | Flink checkpoints: automatic snapshots of operator state and input positions (savepoints are the manual kind, for upgrades) |
 
 ---
 

@@ -133,7 +133,7 @@ class TestingTransactionLog extends TransactionLog {
 }
 ```
 
-The body of the original method is unchanged except that `new` became `createDb()` — a signature-preserving, compiler-checked move. Cautions: calling overridable methods from constructors is fine in Java but a trap in C# and C++ (virtual dispatch during construction differs); in TypeScript, field initializers run before the subclass body, so prefer doing the creation lazily or passing through the constructor instead.
+The body of the original method is unchanged except that `new` became `createDb()` — a signature-preserving, compiler-checked move. Cautions: the base constructor runs before the subclass constructor body. Java, C#, and TypeScript still dispatch to the override, so an override that reads state its own class sets up sees it uninitialized (the override above is safe because it reads none; in C#, field initializers are the exception, since they run before the base constructor). C++ calls the base version during construction, so the technique doesn't work from a constructor there. In either case, create the object lazily or pass it through the constructor instead.
 
 ## Extract and Override Getter
 

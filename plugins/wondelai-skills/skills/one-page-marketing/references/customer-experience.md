@@ -122,7 +122,7 @@ Surprises should not be random — they should be triggered by specific events o
 
 ### The Service Recovery Paradox
 
-Customers who experience a problem that is resolved excellently often become more loyal than customers who never had a problem at all. This is the service recovery paradox. It means that how you handle failures is more important than avoiding all failures.
+A customer whose problem is resolved excellently can end up more satisfied than one who never had a problem. This is the service recovery paradox. Don't lean on it: a 2007 meta-analysis found the lift in satisfaction but no significant lift in repurchase intent or word of mouth. Prevent failures first, and recover well from the ones that slip through.
 
 **Service recovery framework:**
 1. **Acknowledge** the problem immediately and sincerely
@@ -182,28 +182,6 @@ A world-class experience cannot depend on individual heroics. It must be systema
 | Analytics | Customer health dashboard, usage analytics | Spot trends and at-risk accounts |
 | Automation | Workflow automation, triggered actions | Ensure nothing falls through the cracks |
 | Community | Community platform, social media groups | Build belonging and peer support |
-
-## Exercises
-
-### Exercise 1: Moments of Truth Map
-
-Map your complete customer journey from purchase to ongoing use. Identify every touchpoint. Mark the 3-5 moments of truth — the interactions that most shape perception. For each, complete the Designing Moments of Truth template.
-
-### Exercise 2: NPS Implementation
-
-If you are not measuring NPS, set it up this week. Choose your survey tool, decide when to send the survey (post-onboarding, quarterly, post-support), and create your follow-up process for each category (Promoter, Passive, Detractor).
-
-### Exercise 3: Surprise and Delight Calendar
-
-Create a 12-month surprise and delight calendar with at least one planned moment per quarter. Define the trigger, the surprise, the owner, and the budget for each.
-
-### Exercise 4: Service Recovery Playbook
-
-Document your service recovery process using the 5-step framework (Acknowledge, Apologize, Act, Add, Ask). Create specific scripts and actions for the three most common problems customers experience.
-
-### Exercise 5: Community Assessment
-
-Evaluate whether a community makes sense for your business. If yes, choose a format (online group, live sessions, annual event) and draft a launch plan. If you already have a community, assess it against the Tribe Framework elements and identify gaps.
 
 ## Checklist: Customer Experience Complete
 

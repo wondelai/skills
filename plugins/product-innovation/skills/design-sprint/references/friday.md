@@ -308,7 +308,7 @@ NEXT STEPS:
 ### Recruiting the Wrong Users
 
 **Problem:** The team tests with colleagues, friends, or people who do not match the target customer.
-**Fix:** Use a screener survey. Recruit people who match the customer profile defined on Monday. Test with strangers who have no loyalty to the team.
+**Fix:** Use a screener survey. Recruit people who match the target customer, and recheck them on Monday once the target is chosen. Test with strangers who have no loyalty to the team.
 
 ### Over-Indexing on One Participant
 

@@ -283,7 +283,7 @@ Before committing to ERRC actions, validate each decision against these criteria
 
 | Check | Pass? |
 |-------|-------|
-| Fewer than 20% of target buyers actively use this factor | |
+| Target buyers would not pay for this factor or pick a rival to keep it, even if they use it today | |
 | Removing it does not create legal/safety/compliance risk | |
 | The cost savings are quantifiable and significant | |
 | Non-customers would not be deterred by its absence | |
@@ -372,7 +372,7 @@ Teams get excited about novel features that sound innovative but address no real
 
 This is the most common mistake. Teams are willing to add but reluctant to subtract. The result is a "more for more" strategy that is not value innovation.
 
-**Fix:** Enforce a strict rule: the number of eliminate + reduce items must equal or exceed the number of raise + create items.
+**Fix:** Enforce the cost rule: estimate the cost of every item, and require the savings from eliminate + reduce to exceed the cost of raise + create. Counting items proves nothing; one large cut can fund several additions.
 
 ### Mistake 4: Treating ERRC as a One-Time Exercise
 

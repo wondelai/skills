@@ -39,7 +39,7 @@ Expect a 10-20% no-show rate even with the best recruitment process. Scheduling 
 
 ### Start with the Sprint Target
 
-The participant profile should match the customer type identified on Monday. Ask:
+Recruiting starts before Monday's map exists, so write the profile from the sprint challenge and the Decider's best guess at the target customer. On Monday evening, check the confirmed participants against the chosen target and replace anyone who no longer fits from the backup list. If the target is a rare role, settle it with the Decider before recruiting starts. Ask:
 
 - Who is the target customer for the part of the journey we are testing?
 - What demographics, behaviors, or roles define this person?

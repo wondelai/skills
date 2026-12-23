@@ -24,7 +24,7 @@ Client Reads  --> Leader OR any Follower
 | **Asynchronous** | Leader acknowledges write immediately after local write; replicates in background | Lower write latency; leader failure can lose confirmed writes; follower may be stale |
 | **Semi-synchronous** | One follower is synchronous, rest are asynchronous | Guarantees data exists on at least two nodes; practical compromise |
 
-PostgreSQL, MySQL, and MongoDB all default to asynchronous replication. This means a write that the leader confirms can be lost if the leader crashes before replicating it.
+PostgreSQL and MySQL default to asynchronous replication, so a write that the leader confirms can be lost if the leader crashes before replicating it. MongoDB confirms most writes only after a majority has them: `w: majority` has been the default since 5.0, except in some replica sets with arbiters, which fall back to `w: 1`.
 
 ### Leader Failover
 
@@ -101,7 +101,7 @@ Leader B: UPDATE users SET name = 'Alice Wang' WHERE id = 42;
 
 LWW result: One name wins (other is silently lost)
 Merge result: Not meaningful for names
-CRDT (LWW-Register): Last timestamp wins, but the conflict is detected
+CRDT (MV-Register): Keeps both values and reports the conflict (an LWW-Register silently drops one)
 Application resolution: Show user both versions, ask which is correct
 ```
 

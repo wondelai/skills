@@ -1,10 +1,10 @@
 ---
 name: web-typography
-description: 'Select, pair, and implement typefaces for web projects. Use when the user mentions "font pairing", "which typeface", "line height", "responsive typography", "web font loading", "type hierarchy", "variable fonts", "FOUT/FOIT", "typographic scale", or "the text is hard to read". Also trigger when choosing between system fonts and web fonts, optimizing font-loading performance, or designing readable long-form content. Covers readability evaluation, CSS implementation, and performance optimization. For overall UI design systems, see refactoring-ui. For dramatic typographic experiences, see top-design.'
+description: 'Choose, pair and load fonts for websites, and make text easy to read. Use for "which font should I use", font pairing, line height and line length, text too small on mobile, slow or flashing web fonts, or variable fonts. For the look of the whole UI, use refactoring-ui.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Web Typography
@@ -17,7 +17,7 @@ A practical guide to choosing, pairing, and implementing typefaces for the web. 
 
 ## Scoring
 
-**Goal: 10/10.** Score = number of the 10 Quick Diagnostic rows the implementation satisfies. Bands: **9-10** = body 16px+, measure under 75ch, line-height 1.4+, clear level contrast, font payload under 200KB, fallbacks set, survives 200% zoom; **5-6** = readable but missing measure control, fallbacks, or zoom resilience; **<=3** = sub-16px body, no measure cap, FOIT, or unreadable hierarchy. Always state the current score and the specific diagnostic rows failing.
+**Goal: 10/10.** Score = number of the 10 Quick Diagnostic rows the implementation satisfies. Bands: **9-10** = body 16px+, measure under 75ch, line-height 1.4+, clear level contrast, font payload under 200KB, fallbacks set, survives 200% zoom; **7-8** = sound basics with two or three named rows to fix; **5-6** = readable but missing measure control, fallbacks, or zoom resilience; **<=4** = sub-16px body, no measure cap, FOIT, or unreadable hierarchy. Always state the current score and the specific diagnostic rows failing.
 
 ## Two Contexts for Type
 
@@ -41,7 +41,7 @@ All typography falls into two categories:
 **Key insights:**
 - **Saccades** — eyes jump in 7-9 character bursts; line length and letter spacing directly affect saccade efficiency
 - **Fixations** — eyes pause briefly to absorb content; dense or poorly spaced text slows reading
-- **Word shapes (bouma)** — experienced readers recognize word silhouettes, not individual letters
+- **Letter recognition** — readers identify the letters of a word in parallel, not its silhouette (the older "bouma" idea); distinct letterforms matter most, and all caps reads slower mainly for lack of practice
 - **Legibility vs. readability** — legibility is whether characters can be distinguished (a typeface concern); readability is whether text can be comfortably read for extended periods (a typography concern: size, spacing, line length). A legible typeface can still be set unreadably
 
 **Product applications:**
@@ -50,7 +50,7 @@ All typography falls into two categories:
 |---------|------------|---------|
 | Long-form content | Optimize for sustained comfort | 16-18px body, 1.5-1.7 line height, 45-75 char lines |
 | Dashboard UI | Optimize for rapid scanning | Distinct weight hierarchy, whitespace between data groups |
-| Mobile reading | Account for distance and lighting | Larger body (17-18px), higher contrast |
+| Mobile reading | Account for distance and lighting | 16px floor, 17-18px for long reading, higher contrast |
 
 **Copy patterns:**
 ```css
@@ -79,7 +79,7 @@ See: [references/typeface-anatomy.md](references/typeface-anatomy.md) when you n
 
 | Context | Application | Example |
 |---------|------------|---------|
-| Body text selection | Prioritize x-height, open counters, even color | Source Serif Pro over Didot for long reads |
+| Body text selection | Prioritize x-height, open counters, even color | Source Serif 4 over Didot for long reads |
 | UI/System text | Prioritize small-size legibility and weight range | Inter or SF Pro for interface elements |
 | Multilingual product | Verify glyph coverage for target languages | Noto Sans for broad Unicode support |
 
@@ -105,13 +105,13 @@ See: [references/evaluating-typefaces.md](references/evaluating-typefaces.md) wh
 - **Define the job first** — body text, headlines, and UI elements may each need different faces
 - **Match tone to content** — a financial report needs a different voice than a bakery menu
 - **Check the family** — confirm needed weights, italics, and styles exist before committing
-- **Safe starting points** — body serif: Georgia, Source Serif Pro, Charter; body sans: system fonts, Source Sans Pro, Inter, IBM Plex Sans
+- **Safe starting points** — body serif: Georgia, Source Serif 4, Charter; body sans: system fonts, Source Sans 3, Inter, IBM Plex Sans
 
 **Product applications:**
 
 | Context | Application | Example |
 |---------|------------|---------|
-| Content-heavy site | Workhorse serif or sans for sustained reading | Source Serif Pro or Charter for articles |
+| Content-heavy site | Workhorse serif or sans for sustained reading | Source Serif 4 or Charter for articles |
 | SaaS dashboard | Clean sans with strong tabular figures | Inter or IBM Plex Sans for data-rich UIs |
 | Accessibility-focused | Faces designed for maximum legibility | Atkinson Hyperlegible for vision-impaired users |
 
@@ -119,7 +119,7 @@ See: [references/evaluating-typefaces.md](references/evaluating-typefaces.md) wh
 ```css
 /* Web font with system fallback stack */
 body {
-  font-family: 'Source Sans Pro', -apple-system,
+  font-family: 'Source Sans 3', -apple-system,
                BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 ```
@@ -142,7 +142,7 @@ See: [references/evaluating-typefaces.md](references/evaluating-typefaces.md) wh
 
 | Context | Application | Example |
 |---------|------------|---------|
-| Editorial site | Serif headlines + sans body | Playfair Display + Source Sans Pro |
+| Editorial site | Serif headlines + sans body | Playfair Display + Source Sans 3 |
 | Documentation | Monospace code + sans prose from one family | IBM Plex Mono + IBM Plex Sans |
 | Minimal brand | Single family with weight variation | Inter at varying weights and sizes |
 
@@ -150,7 +150,7 @@ See: [references/evaluating-typefaces.md](references/evaluating-typefaces.md) wh
 ```css
 /* Classic serif + sans-serif pairing */
 h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; }
-body { font-family: 'Source Sans Pro', -apple-system, sans-serif; }
+body { font-family: 'Source Sans 3', -apple-system, sans-serif; }
 ```
 
 See: [references/pairing-strategies.md](references/pairing-strategies.md) when picking a second face — proven combinations, the contrast-type table, and same-designer/superfamily shortcuts.
@@ -228,11 +228,11 @@ See: [references/css-implementation.md](references/css-implementation.md) when i
 
 **Core concept:** Type must adapt to screens, and web fonts must load efficiently. Fluid typography with `clamp()` eliminates breakpoint jumps; strategic font loading prevents layout shift and slow renders.
 
-**Why it works:** A fixed font size cannot serve both a 320px phone and a 1440px desktop. Web fonts are render-blocking by default — unoptimized loading causes Flash of Invisible Text (FOIT) or Flash of Unstyled Text (FOUT).
+**Why it works:** A fixed font size cannot serve both a 320px phone and a 1440px desktop. By default browsers hide text for up to ~3 seconds while its web font loads — unoptimized loading causes Flash of Invisible Text (FOIT) or Flash of Unstyled Text (FOUT).
 
 **Key insights:**
 - **Fluid typography** — `clamp(min, preferred, max)` scales smoothly between viewports, no media queries needed for type
-- **Breakpoint adjustments** — mobile needs slightly larger body (17-18px) and a tighter heading scale; desktop can push display sizes while keeping line-length limits
+- **Breakpoint adjustments** — phones keep body at 16px or more (17-18px for long reading) with a tighter heading scale; desktop can push display sizes while keeping line-length limits
 - **Loading strategy** — `font-display: swap` shows fallback text immediately; preload critical fonts; subset to needed characters
 - **Performance budget** — under 200KB total font payload; prefer WOFF2; a variable font can replace 4-6 static weight files
 
@@ -241,7 +241,7 @@ See: [references/css-implementation.md](references/css-implementation.md) when i
 | Context | Application | Example |
 |---------|------------|---------|
 | Content site | Fluid sizes with clamp() | `font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem)` |
-| E-commerce | Preload hero font, lazy-load secondary weights | `<link rel="preload" href="font.woff2" as="font">` |
+| E-commerce | Preload hero font, lazy-load secondary weights | `<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>` |
 | Global product | Subset per language to cut payload | Latin subset for English, CJK subset for Asian pages |
 
 **Copy patterns:**
@@ -252,7 +252,8 @@ h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
   font-family: 'Custom Font';
   src: url('/fonts/custom.woff2') format('woff2');
   font-display: swap;
-  unicode-range: U+0000-00FF; /* Latin subset */
+  /* Latin incl. curly quotes, dashes, euro; the file must contain these glyphs */
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122;
 }
 /* In <head>: <link rel="preload" href="/fonts/custom.woff2" as="font" type="font/woff2" crossorigin> */
 ```
@@ -265,9 +266,9 @@ h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
 |---------|-------------|-----|
 | Text feels cramped | Tight line height fatigues readers | Increase line-height to 1.6+; add paragraph spacing |
 | Lines too long | Beyond 75 chars the eye loses the return sweep | `max-width: 65ch` on text containers |
-| Headings look disconnected | Excess space above breaks association with content | Reduce space above heading; keep space below |
+| Headings look disconnected | Too much space below cuts the heading off from its own text | Reduce space below; keep clearly more space above |
 | Text looks blurry | Font-smoothing or subpixel rendering issues | Check font-smoothing; try different weight; increase size |
-| Fonts loading slowly | Unoptimized files block rendering | Subset; `font-display: swap`; preload critical fonts |
+| Fonts loading slowly | Text stays hidden or swaps late while large files download | Subset; `font-display: swap`; preload critical fonts |
 | Body text too small | Phones held farther than assumed; strains older eyes | Increase to 18px; test at real distance |
 | Hierarchy is unclear | Insufficient contrast between levels | Increase size/weight differences |
 | Typefaces clash | Pairing without clear contrast creates tension | One family, or ensure structural contrast (serif + sans) |

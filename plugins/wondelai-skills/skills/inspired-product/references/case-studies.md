@@ -180,7 +180,7 @@ Each team received outcome-based OKRs derived from the Phase 1 strategy:
 - Team 1: "Reduce time-to-first-automation from 2 hours to 15 minutes for new self-serve users"
 - Team 2: "Increase automation reliability to 99.5% (from 94%) to build trust"
 - Team 3: "Reduce support tickets related to setup and configuration by 50%"
-- Team 4: "Enable 3 new integration categories without requiring custom engineering"
+- Team 4: "Raise the share of customers who connect a second app without help from engineering from 20% to 45%"
 - Team 5: "Increase self-serve conversion from trial to paid from 8% to 15%"
 - Team 6: "Reduce enterprise onboarding time from 6 weeks to 2 weeks"
 

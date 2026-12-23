@@ -23,7 +23,7 @@ Price is not just a number — it is a signal. How you price, frame, and present
 | Tiered pricing | Good-Better-Best options, anchor high | SaaS, productized services | Starter $49, Pro $149, Enterprise $499 |
 | Bundling | Combine multiple items at a perceived discount | E-commerce, service packages | "The Complete Kit: $397 (individually $590)" |
 | Price anchoring | Show a higher reference price first | Any business with premium and standard options | "Enterprise is $999/mo. Most teams choose Pro at $299/mo" |
-| Decoy pricing | Add an option that makes the target option look best | Subscriptions, product tiers | Monthly $29, Annual $199 (monthly looks expensive, annual looks like a deal) |
+| Decoy pricing | Add an option that makes the target option look best | Subscriptions, product tiers | Basic $29 (3 seats), Team $79 (10 seats), Business $85 (25 seats + support): Team makes Business the obvious choice |
 | Pay-per-result | Charge based on outcomes, not inputs | Performance marketing, sales agencies | "$0 upfront + 15% of incremental revenue" |
 
 ### The Price Conversation
@@ -73,11 +73,11 @@ Every purchase involves risk. The buyer risks their money, time, and reputation.
 
 ### The Guarantee Paradox
 
-Most businesses resist strong guarantees because they fear getting taken advantage of. In reality, strong guarantees typically increase revenue more than they increase refunds. The data consistently shows:
+Most businesses resist strong guarantees because they fear getting taken advantage of. A strong guarantee often adds more sales than refunds, but the effect depends on the product and buyer, so estimate it and then test:
 
-- Refund rates rarely increase more than 1-3% with stronger guarantees
-- Conversion rates often increase 20-50% or more
-- Net revenue almost always increases significantly
+- Net revenue = orders x price x (1 - refund rate)
+- Example: at a 3% refund rate, a guarantee that lifts orders 10% stays ahead until refunds pass about 12% (1.10 x 0.88 = 0.97), before the cost of serving refunded orders
+- Track refunds by cohort for the full guarantee period before calling it a win
 
 ## Overcoming Common Objections
 
@@ -176,28 +176,6 @@ For service businesses and B2B sales, the proposal is often the final document b
 - **Include three options** (Good/Better/Best) to leverage anchoring and give them a choice of "which" rather than "whether"
 - **Keep it short** — 3-5 pages maximum for most engagements
 - **Follow up** — If no response in 48 hours, follow up. Do not assume silence means no.
-
-## Exercises
-
-### Exercise 1: Pricing Audit
-
-Review your current pricing using the Price-Value Perception Matrix. Where does your price sit in the market? What signal is it sending? Calculate what a 10%, 20%, and 30% price increase would mean for your annual revenue.
-
-### Exercise 2: Guarantee Design
-
-Design a guarantee for your product or service that is stronger than anything your competitors offer. Write the exact language. Calculate the worst-case cost of honoring it. Compare that cost to the potential revenue increase.
-
-### Exercise 3: Objection Bank
-
-List the top five objections you hear from prospects. For each, write a response using the Feel-Felt-Found framework. Roleplay each response until it feels natural.
-
-### Exercise 4: Discovery Call Script
-
-Write your complete discovery call script using the 5-Step Framework. Include your specific questions for each step. Practice it on three calls this week and note what works and what needs adjustment.
-
-### Exercise 5: Proposal Overhaul
-
-Take your current proposal template and rebuild it using the Proposal Structure framework. Include actual case studies, a clear guarantee, and three pricing options. Send the new format on your next three proposals and track the close rate.
 
 ## Checklist: Sales Conversion Complete
 

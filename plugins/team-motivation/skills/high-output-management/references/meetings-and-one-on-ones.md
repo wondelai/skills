@@ -20,7 +20,7 @@ Grove's claim is blunt: a meeting is the *medium* through which most managerial 
 - **Process-oriented meetings** run on a regular cadence with a known format: one-on-ones, staff meetings, operation reviews. Regularity is what makes them cheap — agendas are standing, expectations shared, setup cost near zero — and what makes them effective: problems get caught while they are small.
 - **Mission-oriented meetings** are ad hoc and exist to produce one specific decision. They are expensive by nature (interrupt-driven, unprepared attendees, no standing format).
 
-The design goal: process meetings carry the bulk of managerial work — on the order of a quarter of a manager's calendar — so that mission-oriented meetings become rare. Grove's malorganization test: if ad hoc mission-oriented meetings consume more than about 25% of a manager's time, the regular process is failing. And the corollary diagnostic: **any "ad hoc" meeting that keeps recurring is a process meeting in denial** — give it a cadence, a format, and a standing agenda, and its cost collapses.
+The design goal: process meetings carry the bulk of managerial work — about 80% of issues, when they run well — so that mission-oriented meetings become rare. Grove's malorganization test: if ad hoc mission-oriented meetings consume more than about 25% of a manager's time, the regular process is failing. And the corollary diagnostic: **any "ad hoc" meeting that keeps recurring is a process meeting in denial** — give it a cadence, a format, and a standing agenda, and its cost collapses.
 
 ## The One-on-One
 
@@ -72,11 +72,11 @@ Both parties keep a running list — paper, doc, or DM-to-self — of topics tha
 
 ## Notes, "One More Thing", and Remote 1:1s
 
-**The supervisor takes the notes**, on the subordinate's agenda, during the meeting. Writing while they talk signals that what they said registered and will be acted on; the written trail forces follow-up on both sides. End by reading back the actions: who does what by when. Next meeting opens with that list.
+**Both take notes**, on the subordinate's agenda, during the meeting. The subordinate writes down the actions they take on, and that act is the commitment; the supervisor's notes show that what was said registered and drive the follow-up. End by reading back the actions: who does what by when. Next meeting opens with that list.
 
 **"One more thing."** When the agenda is exhausted and chairs start to push back, ask: *"What else is on your mind?"* — and wait through the pause. The genuinely important item — the resignation being considered, the conflict with a peer, the doubt about the project — surfaces disproportionately in the last five minutes, after trust has warmed and the formal agenda no longer protects it. Budget for this; ending a 1:1 ten minutes "early" without asking is leaving the most valuable item in the room.
 
-**Remote 1:1s.** The agenda doc is open on both screens and notes are typed into it live — Grove's "both looking at the same paper", updated. Cameras on if at all possible; notifications off (a glance at Slack reads as "you don't matter" at distance). Because hallway leakage is zero remotely, the hold list and the "one more thing" question carry even more of the load — skip neither.
+**Remote 1:1s.** The agenda doc is open on both screens and both people type notes into it live — the remote version of sharing one outline. Cameras on if at all possible; notifications off (a glance at Slack reads as "you don't matter" at distance). Because hallway leakage is zero remotely, the hold list and the "one more thing" question carry even more of the load — skip neither.
 
 ## The Staff Meeting
 

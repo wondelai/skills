@@ -25,7 +25,7 @@ This reference covers gift strategies, digital reciprocity patterns, industry-sp
 
 ### Unexpected Gift Strategies
 
-Unexpected gifts are 2-3x more powerful than expected ones. Strategies for creating surprise:
+Unexpected gifts land harder than expected ones. Strategies for creating surprise:
 
 - **Post-purchase bonus**: After someone buys, give them something extra they didn't expect
 - **Usage milestone reward**: When a user hits a milestone, unlock a bonus feature
@@ -98,7 +98,7 @@ Building a free tool is one of the most powerful digital reciprocity strategies:
 
 ### Nonprofits
 
-- **Address labels and gifts**: The classic direct mail approach (still works at 2-5x lift)
+- **Address labels and gifts**: The classic direct mail approach; test it against a plain letter, because the gift costs money too
 - **Impact reports**: Show donors exactly how their past gift was used before asking again
 - **Thank-you calls**: Board members personally calling donors to say thank you (not to ask)
 - **Exclusive access**: Give donors early access to research findings or event invitations
@@ -201,16 +201,16 @@ Reciprocity needs time to build. Rushing the ask feels like a bait-and-switch.
 ### Mistake 4: Keeping Score Publicly
 
 **Wrong**: "We gave you X, Y, and Z. Now it's your turn."
-**Right**: Let the obligation work subconsciously. Never explicitly reference what you've given.
+**Right**: "Here's what your team got done in the trial. If that's worth $X a month, here's how to keep it. If not, your data exports in one click."
 
-The moment you itemize your gifts, you turn reciprocity into a transaction (and often trigger resentment).
+The moment you itemize your gifts, you turn reciprocity into a transaction (and often trigger resentment). Talk about the results the user got, not the favors you did, and say openly that you are asking for the sale.
 
 ### Mistake 5: One-Size-Fits-All Giving
 
 **Wrong**: Same welcome gift for every user regardless of their needs
 **Right**: Segment users and give them resources relevant to their specific situation
 
-Personalized gifts create 3-5x stronger reciprocity than generic ones.
+A gift chosen for the person carries far more weight than a generic one.
 
 ## Measurement Framework
 
@@ -249,7 +249,7 @@ Test these variables independently:
 
 ## Advanced Technique: Reciprocity Stacking
 
-Layer multiple small gifts over time rather than one big gift. This creates a cumulative sense of obligation that is harder to dismiss.
+Layer multiple small gifts over time rather than one big gift. Each one is useful on its own, so the user has seen the product's value several times before you ask.
 
 **Example sequence for a SaaS trial:**
 
@@ -262,5 +262,5 @@ Layer multiple small gifts over time rather than one big gift. This creates a cu
 | Day 12 | Proactive support: fix an issue they haven't reported | "They're looking out for me" |
 | Day 14 | Trial ending: "We've loved having you. Here's what you'd keep..." | Natural conversion moment |
 
-By Day 14, the user has received five distinct gifts. The cumulative obligation makes the conversion ask feel like a natural continuation rather than a sales pitch.
+By Day 14, the user has received five distinct gifts. If they were useful, the ask is a natural continuation. If the user says no, the gifts stay given: never use them as pressure.
 

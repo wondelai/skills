@@ -1,10 +1,10 @@
 ---
 name: continuous-discovery
-description: 'Build a weekly cadence of customer touchpoints using Opportunity Solution Trees, assumption mapping, and interview snapshots. Use when the user mentions "continuous discovery", "opportunity solution tree", "weekly interviews", "assumption testing", "discovery habits", "product trio", "outcome-based roadmap", "how do I talk to customers regularly", "we keep building things nobody uses", or "connect research to the roadmap". Also trigger when setting up regular customer feedback loops, prioritizing which experiments to run, or tying discovery insights to delivery work. Covers experience mapping, co-creation, and prioritizing opportunities. For interview technique, see mom-test. For team structure, see inspired-product.'
+description: 'Set up weekly customer research that decides what gets built. Use for "we keep building things nobody uses", "how do we talk to customers regularly", linking research to the roadmap, choosing which problem to tackle, or testing a risky assumption. For interview wording, see mom-test.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Continuous Discovery Habits Framework
@@ -17,7 +17,7 @@ Framework for building a sustainable weekly practice of customer discovery that 
 
 ## Scoring
 
-**Goal: 10/10.** Score a discovery practice by the seven Quick Diagnostic rows below — start at 3, add 1 point per row answered "yes" (max 10). Bands: **9-10** = weekly cadence, a living Opportunity Solution Tree, systematic assumption testing, and every shipped feature traceable to a customer opportunity; **5-6** = some discovery happening but ad hoc, PM-only, or disconnected from delivery; **≤3** = intuition- and stakeholder-driven with no regular customer contact. Report the current score, the failing rows, and the specific fix for each.
+**Goal: 10/10.** Score a discovery practice by the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = weekly cadence, a living Opportunity Solution Tree, systematic assumption testing, and every shipped feature traceable to a customer opportunity; **7-8** (5 rows) = a real cadence with gaps, usually assumption testing or traceability; **5-6** (4 rows) = some discovery happening but ad hoc, PM-only, or disconnected from delivery; **≤4** (0-3 rows) = intuition- and stakeholder-driven with no regular customer contact. Report the current score, the failing rows, and the specific fix for each.
 
 ## Framework
 
@@ -32,14 +32,14 @@ Framework for building a sustainable weekly practice of customer discovery that 
 - Opportunities are customer needs, pain points, and desires — framed from the customer's perspective
 - The tree is a living artifact, updated weekly as the team learns
 - Break large opportunities into smaller sub-opportunities to make them actionable
-- Pursue multiple opportunities simultaneously — don't bet everything on one
+- Work one target opportunity at a time, and compare at least three solutions for it — spreading the trio across opportunities means no solution gets a real comparison
 
 **Product applications:**
 
 | Context | Application | Example |
 |---------|-------------|---------|
 | Quarterly planning | Map the opportunity space before committing to features | "Increase trial-to-paid conversion" → discover why users don't convert |
-| Feature prioritization | Compare solutions across opportunities for the highest-leverage bet | Three solutions for "can't find content" vs. two for "confusing onboarding" |
+| Feature prioritization | Pick one target opportunity, then compare solutions within it | "Can't find content" chosen over "confusing onboarding," then three solutions for it compared |
 | Stakeholder alignment | Use the tree as the shared strategy visual | Walk leadership through why you chose opportunity X over Y |
 
 **Ethical boundary:** Never cherry-pick opportunities to justify a predetermined solution — the tree must reflect needs discovered through research.
@@ -50,12 +50,12 @@ See [references/opportunity-trees.md](references/opportunity-trees.md) when buil
 
 **Core concept:** Current-state experience maps capture how customers accomplish a goal today, step by step, revealing pain points that become opportunities on the tree.
 
-**Why it works:** Teams assume they understand the customer's current experience; mapping it from interview data exposes gaps, workarounds, and emotions invisible from inside the building.
+**Why it works:** Teams assume they understand the customer's current experience; drawing what you believe and then checking it against interviews exposes gaps, workarounds, and emotions invisible from inside the building.
 
 **Key insights:**
 - Map the current state, not a future ideal — understand reality first
 - Include actions, thoughts, and feelings at each step
-- Build collaboratively with the full trio, sourced from interview data, not assumptions
+- Draft before the first interview: each trio member draws the experience alone, then the trio merges the drafts. Mark every step no customer has described yet as a guess, and let interviews confirm or correct it
 - Experience maps cover the customer's full experience; journey maps cover only your product's touchpoints
 - Pain points and high-emotion moments become OST opportunities
 
@@ -67,7 +67,7 @@ See [references/opportunity-trees.md](references/opportunity-trees.md) when buil
 | Churn analysis | Map churned users' experience to find failure points | Users abandon onboarding at step 4 — they lack data they need on hand |
 | Cross-functional alignment | Build the map together | A three-hour collaborative session produces one shared reference artifact |
 
-See [references/experience-mapping.md](references/experience-mapping.md) when mapping a new problem space or churn flow — adds the current-state map template, the experience-vs-journey-map distinction, and the collaborative mapping exercise.
+See [references/experience-mapping.md](references/experience-mapping.md) when mapping a new problem space or churn flow — adds the draft-then-verify steps, the current-state map template, the experience-vs-journey-map distinction, and the collaborative mapping exercise.
 
 ### 3. Interview Snapshots
 
@@ -98,10 +98,10 @@ See [references/interview-snapshots.md](references/interview-snapshots.md) when 
 
 **Core concept:** Before building, identify the assumptions a solution depends on, map them by importance and evidence, then run small fast tests on the riskiest ones first.
 
-**Why it works:** Every solution sits on a stack of desirability, viability, feasibility, and usability assumptions; most teams test none — or only the easy ones — and invest months in solutions built on false premises.
+**Why it works:** Every solution sits on a stack of desirability, viability, feasibility, usability, and ethical assumptions; most teams test none — or only the easy ones — and invest months in solutions built on false premises.
 
 **Key insights:**
-- Four assumption types: desirability (do they want it?), viability (can we sustain it?), feasibility (can we build it?), usability (can they use it?)
+- Five assumption types: desirability (do they want it?), viability (can we sustain it?), feasibility (can we build it?), usability (can they use it?), ethical (could it harm anyone?)
 - Map on a 2x2: importance vs. evidence; high-importance, low-evidence = leap-of-faith assumptions to test first
 - Design the smallest test that generates evidence: one-question surveys, painted-door tests, prototypes, data mining
 - Set success criteria before running the test: "validated if..."
@@ -117,7 +117,7 @@ See [references/interview-snapshots.md](references/interview-snapshots.md) when 
 
 **Ethical boundary:** Never deceive participants — painted-door tests should say the feature is coming soon, not fake functionality without disclosure.
 
-See [references/assumption-mapping.md](references/assumption-mapping.md) when designing a test for a risky assumption — adds the four assumption types in depth, the importance-vs-evidence 2x2, the test-design menu, and how to set success criteria for leap-of-faith assumptions.
+See [references/assumption-mapping.md](references/assumption-mapping.md) when designing a test for a risky assumption — adds the five assumption types in depth, the importance-vs-evidence 2x2, the test-design menu, and how to set success criteria for leap-of-faith assumptions.
 
 ### 5. Prioritizing Opportunities
 
@@ -138,7 +138,7 @@ See [references/assumption-mapping.md](references/assumption-mapping.md) when de
 |---------|-------------|---------|
 | Quarterly planning | Rank the top 5-7 OST opportunities | "Can't find content" vs. "no real-time collaboration" via structured criteria |
 | Sprint planning | Pick the opportunity with the strongest current evidence | Choose where you have the most interview data and a testable solution |
-| Portfolio decisions | Spread effort by risk and impact | 60% high-confidence, 30% medium, 10% exploratory |
+| Several trios, one product | Give each trio its own target opportunity | Trio A takes "can't find content"; trio B takes "confusing onboarding" |
 
 See [references/prioritization-methods.md](references/prioritization-methods.md) when ranking your top opportunities — adds the opportunity-sizing method, the compare-and-contrast technique, how to weigh data, and how to avoid analysis paralysis.
 

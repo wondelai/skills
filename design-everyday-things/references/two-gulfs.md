@@ -193,7 +193,7 @@ Gulf width is not a single number. It varies by user expertise, context, and tas
 ### Patterns That Narrow the Evaluation Gulf
 
 - **Persistent status bars**: Always-visible indicators of system state (connection status, save status, user role).
-- **Inline validation**: Real-time feedback on form fields as the user types.
+- **Inline validation**: Feedback on each form field when the user leaves it.
 - **Undo toasts with timers**: "Message sent. Undo (5s)" gives confirmation and a recovery window simultaneously.
 - **State-change animations**: Smooth transitions that show how the old state became the new state.
 - **Confirmation screens**: A summary of what was just done with the option to modify.

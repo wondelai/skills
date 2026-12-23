@@ -8,6 +8,8 @@ Different content formats have inherently different sharing properties. Understa
 
 ### The Shareability Hierarchy
 
+A working order for choosing a format, not measured data. When the value is purely practical information, use the order in [practical-value.md](practical-value.md) instead.
+
 | Rank | Content Format | Shareability | Why It Spreads | Best Platform |
 |------|---------------|-------------|---------------|---------------|
 | 1 | **Interactive tools/quizzes** | Very high | Personalized results people want to display | Website, social media |
@@ -25,7 +27,7 @@ Different content formats have inherently different sharing properties. Understa
 
 ### Why Interactive Tools and Quizzes Win
 
-Interactive content generates 2x more shares than static content because:
+Interactive content gives people reasons to share that static content lacks:
 
 1. **Personalized output.** Every user gets a unique result, which gives them a unique thing to share. "I got [result]!" is inherently personal and identity-signaling.
 2. **Completion investment.** After investing time to complete a quiz, people are motivated to share the result (sunk cost + reward).
@@ -52,7 +54,7 @@ Interactive content generates 2x more shares than static content because:
 
 ### Lists and Listicle Design
 
-Lists remain the most consistently shared content format across all platforms. Here is how to optimize them.
+Lists are the easiest format to forward when the value is practical. Here is how to optimize them.
 
 **The Optimal List Structure:**
 
@@ -92,7 +94,7 @@ Each platform has distinct sharing mechanics and culture that affect what conten
 | **Twitter/X** | Retweet, Quote tweet | Hot takes, threads, breaking news, humor | Text + image, threads | Commentary, identity signaling |
 | **LinkedIn** | Reshare, Comment | Professional insights, career stories, industry data | Text posts, carousels, articles | Professional identity, helpfulness |
 | **Instagram** | Story share, DM forward | Visual content, aspirational lifestyle, reels | Images, Reels, Stories | Aesthetic identity, entertainment |
-| **TikTok** | Duet, Stitch, Share | Entertaining video, tutorials, trends | Short video (15-60s) | Entertainment, participation |
+| **TikTok** | Duet, Stitch, Share | Entertaining video, tutorials, trends | Short vertical video | Entertainment, participation |
 | **Facebook** | Share, Tag | Family-relevant content, local news, nostalgia | Video, images, links | Connection, practical value |
 | **Reddit** | Upvote, Crosspost | Deep analysis, humor, controversy, niche expertise | Text, images, links | Community contribution, expertise |
 | **Email** | Forward | Useful articles, deals, important news | Newsletter, article link | Helpfulness, practical value |
@@ -100,10 +102,12 @@ Each platform has distinct sharing mechanics and culture that affect what conten
 
 ### Platform-Specific Optimization
 
+Treat these as starting hypotheses. Formats and ranking change often, so check them against the account's own recent posts before building a plan on them.
+
 **For Twitter/X:**
 - Lead with the most provocative or surprising statement
 - Use threads for depth (the first tweet is the hook)
-- Include an image — tweets with images get 150% more retweets
+- Include an image when it makes the point on its own
 - Time posts for maximum initial engagement (engagement begets more engagement)
 
 **For LinkedIn:**
@@ -121,7 +125,7 @@ Each platform has distinct sharing mechanics and culture that affect what conten
 **For TikTok:**
 - Hook in the first 0.5 seconds — you're competing with a thumb scroll
 - Use trending sounds and formats — participation in trends amplifies reach
-- Teach something in under 60 seconds — educational content has highest share rate
+- Teach one thing per video — a single useful trick is what people send to a specific friend
 - Encourage duets and stitches — they extend your content's life
 
 **For Email Forwards:**
@@ -194,15 +198,15 @@ c = conversion rate of each invitation/share
 
 ### Viral Cycle Time
 
-K-factor alone doesn't determine growth speed. The cycle time — how long it takes from a user signing up to their referrals signing up — is equally important.
+K-factor alone doesn't determine growth speed. Above K = 1, the cycle time — how long it takes from a user signing up to their referrals signing up — matters just as much.
 
 | Cycle Time | Even With K = 2.0 | Example |
 |------------|-------------------|---------|
-| 1 day | 1,024 users from 1 in 10 days | Messaging apps, social platforms |
-| 1 week | 1,024 users from 1 in 10 weeks | Content platforms, SaaS tools |
-| 1 month | 1,024 users from 1 in 10 months | Enterprise software, B2B tools |
+| 1 day | 1 user becomes 2,047 in 10 days | Messaging apps, social platforms |
+| 1 week | 1 user becomes 2,047 in 10 weeks | Content platforms, SaaS tools |
+| 1 month | 1 user becomes 2,047 in 10 months | Enterprise software, B2B tools |
 
-**The lesson:** Reducing cycle time is as valuable as increasing K-factor. Get users to their "share moment" as fast as possible.
+**The lesson:** Above K = 1, shorten the cycle: get users to their "share moment" as fast as possible. Below K = 1, where most products sit, a faster cycle only reaches the same ceiling sooner. There, sharing works as a multiplier on acquired users: every 100 you acquire end up as 100 / (1 − K). At K = 0.2 that is 125, at K = 0.5 it is 200, so judge a referral feature by how much it lowers acquisition cost, not by whether it "goes viral".
 
 ## Content Virality Patterns
 

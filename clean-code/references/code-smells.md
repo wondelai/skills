@@ -284,7 +284,7 @@ def process_order(order):
     send_confirmation(order)
 ```
 
-### G7: Feature Envy
+### G14: Feature Envy
 
 A method that uses more features of another class than its own class has "feature envy." It wants to be somewhere else.
 
@@ -306,7 +306,7 @@ class Order:
         return subtotal + tax + shipping
 ```
 
-### G8: Selector Arguments
+### G15: Selector Arguments
 
 Arguments used to select behavior (not just booleans, but enums and strings too).
 
@@ -323,13 +323,13 @@ def subtract(a, b): return a - b
 def multiply(a, b): return a * b
 ```
 
-### G9: Obscured Intent
+### G16: Obscured Intent
 
 Code that is designed to be compact at the expense of clarity.
 
 ```python
 # BAD: What does this do?
-def m(a):return sum(1 for c in a if c.s=='A'and c.d<dt.now()-td(30))
+def m(a):return sum(1 for c in a if c.s=='A'and c.d>=dt.now()-td(30))
 
 # GOOD: Clear intent
 def count_recently_active_customers(customers):
@@ -337,11 +337,11 @@ def count_recently_active_customers(customers):
     return sum(
         1 for customer in customers
         if customer.status == 'ACTIVE'
-        and customer.last_active_date < thirty_days_ago
+        and customer.last_active_date >= thirty_days_ago
     )
 ```
 
-### G10: Magic Numbers
+### G25: Magic Numbers
 
 Raw numeric literals scattered through the code.
 
@@ -363,7 +363,7 @@ time.sleep(SECONDS_PER_DAY)
 price = amount * SALES_TAX_RATE
 ```
 
-### G11: Dead Code
+### G9: Dead Code
 
 Code that is never executed: unreachable conditions, unused variables, functions with no callers, impossible `catch` blocks.
 
@@ -429,7 +429,7 @@ The length of a name should be proportional to the size of the scope that contai
 
 ### N6: Avoid Encodings
 
-Don't use Hungarian notation, member prefixes, or interface prefixes.
+Don't use Hungarian notation, member prefixes, or interface prefixes, unless the language's own convention requires one (Python `_private`, C# `IUserService`).
 
 | Encoding | Example | Better |
 |----------|---------|--------|

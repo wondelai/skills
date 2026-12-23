@@ -7,7 +7,7 @@ Cold Calling 2.0 replaces traditional cold calling with a systematic, email-firs
 | Traditional Cold Calling | Cold Calling 2.0 |
 |--------------------------|-------------------|
 | Call the decision maker directly | Email above the decision maker, ask for referral |
-| 1-3% connection rate | 9-15% response rate |
+| 1-3% connection rate | 7-12% response rate in accounts of the book |
 | Gatekeepers block you | Email bypasses gatekeepers |
 | Interruptive and annoying | Short, helpful, easy to forward |
 | Damages brand reputation | Builds professional reputation |
@@ -42,6 +42,9 @@ The referral email is the core innovation. You email someone senior at the targe
 > Thanks,
 > [Your name]
 > [Title, Company]
+> [Company postal address]
+>
+> Not relevant? Reply "no thanks" and I won't write again.
 
 ### Template Rules
 
@@ -54,6 +57,7 @@ The referral email is the core innovation. You email someone senior at the targe
 | One clear ask | "Point me to the right person" — nothing else |
 | Specific value prop | Generic emails feel like spam |
 | No HTML formatting | Plain text feels personal |
+| Postal address and opt-out line | CAN-SPAM requires both in every email of the sequence, and the email must be recognizable as a solicitation |
 
 ## Email Subject Line Best Practices
 
@@ -68,6 +72,8 @@ The subject line determines whether your email gets opened. Keep it simple and c
 | Question about [department] | 45-55% | Targeted, not salesy |
 | Trying to connect | 40-50% | Honest, low pressure |
 | [Mutual connection] suggested I reach out | 55-65% | Social proof, warm feel |
+
+Treat open rates as rough: Apple Mail Privacy Protection records opens for unread mail. Pick subject lines on reply rate.
 
 ### Subject Lines to Avoid
 
@@ -155,14 +161,15 @@ Send the referral email template above. This is your primary outreach.
 
 ### Sequence Timing Summary
 
-| Day | Email | Goal | Expected Response Rate |
-|-----|-------|------|----------------------|
-| 1 | Referral email | Get referred to the right person | 5-8% |
-| 3 | First follow-up | Gentle reminder | 2-4% |
-| 7 | Trigger-event follow-up | Show relevance | 2-3% |
-| 14 | Break-up email | Create urgency | 3-5% |
-| 30 | Re-engagement | Restart with value | 1-2% |
-| **Total** | | **Cumulative** | **9-15%** |
+| Day | Email | Goal |
+|-----|-------|------|
+| 1 | Referral email | Get referred to the right person |
+| 3 | First follow-up | Gentle reminder |
+| 7 | Trigger-event follow-up | Show relevance |
+| 14 | Break-up email | Create urgency |
+| 30 | Re-engagement | Restart with value |
+
+**Expected total:** 7-12% of sequenced prospects reply, by published accounts of the book, and often fewer today. Track which step your own replies come from.
 
 ## Personalization at Scale
 
@@ -242,7 +249,7 @@ Every response requires a different approach. Train SDRs to categorize and handl
 | Category | Tools | Purpose |
 |----------|-------|---------|
 | **Email sequencing** | Outreach, Salesloft, Apollo, Instantly | Automate multi-step sequences |
-| **Contact data** | ZoomInfo, Apollo, Clearbit, Lusha | Find emails and phone numbers |
+| **Contact data** | ZoomInfo, Apollo, Lusha | Find emails and phone numbers |
 | **CRM** | Salesforce, HubSpot | Track accounts and opportunities |
 | **LinkedIn** | Sales Navigator | Research accounts, find contacts |
 | **Deliverability** | Lemwarm, Mailreach | Warm up accounts, maintain sender reputation |
@@ -265,7 +272,7 @@ Every response requires a different approach. Train SDRs to categorize and handl
 | Metric | Poor | Average | Good | Excellent |
 |--------|------|---------|------|-----------|
 | Open rate | < 30% | 30-45% | 45-60% | > 60% |
-| Response rate (full sequence) | < 5% | 5-9% | 9-15% | > 15% |
+| Response rate (full sequence) | < 5% | 5-7% | 7-12% | > 12% |
 | Positive response rate | < 2% | 2-5% | 5-8% | > 8% |
 | Meeting booked rate | < 1% | 1-3% | 3-5% | > 5% |
 | Bounce rate | > 5% | 3-5% | 1-3% | < 1% |
@@ -275,9 +282,9 @@ Every response requires a different approach. Train SDRs to categorize and handl
 
 | Metric | Daily | Weekly | Monthly |
 |--------|-------|--------|---------|
-| New emails sent | 50-100 | 250-500 | 1,000-2,000 |
-| Follow-up emails | 30-50 | 150-250 | 600-1,000 |
-| Responses handled | 5-15 | 25-75 | 100-300 |
+| Emails sent (new + follow-up) | 50-100 | 250-500 | 1,000-2,000 |
+| New sequences started | 10-20 | 50-100 | 200-400 |
+| Responses handled | 1-2 | 4-12 | 14-48 |
 | Calls made | 10-30 | 50-150 | 200-600 |
 | Meetings booked | 1-2 | 3-5 | 10-20 |
 | Qualified opportunities | - | 2-4 | 10-20 |

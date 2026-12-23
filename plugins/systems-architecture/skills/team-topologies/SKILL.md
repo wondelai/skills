@@ -1,10 +1,10 @@
 ---
 name: team-topologies
-description: 'Organize business and technology teams for fast flow using Skelton & Pais''s "Team Topologies". Use when the user mentions "team topologies", "Conway''s law", "platform team", "stream-aligned team", "team boundaries", "cognitive load", "how should we split teams", "who owns this service", "team dependencies", or "reorg". Also trigger when reorganizing engineering teams, aligning team and service boundaries, splitting a monolith and deciding ownership, reducing cross-team handoffs, or designing an internal platform. Covers the four team types, three interaction modes, the inverse Conway maneuver, and fracture planes. For bounded contexts, see domain-driven-design. For dependency direction in code, see clean-architecture.'
+description: 'Design how engineering teams are split and what each one owns. Use when planning a reorg, deciding who owns a service, setting up a platform team, or when every feature waits on another team or a team owns too much. To split the business domain model in code, see domain-driven-design.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Team Topologies
@@ -17,7 +17,7 @@ A team-first approach to organization design from Matthew Skelton and Manuel Pai
 
 ## Scoring
 
-**Goal: 10/10.** Rate org and team designs 0-10 against the principles below. Report the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Run org and team designs through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply (no enabling team, for example) is left out (divide by the rows that do). Report the score, the failed rows, and the change that would pass each one. The bands describe the typical picture:
 
 - **9-10:** Stream-aligned teams own end-to-end slices sized to cognitive load; platform, enabling, and complicated-subsystem teams exist only to reduce that load; interaction modes are explicit and evolve deliberately
 - **7-8:** Mostly stream-aligned with a real platform, but some shared ownership, undeclared interaction modes, or one overloaded team
@@ -58,7 +58,7 @@ A team-first approach to organization design from Matthew Skelton and Manuel Pai
 **Key insights:**
 - Stream-aligned is the default; the other three types are justified only by the load they remove from streams
 - An enabling team that never disengages has become a dependency — measure it by capabilities transferred, not tickets closed
-- Complicated-subsystem teams are justified by genuine specialism, never by managerial convenience — most orgs need zero or one
+- Complicated-subsystem teams are justified by genuine specialism, never by managerial convenience — as a rule of thumb, most organizations need few or none, and stream-aligned teams should outnumber all other types by roughly 6:1 to 9:1
 - A platform exists to remove load from streams: if adopting it is harder than self-hosting, it is a liability, not a platform
 - Anti-patterns: shared-services teams become ticket-queue bottlenecks; a "DevOps team" between dev and ops adds a third silo; component teams everywhere mean every feature crosses many teams
 
@@ -70,7 +70,7 @@ A team-first approach to organization design from Matthew Skelton and Manuel Pai
 | Deep specialist capability | Complicated-subsystem behind a simple interface | Recommendation-engine team exposes a scoring API to streams |
 | New practice rollout | Enabling team, time-boxed | Test-automation specialists coach each stream for 8 weeks, then exit |
 
-See: [references/team-types.md](references/team-types.md)
+See [references/team-types.md](references/team-types.md) when classifying or converting a team — responsibilities, staffing and failure modes per type, conversion steps for component, ops, QA and architecture teams, and a decision guide.
 
 ### 3. The Three Interaction Modes
 
@@ -93,7 +93,7 @@ See: [references/team-types.md](references/team-types.md)
 | Two teams in endless meetings | Declare the intended mode | Agree it is a service relationship → cut standing syncs, publish the API |
 | Capability gap in a stream | Facilitating engagement | Enabling team pairs on observability practices, exits within a quarter |
 
-See: [references/interaction-modes.md](references/interaction-modes.md)
+See [references/interaction-modes.md](references/interaction-modes.md) when two teams need to agree how they work together — an interaction contract template, time-boxing rules, and triggers for switching modes.
 
 ### 4. Team Cognitive Load and Team-Sized Software
 
@@ -102,7 +102,7 @@ See: [references/interaction-modes.md](references/interaction-modes.md)
 **Why it works:** When load exceeds capacity, teams thrash: context-switching, shallow ownership, defensive planning, rising lead times, on-call dread. Limiting domains per team keeps ownership deep enough for mastery, and long-lived teams amortize the months it takes a group to gel.
 
 **Key insights:**
-- Measure domains, not headcount: one complicated domain per team, never two; a team can hold two or three simple domains; never split one complicated domain across teams
+- Measure domains, not headcount: one complicated domain per team, never two; a team can hold two or three simple domains; a complex domain gets a team to itself, with not even a simple one beside it; never split one complicated domain across teams
 - Bigger teams are not the fix for overload — fewer domains are; if the software exceeds team size, split the software
 - A team API makes the team consumable: code, docs, on-call, chat channels, and working agreements that let others interact without meetings
 - Long-lived teams beat project staffing — disbanding a gelled team discards months of trust, then pays the gelling cost again
@@ -113,11 +113,11 @@ See: [references/interaction-modes.md](references/interaction-modes.md)
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| Team reports thrash | Count and classify its domains | 1 complicated + 3 simple domains → shed two simple ones |
+| Team reports thrash | Count and classify its domains | 1 complicated + 3 simple domains → shed at least one simple domain, ideally two |
 | Slow cross-team onboarding | Publish team APIs | Each team lists owners, docs, on-call, channels, request path |
 | Project ends | Keep the team, move the work | Re-point the gelled team at the next stream; never disband by default |
 
-See: [references/cognitive-load.md](references/cognitive-load.md)
+See [references/cognitive-load.md](references/cognitive-load.md) when a team seems overloaded or domains need allocating — a 10-question survey, allocation rules with a worked example, and the team API template.
 
 ### 5. Fracture Planes: Splitting Software for Team Ownership
 
@@ -141,7 +141,7 @@ See: [references/cognitive-load.md](references/cognitive-load.md)
 | Compliance burden everywhere | Split by regulatory scope | PCI flows isolated in one audited service and team |
 | Mixed change rates | Split by cadence | Weekly-changing pricing separated from yearly-changing ledger |
 
-See: [references/fracture-planes.md](references/fracture-planes.md)
+See [references/fracture-planes.md](references/fracture-planes.md) when deciding where to split a system — the plane catalog, a monolith-to-ownership mapping exercise, shared-code options, and how to sequence the reorg.
 
 ### 6. Platform as a Product and Sensing/Evolving
 
@@ -165,7 +165,7 @@ See: [references/fracture-planes.md](references/fracture-planes.md)
 | Platform sprawl | Re-anchor on the TVP | Cut to the six services streams actually use; curate the rest |
 | Org feels "off" again | Run a sensing review | Friction log and wait-time data drive one deliberate boundary change |
 
-See: [references/case-studies.md](references/case-studies.md)
+See [references/case-studies.md](references/case-studies.md) when you want a full redesign to follow — a dependency-bound scale-up, an ops team turned into a platform, and a monolith split.
 
 ## Common Mistakes
 
@@ -195,7 +195,7 @@ See: [references/case-studies.md](references/case-studies.md)
 
 ## Further Reading
 
-- [*"Team Topologies: Organizing Business and Technology Teams for Fast Flow"*](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819?tag=wondelai00-20) by Matthew Skelton & Manuel Pais
+- [*"Team Topologies: Organizing Business and Technology Teams for Fast Flow"*](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819?tag=wondelai00-20) by Matthew Skelton & Manuel Pais (a second edition, 2025, ISBN 9781966280002, speaks of a "platform grouping": a platform is usually several teams, not one)
 - [*"Accelerate: The Science of Lean Software and DevOps"*](https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339?tag=wondelai00-20) by Nicole Forsgren, Jez Humble & Gene Kim
 - [*"The Mythical Man-Month: Essays on Software Engineering"*](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959?tag=wondelai00-20) by Frederick P. Brooks Jr.
 

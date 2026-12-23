@@ -1,10 +1,10 @@
 ---
 name: obviously-awesome
-description: 'Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions "positioning", "competitive alternatives", "how to position", "market category", "positioning canvas", "repositioning", "category creation", "what category are we in", or "why prospects dont get what we do". Also trigger when launching a new product, entering a crowded market, or diagnosing why prospects dont grasp the product''s value. Covers the positioning canvas and team workshops. For customer jobs analysis, see jobs-to-be-done. For go-to-market, see crossing-the-chasm.'
+description: 'Decide what your product is, who it is for, and what to compare it with, so buyers get it quickly. Use for "people don''t understand what we do", "what category are we in", "how are we different", "we need to reposition". For writing the website copy, use storybrand-messaging.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # Product Positioning Framework
@@ -19,7 +19,7 @@ Positioning defines the context within which customers evaluate your product -- 
 
 ## Scoring
 
-**Goal: 10/10.** Rate any product's positioning 0-10 using the bands below, and always state the current score with the specific improvements needed to reach 10/10.
+**Goal: 10/10.** Run the six rows of the Quick Diagnostic and compute `score = round(rows passed / 6 x 10)`: 6 rows = 10, 5 = 8, 4 = 7, 3 = 5, 2 = 3, 1 = 2, 0 = 0. The bands describe what each result looks like. Name the rows that fail, and always state the current score with the specific improvements needed to reach 10/10.
 
 | Score | Description |
 |-------|-------------|
@@ -41,9 +41,9 @@ The 10 outputs of positioning, captured in one place. Steps 1-5 build the top fi
 | Best-Fit Customers | Who cares most about that value? | Mid-market CFOs managing 3+ business units |
 | Market Category | What market frame makes our value obvious? | FP&A software |
 | Relevant Trends | What market dynamics create urgency now? | Remote finance teams need real-time collaboration |
-| Positioning Statement | For [target], we are the [category] that [key value] | "For mid-market CFOs, the FP&A platform built for real-time collaboration" |
+| Positioning Statement (optional add-on, not part of Dunford's method) | For [target], we are the [category] that [key value] | "For mid-market CFOs, the FP&A platform built for real-time collaboration" |
 | Key Proof Points | What evidence shows our claims are true? | Case studies, usage data, third-party benchmarks |
-| Sales Narrative | How do we tell this story in a sales conversation? | Problem -> old way -> new way -> our solution -> proof |
+| Sales Narrative | How do we tell this story in a sales conversation? | Our insight about the market -> the alternatives, with honest pros and cons -> what a perfect solution would do -> our product and the value only it delivers -> proof -> likely objections -> ask |
 | Messaging | What external headline derives from positioning? | "Financial planning that keeps up with your business" |
 
 See [references/positioning-canvas.md](references/positioning-canvas.md) when filling out the canvas for a real product -- it has the blank template plus three fully worked examples (B2B SaaS, consumer app, professional services).
@@ -58,6 +58,7 @@ See [references/positioning-canvas.md](references/positioning-canvas.md) when fi
 
 **Key insights:**
 - Interview 15-20 existing happy customers, not prospects -- they can tell you what they actually switched from
+- **No customers yet?** Fill the canvas as a hypothesis and mark every untested cell. Keep the target broad enough to learn from, note who buys fast and keeps using it, and narrow the positioning only when a pattern shows
 - The most common alternative is often not a product -- it's a spreadsheet, a manual process, or the status quo
 - "Do nothing" is your biggest competitor in many markets
 - Group similar alternatives ("general-purpose spreadsheets" rather than Excel, Sheets, Numbers)
@@ -175,8 +176,8 @@ See [references/target-customers.md](references/target-customers.md) when defini
 **Why it works:** The category triggers assumptions in the customer's mind about what your product does, who it competes with, and how it should be priced -- the right category leverages those assumptions in your favor; the wrong one fights them.
 
 **Key insights:**
-- **Head-to-head:** claim "best" in an established category customers already understand; you inherit all its assumptions and competitors
-- **Subcategory:** redefine how a slice of an existing category is evaluated ("CRM for real estate") -- built-in awareness with shifted criteria
+- **Head-to-head:** claim "best" in an established category customers already understand; you inherit all its assumptions and competitors. Choose it if you already lead or no clear leader exists; attacking a strong leader is rarely right for a smaller company
+- **Subcategory:** the default when someone else leads the category; redefine how a slice of an existing category is evaluated ("CRM for real estate") -- built-in awareness with shifted criteria
 - **New category:** only when genuinely unlike anything existing; you pay an "education tax" teaching customers the category before they can evaluate you
 - Changing category changes everything: competitors, evaluation criteria, pricing and buyer expectations
 - Test the choice: do prospects "get it" in the first 30 seconds of a conversation?
@@ -206,7 +207,7 @@ Trends act as tailwinds: a real, widely acknowledged trend that connects directl
 
 ## Team Positioning Exercise
 
-Positioning requires cross-functional alignment: include founders (vision), product (unique attributes), sales (objections and alternatives), marketing (category and messaging), and customer success (best-fit evidence). Run it in three parts: pre-work gathering customer research and win/loss data (1-2 weeks before), a 2-3 hour workshop walking all five steps to consensus, and post-work documenting the canvas and aligning customer-facing materials. The most important output is alignment -- everyone describing the product the same way.
+Positioning requires cross-functional alignment: include founders (vision), product (unique attributes), sales (objections and alternatives), marketing (category and messaging), and customer success (best-fit evidence). Run it in three parts: pre-work gathering customer research and win/loss data (1-2 weeks before), a 3-hour workshop (block 3.5) walking all five steps to consensus, and post-work documenting the canvas and aligning customer-facing materials. The most important output is alignment -- everyone describing the product the same way.
 
 See [references/team-exercise.md](references/team-exercise.md) when facilitating the workshop -- it has the minute-by-minute agenda, pre-work checklist, and remote adaptations.
 
@@ -233,7 +234,7 @@ See [references/team-exercise.md](references/team-exercise.md) when facilitating
 | Can you articulate why best-fit customers choose you? | Value themes are unclear | Run the "So what?" mapping exercise |
 | Is your best-fit definition specific enough to target proactively? | Target is too broad | Analyze best customers for common actionable characteristics |
 
-See [references/case-studies.md](references/case-studies.md) when you want a worked precedent to model a real engagement on -- it walks through repositioning wins, niche discovery, and category creation end to end.
+See [references/case-studies.md](references/case-studies.md) when you want to see the five steps worked end to end -- illustrative composites covering repositioning, niche discovery, and category choice. Do not quote their numbers as evidence.
 
 ## Further Reading
 

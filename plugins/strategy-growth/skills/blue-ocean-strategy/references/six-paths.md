@@ -108,12 +108,12 @@ Map groups on two axes: Price (low to high) and a key performance dimension.
                     HIGH PERFORMANCE
                          |
             Group C      |      Group A
-         (Niche premium) |   (Full premium)
+         (Value leader)  |   (Full premium)
                          |
    LOW PRICE ————————————+———————————— HIGH PRICE
                          |
             Group D      |      Group B
-         (Basic/budget)  |   (Mid-range)
+         (Basic/budget)  |   (Overpriced)
                          |
                     LOW PERFORMANCE
 ```
@@ -129,7 +129,7 @@ Map groups on two axes: Price (low to high) and a key performance dimension.
 
 **Step 3:** Identify the gap between groups.
 
-- What would it take to deliver Group A's key advantage at Group B's price point?
+- What would it take to deliver Group A's key advantage at Group D's price point?
 - What does Group D sacrifice that a hybrid could restore?
 - Where is there a "white space" between groups that no one occupies?
 
@@ -161,8 +161,8 @@ Most industries converge on a single buyer group out of habit. But the purchase 
 | Company | Traditional Buyer | Shifted To | Blue Ocean Created |
 |---------|-------------------|------------|-------------------|
 | Bloomberg Terminal | IT departments (purchasers) | Traders (users) | Terminals with real-time analytics designed for traders, who then demanded them from IT |
-| Novo Nordisk NovoPen | Pharmacies (purchasers) | Patients (users) | Insulin pen that patients loved using, pulling demand through the chain |
-| SAP early days | IT departments (purchasers) | CFOs (influencers) | Sold business value to finance leaders who then mandated adoption |
+| Novo Nordisk NovoPen | Doctors (influencers) | Patients (users) | Insulin pen that patients loved using, pulling demand through the chain |
+| SAP early days | Functional users | Corporate purchasers | Integrated real-time business software sold to the company as a whole |
 | Salesforce | IT departments (purchasers) | Sales reps (users) | Self-service CRM that sales reps adopted from the bottom up |
 
 ### Exercise Template: Buyer Chain Analysis
@@ -279,13 +279,13 @@ Some industries compete primarily on function: price, features, specifications, 
 | Swatch | Watches as precise timekeeping instruments | Watches as fashion accessories and self-expression | Affordable, collectible, fashion-forward watches |
 | Starbucks | Coffee as a commodity caffeine delivery | Coffee as a "third place" experience | Premium coffee experience with ambiance and identity |
 | Apple | Computers as functional tools (specs, processing power) | Computers as lifestyle and creativity expression | Design-centric products people love to own |
+| CEMEX (Patrimonio Hoy) | Cement as a cheap functional building material | Cement as a gift toward the family home | Savings-group program with financing and building advice for low-income families |
 
 **Emotional to Functional:**
 
 | Company | Industry Norm (Emotional) | Functional Shift | Blue Ocean Created |
 |---------|--------------------------|-------------------|-------------------|
 | The Body Shop | Cosmetics sold on beauty, glamour, youth | Cosmetics sold on natural ingredients, ethical sourcing | Values-based beauty brand |
-| CEMEX | Cement sold on brand/relationship in developing markets | Cement sold on enabling homebuilding with financing and support | Complete home-building solution for low-income families |
 | Dollar Shave Club | Razors marketed with sports celebrities and masculinity | Razors as simple, functional, affordable commodity | Subscription convenience without the brand tax |
 
 ### Exercise Template: Appeal Analysis

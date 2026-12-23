@@ -321,12 +321,12 @@ A utility method that "should" be on the server class but can't be added there. 
 
 ```python
 # Server class (third-party, can't modify):
-# date = Date(year, month, day)
+# date = datetime.date(year, month, day)
 
 # Foreign method in client:
 def next_day(date):
     """Foreign method -- should be on Date class."""
-    return Date(date.year, date.month, date.day + 1)
+    return date + timedelta(days=1)
 ```
 
 ---
@@ -351,14 +351,14 @@ class EnhancedDate {
   }
 
   // Forward original methods
-  getYear() { return this._original.getYear(); }
+  getFullYear() { return this._original.getFullYear(); }
   getMonth() { return this._original.getMonth(); }
 
   // New methods
   nextDay() {
-    return new EnhancedDate(
-      new Date(this._original.getTime() + 86400000)
-    );
+    const next = new Date(this._original);
+    next.setDate(next.getDate() + 1); // not + 86400000 ms: a DST day isn't 24 hours
+    return new EnhancedDate(next);
   }
 
   isWeekend() {

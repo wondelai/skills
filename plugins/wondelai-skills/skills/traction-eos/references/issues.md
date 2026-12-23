@@ -115,7 +115,7 @@ Solving means making a decision and assigning action items. A discussion without
 ### The Solve Protocol
 
 1. **State the decision.** The facilitator summarizes: "Here is what we've decided."
-2. **Confirm agreement.** Quick fist-to-five: 0 = block, 3 = can live with it, 5 = love it. Anything 3+ moves forward.
+2. **Confirm agreement.** Quick fist-to-five: 0 = block, 3 = can live with it, 5 = love it. Anything 3+ moves forward; if someone stays below 3 when time is up, the Integrator decides.
 3. **Assign action items.** Every action item has three elements:
 
 | Element | Example |

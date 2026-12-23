@@ -1,6 +1,6 @@
 # Naming Your Offer: The MAGIC Formula
 
-The name of your offer is the first thing a prospect sees and the last thing they remember. A great name pre-qualifies the right audience, communicates the outcome, creates curiosity, and makes the offer memorable. A mediocre name requires explanation, wastes attention, and makes marketing harder. Naming is the single most testable and improvable element of any offer -- a name change alone has been known to double conversion rates.
+The name of your offer is the first thing a prospect sees and the last thing they remember. A great name pre-qualifies the right audience, communicates the outcome, creates curiosity, and makes the offer memorable. A mediocre name requires explanation, wastes attention, and makes marketing harder. Naming is the single most testable and improvable element of any offer.
 
 This reference covers the MAGIC formula in detail, provides 20+ real examples across industries, explains A/B testing strategies for offer names, and lists the naming dos and don'ts.
 
@@ -190,11 +190,11 @@ The container word tells the prospect the format of the offer. It answers: "What
 
 ### How to Test
 
-**Method 1: Ad headline testing.** Run the same ad with different offer names as headlines. The name with the highest click-through rate wins.
+**Method 1: Ad headline testing.** Run the same ad with different offer names as headlines. Follow each name through to sales: clicks show which name gets attention, not which one sells.
 
 **Method 2: Landing page split test.** Create two identical landing pages with different offer names. Split traffic 50/50 and measure conversion rate.
 
-**Method 3: Email subject line test.** Send the same email to two segments with different offer names in the subject line. Higher open rate = better name.
+**Method 3: Email subject line test.** Send the same email to two segments with different offer names in the subject line. Compare clicks and sales, not opens: Apple Mail Privacy Protection loads tracking pixels by itself, so open rates are inflated.
 
 **Method 4: Social media poll.** Post two name options and ask your audience to vote. Quick and directional, though not as rigorous as a conversion test.
 
@@ -203,7 +203,7 @@ The container word tells the prospect the format of the offer. It answers: "What
 ### Testing Best Practices
 
 - Test one variable at a time (change the container word, not the entire name)
-- Run each test for at least 100 impressions per variant (more is better)
+- Set the sample size before you start, from your current conversion rate and the smallest lift you care about; 100 impressions per variant proves nothing. With too little traffic, use sales conversations and call the result a hint
 - The winning name is the one that generates higher conversion, not higher clicks
 - After finding a winner, test it against a new challenger
 - Revisit naming every 6-12 months as your market evolves

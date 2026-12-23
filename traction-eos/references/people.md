@@ -164,16 +164,16 @@ For each core value, score every team member:
 | **+/-** | Sometimes | Exhibits this value inconsistently (50-80%) |
 | **-** | Rarely | Does not exhibit this value (<50%) |
 
-**The Bar:** Everyone must be "+" on every core value. One "+/-" is a coaching conversation with a 90-day deadline to improve. Two "+/-" or any "-" means this is the wrong person.
+**The Bar:** The leadership team agrees the minimum before rating anyone. The usual one for five core values is at least three "+", at most two "+/-", and no "-"; scale it to your number of values. Someone below The Bar gets specific examples and a 90-day deadline; if they are still below it, they are the wrong person. A "+/-" above The Bar is a coaching topic, not a risk to the job.
 
 ### People Analyzer Template
 
 | Name | Core Value 1 | Core Value 2 | Core Value 3 | Core Value 4 | GWC | Decision |
 |------|-------------|-------------|-------------|-------------|-----|----------|
 | Sarah | + | + | + | + | Y/Y/Y | Keep (A-player) |
-| James | + | +/- | + | + | Y/Y/Y | Coach (90-day plan) |
+| James | + | +/- | + | + | Y/Y/Y | Keep (above The Bar; coach on value 2) |
 | Priya | + | + | + | + | Y/N/Y | Move seat |
-| Dave | - | +/- | + | + | Y/Y/Y | Exit |
+| Dave | - | +/- | + | + | Y/Y/Y | Below The Bar: 90-day deadline, then exit |
 | Lisa | + | + | + | + | Y/Y/N | Develop or move |
 
 ## GWC Assessment

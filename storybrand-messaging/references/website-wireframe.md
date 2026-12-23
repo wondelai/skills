@@ -350,7 +350,8 @@ Before launching, verify your homepage has:
 │  ABOUT HEADLINE                                    │
 │                                                     │
 │  Focus on customer transformation, not your story  │
-│  "We help [customers] [achieve outcome]"           │
+│  "Most [customers] struggle with [problem].        │
+│  We help them [achieve outcome]."                  │
 │                                                     │
 ├─────────────────────────────────────────────────────┤
 │  OUR MISSION                                       │

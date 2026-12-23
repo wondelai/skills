@@ -1,10 +1,10 @@
 ---
 name: ux-heuristics
-description: 'Evaluate and improve interface usability using heuristic analysis. Use when the user mentions "usability audit", "users are confused", "form usability", "navigation problems", "Nielsen heuristics", "cognitive walkthrough", or "is this easy to use". Also trigger when reviewing a design for usability issues, improving form-completion rates, or evaluating information architecture and navigation. Covers Krug''s laws, Nielsen''s 10 heuristics, severity ratings, dark-pattern recognition, and accessibility. For visual design fixes, see refactoring-ui. For conversion-focused audits, see cro-methodology.'
+description: 'Find and rank usability problems in an interface. Use when users are confused, get lost in navigation, abandon or misfill forms, or when asked for a usability audit, "is this easy to use?", or whether a flow tricks people. For why one control confuses people, see design-everyday-things.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # UX Heuristics Framework
@@ -17,7 +17,7 @@ Practical usability principles for evaluating and improving user interfaces. Use
 
 ## Scoring
 
-**Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost ~2, minor/cosmetic ~1). Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. Always state the current score, the highest-severity issues, and the specific fixes needed to reach 10/10.
+**Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost 2, minor/cosmetic 1), never below 0. Then apply the caps: any severity-4 issue caps the score at 5, and if users cannot finish the main task it is at most 2. Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. Always state the current score, the highest-severity issues, and the specific fixes needed to reach 10/10.
 
 ## Krug's Usability Principles
 
@@ -146,7 +146,7 @@ Error messages need three parts: what happened, why, and how to fix it. Plain la
 ### 10. Help and Documentation
 Help should be searchable, task-focused ("How to..." not technical reference), and contextual (tooltips, inline hints, guided tours).
 
-See: [references/nielsen-heuristics.md](references/nielsen-heuristics.md) when auditing against a specific heuristic — it expands each of the 10 into good-implementation / common-violation / severity tables with copy patterns and ethical boundaries.
+See: [references/nielsen-heuristics.md](references/nielsen-heuristics.md) when auditing against a specific heuristic — it expands each of the 10 into tables of good implementations and common violations with fixes.
 
 ## Severity Rating Scale
 
@@ -169,22 +169,22 @@ See: [references/audit-template.md](references/audit-template.md) when running a
 | Mistake | Why It Fails | Fix |
 |---------|-------------|------|
 | **Mystery meat navigation** | Icons without labels force guessing | Add text labels alongside icons |
-| **Too many choices** | Decision paralysis slows users | Reduce to 7 plus/minus 2 items |
+| **Too many choices** | Decision paralysis slows users | Remove rarely used options, group the rest, put the common choice first (menus have no 7-item limit: users read them, not memorize them) |
 | **No "you are here" indicator** | Users feel lost in the hierarchy | Highlight current section in nav and breadcrumbs |
 | **No inline validation** | Submit, error, scroll cycle frustrates | Validate on blur with specific messages |
-| **Unclear required fields** | Users confused about what's mandatory | Mark optional fields, not required |
+| **Unclear required fields** | Users confused about what's mandatory | Mark every required field (asterisk); optionally label the optional ones too |
 | **Wall of text** | Nobody reads dense paragraphs | Break up with headings, bullets, whitespace |
 | **Jargon in labels** | Users don't speak your internal language | User-test all labels, use plain language |
 | **No loading indicators** | Users think the system is broken | Show spinner, progress bar, or skeleton screen |
-| **Tiny tap targets** | Mobile users misclick constantly | Minimum 44x44 px touch targets |
+| **Tiny tap targets** | Mobile users misclick constantly | Aim for 44x44 px touch targets; 24x24 px is the WCAG 2.2 AA floor |
 | **Hover-only information** | Mobile and keyboard users miss it | Don't hide critical info behind hover |
-| **No undo** | Users afraid to take any action | Provide undo for all non-destructive actions |
+| **No undo** | Users afraid to take any action | Provide undo for every reversible action, destructive ones first |
 | **Poor error messages** | "Invalid input" tells users nothing | Explain what's wrong and how to fix it |
 | **Low contrast text** | Unreadable for many users | WCAG AA minimum (4.5:1 contrast) |
 | **Inconsistent nav location** | Users can't find navigation | Fixed position, same place on every page |
 | **Broken back button** | Violates the browser contract | Never hijack or break browser history |
 
-See: [references/wcag-checklist.md](references/wcag-checklist.md) when auditing accessibility (contrast, keyboard, screen-reader, focus) — a complete WCAG 2.1 AA checklist with testing tools. See [references/cultural-ux.md](references/cultural-ux.md) when designing for global audiences — RTL layouts, color meanings, form/name/date conventions, and localization pitfalls.
+See: [references/wcag-checklist.md](references/wcag-checklist.md) when auditing accessibility (contrast, keyboard, screen-reader, focus) — a WCAG 2.2 AA checklist with testing tools. See [references/cultural-ux.md](references/cultural-ux.md) when designing for global audiences — RTL layouts, color meanings, form/name/date conventions, and localization pitfalls.
 
 ## Quick Diagnostic
 
@@ -199,7 +199,7 @@ See: [references/wcag-checklist.md](references/wcag-checklist.md) when auditing 
 | Can users undo or go back? | Users are afraid to act | Undo, cancel, and back options everywhere |
 | Does it work without hover? | Mobile/keyboard users excluded | Visible alternatives to hover interactions |
 | Are all interactive elements labeled? | Users guess at icons | Text labels or descriptive tooltips |
-| Does anything make me stop and think "huh?" | Cognitive load too high | Simplify — if it needs explanation, redesign it |
+| Can I use it without stopping to think "huh?" | Cognitive load too high | Simplify — if it needs explanation, redesign it |
 
 ## Heuristic Conflicts
 
@@ -213,7 +213,7 @@ See: [references/heuristic-conflicts.md](references/heuristic-conflicts.md) when
 
 ## Dark Patterns Recognition
 
-Dark patterns violate heuristics deliberately to manipulate users: forced continuity (hard to cancel), roach motel (easy in, hard out), confirmshaming (guilt-based options), hidden costs (surprise fees at checkout).
+Dark patterns violate heuristics deliberately to manipulate users: forced continuity (a trial silently becomes a paid plan), roach motel (easy in, hard to cancel), confirmshaming (guilt-based options), hidden costs (surprise fees at checkout).
 
 See: [references/dark-patterns.md](references/dark-patterns.md) when you suspect a design manipulates rather than serves users — the complete taxonomy, ethical alternatives, and relevant regulations.
 

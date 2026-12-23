@@ -1,6 +1,6 @@
 # The Seven Deadly Flaws of Extrinsic Rewards
 
-Extrinsic rewards -- bonuses, prizes, commissions, points, badges -- are the default tool organizations reach for when they want to change behavior. The research is clear: for any work requiring cognitive effort, creativity, or judgment, extrinsic "if-then" rewards either fail to improve performance or actively make it worse. This reference provides a deep dive into the seven mechanisms by which rewards backfire, when they do work, and how to design reward systems that minimize damage.
+Extrinsic rewards -- bonuses, prizes, commissions, points, badges -- are the default tool organizations reach for when they want to change behavior. Pink argues that for any work requiring cognitive effort, creativity, or judgment, extrinsic "if-then" rewards either fail to improve performance or actively make it worse. Later evidence is narrower: rewards raise quantity more than quality, and they can coexist with intrinsic motivation (Cerasoli, Nicklin & Ford, 2014). This reference provides a deep dive into the seven mechanisms by which rewards backfire, when they do work, and how to design reward systems that minimize damage.
 
 ## Flaw 1: Extinguish Intrinsic Motivation
 
@@ -10,7 +10,7 @@ When people already find a task interesting, adding an external reward reduces t
 
 **Deci (1969):** College students solved Soma puzzles. Group A was paid in session two; Group B was never paid. In session three (no payment for either), Group A spent significantly less free time on the puzzles. Payment had turned play into work.
 
-**Lepper, Greene, & Nisbel (1973):** Preschoolers who already liked drawing were divided into three groups. The "expected reward" group was told they'd get a certificate for drawing. Two weeks later, these children drew 50% less than children who received no reward or an unexpected reward. The expected reward had undermined what was previously spontaneous enjoyment.
+**Lepper, Greene, & Nisbett (1973):** Preschoolers who already liked drawing were divided into three groups. The "expected reward" group was told they'd get a certificate for drawing. Two weeks later, these children drew 50% less than children who received no reward or an unexpected reward. The expected reward had undermined what was previously spontaneous enjoyment.
 
 **Meta-analysis by Deci, Koestner, & Ryan (1999):** Reviewed 128 studies and found that tangible, expected, contingent rewards significantly undermine intrinsic motivation for interesting tasks. The effect is robust across ages, settings, and cultures.
 
@@ -22,7 +22,7 @@ The cognitive shift is called the **overjustification effect**. When an external
 
 | Scenario | What Happens | Example |
 |----------|-------------|---------|
-| Paying users to write reviews | Users stop writing reviews without payment | Early Amazon Vine program churn |
+| Paying users to write reviews | Users stop writing reviews without payment | Paid or gifted review programs |
 | Points for every login | Users login for points, not value | Engagement drops when points system changes |
 | Bonuses for feature usage | Feature becomes "work" | Enterprise software with mandatory adoption bonuses |
 
@@ -56,7 +56,7 @@ Rewards constrain the mental space needed for creative work by directing attenti
 
 ### The Research
 
-**Amabile (1985):** Artists who created commissioned (rewarded) work were rated by expert panels as significantly less creative than when the same artists created non-commissioned work. The quality of execution was equivalent; only creativity suffered.
+**Amabile, Phillips & Collins (1993):** Artists who created commissioned (rewarded) work were rated by expert panels as significantly less creative than when the same artists created non-commissioned work. The quality of execution was equivalent; only creativity suffered.
 
 **McGraw & McCullers (1979):** Participants rewarded for solving problems continued to use rote strategies even after the problems changed and required new approaches. The reward locked them into existing patterns.
 
@@ -92,7 +92,7 @@ When rewards are tied to specific outcomes, people optimize for the metric -- ev
 
 ### Case Studies
 
-**Wells Fargo (2016):** Employees were given aggressive sales targets with bonuses. They responded by opening over 3.5 million fake accounts without customer consent. The reward system didn't create bad people; it created an environment where good people did bad things.
+**Wells Fargo (2016):** Employees were given aggressive sales targets with bonuses. Many responded by opening accounts without customer consent; the bank's own 2017 review counted about 3.5 million potentially unauthorized accounts. The reward system didn't create bad people; it created an environment where good people did bad things.
 
 **Sears Auto Centers (1992):** Mechanics were given minimum repair quotas. They began recommending unnecessary repairs. California's Department of Consumer Affairs found systematic overcharging driven entirely by the incentive structure.
 
@@ -117,7 +117,7 @@ Extrinsic rewards follow the same habituation curve as other stimuli: the same r
 
 ### The Hedonic Treadmill in Compensation
 
-Last year's bonus becomes this year's expectation. Research by Kahneman and Deaton (2010) showed that while emotional well-being rises with income up to approximately $75,000/year (adjusted for inflation), it plateaus beyond that. Yet bonus expectations continue to escalate.
+Last year's bonus becomes this year's expectation. Do not lean on the well-known $75,000 plateau here (Kahneman and Deaton, 2010): a 2023 joint reanalysis with Killingsworth found it only among the least happy fifth of people, while for most, happiness kept rising with income. The point is habituation: expectations escalate with each bonus.
 
 ### The Escalation Pattern
 
@@ -142,7 +142,7 @@ Rewards orient behavior toward the reward period and away from long-term value c
 
 ### The Research
 
-**Laverty (1996):** Quarterly earnings incentives drive executives to sacrifice long-term R&D for short-term results. Companies with heavy short-term incentives invest less in innovation, employee development, and infrastructure.
+**Cheng, Subramanyam & Zhang (2005, working paper):** Companies that regularly issue quarterly earnings guidance invest significantly less in R&D than occasional guiders. They hit analyst targets more often, but their long-term earnings grow more slowly.
 
 **Thaler et al. (1997):** People given frequent performance feedback (analogous to frequent reward cycles) take fewer risks and make worse long-term decisions than those given infrequent feedback. This is called **myopic loss aversion**.
 

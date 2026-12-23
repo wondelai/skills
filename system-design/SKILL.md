@@ -1,10 +1,10 @@
 ---
 name: system-design
-description: 'Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions "system design", "scale this", "high availability", "rate limiter", "design a URL shortener", "design Twitter", "design Uber", "design a news feed", "system design interview", "capacity planning", or "distributed architecture". Also trigger when estimating infrastructure requirements, choosing between microservices and monoliths, or designing for millions of concurrent users. Covers common system designs (TinyURL, feeds, chat) and back-of-the-envelope estimation. For data fundamentals, see ddia-systems. For resilience, see release-it.'
+description: 'Plan the servers, databases, caches and queues an app needs for its real load. Use for ''will this scale'', ''how many servers do we need'', designing a feed, chat or link shortener, expected traffic growth, or a system design interview. Choosing a database or fixing data races: ddia-systems.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # System Design Framework
@@ -17,7 +17,7 @@ A structured approach to designing large-scale distributed systems. Apply these 
 
 ## Scoring
 
-**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 5-6 = the design works but skips estimation, redundancy, or operations; <=3 = architecture proposed before requirements or estimates exist. Always state the current score, name the failing diagnostic rows, and give the specific fix for each.
+**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 (7-8 rows) = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 7-8 (6 rows) = solid, with two gaps; 4-6 (3-5 rows) = the design works but skips estimation, redundancy, or operations; <=3 (0-2 rows) = architecture proposed before requirements or estimates exist. Always state the current score, name the failing diagnostic rows, and give the specific fix for each.
 
 ## The System Design Framework
 
@@ -27,7 +27,7 @@ Six areas for building reliable, scalable distributed systems:
 
 **Core concept:** Every design follows four stages: (1) understand the problem and establish scope, (2) propose a high-level design and get buy-in, (3) dive deep into critical components, (4) wrap up with tradeoffs and future improvements.
 
-**Why it works:** Without structure, designs either stay too abstract or get lost in premature detail. The four steps invest time proportionally — broad strokes first, depth where it matters.
+**Why it works:** Without structure, designs either stay too abstract or get lost in premature detail. The four steps invest time proportionally — broad strokes first, depth where it matters. The minutes below are for a 45-60 minute interview; outside one, read them as proportions.
 
 **Key insights:**
 - Step 1 (~5-10 min): clarifying questions, functional and non-functional requirements, agreed scale (DAU, QPS, storage)
@@ -78,7 +78,7 @@ See [references/estimation-numbers.md](references/estimation-numbers.md) when si
 
 **Key insights:**
 - Load balancers: L4 (transport layer — fast, simple) vs L7 (application layer — content-aware routing)
-- Cache layers: client, CDN, web server, application (Redis/Memcached), database query cache
+- Cache layers: client, CDN, web server, application (Redis/Memcached), database (buffer pool, plan cache)
 - Cache strategies: cache-aside (app manages), read-through, write-through (synchronous), write-behind (asynchronous)
 - Message queues (Kafka, RabbitMQ, SQS): decouple producers from consumers, absorb spikes, enable async processing
 - Consistent hashing: distributes keys across nodes with minimal redistribution when nodes change
@@ -113,7 +113,7 @@ See [references/building-blocks.md](references/building-blocks.md) when choosing
 | Context | Pattern | Example |
 |---------|---------|---------|
 | **Read-heavy API** | Leader-follower with read replicas | Reads to replicas, writes to leader; accept slight lag |
-| **User data at scale** | Hash-based sharding on user_id | hash(user_id) % num_shards; even, independent shards |
+| **User data at scale** | Hash-based sharding on user_id | hash(user_id) to one of a fixed number of logical shards (e.g. 1,024) that are mapped to nodes; growing moves shards, not every key |
 | **Analytics dashboard** | Denormalized materialized views | Pre-join and aggregate nightly; serve from materialized table |
 
 See [references/database-scaling.md](references/database-scaling.md) when the database is the bottleneck — replication topologies, the three sharding strategies compared, denormalization tradeoffs, and a SQL-vs-NoSQL selection guide.
@@ -131,7 +131,7 @@ See [references/database-scaling.md](references/database-scaling.md) when the da
 - Chat: WebSocket for real-time bidirectional messages, queue for delivery guarantees, heartbeat presence service
 - Autocomplete: trie of top-k frequent queries; precompute and cache popular prefixes
 - Web crawler: BFS with URL frontier, politeness (robots.txt, per-domain rate limit), dedup via content hash
-- Unique IDs: UUID (simple, no coordination) vs Snowflake (64-bit, time-sortable, datacenter-aware)
+- Unique IDs: UUIDv7 (time-ordered, no coordination, 128-bit) by default; Snowflake when IDs must fit in 64 bits
 
 **Code applications:**
 
@@ -186,10 +186,10 @@ See [references/reliability-operations.md](references/reliability-operations.md)
 |----------|-------|--------|
 | Are functional and non-functional requirements listed? | Design rests on assumptions | Write down features, DAU, QPS, storage, latency and availability SLAs |
 | Is there a QPS and storage estimate? | Capacity is a guess | DAU x actions / 86400 for QPS; records x size x retention for storage |
-| Is every component redundant? | Single points of failure | Add replicas, failover, or multi-AZ per component |
+| Is every component that the availability target depends on redundant? | Single points of failure | Add replicas, failover, or multi-AZ per component |
 | Is the database scaling strategy defined? | You hit a wall under growth | Vertical first, then read replicas, then sharding with a clear shard key |
-| Is there a cache for read-heavy paths? | Database takes unnecessary load | Redis/Memcached cache-aside with defined TTL |
-| Are async paths using queues? | Tight coupling, cascading failures | Decouple with Kafka/SQS for jobs, notifications, analytics |
+| Is there a cache for read-heavy paths, or an estimate showing none is needed? | Database takes unnecessary load | Redis/Memcached cache-aside with defined TTL |
+| Is slow or bursty work queued, or shown to be fast enough inline? | Tight coupling, cascading failures | Decouple with Kafka/SQS for jobs, notifications, analytics |
 | Is there a monitoring and alerting plan? | Blind to production failures | Define metrics, log aggregation, tracing, alert thresholds |
 | Is the deployment strategy defined? | Risky all-at-once releases | Rolling, blue-green, or canary with automated rollback |
 
@@ -198,10 +198,10 @@ See [references/reliability-operations.md](references/reliability-operations.md)
 For the complete guides with detailed diagrams and walkthroughs:
 
 - [*"System Design Interview -- An Insider's Guide"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF?tag=wondelai00-20) by Alex Xu (Volume 1)
-- [*"System Design Interview -- An Insider's Guide: Volume 2"*](https://www.amazon.com/System-Design-Interview-Insiders-Guide/dp/1736049119?tag=wondelai00-20) by Alex Xu (Volume 2)
-- [*"Designing Data-Intensive Applications"*](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321?tag=wondelai00-20) by Martin Kleppmann (data systems fundamentals)
+- [*"System Design Interview -- An Insider's Guide: Volume 2"*](https://www.amazon.com/System-Design-Interview-Insiders-Guide/dp/1736049119?tag=wondelai00-20) by Alex Xu and Sahn Lam (Volume 2)
+- [*"Designing Data-Intensive Applications"*, 2nd edition](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1098119061?tag=wondelai00-20) by Martin Kleppmann and Chris Riccomini (data systems fundamentals)
 - [ByteByteGo](https://bytebytego.com/) -- Alex Xu's platform with visual system design explanations
 
 ## About the Author
 
-**Alex Xu** is a software engineer who previously worked at Twitter, Apple, and Oracle, and the creator of ByteByteGo. His two-volume *System Design Interview* series, with over 500,000 copies sold, turned system design into a learnable, repeatable skill through structured thinking, estimation, and clear communication.
+**Alex Xu** is a software engineer who previously worked at Twitter, Apple, and Oracle, and the creator of ByteByteGo. His two-volume *System Design Interview* series turned system design into a learnable, repeatable skill through structured thinking, estimation, and clear communication.

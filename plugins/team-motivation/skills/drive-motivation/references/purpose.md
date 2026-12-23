@@ -75,7 +75,7 @@ Users are more motivated when they can see how their small action contributes to
 | Writing a review | "You wrote a review" | "Reviews like yours helped 1,200 people make better decisions this week" |
 | Completing a workout | "You burned 300 calories" | "Our community ran the equivalent of Earth to Moon this month" (Strava) |
 | Answering a question | "You answered a question" | "Your answer was viewed 5,000 times and helped 200 people" (Stack Overflow) |
-| Making a purchase | "Order confirmed" | "With this purchase, a meal was provided to a child in need" (TOMS) |
+| Making a purchase | "Order confirmed" | "This purchase funded one meal at your local food bank" (only if it is literally true) |
 
 ### Building Purpose into Features
 

@@ -27,6 +27,8 @@ The ideal market is in pain. Not mild discomfort -- genuine, urgent, keep-them-u
 | 7-8 | Urgent crisis | "I'm going to miss payroll next month" | Very High -- will pay premium for speed |
 | 9-10 | Existential threat | "My business will fail if I don't fix this in 30 days" | Maximum -- price is barely a factor |
 
+At levels 7-10 the buyer will pay almost anything, which is why the price must still be one you could defend to them after the crisis has passed. Don't target people who can't make a clear decision right now.
+
 **How to find massive pain:**
 - Read the top 50 posts in relevant subreddits and Facebook groups
 - Search "[your niche] problems" and "[your niche] frustrations" on social media
@@ -149,7 +151,7 @@ Before committing to a market, validate that real demand exists.
 ### Technique 1: The "Pre-Sell" Test
 
 Describe your offer to 10-20 people in the target market. Ask: "If this existed at $[price], would you buy it?" Track responses:
-- "Yes, take my money" = strong demand (5+ of these and you have validation)
+- "Yes, take my money" = promising (5+ of these and it is worth asking for real payment)
 - "Sounds interesting" = weak signal (polite, noncommittal)
 - "Not for me" = honest feedback (learn why)
 

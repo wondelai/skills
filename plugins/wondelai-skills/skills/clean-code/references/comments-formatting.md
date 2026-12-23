@@ -77,7 +77,7 @@ Mark work that needs to be done but cannot be done right now.
 ```python
 # TODO(#1234): Replace with proper caching once Redis is provisioned
 def get_user_preferences(user_id):
-    return db.query(f"SELECT * FROM preferences WHERE user_id = {user_id}")
+    return db.query("SELECT * FROM preferences WHERE user_id = %s", (user_id,))
 ```
 
 **Rules for TODOs:**
@@ -138,7 +138,7 @@ The code already says exactly this. The comment is noise.
 Comments that are subtly incorrect -- the most dangerous kind.
 
 ```java
-// Returns true if the user is active
+// Returns true if the user has logged in before
 public boolean isActive() {
     return lastLoginDate != null && !isDeleted && subscriptionEndDate.isAfter(now());
 }
@@ -399,7 +399,7 @@ Despite the general advice to minimize comments, certain situations genuinely re
 | **Non-obvious performance choice** | Algorithm choice isn't self-evident | "Using radix sort here because n > 10M and keys are bounded" |
 | **External system quirk** | Workaround for third-party bug | "API returns 200 for errors; we check response body instead" |
 | **Concurrency rationale** | Threading decisions need explanation | "Double-checked locking required here because..." |
-| **Domain formula** | Mathematical formula from spec | "Amortization formula from IRS Publication 936" |
+| **Domain formula** | Mathematical formula from spec | "Amortization formula from the loan agreement, section 4.2" |
 | **Public API contract** | Users cannot read implementation | Javadoc for library interfaces |
 
 The key: comments should explain *why*, never *what*. If you find yourself explaining *what* the code does, the code needs to be clearer, not the comment.

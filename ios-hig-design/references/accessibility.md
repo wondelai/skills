@@ -54,7 +54,7 @@ var textColor: Color {
 
 ## Accessibility Checklist
 
-- [ ] All images have accessibility labels
+- [ ] Meaningful images have labels; decorative images are hidden from VoiceOver
 - [ ] Touch targets are minimum 44×44pt
 - [ ] Text scales with Dynamic Type
 - [ ] Color contrast meets WCAG standards

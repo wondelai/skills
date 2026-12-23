@@ -127,11 +127,13 @@ REVIEW: re-test diagnosis on [date / metric trigger].
 **Coherent actions:**
 
 1. Rebuild onboarding to run on a repo's last 20 merged PRs at install — no CI changes (2 engineers, starts Monday; done when median time-to-first-review < 10 min)
-2. End the enterprise pilot; refund and refer (founder, this week) — frees the 40% that funds action 1
-3. Retarget all marketing to "first review in 10 minutes," with live public benchmark repos (1 marketer, 2 weeks)
-4. Instrument the activation funnel install → first review → first comment accepted (1 engineer, 1 week) — the lab for testing the diagnosis
+2. End the enterprise pilot; refund and refer (founder, this week; done when no engineer has pilot work assigned) — frees the 40% that funds action 1
+3. Retarget all marketing to "first review in 10 minutes," with live public benchmark repos (1 marketer, 2 weeks; done when the site carries the claim and 3 benchmark repos are live)
+4. Instrument the activation funnel install → first review → first comment accepted (1 engineer, 1 week; done when every new install appears in the funnel) — the lab for testing the diagnosis
 
 Each action reinforces the others: the pilot's end staffs the rebuild; instrumentation proves or kills the diagnosis; marketing's promise is the product's new behavior.
+
+**Review:** in 8 weeks. If median time-to-first-review is under 10 minutes and signups still convert at 9%, speed was not the obstacle and the diagnosis is wrong.
 
 ## Worked Example 2: Established Product
 
@@ -143,12 +145,14 @@ Each action reinforces the others: the pilot's end staffs the rebuild; instrumen
 
 **Coherent actions:**
 
-1. Split the roadmap: 80% of engineering to mechanical-trades workflows; landscaping/cleaning enter maintenance mode with a 12-month support promise (VP Product, this quarter)
+1. Split the roadmap: 80% of engineering to mechanical-trades workflows; landscaping/cleaning enter maintenance mode with a 12-month support promise (VP Product, this quarter; done when two consecutive sprints hold the 80% split)
 2. Ship job-cost benchmarking ("your margin vs. 4,000 mechanical contractors") as the renewal anchor (data team, 2 quarters; done at 30% renewal-conversation usage)
-3. Collapse three overlapping plans into one mechanical-trades ladder; grandfather others (pricing lead, 6 weeks)
-4. Retrain sales on a "built for mechanical trades" narrative with benchmark proof (sales enablement, parallel with 2)
+3. Collapse three overlapping plans into one mechanical-trades ladder; grandfather others (pricing lead, 6 weeks; done when no new quote uses an old plan)
+4. Retrain sales on a "built for mechanical trades" narrative with benchmark proof (sales enablement, parallel with 2; done when every rep has run the benchmark demo on a live renewal)
 
 The stop-doing list is the strategy: maintenance mode funds the concentration, and the data asymmetry — not nostalgia for breadth — is what the rival cannot follow.
+
+**Review:** two quarters after benchmarking ships. If HVAC and plumbing renewals still slip, fit was not why they left, and the diagnosis is wrong.
 
 ## When Is a Kernel Done
 

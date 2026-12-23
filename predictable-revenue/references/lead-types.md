@@ -112,7 +112,7 @@ Spears are targeted outbound efforts — specific accounts and contacts pursued 
 
 ### Real-World Spear Example: Salesforce (Early Days)
 
-Salesforce built its initial customer base through disciplined outbound. Aaron Ross himself joined Salesforce and created the Cold Calling 2.0 methodology there. A team of SDRs sent targeted referral-style emails to VP-level contacts at mid-market companies, generating $100M in incremental pipeline. This outbound engine became the model for the entire SaaS industry's SDR-driven growth playbook.
+Aaron Ross joined Salesforce when it had no systematic outbound and created the Cold Calling 2.0 methodology there. A team of SDRs sent targeted referral-style emails to VP-level contacts at mid-market companies, generating $100M in incremental recurring revenue. This outbound engine became the model for the entire SaaS industry's SDR-driven growth playbook.
 
 ### Common Spear Mistakes
 

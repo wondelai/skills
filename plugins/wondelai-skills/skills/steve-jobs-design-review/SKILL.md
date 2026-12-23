@@ -1,10 +1,10 @@
 ---
 name: steve-jobs-design-review
-description: 'Review designs, products, and features with Steve Jobs'' standards: ruthless simplicity, focus, and end-to-end excellence. Use when the user mentions "Steve Jobs review", "design review", "product review", "what would Steve do", "insanely great", "this feels too complicated", "too many features", "product taste", "saying no", or "is this good enough to ship". Also trigger when critiquing a UI, feature, or roadmap for focus and simplicity, cutting scope to the essential, or pressure-testing the whole experience from first run to daily use. Covers the simplicity audit, the no list, design-is-how-it-works, end-to-end ownership, demo culture, and a Jobs-style review protocol with binary verdicts. For visual design fundamentals, see refactoring-ui. For usability audits, see ux-heuristics. For detail polish, see microinteractions.'
+description: 'Give a blunt ship or not-done verdict on a product, design, or roadmap, with what to cut. Use when asked "is this good enough to ship?", "what would Steve Jobs do?", or for a design review, or when something has too many features. For a list of usability problems, see ux-heuristics.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Steve Jobs Design Review
@@ -17,7 +17,7 @@ Run design and product reviews the way Steve Jobs ran them: start from the custo
 
 ## Scoring
 
-**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. There is no "pretty good"; state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10.
+**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. A row you could not check from what you were given counts as failed and is listed as "not shown". Without a cold run (row 3) or a working demo (row 4) the verdict is NOT DONE whatever the count. There is no "pretty good"; state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10.
 
 ## Framework
 
@@ -176,7 +176,7 @@ See [references/demo-culture.md](references/demo-culture.md) when setting up a d
 **Why it works:** Users sense craft subliminally: aligned pixels, coherent copy, graceful edge cases add up to trust. Teams that cut corners where "nobody looks" train themselves to cut corners everywhere; excellence is a habit enforced by standards, not inspections.
 
 **Key insights:**
-- The original Mac team signed the inside of the case; Jobs made engineers redo the circuit board layout for beauty no customer would see
+- The original Mac team signed the inside of the case; Jobs paid for a prettier circuit board layout no customer would see, and dropped it when it did not work as well
 - "Technology alone is not enough" — products live at the intersection of technology and the liberal arts
 - Audit the back-of-fence surfaces: empty states, error copy, settings pages, loading screens, emails
 - "Be a yardstick of quality" — A-players raise each other; tolerated mediocrity compounds
@@ -195,7 +195,7 @@ See [references/demo-culture.md](references/demo-culture.md) when setting up a d
 - "Would you sign your name inside this?"
 - "Where did we use plywood?"
 
-See [references/case-studies.md](references/case-studies.md) for worked examples of the standard in action — the original Mac circuit board redone for unseen beauty, the iMac's opinionated subtraction, plus the MobileMe and antenna-gate failure reviews and what each teaches a reviewer.
+See [references/case-studies.md](references/case-studies.md) for worked examples of the standard in action — the original Mac circuit board and the limit of unseen beauty, the iMac's opinionated subtraction, plus the MobileMe and antenna-gate failure reviews and what each teaches a reviewer.
 
 ### 7. Running the Review
 
@@ -217,9 +217,11 @@ ALWAYS output reviews in this format:
 **Verdict:** INSANELY GREAT / NOT DONE (score X/10)
 **The One Thing:** [what this must do]
 **Keeps its promise?** [yes/no — evidence]
+**Steps to value:** [count, with the step list]
 **Cut list:** [what to remove]
 **Fix list:** [ranked, specific, with fix direction]
 **Back of the fence:** [unseen surfaces that fail the bar]
+**Next review:** [what must be demoable by then]
 ```
 
 See [references/review-protocol.md](references/review-protocol.md) when running an actual review session — the timed 5-step agenda, the fix-item specificity test, the candor rules (brutal on work, decent on people), review cadence, and how to adapt the protocol for solo or async reviews.

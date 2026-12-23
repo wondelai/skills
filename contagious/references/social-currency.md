@@ -29,8 +29,8 @@ The key insight is that remarkability is not an inherent property of the product
 | **Surprising extreme** | Push a known attribute to an unexpected extreme | Barclay Prime's $100 cheesesteak (cheesesteaks are cheap, this one isn't) |
 | **Surprising juxtaposition** | Combine two things that don't normally go together | A blender that destroys an iPhone (Blendtec) |
 | **Hidden truth** | Reveal something people didn't know about something familiar | "Did you know honey never spoils?" |
-| **Counter-intuitive fact** | Share data that contradicts common belief | "93% of word-of-mouth happens offline, not on social media" |
-| **Record-breaking** | Be the biggest, smallest, fastest, first | "The world's spiciest chip" (Paqui One Chip Challenge) |
+| **Counter-intuitive fact** | Share data that contradicts common belief | "Most word-of-mouth is spoken, not posted" |
+| **Record-breaking** | Be the biggest, smallest, fastest, first — never a dare that can hurt the person who takes it (Paqui pulled its One Chip Challenge in 2023 after a teenager died) | "The world's tallest building" (Burj Khalifa) |
 | **Mystery or secret** | Reveal something previously hidden | Secret menus at In-N-Out |
 
 ### The "Did You Know" Test

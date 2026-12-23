@@ -113,8 +113,8 @@ Build up value during the honeymoon that pays off during the trough.
 - User builds connections during honeymoon → social content during trough
 
 **2. The Gravity Well**
-Create increasing switching costs so leaving becomes harder over time.
-- Data that only exists in your product
+Make staying more valuable over time, and keep export and cancellation easy.
+- History and reports that get richer with use
 - Integrations with other tools
 - Team dependencies
 - Customization and personalization

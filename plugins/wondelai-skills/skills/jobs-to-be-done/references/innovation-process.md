@@ -40,7 +40,7 @@ Jobs worth pursuing are often invisible because:
 - "Walk me through how you handle [situation] today"
 - "What's frustrating about your current approach?"
 - "What have you tried that didn't work?"
-- "If you could wave a magic wand, what would change?"
+- "When did that last cost you time or money? What did you do?"
 
 **Example:** Milkshake study discovered people "hiring" milkshakes for morning commutes—a workaround for boredom and hunger that bananas and bagels couldn't solve.
 
@@ -64,7 +64,7 @@ Jobs worth pursuing are often invisible because:
 
 **Interview approach:**
 - "Have you ever considered [category]? Why or why not?"
-- "What would make you try something in this area?"
+- "When did you last come close to trying one? What stopped you?"
 - "What have you heard about [category] that put you off?"
 
 **Example:** Southern New Hampshire University found millions of adults who wanted degrees but couldn't attend traditional college—a massive non-consumption opportunity.
@@ -100,7 +100,7 @@ Jobs worth pursuing are often invisible because:
 **Questions to ask:**
 - "What made you choose us over [expected alternative]?"
 - "What were you using before? What was wrong with it?"
-- "What job are you really hiring us to do?"
+- "What was happening the day you decided to buy from us?"
 
 **Example:** Arm & Hammer discovered baking soda was being "hired" for odor absorption, carpet cleaning, and toothpaste—jobs far beyond baking.
 
@@ -397,9 +397,9 @@ Return to customers:
 - "Is it doing what you expected?"
 - "What surprised you?"
 - "What's still frustrating?"
-- "Would you hire it again?"
+- "When did you last reach for it? When did you use something else instead?"
 
 ### Closing
 
-- "If you could change one thing, what would it be?"
-- "What would make this perfect for your situation?"
+- "What did you stop using or paying for once you had this?"
+- "What about that decision have I not asked about?"

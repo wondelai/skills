@@ -1,10 +1,10 @@
 ---
 name: refactoring-ui
-description: 'Audit and fix visual hierarchy, spacing, color, and depth in web UIs. Use when the user mentions "my UI looks off" (or amateur/unprofessional), "fix the design", "Tailwind styling", "color palette", "visual hierarchy", "design system", "spacing scale", or "component styling". Also trigger when building consistent design tokens, creating dark mode themes, improving data-visualization clarity, or polishing UI details before launch. Covers grayscale-first workflow, constrained design scales, shadows, and component styling. For typeface selection, see web-typography. For usability audits, see ux-heuristics.'
+description: 'Fix web UIs that look off, amateur or cluttered: visual hierarchy, spacing, color, shadows. Use for "make this look better", "my UI looks off", Tailwind styling, building a color palette or spacing scale, dark mode, or tidying a dashboard. If people get lost or stuck, use ux-heuristics.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Refactoring UI Design System
@@ -111,23 +111,23 @@ See [references/advanced-patterns.md](references/advanced-patterns.md) when desi
 **Key insights:**
 - Each color needs 5-9 shades from near-white to near-black (50-900); darkest is not pure black — use `#111827`, not `#000000`
 - Pure grays look lifeless — tint them (cool UI: blue like `#64748b`; warm UI: yellow/brown like `#78716c`)
-- HSL: lighter = raise lightness, lower saturation, hue toward 60°; darker = the reverse, hue toward 0°/240°
-- Contrast minimums: 4.5:1 body text, 3:1 large text (18px+); use `#374151` (gray-700) on white, not lighter grays
+- HSL shades: raise saturation as lightness moves away from 50%, or tints and shades wash out. To lighten, rotate hue toward the nearest of 60°/180°/300°; to darken, toward 0°/120°/240°; 20-30° at most
+- Contrast minimums: 4.5:1 body text, 3:1 large text (24px+, or ~19px+ bold); on white the lightest text gray is `#6b7280` (gray-500, 4.8:1), on gray-100 surfaces `#4b5563` (gray-600)
 
 **Product applications:**
 
 | Context | Color Strategy | Example |
 |---------|---------------|---------|
-| **Primary palette** | 9 shades (50-900) of brand color | Blue-500 buttons, Blue-100 backgrounds |
+| **Primary palette** | 9 shades (50-900) of brand color | Blue-600 buttons (white text passes 4.5:1), Blue-100 backgrounds |
 | **Semantic colors** | Success/warning/error with shade ranges | Green-500 success, Red-500 errors |
-| **Text colors** | Three levels: dark, medium, light | `text-gray-900`, `text-gray-600`, `text-gray-400` |
+| **Text colors** | Three levels: dark, medium, light | `text-gray-900`, `text-gray-600`, `text-gray-500` |
 
 **CSS patterns:**
-- `text-gray-900`(dark) `text-gray-600`(medium) `text-gray-400`(light)
-- `bg-blue-50` for subtle backgrounds, `bg-blue-500` for primary actions
+- `text-gray-900`(dark) `text-gray-600`(medium) `text-gray-500`(light); `text-gray-400` is for disabled or decorative only
+- `bg-blue-50` for subtle backgrounds, `bg-blue-600` for primary actions with white text
 - `border-gray-200` for subtle borders, `border-gray-300` for stronger
 
-See [references/theming-dark-mode.md](references/theming-dark-mode.md) when building a dark theme — hex shade scales, why darkest is `#111827` not black (halation), and conveying elevation via lightness instead of shadow. See [references/accessibility-depth.md](references/accessibility-depth.md) when contrast, focus rings, keyboard nav, or screen-reader support is in scope — full WCAG 2.1 AA checklist and fixes.
+See [references/theming-dark-mode.md](references/theming-dark-mode.md) when building a dark theme — hex shade scales, why darkest is `#111827` not black (halation), and conveying elevation via lightness instead of shadow. See [references/accessibility-depth.md](references/accessibility-depth.md) when contrast, focus rings, keyboard nav, or screen-reader support is in scope — WCAG 2.2 AA checklist and fixes.
 
 ### 5. Depth & Shadows
 
@@ -145,12 +145,12 @@ See [references/theming-dark-mode.md](references/theming-dark-mode.md) when buil
 
 | Context | Shadow Level | Example |
 |---------|-------------|---------|
-| **Buttons** | `shadow-sm` (subtle raise) | Slightly elevated above surface |
+| **Buttons** | `shadow-xs` (subtle raise) | Slightly elevated above surface |
 | **Dropdowns** | `shadow-lg` (floating) | Menu clearly above content |
 | **Modals** | `shadow-xl` (highest) | Overlay detached from page |
 
 **CSS patterns:**
-- `shadow-sm`: `0 1px 2px rgba(0,0,0,0.05)`
+- `shadow-xs`: `0 1px 2px rgba(0,0,0,0.05)` (named `shadow-sm` in Tailwind v3)
 - `shadow-md`: `0 4px 6px rgba(0,0,0,0.1)`
 - `shadow-lg`: `0 10px 15px rgba(0,0,0,0.1)`
 - `shadow-xl`: `0 20px 25px rgba(0,0,0,0.15)`
@@ -180,7 +180,7 @@ See [references/animation-microinteractions.md](references/animation-microintera
 **CSS patterns:**
 - `object-fit: cover` with fixed `aspect-ratio` for consistent display
 - Icon sizing: `w-4 h-4` inline, `w-6 h-6` navigation, `w-8 h-8` feature icons
-- Overlay: `bg-gradient-to-t from-black/60 to-transparent` for text on images
+- Overlay: `bg-linear-to-t from-black/60 to-transparent` for text on images (`bg-gradient-to-t` in Tailwind v3)
 
 ### 7. Layout & Composition
 
@@ -234,7 +234,7 @@ Audit any UI design:
 | Are labels de-emphasized vs. values? | Labels competing with data | Smaller, lighter, or uppercase-small labels |
 | Does spacing follow a consistent scale? | Arbitrary spacing = visual noise | Use 4/8/16/24/32/48/64 only |
 | Is text width constrained? | Long lines fatigue readers | Apply `max-w-prose` (~65ch) |
-| Do colors have sufficient contrast? | Accessibility failure | WCAG-check; use gray-700+ on white |
+| Do colors have sufficient contrast? | Accessibility failure | WCAG-check; gray-500 or darker on white, gray-600 on tinted surfaces |
 | Are shadows appropriate for elevation? | Elements float at wrong level | Match shadow scale to element purpose |
 
 ## Further Reading

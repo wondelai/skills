@@ -33,7 +33,7 @@ Choose NoSQL when the access pattern matches a specific NoSQL model:
 | Need complex joins? | SQL | |
 | Schema is stable? | SQL | |
 | Schema evolves rapidly? | | Document DB |
-| Need horizontal write scaling? | | Wide-column or Key-value |
+| Need horizontal write scaling? | Distributed SQL (CockroachDB, Spanner, TiDB) | Wide-column or Key-value |
 | Access pattern is simple key lookup? | | Key-value |
 | Data is highly connected (graph)? | | Graph DB |
 | Need full-text search? | | Consider Elasticsearch alongside primary DB |
@@ -129,8 +129,8 @@ Region B writes -> Leader B -> replicates to -> Leader A
 All nodes are equal; reads and writes go to multiple nodes:
 
 - Write to W nodes, read from R nodes
-- If W + R > N (total nodes), reads are guaranteed to see latest write
-- Used by Cassandra and DynamoDB
+- If W + R > N, every read reaches at least one replica with the latest write (N = replicas of that key, typically 3, not the nodes in the cluster)
+- Used by Cassandra and Riak. DynamoDB is different: each partition has a leader that takes all writes
 
 **Advantages:** No single point of failure, high availability
 **Disadvantages:** Complex consistency model, conflict resolution needed
@@ -166,7 +166,7 @@ shard_number = hash(shard_key) % number_of_shards
 | Simple implementation | Range queries across shards are difficult |
 | No hotspots (if hash is good) | Re-sharding is expensive |
 
-**Mitigation for redistribution:** Use consistent hashing instead of simple modulo.
+**Mitigation for redistribution:** Hash into a fixed number of logical shards (e.g. 1,024) and map those to nodes, or use consistent hashing. Never take the hash modulo the node count.
 
 #### Range-Based Sharding
 
@@ -181,7 +181,7 @@ Shard 2: user_id 1,000,001 - 2,000,000
 | Natural data locality | New data may overwhelm one shard |
 | Simple to understand | Requires manual range management |
 
-**Best for:** Time-series data (shard by month), geographic data (shard by region).
+**Best for:** Range scans and geographic data (shard by region). For time series, do not shard by time alone: the newest shard takes every write, so lead with a device or tenant ID.
 
 #### Directory-Based Sharding
 
@@ -237,7 +237,7 @@ The biggest challenge with sharding: operations that span multiple shards.
 | **Joins** | Can't join across shards efficiently | Denormalize, or join at application level |
 | **Aggregations** | Must scatter query to all shards and gather results | Pre-compute aggregates, use a separate analytics DB |
 | **Transactions** | Distributed transactions are slow and complex | Design for single-shard transactions, use sagas for cross-shard |
-| **Unique constraints** | Can't enforce uniqueness across shards | Use a global sequence service, or accept probabilistic uniqueness |
+| **Unique constraints** | Can't enforce uniqueness across shards | Keep a lookup table sharded by the unique value (e.g. email → user_id) and insert there first |
 
 ---
 

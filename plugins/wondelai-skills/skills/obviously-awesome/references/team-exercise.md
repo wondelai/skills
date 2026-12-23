@@ -1,6 +1,6 @@
 # Team Positioning Exercise — Facilitator Guide
 
-Positioning is a team sport. The most brilliant positioning in the world fails if the team isn't aligned on it. This guide provides everything a facilitator needs to run a cross-functional positioning exercise that produces a complete, team-aligned positioning canvas. The exercise follows April Dunford's 5-step process and typically takes 2.5-3 hours with proper preparation.
+Positioning is a team sport. The most brilliant positioning in the world fails if the team isn't aligned on it. This guide provides everything a facilitator needs to run a cross-functional positioning exercise that produces a complete, team-aligned positioning canvas. The exercise follows April Dunford's 5-step process and typically takes about 3 hours with proper preparation.
 
 ## Why a Team Exercise
 
@@ -18,9 +18,9 @@ Individual positioning work produces individual opinions. Team positioning exerc
 
 | Task | Timeline | Details |
 |------|----------|---------|
-| Schedule the session | 2 weeks before | Block 3 hours. Protect from interruptions. No "hard stops at 2 hours." |
+| Schedule the session | 2 weeks before | Block 3.5 hours (the agenda runs 3:05). Protect from interruptions. No "hard stops at 2 hours." |
 | Select participants | 2 weeks before | 5-8 people ideal. Must include: founder/CEO, head of product, senior sales rep, head of marketing, customer success lead. |
-| Conduct customer interviews | 2 weeks before | Interview 10-15 happy customers about alternatives, value, and how they describe the product. |
+| Conduct customer interviews | 2 weeks before | Interview 15-20 happy customers about alternatives, value, and how they describe the product. |
 | Compile competitive intelligence | 1 week before | Gather competitor websites, feature matrices, pricing, positioning statements. |
 | Gather win/loss data | 1 week before | Summarize last 20 won deals and last 20 lost deals. What alternatives were considered? Why did you win/lose? |
 | Prepare materials | 3 days before | Print blank positioning canvas for each participant. Prepare whiteboard/digital board. Sticky notes, markers. |
@@ -169,7 +169,8 @@ Individual positioning work produces individual opinions. Team positioning exerc
 - Fill in all components on the positioning canvas together
 - Read it aloud as a group — does it feel right? Is anything missing or contradictory?
 
-**2:45-2:50 — Write the positioning statement (5 min)**
+**2:45-2:50 — Optional: write a one-line positioning statement (5 min)**
+- Not part of Dunford's method, which advises against fill-in-the-blank statements; skip it if the canvas already reads clearly
 - Template: "For [best-fit customers], [product] is the [category] that [primary value], unlike [key alternative] which [limitation]."
 - Wordsmith as a group. Keep it under 2 sentences.
 
@@ -257,8 +258,8 @@ At the 90-day mark, reconvene the group (60 minutes) to assess:
 
 ### Before the Workshop
 - [ ] 5-8 participants confirmed (right mix of functions)
-- [ ] 3-hour block scheduled and protected
-- [ ] Customer interviews completed (10-15 happy customers)
+- [ ] 3.5-hour block scheduled and protected
+- [ ] Customer interviews completed (15-20 happy customers)
 - [ ] Win/loss data compiled
 - [ ] Competitive intelligence gathered
 - [ ] Pre-read package sent to all participants (3-5 days before)

@@ -1,10 +1,10 @@
 ---
 name: conversion-optimization
-description: 'Guided journey from a leaking conversion flow - landing page, signup, checkout, or in-app onboarding - to a measured, tested funnel. Orchestrates six skills phase by phase - lean-analytics, cro-methodology, storybrand-messaging, hundred-million-offers, influence-psychology, design-everyday-things - each phase carries its full method inline so it runs standalone, asking the user questions at every decision point and recording results in the project docs/ folder (FUNNEL.md, METRICS.md, EXPERIMENTS.md, CONVERSION-OPTIMIZATION-PLAN.md) so the journey resumes across sessions. Use when the user wants to raise conversion on a specific flow, fix checkout or signup abandonment, diagnose onboarding drop-off, or says ''people start but never finish''. With no site yet, use create-website; for a whole-site look, message, and speed audit, improve-website; if the flow converts but needs traffic, grow-website; for in-product engagement and retention, improve-app. For one framework in isolation, invoke that skill directly.'
+description: 'Find and fix the step where people drop out of a landing page, signup, checkout, or onboarding flow, then test the fix. Use when "people start but never finish", carts are abandoned, signups fall, or a step converts badly. For growing a site that already has traffic, use grow-website.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Conversion Optimization
@@ -65,7 +65,7 @@ Then create `docs/CONVERSION-OPTIMIZATION-PLAN.md` from the template and confirm
 
 ## Phases
 
-Phases run in the listed order — each assumes the previous phase's artifact exists. Any phase can be entered, skipped, or deferred per the Operating Rules, but Phases 1-2 gate them all: nothing downstream fixes a problem that isn't a measured leak with a researched reason. When running any phase from its Brief (constituent skill not installed), read [references/methods.md](references/methods.md) first — it carries each phase's full method, checklists, formulas, and benchmarks; the Brief is only the summary.
+Phases run in the listed order — each assumes the previous phase's artifact exists. Any phase can be entered, skipped, or deferred per the Operating Rules, but Phases 1-2 gate them all: nothing downstream fixes a problem that isn't a measured leak with a researched reason. When running any phase from its Brief (constituent skill not installed), read [references/methods.md](references/methods.md) first — it carries each phase's full method, checklists, formulas, and benchmarks; the Brief is only the summary. With the skills installed, still read its §1 (leak-value formula, benchmarks) and §7 (guardrail sizing).
 
 ### Phase 1 — Find the leak (lean-analytics) — GATE
 
@@ -74,14 +74,16 @@ Phases run in the listed order — each assumes the previous phase's artifact ex
 **Brief (fallback):** A good metric is a comparative ratio that changes what you do next; totals and
 cumulative charts are vanity. Express each step of the flow as a conversion rate, compare against your
 own history and published benchmarks (e-commerce converts ~1-3% of visitors; landing pages on paid
-traffic low single digits), and find the biggest absolute drop on the highest-value path. Pick the One
+traffic low single digits), and rank leaks by recoverable value: users lost
+versus the benchmark × downstream conversion × value per conversion. Raw drop-off always puts the top
+of the funnel first. Pick the One
 Metric That Matters for this journey, pair it with a counter-metric so it can't be gamed (signup rate
 × 30-day retention), and draw a line in the sand: target, date, pre-committed miss response. Cohort
 and segment (channel, device, plan) — one collapsing segment hides inside a flat average.
 
-**Invoke:** Use the `lean-analytics` skill with the flow steps and analytics from intake. Ask for a step-by-step funnel table with baselines and benchmarks, the OMTM plus counter-metric for this journey, and the biggest leak ranked by absolute lost value.
+**Invoke:** Use the `lean-analytics` skill with the flow steps and analytics from intake. Ask for a step-by-step funnel table with baselines and benchmarks, the OMTM plus counter-metric for this journey, and the leaks ranked by recoverable value (gap to benchmark × downstream conversion × value).
 
-**Decide with the user:** (1) Confirm the OMTM and its counter-metric. (2) Which leak to attack first — biggest absolute loss on the money path, not the easiest percentage. (3) If instrumentation is missing, which minimal events to add first — the phase stays `awaiting-evidence` until the numbers exist.
+**Decide with the user:** (1) Confirm the OMTM and its counter-metric. (2) Which leak to attack first — the largest recoverable value on the money path, not the biggest raw drop or the easiest percentage. (3) If instrumentation is missing, which minimal events to add first — the phase stays `awaiting-evidence` until the numbers exist.
 
 **Artifact:** Extend docs/METRICS.md `## Funnel` (stage | conversion | benchmark | bottleneck?), `## Stage & One Metric That Matters`, and `## Baselines & Targets`. Update the tracker.
 
@@ -99,7 +101,8 @@ objection gets an evidence-backed counter placed at the exact step the doubt ari
 Diagnose each step with the LIFT lenses (value proposition ± clarity, relevance, urgency, minus
 anxiety and distraction — Goward) and the MECLABS heuristic (conversion rises with motivation and
 value clarity, falls with friction and anxiety). Rank fix hypotheses by ICE and apply the 10x screen:
-if a change couldn't plausibly double the step, don't queue it.
+a new message, offer, or step structure goes ahead of cosmetic tweaks. Judge lift against the room left
+(a step at 60% cannot double), and keep friction fixes that a finding supports.
 
 **Invoke:** Use the `cro-methodology` skill with the Phase 1 leak, the flow, and the voice-of-customer sources from intake. Ask for the researched objection list in customer words, the O/CO table with placements, missing persuasion assets, and an ICE-ranked hypothesis backlog.
 
@@ -176,8 +179,8 @@ defects, not tactics.
 **Purpose:** Protect the visitors who decided to act. B=MAP: behavior happens when Motivation, Ability, and a Prompt converge — Phases 3-5 raised motivation; this phase raises ability and sharpens prompts.
 
 **Brief (fallback):** Bridge Norman's two gulfs. Execution: clear signifiers (buttons look pressable,
-fields look editable) and constraints that make errors impossible (date picker over free text, submit
-disabled until valid). Evaluation: feedback within 0.1s of every action, progress indication on
+fields look editable) and constraints that make errors impossible (date picker over free text); keep
+submit enabled and, on press, name and focus the fields still to fix. Evaluation: feedback within 0.1s of every action, progress indication on
 multi-step flows. Forms (Baymard): every field costs conversions — cut to the minimum, ask for payment
 as late as possible, show all costs before the final step (surprise shipping and taxes is the #1
 checkout killer), offer guest checkout, validate inline with messages that say how to fix. Error
@@ -232,7 +235,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 | Redesigning the step before measuring where the leak is | Run Phase 1 first — the biggest drop is rarely where opinion points; optimize the money path, not the loudest complaint. |
 | Guessing objections instead of mining customer words | Exit surveys, tickets, and sales calls (cro-methodology) — teams are almost always wrong about why visitors leave. |
 | Polishing persuasion on top of an unclear message | Clarity before psychology: pass the 5-second test (storybrand-messaging) before adding proof and urgency. |
-| Treating the offer as fixed and testing only cosmetics | The offer is the biggest lever (hundred-million-offers); a guarantee change outlifts a button change by orders of magnitude. |
+| Treating the offer as fixed and testing only cosmetics | The offer is the biggest lever (hundred-million-offers); a stronger guarantee or bonus changes the decision itself, a button color does not. |
 | Faking scarcity or cherry-picking proof | Converts once, churns forever, caps trust permanently — real scarcity and verifiable proof only (influence-psychology). |
 | Adding form fields "while we're at it" | Every field costs conversions (Baymard); collect later what you don't need now (design-everyday-things). |
 | Peeking at test results and stopping early | Pre-commit sample size and duration, then report whatever comes back (cro-methodology, Kohavi). |
@@ -249,4 +252,4 @@ Exit checklist — every box tied to an artifact:
 - [ ] The flow's forms and steps carry no severity-4 friction without an owner (FUNNEL.md Flow Friction Audit).
 - [ ] Each shipped change is an Experiment Card with a pre-committed metric and a recorded verdict (EXPERIMENTS.md).
 
-Close the tracker: remaining Next Actions carried into FUNNEL.md and EXPERIMENTS.md so nothing is lost. Then route forward: when the flow converts and needs more qualified traffic, continue with the `grow-website` skill; when the leak has moved past conversion into engagement and retention, continue with the `improve-app` skill; when the whole site — look, typography, speed, message — needs the broader pass, continue with the `improve-website` skill.
+Close the tracker: remaining Next Actions carried into FUNNEL.md and EXPERIMENTS.md so nothing is lost. Then route forward: when the flow converts and needs more qualified traffic, continue with the `grow-website` skill; when the leak has moved past conversion into engagement and retention, continue with the `grow-app` skill; when the whole site — look, typography, speed, message — needs the broader pass, continue with the `improve-website` skill.

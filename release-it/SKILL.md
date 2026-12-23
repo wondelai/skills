@@ -1,10 +1,10 @@
 ---
 name: release-it
-description: 'Build production-ready systems with stability patterns: circuit breakers, bulkheads, timeouts, and retry logic. Use when the user mentions "production outage", "circuit breaker", "deployment pipeline", "chaos engineering", "retry storm", "health checks", "my service keeps crashing", "prevent cascading failures", or "make it resilient". Also trigger when designing resilient microservices, planning zero-downtime deployments, or capacity-planning for peak load. Covers stability patterns, capacity planning, deploy/release decoupling, and observability. For data systems, see ddia-systems. For system architecture, see system-design.'
+description: 'Keep a live service running when something it depends on is slow or down. Use for ''one slow API took down our whole app'', outages, crashes under load, timeouts and retries, health checks, zero-downtime deploys and migrations, or alerts. Planning capacity for a new system: system-design.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Release It! Framework
@@ -17,7 +17,7 @@ Framework for designing, deploying, and operating production-ready software. The
 
 ## Scoring
 
-**Goal: 8/8.** Score a production system by the Quick Diagnostic: **1 point per row answered "yes"** across the 8 checks (timeouts, circuit breakers, bulkheads, zero-downtime deploy, deep health checks, correlated telemetry, load-tested past peak, failure injection). Bands: **7-8** = every integration point is bounded, isolated, observable, and deploy/release are decoupled; **4-5** = some patterns present but ≥3 diagnostic rows fail (e.g. unbounded retries, shared pools, shallow health checks); **≤2** = relies on the happy path with no breakers, no capacity model, no failure testing. Always state the current score, the failing rows, and the specific fix for each.
+**Goal: 10/10.** Score a production system by the Quick Diagnostic: `score = round(rows answered "yes" / 8 × 10)` across the 8 checks (timeouts, circuit breakers, bulkheads, zero-downtime deploy, health checks that separate instance from dependency faults, correlated telemetry, load-tested past peak, failure injection). Bands: **9-10** (7-8 rows) = every integration point is bounded, isolated, observable, and deploy/release are decoupled; **7-8** (6 rows) = the main patterns are in place with two gaps; **4-6** (3-5 rows) = some patterns present but ≥3 diagnostic rows fail (e.g. unbounded retries, shared pools, shallow health checks); **<=3** (0-2 rows) = relies on the happy path with no breakers, no capacity model, no failure testing. Always state the current score, the failing rows, and the specific fix for each.
 
 ## The Release It! Framework
 
@@ -65,7 +65,7 @@ See [references/anti-patterns.md](references/anti-patterns.md) when triaging an 
 
 | Context | Pattern | Example |
 |---------|---------|---------|
-| Service calls | Circuit Breaker | Open after 5 failures in 60s; half-open after 30s |
+| Service calls | Circuit Breaker | Open when at least 50% of 20 or more calls in 60s fail; half-open after 30s |
 | Resource isolation | Bulkhead | Dedicated connection pools for critical vs. non-critical |
 | Network calls | Timeout with propagation | Connect 1s, read 5s; propagate deadline downstream |
 | Retries | Backoff + jitter + budget | Base 100ms, max 3 retries, 20% fleet retry budget |
@@ -137,7 +137,7 @@ See [references/deployment-strategies.md](references/deployment-strategies.md) w
 
 | Context | Pattern | Example |
 |---------|---------|---------|
-| Health endpoints | Deep health check | `/health` reports DB, cache, queue, disk status |
+| Health endpoints | Deep check for people, narrow check for routing | `/health/deep` reports DB, cache, queue, disk; `/ready` fails only on instance-local problems |
 | Service metrics | RED instrumentation | Rate, error rate, p50/p95/p99 latency per endpoint |
 | Distributed tracing | Propagate trace context | Trace ID in headers; correlate logs across services |
 | Alerting | SLO burn rate, not raw thresholds | "Error budget burning 10x" vs. "CPU > 80%" |
@@ -178,7 +178,7 @@ See [references/chaos-engineering.md](references/chaos-engineering.md) when desi
 | **No timeouts on outbound calls** | One slow dependency freezes the system | Connect and read timeouts on every external call |
 | **Unbounded retries** | Retry storms amplify failures | Exponential backoff, jitter, fleet-wide retry budgets |
 | **Shared thread/connection pools** | One failing dependency drains everything | Bulkhead: isolate pools per dependency |
-| **Shallow health checks only** | Traffic routed to instances with broken dependencies | Deep health checks that verify downstream connectivity |
+| **Shallow health checks only** | Traffic routed to instances with broken dependencies | Deep checks that report downstream connectivity to dashboards and deploy gates; keep shared dependencies out of readiness |
 | **Testing only the happy path** | Works perfectly until the first real failure | Load, soak, and chaos test before major releases |
 | **Coupling deploy and release** | Every deployment is all-or-nothing high risk | Feature flags, canary, blue-green |
 | **Alerting on causes, not symptoms** | CPU alerts fire while users suffer silently | Alert on user-facing SLIs: errors, latency, availability |
@@ -194,7 +194,7 @@ Audit any production system:
 | Are circuit breakers on critical dependencies? | One failure takes down the system | Add breakers with tuned thresholds |
 | Are pools isolated per dependency? | Failures cross-contaminate | Implement bulkheads with dedicated pools |
 | Can you deploy without downtime? | Deployments cause outages | Rolling, blue-green, or canary deployment |
-| Do health checks verify dependencies? | Dead instances receive traffic | Deep health checks testing DB, cache, queue |
+| Do health checks tell a broken instance from a broken dependency? | Dead instances get traffic, or one outage pulls the whole fleet | Readiness on instance-local state; dependency checks reported separately; load balancer fails open |
 | Are logs, metrics, and traces correlated? | Debugging means manual log searches | Distributed tracing with correlated IDs |
 | Have you load-tested beyond expected peak? | Unknown failure mode under real load | Test to 2-3x peak; document the breaking point |
 | Do you practice failure injection? | Resilience is theoretical | Start chaos engineering with low-risk experiments |

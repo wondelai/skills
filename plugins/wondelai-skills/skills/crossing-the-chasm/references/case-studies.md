@@ -9,7 +9,7 @@ Each case study follows the same structure: Company and Product, Early Adopter S
 1. [Case Study 1: Salesforce -- CRM Becomes Cloud Computing Standard](#case-study-1-salesforce-crm-becomes-cloud-computing-standard)
 2. [Case Study 2: Documentum -- Content Management Crosses Through Vertical Focus](#case-study-2-documentum-content-management-crosses-through-vertical-focus)
 3. [Case Study 3: VMware -- Virtualization Goes Mainstream](#case-study-3-vmware-virtualization-goes-mainstream)
-4. [Case Study 4: Palm -- The PDA That Couldn't Cross](#case-study-4-palm-the-pda-that-couldnt-cross)
+4. [Case Study 4: Apple Newton -- The Handheld That Stalled](#case-study-4-apple-newton-the-handheld-that-stalled)
 5. [Case Study 5: Segway -- Stuck in the Chasm Permanently](#case-study-5-segway-stuck-in-the-chasm-permanently)
 6. [Case Study 6: Zoom -- Video Conferencing Crosses Before the Pandemic](#case-study-6-zoom-video-conferencing-crosses-before-the-pandemic)
 7. [Case Study 7: Atlassian -- Developer Tools to Enterprise Platform](#case-study-7-atlassian-developer-tools-to-enterprise-platform)
@@ -46,7 +46,7 @@ Pragmatist sales leaders at mid-market and enterprise companies were skeptical:
 
 ### Strategy Used
 
-**Beachhead:** Inside sales teams at B2B technology companies (50-200 employees)
+**Beachhead:** Inside sales teams at B2B technology companies
 
 **Whole product investments:**
 - Built AppExchange marketplace (2005) to fill integration gaps through partners
@@ -58,11 +58,11 @@ Pragmatist sales leaders at mid-market and enterprise companies were skeptical:
 
 **Positioning shift:** From "No Software" (anti-establishment, visionary) to "The #1 CRM" (proven, category leader). This shift happened gradually between 2004-2008.
 
-**Reference strategy:** Aggressively cultivated customer stories. Dreamforce conference (launched 2003) became the primary reference engine, growing from 1,000 attendees to 10,000+ by 2007.
+**Reference strategy:** Aggressively cultivated customer stories. Dreamforce conference (launched 2003) became the primary reference engine, growing from about 1,000 attendees to several thousand by 2007.
 
 ### Outcome
 
-Salesforce crossed the chasm by approximately 2005-2006, entering the tornado by 2008. They became the gorilla in cloud CRM with over 150,000 customers by 2010. The company reached $1B in revenue in 2009.
+Salesforce crossed the chasm by approximately 2005-2006, entering the tornado by 2008. They became the gorilla in cloud CRM with about 72,500 customers in January 2010. The company reached $1B in revenue in 2009.
 
 ### Key Lessons
 
@@ -101,7 +101,7 @@ Mainstream enterprises found Documentum:
 
 **Whole product:** Documentum built pharma-specific templates, validation packages, and compliance modules. They partnered with pharma consulting firms for implementation.
 
-**Positioning:** "Regulatory compliance document management" (not "enterprise content management"). Specific, pragmatist-friendly, tied to a measurable need.
+**Positioning:** Document management for regulatory compliance, not general enterprise content management. Specific, pragmatist-friendly, tied to a measurable need.
 
 ### Outcome
 
@@ -147,11 +147,11 @@ Moving from developer desktops to production server infrastructure required conv
 **Whole product evolution:**
 - VMware ESX (2001): Bare-metal hypervisor for production servers
 - VirtualCenter (2003): Centralized management for IT ops
-- VMotion (2003): Live migration -- addressed the "what if a server dies?" concern
+- VMotion (2003): Live migration -- moved running machines off a server for maintenance without downtime
 - HA and DRS (2006): Automated failover and load balancing
 - Ecosystem: Storage, networking, and backup partners certified for VMware
 
-**Positioning shift:** From "run multiple OS on one machine" (technology description) to "reduce server costs by 60% and improve disaster recovery" (business outcome).
+**Positioning shift:** From "run multiple OS on one machine" (technology description) to cutting server costs and improving disaster recovery (business outcome).
 
 ### Outcome
 
@@ -164,53 +164,38 @@ VMware crossed the chasm by approximately 2005-2006 and entered the tornado by 2
 - The shift from technology positioning to ROI positioning was critical
 - Bottom-up adoption by IT admins created demand that executives then approved
 
-## Case Study 4: Palm -- The PDA That Couldn't Cross
+## Case Study 4: Apple Newton -- The Handheld That Stalled
 
 ### Company and Product
 
-Palm launched the PalmPilot in 1996, a handheld personal digital assistant. It was a massive early adopter success, with intuitive design and practical functionality (calendar, contacts, notes, tasks).
+Apple shipped the first Newton MessagePad in August 1993 at $699. It was a handheld "personal digital assistant" that promised to read ordinary handwriting and to organize notes, contacts, and appointments.
 
-### Early Adopter Success
+### Early Adopter Success (Limited)
 
-Technology enthusiasts and business executives loved the PalmPilot:
-- Sold 1 million units in its first 18 months
-- Created the PDA category
-- Strong developer community building applications
-- Graffiti handwriting recognition was an enthusiast favorite
+Technology enthusiasts wanted the vision: a computer you could write on. The launch drew wide press coverage, and later models with version 2.0 of the software read handwriting much better.
 
 ### The Chasm Challenge
 
-Palm needed to cross from tech enthusiasts and visionary executives to mainstream business users. The challenges:
-- No email integration (Blackberry solved this)
-- No always-on connectivity
-- Limited enterprise IT management capabilities
-- Syncing was unreliable and required desktop cradle
-- No enterprise security features
-- IT departments couldn't manage or secure Palm devices
+- The headline feature failed in public. Early handwriting recognition was poor enough to become a running joke in the Doonesbury comic strip
+- The price was high for a device that did not replace anything a pragmatist already carried
+- "Personal digital assistant" was a new category, so mainstream buyers had nothing to compare it with
 
 ### What Went Wrong
 
-**Failed beachhead definition:** Palm tried to be "a handheld computer for everyone" instead of picking a specific segment and building the whole product for it.
+**No beachhead:** Newton was a general-purpose assistant for everyone rather than a complete answer to one segment's urgent problem.
 
-**Whole product gaps:**
-- No push email (Blackberry delivered this)
-- No enterprise device management
-- No cellular data connectivity (until too late)
-- No server-side integration with enterprise systems
-- Developer platform fragmented across Palm OS versions
-
-**Competitive failure:** Blackberry targeted a specific beachhead (email-dependent executives at enterprises) and built the complete whole product: push email, enterprise server integration, IT management tools, carrier partnerships for data connectivity.
+**Incomplete whole product:** The core promise, writing naturally and being understood, did not work reliably at launch. Pragmatists judge a product by what works today, and the first impression outlived the fixes.
 
 ### Outcome
 
-Palm's market share declined from the early 2000s onward. Blackberry crossed the chasm where Palm could not, dominating enterprise mobile until the smartphone era. Palm was eventually acquired by HP in 2010 and shut down.
+Apple ended the Newton line in 1998. The PalmPilot, launched in 1996 from $299, had taken the handheld market by then, with reported sales of more than one million units by 1998. Palm narrowed the job to calendar and contacts that sync with a desktop computer, and it asked users to learn a simplified alphabet (Graffiti) instead of promising to read any handwriting.
 
 ### Key Lessons
 
-- Having the first-mover product advantage means nothing without a whole product for pragmatists
-- Blackberry won by choosing a narrower, more specific beachhead with a complete solution
-- Palm's attempt to serve everyone meant they served no pragmatist segment well
-- The feature that delighted enthusiasts (Graffiti) was irrelevant to mainstream buyers
+- A narrow promise that works beats a broad promise that works sometimes
+- Pragmatists remember the first public failure; fixing the product later does not restore the reference
+- The follower won by cutting scope, price, and risk rather than by adding features
+- Attach a new device to something the buyer already uses, as Palm did with the desktop computer
 
 ## Case Study 5: Segway -- Stuck in the Chasm Permanently
 
@@ -238,7 +223,7 @@ Everything about the Segway violated chasm-crossing principles:
 
 ### Outcome
 
-Segway sold approximately 140,000 units in its first 7 years -- far below the 50,000 per month originally projected. The company was acquired by Ninebot in 2015 for a fraction of its invested capital. The original Segway PT was discontinued in 2020.
+Segway sold about 30,000 units by 2007 and about 140,000 over its whole production run -- far below the 10,000 per week originally projected. The company was acquired by Ninebot in 2015 for an undisclosed price. The original Segway PT was discontinued in 2020.
 
 ### Key Lessons
 
@@ -246,7 +231,7 @@ Segway sold approximately 140,000 units in its first 7 years -- far below the 50
 - Without a specific segment experiencing specific pain, there is no beachhead
 - "Revolutionary" products without a clear category are nearly impossible to position for pragmatists
 - Infrastructure dependencies multiply the whole product gap exponentially
-- Segway eventually found niche beachheads (warehouse tours, security patrols) but never crossed to mainstream
+- Segway eventually found niche beachheads (guided tours, security patrols) but never crossed to mainstream
 
 ## Case Study 6: Zoom -- Video Conferencing Crosses Before the Pandemic
 
@@ -258,7 +243,7 @@ Zoom Video Communications launched in 2013 in a market already crowded with WebE
 
 Technology companies and startups adopted Zoom quickly because:
 - Dramatically better video and audio quality than incumbents
-- One-click join (no downloads, no plugins for attendees)
+- One-click join (attendees needed no account)
 - Free tier with generous limits
 - Simple, intuitive interface
 
@@ -350,19 +335,19 @@ Atlassian crossed the chasm in the developer tools segment by approximately 2010
 |---------|-----------|------------|--------|------|-----------|
 | Chose specific beachhead | Inside sales at tech cos | Pharma regulatory | Non-critical servers | SMB video meetings | Dev teams at startups |
 | Built whole product for segment | AppExchange ecosystem | Pharma compliance modules | VMotion, HA, mgmt tools | Integrations, admin controls | Marketplace, cloud admin |
-| Shifted positioning | "No Software" to "#1 CRM" | "ECM" to "regulatory compliance" | "Virtualization" to "cut costs 60%" | "Better video" to "just works" | "Bug tracker" to "team collaboration" |
+| Shifted positioning | "No Software" to "#1 CRM" | "ECM" to "regulatory compliance" | Virtualization to lower server costs | "Better video" to "just works" | "Bug tracker" to "team collaboration" |
 | Created reference engines | Dreamforce | Pharma conferences | ROI case studies | Every meeting = demo | Community, marketplace |
 | Expanded systematically | Sales to service to marketing | Pharma to finance to general | Non-critical to production | SMB to mid-market to enterprise | Dev to IT to business teams |
 
 ### What Failed Companies Had in Common
 
-| Anti-Pattern | Palm | Segway |
+| Anti-Pattern | Newton | Segway |
 |-------------|------|--------|
 | No specific beachhead | "Everyone" | "Everyone who walks" |
-| Incomplete whole product | No push email, no enterprise mgmt | No infrastructure, no regulations |
-| Revolutionary positioning | "Future of computing" | "Future of transportation" |
-| No pragmatist references | Enthusiast testimonials only | Media hype, no user proof |
-| Ignored infrastructure needs | Needed carrier data partnerships | Needed city infrastructure |
+| Incomplete whole product | Handwriting recognition unreliable at launch | No infrastructure, no regulations |
+| Revolutionary positioning | "Personal digital assistant", a new category | New mode of transport |
+| No pragmatist references | Public jokes instead of peer references | Media hype, no user proof |
+| Ignored what the product depends on | Needed recognition software that was not ready | Needed city infrastructure |
 
 ## Warning Signs of Being Stuck in the Chasm
 

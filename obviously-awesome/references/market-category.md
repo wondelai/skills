@@ -9,9 +9,10 @@ The market category you choose is the single most powerful lever in positioning.
 **Definition:** You position your product directly within a well-established market category and compete to be the best option in that category.
 
 **When to use:**
-- Your product can credibly claim to be the best (or among the best) in an established category
+- You already lead the category, or the category is established and no clear leader owns it yet. If a strong leader exists and it is not you, use Strategy 2 (the exception: a large company attacking when a market shift weakens the leader)
+- Your product can credibly claim to be the best (or among the best) in that category
 - The category is well-understood by buyers — they know what it is, how to evaluate options, and what to expect
-- You have attributes that make you the best choice for a meaningful segment of the category's buyers
+- You have attributes that make you the best choice for most of the category's buyers
 - The category is large enough to support your growth ambitions
 
 **Advantages:**
@@ -21,7 +22,7 @@ The market category you choose is the single most powerful lever in positioning.
 | Zero education cost | Customers already know the category — no need to explain what it is |
 | Established buying process | Customers know how to evaluate, compare, and purchase |
 | Existing budget | Companies already allocate budget for this category |
-| Clear competitive positioning | "We're the best CRM for X" is immediately understandable |
+| Clear competitive positioning | "We're the best CRM" is immediately understandable |
 | Analyst coverage | Gartner, Forrester, G2 already cover the space |
 
 **Risks:**
@@ -35,13 +36,13 @@ The market category you choose is the single most powerful lever in positioning.
 | Difficult to stand out | Many products in the category may look similar to buyers |
 
 **How to win head-to-head:**
-1. Target the segment of the category where your unique attributes matter most
+1. Aim at the whole category, not one segment (a segment is Strategy 2)
 2. Lead with differentiation — "We're [category] but unlike others, we [unique value]"
-3. Redefine evaluation criteria to favor your strengths — create comparison frameworks that highlight your unique attributes
-4. Use proof points aggressively to demonstrate superiority for your segment
-5. Accept you won't win every deal — focus on the deals where your positioning is strongest
+3. Win on the criteria most buyers already use — comparison frameworks should show your unique attributes against them
+4. Use proof points aggressively to demonstrate superiority over the alternatives buyers compare you with
+5. If a clear leader keeps beating you across the category, switch to Strategy 2
 
-**Example:** A new CRM that competes head-to-head with Salesforce by targeting mid-market companies. "We're the CRM built for mid-market teams — all the power of enterprise CRM without the 6-month implementation."
+**Example:** A smart-glasses maker, if buyers already understand the category but no strong leader has emerged: it can aim to lead the whole market, and should move before others do. (A new CRM "built for mid-market teams" is not head-to-head with Salesforce; it is Strategy 2.)
 
 ### Strategy 2: Subcategory of an Existing Category
 
@@ -125,9 +126,9 @@ The market category you choose is the single most powerful lever in positioning.
 
 The "education tax" is the most important concept in category strategy. When you create a new category, every customer must learn:
 
-1. **What the category is** — "What is 'revenue intelligence'?"
-2. **Why it matters** — "Why should I care about revenue intelligence?"
-3. **How to evaluate options** — "What makes one revenue intelligence platform better than another?"
+1. **What the category is** — "What is a 'customer data platform'?" (asked before anyone knew the term)
+2. **Why it matters** — "Why should I care about a customer data platform?"
+3. **How to evaluate options** — "What makes one customer data platform better than another?"
 4. **How to budget for it** — "Where does this come from in my budget?"
 5. **How to get internal buy-in** — "How do I explain this to my CFO?"
 
@@ -155,8 +156,8 @@ Use this flowchart-style decision framework:
 
 ### Question 2: If you placed your product in the existing category, would customers understand your value?
 
-- **Yes, and we can credibly claim to be among the best** → Head-to-head
-- **Yes, but the category is too broad — our unique value gets lost** → Subcategory
+- **Yes, and we lead it or no clear leader exists** → Head-to-head
+- **Yes, but another company clearly leads it, or our unique value gets lost in it** → Subcategory
 - **No, the category creates wrong expectations** → New category or different existing category
 
 ### Question 3: Do you have the resources to pay the education tax?
@@ -235,7 +236,7 @@ Trends can accelerate or enable category strategies:
 | We can win against alternatives in this frame (1=unlikely, 5=certain) | | | |
 | We have resources for the education required (1=none, 5=abundant) | | | |
 | Growth potential in this frame (1=limited, 5=massive) | | | |
-| Risk level we're comfortable with (1=low, 5=high) | | | |
+| The risk of this frame fits our tolerance (1=far beyond it, 5=comfortable) | | | |
 | **Total** | /30 | /30 | /30 |
 
 ### Validation Checklist

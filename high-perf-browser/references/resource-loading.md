@@ -33,7 +33,7 @@ CSS bytes  → Parse → CSSOM
                     Composite (layer assembly)
 ```
 
-**The key insight:** The browser cannot paint anything until both the DOM and CSSOM are complete. CSS is **render-blocking**. JavaScript is **parser-blocking**. Every blocking resource directly adds to time-to-first-paint.
+**The key insight:** The browser cannot paint until every render-blocking stylesheet in the `<head>` is parsed. It does not wait for the full DOM: it paints what it has parsed so far, which is why streaming HTML helps. CSS is **render-blocking**. JavaScript is **parser-blocking**. Every blocking resource directly adds to time-to-first-paint.
 
 ### DOM Construction
 
@@ -100,7 +100,7 @@ The browser will not render any content until all CSS in the `<head>` is loaded 
 <link rel="stylesheet" href="desktop.css" media="(min-width: 768px)">
 ```
 
-**Remove unused CSS:** Audit CSS with Chrome DevTools Coverage panel. Typical sites ship 60-90% unused CSS.
+**Remove unused CSS:** Audit CSS with Chrome DevTools Coverage panel. Treat the unused share as a lead to check, because rules for other pages, states, and breakpoints also show as unused.
 
 ### JavaScript is parser-blocking
 
@@ -190,16 +190,16 @@ Resolves DNS, establishes TCP connection, and negotiates TLS:
 
 ### `preload`
 
-Fetches a specific resource at high priority without blocking rendering:
+Fetches a specific resource early without blocking rendering:
 
 ```html
 <link rel="preload" href="/fonts/main.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/hero.webp" as="image">
+<link rel="preload" href="/hero-bg.webp" as="image" fetchpriority="high">
 <link rel="preload" href="/critical.css" as="style">
 ```
 
 - **The `as` attribute is required** -- it sets the correct priority and CORS mode
-- Fetches immediately at high priority
+- Fetches immediately, at the priority of its `as` type (images start low, so add `fetchpriority="high"` for an LCP background image)
 - Does not apply the resource (does not render CSS, execute JS, etc.)
 - Use for critical resources discovered late in the HTML (fonts referenced in CSS, images in CSS backgrounds)
 - **Warning:** Preloading too many resources dilutes the benefit -- limit to truly critical resources (LCP image, critical fonts)
@@ -220,7 +220,7 @@ Fetches a resource at low priority for a likely future navigation:
 
 ### `prerender` / Speculation Rules
 
-Modern browsers support the Speculation Rules API for prerendering entire pages:
+Chromium browsers support the Speculation Rules API for prerendering entire pages. Support elsewhere is new or partial (Safari 27.3 added `prefetch` rules in December 2026), and a browser skips what it does not support, so treat it as an enhancement:
 
 ```html
 <script type="speculationrules">
@@ -256,7 +256,7 @@ Web fonts create unique performance challenges because the browser may hide text
 | `block` | Invisible text for up to 3s, then swap | Icon fonts only |
 | `swap` | Show fallback immediately, swap when loaded | Body text, most use cases |
 | `fallback` | Brief invisible period (100ms), then fallback, then swap | Balanced approach |
-| `optional` | Brief invisible period, uses font only if cached | Performance-critical; accepts FOUT |
+| `optional` | Brief invisible period (~100ms), then fallback for the rest of the page view; no swap | Performance-critical; no font-caused layout shift |
 
 ### Preloading fonts
 
@@ -284,7 +284,7 @@ Subset fonts to include only the characters needed:
 
 ## Image Optimization
 
-Images typically account for 50-70% of total page weight.
+Images are the largest part of a typical page: a median of 911 KB out of 2,559 KB on mobile home pages, against 632 KB of JavaScript (HTTP Archive, 2025).
 
 ### Lazy loading
 
@@ -343,9 +343,15 @@ Always set width and height (or use CSS `aspect-ratio`) to prevent layout shift:
 
 ```css
 img {
+  max-width: 100%;
+  height: auto;  /* the width and height attributes set the ratio */
+}
+
+/* Fixed-ratio slots only */
+.card-img {
   aspect-ratio: 4 / 3;
   width: 100%;
-  height: auto;
+  object-fit: cover;
 }
 ```
 
@@ -370,7 +376,7 @@ Modern browsers assign priorities based on resource type and position. The `fetc
 |----------|-----------------|
 | HTML document | Highest |
 | CSS in `<head>` | Highest |
-| Preloaded resources | High |
+| Preloaded resources | Same as the `as` type (images: Low or Medium) |
 | Scripts in `<head>` | High |
 | Images in viewport | High |
 | Scripts at end of body | Medium |
@@ -392,7 +398,6 @@ A complete resource loading strategy for a typical page:
 
   <!-- 3. Preload critical resources discovered late -->
   <link rel="preload" href="/fonts/main.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/hero.avif" as="image">
 
   <!-- 4. Inline critical CSS -->
   <style>/* above-fold styles */</style>

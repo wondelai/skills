@@ -1,10 +1,10 @@
 ---
 name: grow-website
-description: 'Guided journey from a website with traffic it under-converts to a research-driven growth engine that captures more leads, persuades more buyers, sells a sharper offer, and earns referrals. Orchestrates eight skills phase by phase - cro-methodology, scorecard-marketing, storybrand-messaging, made-to-stick, influence-psychology, hundred-million-offers, contagious, one-page-marketing - asking the user questions at every decision point and recording results in the project docs/ folder (WEBSITE.md, OFFER.md, MARKETING.md, GROW-WEBSITE-PLAN.md) so the journey resumes across sessions. Use when the user wants to raise conversion on a site that already has traffic, capture more leads, sharpen a weak offer, add referral loops, or says ''my site gets visitors but nobody buys''. If a broken funnel or usability friction is the real blocker, run improve-website first; if there is no site yet, use create-website; for one leaking flow, conversion-optimization. For one framework in isolation, invoke that skill directly.'
+description: 'Get more leads and sales from a website that already has visitors. Use for ''my site gets traffic but nobody buys'', ''people say it is too expensive'', collecting more leads, strengthening a weak offer, or adding referrals. Page is confusing, slow or hard to read: improve-website.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.2"
+  version: "1.1.0"
 ---
 
 # Grow a Website
@@ -13,7 +13,7 @@ Take a site that already has traffic and under-monetizes it, and turn it into a 
 
 ## Core Principle
 
-**Most traffic problems are conversion problems in costume: capture and convert the visitors you have before buying more.** This skill sequences the phases, asks the decision questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks. Research comes before optimization, and the offer comes before the page polish, always.
+**Most traffic problems are conversion problems in costume: capture and convert the visitors you have before buying more.** This skill sequences the phases, asks the decision questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks. Research comes before optimization, and a weak offer is fixed before the page around it: when intake or Phase 1 shows price or value is the main objection, run Phase 6 straight after Phase 1.
 
 ## Journey Map
 
@@ -44,12 +44,11 @@ Take a site that already has traffic and under-monetizes it, and turn it into a 
 Ask these before creating the tracker:
 
 1. What is the site, and what is its primary conversion action — signup, purchase, booking, lead form? (Anchors every phase and defines where the funnel ends.)
-2. What traffic and conversion numbers do you have — sessions, bounce rate, conversion rate, worst-performing high-traffic page? (Gates Phase 1's funnel map and whether A/B testing can reach significance.)
+2. What traffic and conversion numbers do you have — sessions, bounce rate, conversion rate, worst-performing high-traffic page? (Gates Phase 1's funnel map and its testing approach: enough monthly traffic for bold A/B tests to reach significance, or lean on qualitative research and reason from principles.)
 3. What visitor research already exists — exit surveys, support tickets, chat logs, reviews? (Raw material for the O/CO table; if none, Phase 1 starts by gathering it.)
 4. Do you already capture leads (list, lead magnet), and how well does it convert? (Gates Phase 2.)
 5. What are you selling, at what price, and do visitors call it "too expensive"? (Gates Phase 6's offer rebuild.)
 6. Is there existing positioning or messaging — a POSITIONING.md, a brand script, a one-liner? (Gates Phases 3-4; reuse rather than redo.)
-7. What is your monthly traffic volume? (Decides Phase 1's testing approach: enough for bold A/B tests to reach significance, or lean on qualitative research and reason from principles.)
 
 Skip heuristics: skip Phase 2 when a lead-capture funnel already converts well; skip Phases 3-4 when a stranger already passes the five-second test on the message; skip Phase 6 when the offer converts and price is not an objection; skip Phase 7 when there is no naturally shareable asset and referral is not a realistic channel.
 
@@ -67,20 +66,20 @@ them (UX), what stops them (objections). Build an Objection / Counter-Objection 
 own words, place each counter at its point of friction, and inventory proof you have but do not show.
 Queue bold experiments — not button colors — scored by ICE.
 
-**Invoke:** Use the `cro-methodology` skill with the primary conversion action, traffic numbers, and any research (exit surveys, support tickets, chat logs, reviews) from intake. Ask for a funnel map, an O/CO table sourced from real visitor language, an audit of the worst high-traffic page scored 0-10, and 3-5 ICE-scored experiment ideas with a hypothesis for the top two.
+**Invoke:** Use the `cro-methodology` skill with the primary conversion action, traffic numbers, and any research (exit surveys, support tickets, chat logs, reviews) from intake. Ask for a funnel map, an O/CO table sourced from real visitor language, an inventory of the proof you have but do not show, an audit of the worst high-traffic page scored 0-10, and 3-5 ICE-scored experiment ideas with a hypothesis for the top two.
 
 **Decide with the user:** (1) Which page is the blocked artery to attack first — highest traffic times worst conversion? (2) Is there enough research to source objections, or do we run exit surveys first (status awaiting-evidence)? (3) Which two experiments enter the queue — recommend the highest ICE that could plausibly double conversion, not a meek tweak.
 
-**Artifact:** Extend docs/WEBSITE.md `## Audit Findings` and `## Conversion Elements` (the O/CO table with placement); docs/METRICS.md `## Funnel` (stages, drop-off, benchmark, bottleneck); docs/EXPERIMENTS.md `## Experiment Backlog` (ICE) and `## Experiment Cards` for the top two. Update the tracker.
+**Artifact:** Extend docs/WEBSITE.md `## Audit Findings` and `## Conversion Elements` (the O/CO table with placement, plus a `### Proof Inventory` list that Phases 3 and 5 read); docs/METRICS.md `## Funnel` (stages, drop-off, benchmark, bottleneck); docs/EXPERIMENTS.md `## Experiment Backlog` (ICE) and `## Experiment Cards` for the top two. Update the tracker.
 
-**Done when:** the funnel is mapped with the blocked artery named, WEBSITE.md holds an O/CO table with counters placed at their friction point, and two ICE-scored experiment cards exist with pre-committed primary, secondary, and guardrail metrics.
+**Done when:** the funnel is mapped with the blocked artery named, WEBSITE.md holds an O/CO table with counters placed at their friction point, and two ICE-scored experiment cards exist with pre-committed primary and guardrail metrics.
 
 ### Phase 2 — Capture the 97% who are not ready to buy (scorecard-marketing)
 
 **Purpose:** Keep the visitors who will not buy today with an interactive assessment instead of losing them at exit.
 
 **Brief (fallback):** About 3% of a market is ready now; capture the rest. A scorecard or quiz
-converts 30-50% versus 3-10% for a PDF. Four steps: a landing page built on the 3 Cs (Clarity,
+usually out-converts a PDF because each visitor gets a personal result. Four steps: a landing page built on the 3 Cs (Clarity,
 Credibility, Connection); a questionnaire that captures the email before the questions, then 8-15
 scored questions in 2-7 categories; a results page with dynamic content per tier that creates
 tension between where the visitor is and could be; a follow-up engine segmented by score.
@@ -174,8 +173,8 @@ refunds; raising price can raise conversion.
 Practical Value, Stories. A personalized scorecard result is high Social Currency — a remarkable stat
 about themselves. Practical Value (a calculator, a genuinely useful resource) gets forwarded; frame
 promotions with the Rule of 100. Public ("Powered by [you]", behavioral residue) markets after use.
-Stories must pass the Trojan Horse test. Only ~7% of word-of-mouth is online — design things worth
-talking about, not just share buttons.
+Stories must pass the Trojan Horse test. Most word-of-mouth is spoken, not posted (Keller Fay research
+from around 2010 put about 7% online) — design things worth talking about, not just share buttons.
 
 **Invoke:** Use the `contagious` skill with the scorecard results page from Phase 2 and the site's highest-value asset. Ask for a STEPPS audit scored out of 10, a shareable redesign of the results page with a share card that passes the Trojan Horse test, and Public / behavioral-residue features.
 
@@ -233,9 +232,9 @@ Exit checklist:
 - [ ] A scorecard captures email before the questions, with tier-segmented follow-up recorded in MARKETING.md.
 - [ ] OFFER.md holds a Grand Slam Offer (value equation, named bonuses, real guarantee) queued as a bold experiment in EXPERIMENTS.md.
 - [ ] MARKETING.md's Before / During / After grid has no empty AFTER squares (Experience, Lifetime Value, Referrals).
-- [ ] At least one bold experiment is running to significance with pre-committed metrics.
+- [ ] At least one bold experiment is running with pre-committed metrics — an A/B test to significance, or a before/after comparison where traffic is too low for one.
 
-Close the tracker: every phase `done` or `skipped: reason`, and any open Next Actions carried into the artifacts they belong to. Then route forward:
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, and any open Next Actions carried into the artifacts they belong to. Then route forward:
 
 - When the growth loops belong inside the product, continue with the `grow-app` skill.
 - When the site is beyond saving and a rebuild is cheaper, continue with the `create-website` skill.

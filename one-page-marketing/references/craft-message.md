@@ -72,7 +72,7 @@ Find a segment that is being ignored or poorly served by existing solutions and 
 
 Your elevator pitch condenses your USP into a conversational format that can be delivered in under 30 seconds. Use this formula:
 
-**"You know how [target market] struggles with [specific problem]? What we do is [your unique solution], so that they can [desired outcome]."**
+**"You know how [target market] struggles with [specific problem]? What we do is [your unique solution], so that they can [desired outcome]. In fact, [proof: a real client result]."**
 
 ### Elevator Pitch Examples
 
@@ -90,6 +90,7 @@ Work through these steps:
 2. **Name your solution:** What do you do differently? Reference your USP strategy.
 3. **Quantify the outcome:** What specific, measurable result do your customers achieve?
 4. **Add a timeframe if possible:** "in 90 days," "within the first week," "by the end of the quarter"
+5. **Close with proof:** one real client result. If the user has none yet, leave the proof line out rather than invent one.
 
 ## Differentiation Strategies in Practice
 
@@ -163,32 +164,10 @@ Never launch a marketing campaign with an untested message. Here are practical m
 
 Once you have two or three candidate USPs or elevator pitches, test them:
 
-1. **Landing page headline test:** Create two versions of your landing page, each with a different headline derived from your USP. Split traffic 50/50 and measure conversion rate over 200+ visitors per variant.
+1. **Landing page headline test:** Create two versions of your landing page, each with a different headline derived from your USP. Split traffic 50/50 and measure conversion rate. Set the sample size first: from a 5% baseline, detecting a rise to 7.5% takes about 1,500 visitors per variant, and a rise to 10% about 430. With less traffic, compare the messages in customer interviews or ads instead.
 2. **Ad copy test:** Run two ad variants with different messaging angles. Same audience, same budget, same creative format. Measure click-through rate and cost per lead.
-3. **Email subject line test:** Send the same email to your list with two different subject lines reflecting different USP angles. Measure open rate.
+3. **Email subject line test:** Send the same email to your list with two different subject lines reflecting different USP angles. Measure clicks, not opens (Apple Mail Privacy Protection inflates opens).
 4. **Sales conversation test:** Have your sales team use different value propositions in their opening pitch for two weeks each. Track conversion rates.
-
-## Exercises
-
-### Exercise 1: USP Strategy Selection
-
-Review the five USP strategies (Specialization, Unique Mechanism, Bold Guarantee, Proprietary Process, Underserved Niche). Which one is the strongest fit for your business right now? Which could you combine with it? Write a draft USP using your chosen strategy.
-
-### Exercise 2: Elevator Pitch Construction
-
-Using the formula "You know how [target market] struggles with [specific problem]? What we do is [your unique solution], so that they can [desired outcome]," write three versions of your elevator pitch. Read each aloud. Which one flows most naturally and provokes the most curiosity?
-
-### Exercise 3: The "Only" Statement
-
-Complete this sentence for your business: "We are the only _____ that _____ for _____." If you cannot complete it truthfully, brainstorm what would need to change in your business for it to become true.
-
-### Exercise 4: Competitive Differentiation Audit
-
-Fill in the Differentiation Audit table above for your business and your top three competitors. Where are the gaps? Where are the complaints? These are your opportunities.
-
-### Exercise 5: Commodity Trap Assessment
-
-Review the six signs of the commodity trap. Check each one that applies to your business. For each checked sign, identify one specific action from the "Escaping the Commodity Trap" table that you could implement within 30 days.
 
 ## Checklist: Message and USP Complete
 

@@ -23,7 +23,7 @@ Ensure you and your audience agree on what the system needs to do, how big it ne
 
 ### What to Do
 
-**Ask clarifying questions.** Never assume. The difference between a system that serves 1,000 users and one that serves 100 million users is fundamental, not incremental.
+**Ask clarifying questions.** Never assume silently: when nobody can answer, state the assumption and move on. The difference between a system that serves 1,000 users and one that serves 100 million users is fundamental, not incremental.
 
 ### Functional Requirements
 

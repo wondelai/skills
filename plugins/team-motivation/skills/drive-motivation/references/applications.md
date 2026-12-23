@@ -24,7 +24,7 @@ Intrinsic gamification designs for autonomy, mastery, and purpose -- the game me
 | AMP Principle | Design Pattern | Example |
 |---------------|---------------|---------|
 | **Autonomy** | Choose your own challenges | Habitica: pick which habits to track |
-| **Autonomy** | Multiple paths to goals | Duolingo: choose topic order |
+| **Autonomy** | Multiple paths to goals | Khan Academy: start any unit in any order |
 | **Autonomy** | Opt-in competitions | Strava: join challenges voluntarily |
 | **Mastery** | Skill-based progression | Codecademy: unlock harder problems as skills grow |
 | **Mastery** | Adaptive difficulty | Chess.com: matchmaking by skill rating |
@@ -125,7 +125,7 @@ Transform controlling incentive structures into autonomy-supportive ones.
 |-----------|---------------|-----------------|
 | **Autonomy** | Choose learning path | Coursera: select courses freely |
 | **Autonomy** | Set own pace | Khan Academy: self-paced progress |
-| **Autonomy** | Choose practice mode | Duolingo: stories, lessons, or practice |
+| **Autonomy** | Choose practice mode | Let learners pick lessons, stories, or review |
 | **Mastery** | Spaced repetition | Anki: optimize review timing |
 | **Mastery** | Adaptive difficulty | Brilliant.org: problems scale to skill |
 | **Mastery** | Skill visualization | Codecademy: skill tree progress |

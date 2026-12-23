@@ -57,7 +57,7 @@ Alex meets with Maria, who runs a 15-person digital marketing agency.
 
 **Alex:** "Have you tried anything to fix this?"
 
-**Maria:** "We looked at some reporting tools. Tried Databox for a while. Paid about $200 a month. But it couldn't pull from Asana, so we still had to do half of it manually. We cancelled after 3 months."
+**Maria:** "We looked at some reporting tools. Tried a dashboard tool for a while. Paid about $200 a month. But it couldn't pull from our project tracker, so we still had to do half of it manually. We cancelled after 3 months."
 
 **Alex:** "If you had to rank your top 3 operational headaches, where does reporting fall?"
 
@@ -78,7 +78,7 @@ Alex meets with Maria, who runs a 15-person digital marketing agency.
 
 **Maria:** "Absolutely. Can you have it pull from Google Analytics and Asana? Those are the two most painful ones."
 
-**Result:** Concrete commitment (time + access to real data). This is advancement, not spinning wheels.
+**Result:** A verbal yes, not a commitment yet. Alex converts it before leaving: he books the test week in Maria's calendar and asks her to name the client and grant read access to Google Analytics and Asana. If she does, that is time plus access to real data -- advancement, not spinning wheels.
 
 ---
 
@@ -206,7 +206,7 @@ Priya visits a small boutique gift shop and talks to the owner, Tom.
 
 **Tom:** "That's actually interesting. My next order is in about six weeks. If you have something by then, I'd try it. Can I give you my email?"
 
-**Result:** Specific timeline (six weeks), specific use case (his next order), and proactive offer of contact info. Real interest.
+**Result:** Promising, because Tom ties it to a dated order and offers his email unprompted, but "I'd try it" costs him nothing. Priya asks for something that does: an intro to the store owner he splits orders with, and a date to go through the next order together.
 
 ---
 
@@ -288,7 +288,7 @@ Kenji sits in the university library and approaches students who look like they'
 
 **Marcus:** "I'd do two hours. Seriously. When can we set this up?"
 
-**Result:** Both students want it now, urgently, and are willing to pay. This is a strong signal. Kenji's next step is to find the supply side -- recent A students willing to tutor for $15/hour.
+**Result:** Both want it now, and Lin names a time. It is still a verbal yes to "would you pay," so Kenji takes the $15 and books the slot on the spot, then finds the tutor by hand. Money paid is the signal; if either backs out at payment, that is the finding.
 
 ---
 
@@ -304,10 +304,10 @@ Kenji sits in the university library and approaches students who look like they'
 In every case, asking about what people have already done (Blue Apron subscription, co-buying attempts, asking a friend for help) produced more reliable data than any hypothetical question could.
 
 ### 3. Existing Spending Validates Willingness to Pay
-Every case revealed existing spending on the problem: $200/month for Databox, $80/week for Blue Apron, trade show attendance, buying a friend lunch. These are real data points for pricing.
+Every case revealed existing spending on the problem: $200/month for a dashboard tool, $80/week for Blue Apron, trade show attendance, buying a friend lunch. These are real data points for pricing.
 
 ### 4. Commitment Separates Real Interest from Politeness
-In the good conversations, concrete commitments emerged naturally: test a prototype in 3 weeks, try cooperative buying on the next order, book a session this week. These are the signals that matter.
+Three of the four good conversations ended in a verbal yes. The founder then asks for something that costs the customer: a booked test week with data access, a named intro, payment for a session. What the customer gives at that second step is the signal that matters.
 
 ### 5. The Biggest Risk Is Building the Wrong Thing
 In three of four cases, the original product idea would have missed the mark. Mom Test conversations saved months of building by revealing the true problem early.

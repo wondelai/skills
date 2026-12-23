@@ -26,7 +26,7 @@ Leading indicators tell you whether the team is doing enough of the right activi
 | **Calls made** | Outbound call attempts | Count from dialer or CRM | Daily |
 | **Conversations** | Calls that connected with a live person | Count from dialer logs | Daily |
 | **Responses received** | Email replies (positive, negative, referral) | Count from sequencing tool | Daily |
-| **Response rate** | Responses / Emails sent | Percentage | Weekly |
+| **Response rate** | Prospects who replied / Prospects sequenced | Percentage | Weekly |
 | **Positive response rate** | Positive responses / Total responses | Percentage | Weekly |
 | **LinkedIn touches** | Connection requests, InMails, profile views | Count from Sales Navigator | Weekly |
 
@@ -35,10 +35,10 @@ Leading indicators tell you whether the team is doing enough of the right activi
 | Metric | Per SDR Per Day | Per SDR Per Week | Per SDR Per Month |
 |--------|----------------|-----------------|-------------------|
 | Emails sent (new + follow-up) | 50-100 | 250-500 | 1,000-2,000 |
-| New sequences started | 10-25 | 50-125 | 200-500 |
+| New sequences started | 10-20 | 50-100 | 200-400 |
 | Calls made | 15-30 | 75-150 | 300-600 |
 | Conversations | 3-8 | 15-40 | 60-160 |
-| Responses received | 5-15 | 25-75 | 100-300 |
+| Responses received | 1-2 | 4-12 | 14-48 |
 
 ### When Activity Metrics Are Misleading
 
@@ -234,7 +234,7 @@ Different metrics require different review rhythms. Over-reviewing lagging indic
 |  +----------+-----------+--------+--------+---------+   |
 |                                                         |
 |  FUNNEL CONVERSION                                      |
-|  Emails → Responses → Meetings → Qual. Opps → Closed   |
+|  Prospects → Responses → Meetings → Qual. Opps → Closed|
 |  [____] → [______] → [_______] → [________] → [____]   |
 |   100%      10%         33%          50%        25%     |
 |                                                         |

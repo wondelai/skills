@@ -34,7 +34,7 @@ to that branch.
 3. Turn on **Automatic deployments**.
 4. Select the branch to watch:
    a. Click the **Branch** menu.
-   b. Choose the branch, for example `main`.
+   b. Select the branch, for example `main`.
 5. Optional: Enter a build command, for example `npm run build`.
 6. Click **Save**. The **Status** column shows **Watching** next to
    the selected branch.
@@ -65,17 +65,17 @@ Source: procedures
 **Rules:**
 - **Bold the element's name**, not its type: "Click **Save**", not "Click the **Save** button." Name the type only when the label alone is ambiguous ("click the **Region** dropdown" when a section is also called Region).
 - **Casing matches the UI**, with one exception: an ALL-CAPS label in the interface is written in sentence case in prose. A button rendered `SUBMIT ORDER` is still "click **Submit order**."
-- **Menu paths** bold each segment and join with `>`: "**File > Save as**" (inferred — the guide doesn't give this exact notation, but it follows directly from bolding UI element names in sequence).
+- **Menu paths** join the segments with `>` inside one bold span: "**File > Save as**", not a separate bold per segment.
 - **Device verbs** match how the reader is expected to interact with the target, not the writer's own device.
 
 | Verb | Situation | Example |
 |------|-----------|---------|
-| Click | Mouse or trackpad — buttons, links, checkboxes | "Click **Deploy**." |
+| Click | Mouse or trackpad — buttons, links, list items, radio buttons | "Click **Deploy**." |
 | Tap | Touchscreen — the same targets on mobile or tablet | "Tap **Deploy**." |
-| Select | Device-agnostic — menu items, dropdown options, radio buttons | "Select **Production** from the **Environment** menu." |
+| Select | Device-agnostic — menu items, list options, and checkboxes (use "clear" to deselect a checkbox) | "Select **Production** from the **Environment** menu." |
 | Enter | Typing a value into a field | "Enter your project ID." |
-| Type | Free-text input where "enter" would also read correctly — the two are interchangeable (inferred) | "Type a description for the release." |
-| Choose | Picking one option among several presented together — close in meaning to "select" (inferred) | "Choose a region for the new environment." |
+| Type | Avoid; use "enter", because the reader might paste or dictate the text | "Enter a description for the release." |
+| Choose | A decision outside the UI; for UI elements, use "select" | "Choose a region close to your users." |
 
 **Before → after:**
 - "Click on the SAVE CHANGES button to save your changes." → "Click **Save changes**."

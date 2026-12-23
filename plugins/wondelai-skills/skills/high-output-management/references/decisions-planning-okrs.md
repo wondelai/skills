@@ -49,7 +49,7 @@ DECISION BRIEF
 ```
 1. Decision: Which payments provider for EU expansion — extend current
    vendor, or migrate to Adyen?
-2. By when: June 30 (contract renewal is July 15; migration lead time 6 weeks).
+2. By when: June 30 (contract renewal is August 15; migration lead time 6 weeks).
 3. Who decides: Priya (platform PM).
 4. Consulted: payments eng lead (integration cost), finance (fees model),
    support lead (dispute tooling) — input by June 20.

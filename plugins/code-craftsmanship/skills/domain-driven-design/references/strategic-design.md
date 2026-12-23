@@ -4,7 +4,7 @@ Strategic design is the practice of identifying which parts of a system matter m
 
 ## The Three Types of Subdomains
 
-Eric Evans classifies every part of a system into one of three subdomain types. This classification drives every major design and investment decision.
+DDD practice sorts every part of a system into one of three subdomain types. Evans named the Core Domain and Generic Subdomains; "supporting" became a type of its own in later DDD writing. This classification drives every major design and investment decision.
 
 ### Core Domain
 
@@ -203,8 +203,8 @@ Every hour spent on non-core work is an hour not spent on the Core Domain. Frame
 
 Sometimes a generic subdomain becomes core as the business evolves:
 
-- Stripe started as a payment processor (generic for most businesses) but made payments their Core Domain
-- Amazon started as a bookstore; logistics (supporting for most retailers) became a Core Domain that turned into AWS
+- Amazon started as a bookstore; logistics, supporting for most retailers, became a Core Domain
+- Amazon's experience of running its own IT infrastructure, generic for a retailer, led to a separate business: AWS
 - Netflix treated content recommendation as core from the beginning, while most video platforms treated it as supporting
 
 **Revisit classifications regularly.** What is generic today may become core tomorrow if the business strategy shifts. Annual or quarterly reviews of subdomain classifications prevent stale assumptions.
@@ -232,13 +232,13 @@ Design team boundaries to match desired bounded context boundaries:
 
 As the system matures, investment should shift:
 
-| Phase | Core Domain Investment | Supporting Investment | Generic Investment |
-|-------|----------------------|----------------------|-------------------|
-| Early (MVP) | 70% | 20% | 10% (buy everything) |
-| Growth | 60% | 25% | 15% (integrate more) |
-| Mature | 50% | 30% | 20% (optimize and replace) |
+| Phase | Core Domain | Supporting | Generic |
+|-------|-------------|------------|---------|
+| Early (MVP) | Nearly all custom work goes here | Simplest version that works | Buy everything |
+| Growth | Still the largest share | Improve where it blocks the core | Integrate more |
+| Mature | Still the largest share | Maintain | Optimize or replace vendors |
 
-The Core Domain always receives the plurality of investment. If it drops below 50%, the team is likely over-engineering supporting functionality or building generic functionality that should be bought.
+The Core Domain gets the largest share in every phase. When it stops being the largest, the team is likely over-engineering supporting functionality or building generic functionality that should be bought.
 
 ## Strategic Design Anti-Patterns
 

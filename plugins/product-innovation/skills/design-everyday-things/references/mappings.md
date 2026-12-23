@@ -132,7 +132,7 @@ Sequential mapping means the order of controls or steps matches the natural orde
 |---------|---------|-----|
 | Address form: City before Street | Violates natural writing order | Reorder to match how people write addresses |
 | Payment details before cart review | Users commit before seeing what they are paying for | Show cart summary before payment step |
-| "Cancel" button before "Submit" | Reading order suggests cancel is the primary action | Place primary action (Submit) at the end of the reading flow |
+| "Cancel" and "Submit" swap places between screens | Users press the wrong one from habit | Keep one order everywhere, following the platform convention |
 
 ---
 

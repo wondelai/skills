@@ -39,14 +39,14 @@ Sixty rules in seven groups. The `(inferred)` and `(convention)` labels mark row
 | R3 | Prerequisites listed before the first step ("Before you begin") | High | — | procedures + Google docs practice (convention) | document-types.md |
 | R4 | Scope and non-scope stated | Medium | — | tech-writing/one "Documents" | document-types.md |
 | R5 | Ends with verification and/or "What's next" | Medium | — | (convention) | document-types.md |
-| R6 | Key points first; one idea per paragraph, lead sentence carries it | Medium | — | paragraphs, tech-writing/one "Paragraphs" | document-types.md |
+| R6 | Key points first; one idea per paragraph, lead sentence carries it | Medium | — | paragraph-structure, tech-writing/one "Paragraphs" | document-types.md |
 
 **V — voice**
 
 | ID | Rule | Severity | [EN] | Source | Owner file |
 |----|------|----------|------|--------|-----------|
 | V1 | Second person "you"; never "we"/"the user" for the reader | Medium | — | person | voice-and-words.md |
-| V2 | Active voice unless the actor is unknown or irrelevant | Medium | — | voice | voice-and-words.md |
+| V2 | Active voice unless the actor is unknown or irrelevant, or the object is the point | Medium | — | voice | voice-and-words.md |
 | V3 | Present tense; "will" only for genuinely later effects | Medium | — | tense | voice-and-words.md |
 | V4 | No "please" outside permission/forgiveness | Low | — | tone | voice-and-words.md |
 | V5 | No "simply/easily/just/quickly", superlatives, or absolutes | Low | — | excessive-claims | voice-and-words.md |
@@ -64,7 +64,7 @@ Sixty rules in seven groups. The `(inferred)` and `(convention)` labels mark row
 | W2 | One idea per sentence; short sentences | Low | — | tech-writing/one "Short sentences" | voice-and-words.md |
 | W3 | Abbreviations spelled out on first use | Medium | — | abbreviations | voice-and-words.md |
 | W4 | No e.g. / i.e. / etc. / vs. | Low | `[EN]` | abbreviations | voice-and-words.md |
-| W5 | can / may / might used for ability / permission / possibility | Low | `[EN]` | word-list | voice-and-words.md |
+| W5 | can for ability, permission, or a possible outcome, might for possibility, may only for official policy or legal terms | Low | `[EN]` | word-list | voice-and-words.md |
 | W6 | Jargon defined or avoided for the stated reader | Medium | — | jargon | voice-and-words.md |
 | W7 | Word-list compliance (one rule; entries live in voice-and-words.md) | Low | `[EN]` | word-list | voice-and-words.md |
 | W8 | American spelling; serial comma | Low | `[EN]` | highlights, commas | voice-and-words.md |
@@ -81,8 +81,8 @@ Sixty rules in seven groups. The `(inferred)` and `(convention)` labels mark row
 | S6 | Tables: header row, intro sentence, no merged or empty cells | High | — | tables, accessibility | structure-and-formatting.md |
 | S7 | Notices: don't stack; Note / Caution / Warning semantics; (inferred) one per section | Medium | — | notices | structure-and-formatting.md |
 | S8 | Cross-references use "see"; never above/below | Medium | — | cross-references | structure-and-formatting.md |
-| S9 | Link text descriptive; never "click here" / "this link" | High | — | link-text, accessibility | structure-and-formatting.md |
-| S10 | Purposeful alt text; information never only in an image | Blocking | — | images, accessibility | structure-and-formatting.md |
+| S9 | Link text descriptive; never "click here" / "this link" | High | — | cross-references, accessibility | structure-and-formatting.md |
+| S10 | Purposeful alt text, empty (`alt=""`) for decorative images; information never only in an image | Blocking | — | images, accessibility | structure-and-formatting.md |
 | S11 | Unambiguous dates; numbers zero–nine spelled out, 10+ numerals | Low | `[EN]` | dates-times, numbers | structure-and-formatting.md |
 | S12 | Bold for UI elements, code font for code, italics sparingly for terms | Low | — | text-formatting | structure-and-formatting.md |
 
@@ -135,7 +135,7 @@ Severity answers what breaks for the reader, not how many words change. Each rul
 
 | Severity | Definition |
 |----------|-----------|
-| Blocking | Facts wrong or unverifiable; a procedure that can't be completed; information carried only by an image, or an image with no alt text |
+| Blocking | Facts wrong or unverifiable; a procedure that can't be completed; information carried only by an image, or an informative image with no alt text |
 | High | Wrong doc type, missing audience or prerequisites, steps buried in paragraphs, vague link text, headerless tables, undocumented API elements, changelog entries with no reader impact |
 | Medium | Passive voice, future tense, "we"/"the user", anthropomorphism, time-bound wording, unexplained abbreviations, misused notices, missing intro sentences, placeholder style |
 | Low (mostly `[EN]`) | Word list, serial comma, contractions, spelling, UI-label casing, Latin abbreviations, numbers and dates |
@@ -150,7 +150,7 @@ Source: skill rule — severity rubric and protocol step 5 in SKILL.md, section 
 
 ## Scoring mechanics
 
-Score = Quick Diagnostic rows passed: ten rows, one point each, no partial credit — a row passes only if the whole document satisfies it; a row with no applicable content passes (a concept page with no procedures passes rows 5 and 6), and A- and N-rule findings affect `Shippable` and the Rewrite plan, not the score. Row 10 auto-passes for a non-English doc. Name the band from SKILL.md's Scoring section; don't restate it. Findings cite the rule ID, not the row number:
+Score = Quick Diagnostic rows passed: ten rows, one point each, no partial credit — a row passes only if the whole document satisfies it; a row with no applicable content passes (a concept page with no procedures passes rows 5 and 6), and findings under rules the table below doesn't list (every A and N rule, R3, and S4 among them) go in the Findings table and the Rewrite plan without changing the score. Only a Blocking finding changes `Shippable`. Row 10 auto-passes for a non-English doc. Name the band from SKILL.md's Scoring section; don't restate it. Findings cite the rule ID, not the row number:
 
 | Row | Checks | Rule IDs |
 |-----|--------|----------|

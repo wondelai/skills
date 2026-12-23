@@ -58,7 +58,7 @@ New customers join → They find value → They stay → Base grows
 |---------|------------------------|--------|
 | Salesforce | CRM data accumulates; switching is extremely costly | 92%+ gross retention rate |
 | Notion | Workspaces, templates, and team knowledge build over time | High retention; expansion within organizations |
-| Slack | Message history, integrations, and team adoption create deep lock-in | 90%+ net revenue retention |
+| Slack | Message history, integrations, and team adoption create deep lock-in | 143% net dollar retention (2019 S-1) |
 | Spotify | Personalized playlists and listening history increase switching cost | Dominant market share through retention |
 
 ## The Viral Engine of Growth
@@ -128,12 +128,14 @@ Viral cycle time matters as much as the viral coefficient. A K of 1.5 with a 2-d
 
 ### Real-World Examples
 
-| Company | Viral Mechanism | K Factor (estimated) |
-|---------|----------------|---------------------|
-| Hotmail | "Get your free email" signature in every email | 1.0+ in early growth |
-| Dropbox | Free storage for referrals; shared folders | 0.7-1.0 |
-| WhatsApp | Messaging requires both parties on the platform | 1.0+ in growth markets |
-| Figma | Shared design files viewable by anyone with link | 0.6-0.8 |
+| Company | Viral Mechanism |
+|---------|----------------|
+| Hotmail | "Get your free email" signature in every email |
+| Dropbox | Free storage for referrals; shared folders |
+| WhatsApp | Messaging requires both parties on the platform |
+| Figma | Shared design files viewable by anyone with link |
+
+K-factors quoted online for these companies are third-party estimates that disagree widely. Measure your own.
 
 ## The Paid Engine of Growth
 
@@ -154,10 +156,10 @@ Spend money to acquire customer → Customer pays over time (LTV)
 | Metric | Formula | Healthy Target |
 |--------|---------|---------------|
 | Customer Acquisition Cost (CAC) | Total acquisition spend / New customers | Varies by industry |
-| Lifetime Value (LTV) | ARPU x Customer lifetime | 3x+ CAC |
+| Lifetime Value (LTV) | ARPU x Gross margin % x Customer lifetime | 3x+ CAC |
 | LTV/CAC Ratio | LTV / CAC | 3:1 to 5:1 |
-| Payback Period | CAC / Monthly revenue per customer | Under 12 months |
-| Marginal CAC | Incremental spend for one more customer | Lower than average CAC |
+| Payback Period | CAC / (Monthly revenue per customer x Gross margin %) | Under 12 months |
+| Marginal CAC | Incremental spend for one more customer | Below LTV and inside the payback target; expect it to exceed average CAC as channels saturate |
 
 ### LTV/CAC Optimization
 
@@ -190,10 +192,10 @@ Spend money to acquire customer → Customer pays over time (LTV)
 
 | Company | Paid Engine Mechanism | LTV/CAC |
 |---------|----------------------|---------|
-| Dollar Shave Club | Facebook ads + viral video driving subscriptions | 4:1+ |
-| HubSpot | Content marketing + inside sales | 5:1+ |
-| Casper | Podcast ads + social media driving mattress purchases | 3:1+ |
-| Atlassian | Low-touch paid acquisition, product-led growth | 10:1+ |
+| Dollar Shave Club | Facebook ads + viral video driving subscriptions | No reliable public figure |
+| HubSpot | Content marketing + inside sales | 1.7:1 in 2011, nearly tripled in 18 months as monthly churn fell from 3.5% to 1.5% (BCG) |
+| Casper | Podcast ads + social media driving mattress purchases | Not proven: net loss of $92.1M in 2018 |
+| Atlassian | Low-touch paid acquisition, product-led growth | No reliable public figure |
 
 ## Engine Selection Framework
 
@@ -248,7 +250,7 @@ Spend money to acquire customer → Customer pays over time (LTV)
 | LTV/CAC ratio | Monthly | 3:1 or better |
 | Payback period | Monthly | Under 12 months |
 | ROAS by campaign | Weekly | Positive and improving |
-| Marginal CAC | Monthly | Below average CAC |
+| Marginal CAC | Monthly | Below LTV, inside the payback target |
 
 ## Transitioning Between Engines
 

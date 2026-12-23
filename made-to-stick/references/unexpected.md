@@ -126,7 +126,7 @@ State something your audience believes, then reveal it is wrong.
 > "Hi [Name], I wanted to reach out to introduce our platform that helps companies improve their sales process."
 
 **After (Unexpected):**
-> "Hi [Name], your last three job postings all mention 'data-driven sales culture.' But I noticed your team is still using spreadsheets to forecast. There is a disconnect — and it is costing you about $200K a year."
+> "Hi [Name], your last three job postings all mention 'data-driven sales culture.' But I noticed your team is still using spreadsheets to forecast. There is a disconnect. What did the last missed forecast cost you?"
 
 ### Pricing Page
 

@@ -1,10 +1,10 @@
 ---
 name: microinteractions
-description: 'Design the small details -- triggers, rules, feedback, loops and modes -- that separate good products from great ones. Use when the user mentions "microinteraction", "button feedback", "loading state", "toggle design", "animation detail", "state transitions", "input feedback", "the interface feels dead", "make the UI feel responsive", or "add polish to interactions". Also trigger when designing form-validation responses, progress indicators, confirmation dialogs, or any element where the user expects immediate feedback. Covers trigger design, state rules, feedback mechanisms, and progressive loops. For overall UI polish, see refactoring-ui. For affordance design, see design-everyday-things.'
+description: 'Design how a single control responds: buttons, toggles, loading states, inline validation, pull-to-refresh, undo, haptics. Use for "the interface feels dead", "add button feedback", "what to show while it loads", or when taps seem ignored. For static visual polish, use refactoring-ui.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # Microinteractions Framework
@@ -18,9 +18,10 @@ Design the tiny, contained product moments users touch every day -- toggles, pas
 ## Scoring
 
 **Goal: 10/10.** Score by how many of the 8 Quick Diagnostic rows the microinteraction passes — `score = round(passed / 8 × 10)`, then read the band:
-- **9-10** = passes all 8 rows: deliberate discoverable trigger with visible states, simple predictable rules, sub-100ms feedback scaled to event significance, evolves over time, mode-free or mode-visible, learnable without help.
+- **10** = all 8 rows pass, **9** = 7 pass: deliberate discoverable trigger with visible states, simple predictable rules, sub-100ms feedback scaled to event significance, evolves over time, mode-free or mode-visible, learnable without help.
+- **8** = 6 rows pass: solid, with two named gaps to close.
 - **5-6** = 4-5 rows pass: it works but has a generic feel -- e.g. feedback exists but is uniform, or the trigger lacks distinct states.
-- **<=3** = 2 or fewer rows pass: missing feedback, invisible triggers, or hidden modes that break trust.
+- **<=4** = 3 or fewer rows pass: missing feedback, invisible triggers, or hidden modes that break trust.
 
 Always state the current score, which diagnostic rows failed, and the specific fix for each.
 
@@ -70,7 +71,7 @@ See: [references/trigger-design.md](references/trigger-design.md) for trigger af
 |---------|-------------|---------|
 | **Password strength** | Rules evaluate input in real-time | Meter updates as user types; color shifts red to green |
 | **Character counter** | Rule constrains and shows remaining | Twitter/X: counter decreases, turns red at limit |
-| **Undo action** | Rule sets time window for reversal | Gmail "Undo send" available for 30 seconds |
+| **Undo action** | Rule sets time window for reversal | Gmail "Undo send": 5-30 seconds, chosen by the user |
 
 **Ethical boundary:** Keep rules transparent and predictable -- never hide rules that manipulate behavior, such as making unsubscribe harder than subscribe.
 
@@ -108,7 +109,7 @@ See: [references/feedback-patterns.md](references/feedback-patterns.md) for feed
 **Why it works:** Thoughtful loops let microinteractions mature gracefully -- reducing friction for power users while staying discoverable for new ones. Modes, used sparingly, let one control serve multiple purposes without cluttering the interface.
 
 **Key insights:**
-- Open loops continue until explicitly stopped (a repeating alarm); closed loops run once and end (a timer)
+- Open loops run without reacting to feedback (an alarm that rings at 7am whether or not you are up); closed loops sense a result and adjust (screen brightness that follows room light)
 - Long loops change the interaction over time: first use shows a tooltip; the 50th does not
 - Progressive reduction: strip away scaffolding as users demonstrate mastery
 - Modes are dangerous -- they violate "same action, same result"; minimize them and make the current mode highly visible (Caps Lock indicator, edit banner)
@@ -118,7 +119,7 @@ See: [references/feedback-patterns.md](references/feedback-patterns.md) for feed
 | Context | Application | Example |
 |---------|-------------|---------|
 | **Onboarding tooltips** | Long loop removes hints after N uses | First 3 sessions show "Swipe to archive"; then stop |
-| **Alarm clock** | Open loop repeats until disabled | Fires every weekday at 7am until toggled off |
+| **Alarm clock** | Open loop: runs on schedule, ignores context | Fires every weekday at 7am until toggled off |
 | **Text editing** | Mode: view vs. edit | Banner reads "Editing" with a "Done" button to exit |
 
 **Ethical boundary:** Loops should benefit the user, not the business -- never adapt loops to ramp up notifications or make opt-outs progressively harder.
@@ -144,7 +145,7 @@ See: [references/loops-modes.md](references/loops-modes.md) for long loops, mode
 |---------|-------------|---------|
 | **Social reaction** | Animated response to engagement | Facebook Like: thumbs-up animates with particles |
 | **Loading state** | Branded waiting experience | Slack: rotating quotes during load |
-| **Completion** | Celebratory confirmation | Stripe payment: animated checkmark with confetti |
+| **Completion** | Celebratory confirmation | Payment success: checkmark draws itself, brief confetti |
 
 **Ethical boundary:** Never block input or the next step behind a non-skippable celebration animation -- let the user tap through the confetti to proceed.
 
@@ -197,7 +198,7 @@ Audit any microinteraction:
 | Are the rules simple and predictable? | Users are confused by what happened | Simplify rules; match platform conventions |
 | Is there immediate feedback? | Users question whether their action worked | Add visual response within 100ms |
 | Does feedback match the event's significance? | Small actions feel dramatic, or big results feel trivial | Scale feedback to event importance |
-| Does the interaction evolve over time? | Power users still see beginner hints | Add progressive reduction through long loops |
+| Does scaffolding fade with use? (Pass if there is none to remove.) | Power users still see beginner hints | Add progressive reduction through long loops |
 | Is the interaction free of unnecessary modes? | Users perform the wrong action in the wrong mode | Remove modes or make the current mode highly visible |
 | Could a first-time user figure it out without help? | Interaction needs explanation | Simplify or add a one-time hint via long loop |
 

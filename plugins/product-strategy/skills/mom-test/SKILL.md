@@ -1,10 +1,10 @@
 ---
 name: mom-test
-description: 'Talk to customers without leading them using Mom Test rules: discuss their life not your idea, ask about specifics in the past, and talk less. Use when the user mentions "customer interviews", "validate my idea", "users say they want it but dont buy", "leading questions", "The Mom Test", "customer feedback bias", or "interview script". Also trigger when preparing user-research questions, interpreting ambiguous feedback, or designing customer-discovery that avoids false positives. Covers commitment and advancement, avoiding compliments, and extracting signal from noise. For product-market fit, see jobs-to-be-done. For rapid prototype testing, see design-sprint.'
+description: 'Get honest answers from customer conversations: write or review interview questions, tell real interest from politeness, find people to talk to. Use for "validate my idea", "are these questions leading", "they said they''d buy but didn''t". For why people buy or leave, see jobs-to-be-done.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # The Mom Test Framework
@@ -17,12 +17,13 @@ Framework for customer conversations that won't lead you astray, based on a fund
 
 ## Scoring
 
-**Goal: 7/7.** Score a conversation (or interview plan) by the seven-row Quick Diagnostic below: **1 point per row that passes.**
-- **6-7** = focused on their life and past behavior, concrete facts captured, a real commitment (time/reputation/money) secured, they talked 80%+, and beliefs got updated.
-- **4-5** = some past-behavior facts but leaking into hypotheticals, compliments accepted as signal, or ending without an ask.
-- **<=3** = a pitch in disguise: leading questions, opinions and fluff, a polite zombie lead, no learning.
+**Goal: 10/10.** Score a conversation (or interview plan) by the seven-row Quick Diagnostic below: `score = round(rows passed / 7 × 10)`.
+- **9-10** (6-7 rows) = focused on their life and past behavior, concrete facts captured, a real commitment (time/reputation/money) secured, they talked 80%+, and beliefs got updated.
+- **7-8** (5 rows) = mostly past-behavior facts, with one habit still to fix, usually the missing ask.
+- **5-6** (4 rows) = some past-behavior facts but leaking into hypotheticals, compliments accepted as signal, or ending without an ask.
+- **<=4** (0-3 rows) = a pitch in disguise: leading questions, opinions and fluff, a polite zombie lead, no learning.
 
-Always state the current score out of 7, name the failing diagnostic rows, and give the specific fix for each.
+Always state the current score, name the failing diagnostic rows, and give the specific fix for each.
 
 ## Framework Sections
 
@@ -78,7 +79,7 @@ See: [references/question-patterns.md](references/question-patterns.md) when dra
 
 **Copy patterns:**
 - "What's the hardest part about [doing this thing]?"
-- "How often does this come up?"
+- "When did this last come up? And the time before that?"
 - "Walk me through what happened the last time this came up"
 
 ### 3. Avoiding Compliments and Opinions
@@ -133,7 +134,9 @@ See: [references/avoiding-bad-data.md](references/avoiding-bad-data.md) when a c
 **Copy patterns:**
 - "Who else should I talk to about this?"
 - "Would you be willing to try a prototype next week?"
-- "If I built this, would you be willing to pilot it for 30 days?"
+- "The 30-day pilot starts on [date] -- who on your team would run it, and can we book the kickoff now?"
+
+A yes to "would you..." is still fluff. It becomes a commitment when they give something up on the spot: a calendar slot, a named intro, access to data, a deposit.
 
 See: [references/commitment-advancement.md](references/commitment-advancement.md) when a conversation ends without a commitment -- the currency ladder (time/reputation/money) and scripts for advancing instead of spinning wheels.
 
@@ -230,4 +233,4 @@ This skill is based on Rob Fitzpatrick's Mom Test methodology:
 
 ## About the Author
 
-**Rob Fitzpatrick** is an entrepreneur and educator who founded multiple venture-backed startups and learned the hard way that most customer conversations produce misleading feedback. *The Mom Test* (2013) distills his evidence-based approach, has been translated into 20+ languages, and is required reading at accelerators including Y Combinator and Techstars. He also wrote *The Workshop Survival Guide* and *Write Useful Books*.
+**Rob Fitzpatrick** is an entrepreneur and educator who founded multiple venture-backed startups and learned the hard way that most customer conversations produce misleading feedback. *The Mom Test* (2013) distills his evidence-based approach, has been widely translated, and is taught at universities including Harvard, MIT, and UCL. He also wrote *The Workshop Survival Guide* and *Write Useful Books*.

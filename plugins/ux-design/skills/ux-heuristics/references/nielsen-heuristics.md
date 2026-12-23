@@ -42,7 +42,7 @@ Jakob Nielsen's 10 general principles for interaction design, with practical exa
 
 ### Severity Examples
 
-- **Minor (1):** Save button has no "saved" confirmation
+- **Minor (2):** Save button has no "saved" confirmation
 - **Major (3):** Payment processing with no indicator
 - **Catastrophic (4):** Form submit shows nothing, user submits multiple times
 
@@ -95,7 +95,7 @@ Jakob Nielsen's 10 general principles for interaction design, with practical exa
 |--------|--------------|
 | Accidentally deleted email | Undo button (Gmail) |
 | Wrong menu opened | Click outside to close |
-| Filled form incorrectly | Clear form / Reset |
+| Filled form incorrectly | Edit any field; undo the last change |
 | Navigated wrong | Back button works |
 | Started wrong workflow | Cancel / Exit anytime |
 
@@ -353,8 +353,8 @@ Users click through "Are you sure?" without reading. Undo lets them act confiden
 
 ### Types of Help
 
-| Type | When to Use |
-|------|-------------|
+| Type | Examples | When to Use |
+|------|----------|-------------|
 | **Inline help** | Tooltips, hints | Next to complex fields |
 | **Contextual help** | "?" icons | For non-obvious features |
 | **Searchable docs** | Knowledge base | For detailed questions |

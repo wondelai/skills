@@ -69,7 +69,7 @@ Controls how text renders while fonts load:
 | Value | Behavior | Use When |
 |-------|----------|----------|
 | `swap` | Show fallback immediately, swap when loaded | Body text, readability critical |
-| `block` | Hide text briefly (~3s), then show fallback | Headlines where flash is jarring |
+| `block` | Hide text briefly (~3s), then show fallback | Icon fonts, where fallback glyphs would be wrong |
 | `fallback` | Brief block (~100ms), then fallback, optional swap | Balance of speed and stability |
 | `optional` | Brief block, may skip custom font on slow connections | Performance is top priority |
 | `auto` | Browser decides | Avoid - unpredictable |
@@ -84,11 +84,11 @@ Controls how text renders while fonts load:
   font-display: swap;
 }
 
-/* Display fonts: can block briefly */
+/* Display fonts: ~100ms block, short swap window, so the headline never stays blank */
 @font-face {
   font-family: 'Display Font';
   src: url('display.woff2') format('woff2');
-  font-display: block;
+  font-display: fallback;
 }
 ```
 
@@ -116,13 +116,13 @@ Controls how text renders while fonts load:
 ```bash
 # Using pyftsubset (fonttools)
 pyftsubset font.ttf --output-file=font-subset.woff2 --flavor=woff2 \
-  --layout-features='kern,liga' \
-  --unicodes="U+0000-00FF,U+2000-206F"
+  --layout-features='*' \
+  --unicodes="U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122"
 ```
 
 Common subsetting ranges:
-- `U+0000-00FF` - Basic Latin
-- `U+0100-017F` - Latin Extended-A (Western European)
+- `U+0000-00FF` - Basic Latin and Latin-1 (English, Western European)
+- `U+0100-017F` - Latin Extended-A (Polish, Czech, Hungarian, Turkish, Baltic)
 - `U+2000-206F` - General punctuation
 
 **Online tools:**
@@ -158,7 +158,7 @@ Single file containing multiple weights/widths/styles.
 ```css
 @font-face {
   font-family: 'Variable Font';
-  src: url('variable.woff2') format('woff2-variations');
+  src: url('variable.woff2') format('woff2');
   font-weight: 100 900;  /* Range of available weights */
   font-stretch: 75% 125%;  /* Range of available widths (if supported) */
   font-style: normal;
@@ -206,11 +206,11 @@ Single file containing multiple weights/widths/styles.
 
 | Font | Axes | Good For |
 |------|------|----------|
-| Inter | weight, slant | UI, body text |
+| Inter | weight, optical size (italic is a separate file) | UI, body text |
 | Roboto Flex | weight, width, slant | Versatile, Google ecosystem |
 | Source Sans 3 | weight | Body text, UI |
 | Recursive | weight, slant, MONO, CASL | Code, UI, versatile |
-| Fraunces | weight, SOFT, WONK | Display, editorial |
+| Fraunces | weight, optical size, SOFT, WONK | Display, editorial |
 
 ## System Font Stacks
 
@@ -268,7 +268,7 @@ body {
 
 /* Georgia and Times have similar metrics */
 body {
-  font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
 }
 ```
 
@@ -364,7 +364,7 @@ code {
 }
 
 body {
-  font-family: 'Source Sans Pro', system-ui, sans-serif;
+  font-family: 'Source Sans 3', system-ui, sans-serif;
   font-size: var(--text-base);
   line-height: var(--leading-normal);
   color: #333;
@@ -377,7 +377,7 @@ body {
 
 ```css
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Source Serif Pro', Georgia, serif;
+  font-family: 'Source Serif 4', Georgia, serif;
   line-height: var(--leading-tight);
   margin-top: 1.5em;
   margin-bottom: 0.5em;

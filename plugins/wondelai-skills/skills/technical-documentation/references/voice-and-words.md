@@ -155,7 +155,7 @@ Source: inclusive-documentation
 
 Date, time, currency, and number formatting for a global audience are S11 (structure-and-formatting.md) — this section covers sentence-level and word-choice habits only.
 
-Source: translation, global-audience
+Source: translation
 
 ## Condition before instruction (W1)
 
@@ -209,11 +209,11 @@ Source: abbreviations, word-list
 
 | Modal | Meaning | Example |
 |---|---|---|
-| can | ability | "Free-tier accounts can make up to 100 requests per minute." |
-| may | permission | "You may cache a response for up to 60 seconds." |
+| can | ability, permission, or a possible outcome | "You can cache a response for up to 60 seconds." |
+| may | official policy or legal terms only | "Customers may export their data for 30 days after the contract ends." |
 | might | possibility | "The migration might take several minutes for databases over 10 GB." |
 
-Don't use "may" for possibility — "The build may fail" reads as the build having permission to fail. Use "might."
+Don't use "may" for possibility or everyday permission: "The build may fail" → "The build might fail"; "You may skip this step" → "You can skip this step".
 
 Source: word-list
 
@@ -291,6 +291,6 @@ Source: highlights, commas
 
 ## Non-English documents
 
-The authoritative split lives in [audit-checklist.md](audit-checklist.md), "Non-English documents": the `[EN]` rules — contractions (V8), Latin abbreviations (W4), can/may/might (W5), the word list (W7), spelling and the serial comma (W8) — are skipped, and every other rule in this file, spelling out abbreviations (W3) included, applies in any language.
+The authoritative split lives in [audit-checklist.md](audit-checklist.md), "Non-English documents": the `[EN]` rules — contractions (V8), Latin abbreviations (W4), can/may/might (W5), the word list (W7), spelling and the serial comma (W8) — are skipped, V4, V5, V10, and W2 transfer in intent only, and every other rule in this file, spelling out abbreviations (W3) included, applies in any language.
 
 Never translate a document unless asked (skill rule) — edit or write in the language the source already uses, and flag translation as a separate task if one looks needed.

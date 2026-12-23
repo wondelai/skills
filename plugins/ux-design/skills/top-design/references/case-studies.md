@@ -269,7 +269,7 @@ SIGNATURE TECHNIQUES
 .hm-experimental {
   /* They're not afraid of: */
   mix-blend-mode: difference;
-  cursor: none; /* Custom cursor always */
+  cursor: none; /* Their signature; on your project only after the user opts in */
   
   /* Complex gradients */
   background: 

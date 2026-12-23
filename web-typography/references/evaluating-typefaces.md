@@ -42,7 +42,7 @@ A well-designed typeface has consistent visual rhythm:
 - True small caps
 - Ligatures (fi, fl, ff, ffi)
 
-**Check character support:** [caniuse.com's font feature tests](https://wakamaifondue.com/) for OpenType features.
+**Check character support:** drop the font file into [Wakamai Fondue](https://wakamaifondue.com/) to list its characters and OpenType features.
 
 ## Structural Analysis
 
@@ -199,7 +199,7 @@ If possible, set several paragraphs. Single sentences don't reveal:
 
 **Quality free options:**
 - Inter (UI, body)
-- Source Sans/Serif Pro (body, editorial)
+- Source Sans 3 / Source Serif 4 (body, editorial)
 - IBM Plex family (tech, corporate)
 - Literata (reading)
 - Atkinson Hyperlegible (accessibility)

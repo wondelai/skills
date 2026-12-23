@@ -22,7 +22,7 @@ Adapting type to screens, viewports, and reading contexts.
 
 ## Core Principle
 
-**Typography must respond to context.** A phone held at arm's length, a desktop monitor at desk distance, and a tablet on a couch all demand different typographic treatment.
+**Typography must respond to context.** A phone in the hand, a desktop monitor at desk distance, and a tablet on a couch all demand different typographic treatment.
 
 ## The Problem with Fixed Sizes
 
@@ -35,7 +35,7 @@ p { font-size: 16px; }
 ```
 
 - 48px headline overwhelms a 320px phone screen
-- 16px might be too small for users who hold phones far away
+- 16px might be too small for long reading or older eyes
 - No relationship between text and available space
 
 ## Fluid Typography with clamp()
@@ -182,10 +182,10 @@ p {
 ```
 
 ```css
-/* Fluid approach - ties line-height to container width */
-.prose {
-  /* Wider = more line height */
-  line-height: calc(1.5 + 0.2 * (100vw - 320px) / (1200 - 320));
+/* Fluid approach - line-height grows with the viewport */
+.prose p {
+  /* em + vw are both lengths, so clamp() can mix them: ~1.5 on phones, ~1.7 on desktop */
+  line-height: clamp(1.5em, 1.43em + 0.35vw, 1.7em);
 }
 ```
 
@@ -276,12 +276,12 @@ Different devices = different reading distances:
 
 | Device | Typical Distance | Implication |
 |--------|------------------|-------------|
-| Phone | 10-12 inches | Can use slightly smaller text |
+| Phone | 13-15 inches | Keep the 16px floor; 17-18px for long reading |
 | Tablet | 15-18 inches | Similar to desktop |
 | Desktop | 18-24 inches | Standard sizing works |
 | TV/Large display | 6+ feet | Much larger text needed |
 
-**For phones:** Don't automatically shrink text. Users often hold phones far away, and smaller text just means more squinting.
+**For phones:** Don't automatically shrink text. A phone is held only a little closer than a tablet or monitor, and smaller text just means more squinting.
 
 ## Viewport Units Reference
 
@@ -321,8 +321,8 @@ Before launching:
 ```css
 /* Responsive type system */
 :root {
-  --font-body: 'Source Sans Pro', system-ui, sans-serif;
-  --font-heading: 'Source Serif Pro', Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-heading: 'Source Serif 4', Georgia, serif;
 
   /* Fluid type scale */
   --text-base: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);

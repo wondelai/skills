@@ -224,28 +224,30 @@ ALTER TABLE users RENAME COLUMN name TO full_name;
 | Step | Migration | Application Code |
 |------|-----------|-----------------|
 | 1. Expand | `ALTER TABLE users ADD COLUMN full_name VARCHAR(255);` | Writes to both `name` and `full_name` |
-| 2. Backfill | `UPDATE users SET full_name = name WHERE full_name IS NULL;` | Reads from `full_name`, falls back to `name` |
-| 3. Switch | No schema change | Reads and writes only `full_name` |
+| 2. Backfill | `UPDATE users SET full_name = name WHERE full_name IS NULL;` (in batches) | Reads from `full_name`, falls back to `name` |
+| 3. Switch | `ALTER TABLE users ALTER COLUMN name DROP NOT NULL;` if it was NOT NULL | Reads and writes only `full_name` |
 | 4. Contract | `ALTER TABLE users DROP COLUMN name;` | Only uses `full_name` |
 
-Each step is a separate deployment. Each step is individually rollback-safe.
+Each step is a separate deployment. Steps 1-3 can be rolled back one step at a time. Step 4 cannot: it deletes data, so wait until nothing reads `name` and a backup exists.
 
 ### Example: Adding a NOT NULL Column
 
-**Wrong (locks table, breaks old code):**
+**Often safe in one step.** With a constant default, PostgreSQL 11+ and MySQL 8.0.12+ only change metadata, and old code keeps working because its inserts take the default:
 ```sql
+SET lock_timeout = '2s';  -- PostgreSQL: give up instead of queueing behind a long query
 ALTER TABLE orders ADD COLUMN status VARCHAR(20) NOT NULL DEFAULT 'pending';
--- On large tables, this locks the table for minutes/hours
 ```
 
-**Right (phased approach):**
+**Phased approach** (older versions, a volatile default, or a value computed per row; PostgreSQL syntax):
 
 | Step | Action |
 |------|--------|
 | 1 | Add column as nullable: `ALTER TABLE orders ADD COLUMN status VARCHAR(20);` |
 | 2 | Deploy code that writes `status` on all new rows |
 | 3 | Backfill existing rows: `UPDATE orders SET status = 'pending' WHERE status IS NULL;` (in batches) |
-| 4 | Add NOT NULL constraint: `ALTER TABLE orders ALTER COLUMN status SET NOT NULL;` |
+| 4 | Add the rule without a scan: `ALTER TABLE orders ADD CONSTRAINT status_nn CHECK (status IS NOT NULL) NOT VALID;` |
+| 5 | Check existing rows without blocking writes: `ALTER TABLE orders VALIDATE CONSTRAINT status_nn;` |
+| 6 | `ALTER TABLE orders ALTER COLUMN status SET NOT NULL;` (PostgreSQL 12+ skips the scan because of the constraint), then drop `status_nn` |
 
 ### Migration Safety Checklist
 

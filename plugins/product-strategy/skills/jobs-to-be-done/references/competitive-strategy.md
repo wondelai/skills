@@ -213,8 +213,8 @@ Most competitors fight on functional dimensions. Differentiate on:
 
 Ask current customers:
 - "Why did you choose us over [alternative]?"
-- "What would you tell a friend about why they should use us?"
-- "What would you miss most if you couldn't use us anymore?"
+- "When did you last recommend us? What did you say?"
+- "When were you last without us? What did you do instead?"
 
 **If answers are only functional, you have a differentiation problem.**
 
@@ -233,10 +233,12 @@ Ask current customers:
 ### When Losing Deals to Competitors
 
 Interview lost customers:
-1. "What job were you trying to get done?"
-2. "What did [competitor] do better for that job?"
-3. "Was there anything we did better that wasn't enough?"
-4. "What almost made you choose us?"
+1. "What was going on when you started looking?"
+2. "What did [competitor] do that settled it?"
+3. "What did you like about us that wasn't enough?"
+4. "When were you closest to choosing us? What happened next?"
+
+Work out the job from the answers; customers rarely name it when asked.
 
 **Pattern recognition:** If you consistently lose on price, you're not communicating job value. If you consistently lose on features, you might be targeting the wrong customers.
 

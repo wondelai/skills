@@ -1,10 +1,10 @@
 ---
 name: improve-business
-description: 'Guided journey from a stalled, plateaued business to one with an honest diagnosis, a working operating rhythm, and offers repriced to real value. Orchestrates eight skills phase by phase - good-strategy-bad-strategy, traction-eos, high-output-management, team-topologies, drive-motivation, lean-analytics, negotiation, monetizing-innovation - asking the user questions at every decision point and recording results in the project docs/ folder (STRATEGY.md, OPERATIONS.md, METRICS.md, IMPROVE-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to fix a business that has plateaued, diagnose why growth stalled, tighten strategy and execution, re-motivate a team, or says ''revenue is flat and I do not know why''. Starting from scratch with no customers: use create-business. Once the fundamentals work and the goal is expansion: use grow-business. When the product itself drags the business down: use improve-app. For one framework in isolation, invoke that skill directly.'
+description: 'Find out why an established business has stalled and fix it, step by step: strategy, execution, team, metrics, pricing. Use for ''revenue is flat and I don''t know why'', a plateau, a team that has checked out, or underpricing. Basics work and you want more customers: grow-business.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Improve a Business
@@ -25,7 +25,7 @@ An interactive, resumable journey for a business that already runs but has stopp
 | 4 | team-topologies | Is the org structure itself the constraint? | Extends docs/OPERATIONS.md |
 | 5 | drive-motivation | Why has the team quietly checked out? | Extends docs/OPERATIONS.md |
 | 6 | lean-analytics | Which one number tells us the truth? | Creates docs/METRICS.md |
-| 7 | negotiation | Where are we leaking margin, and what do customers truly value? | Extends docs/CUSTOMER.md |
+| 7 | negotiation | Where are we leaking margin, and what do customers truly value? | Extends docs/CUSTOMER.md + docs/OFFER.md |
 | 8 | monetizing-innovation | Are we charging for the value we deliver? | Extends docs/OFFER.md |
 
 ## Operating Rules
@@ -87,14 +87,14 @@ Install the Level 10 Meeting: same day and time, 90 minutes, fixed agenda ending
 IDS (Identify, Discuss, Solve) driven to root cause. Never cancel it.
 
 **Invoke:** Use the `traction-eos` skill with STRATEGY.md's guiding policy and proximate objective. Ask for (a)
-5-7 quarterly Rocks with owners and binary criteria, flagging any that are business-as-usual, (b) a
+3-7 quarterly Rocks with owners and binary criteria, flagging any that are business-as-usual, (b) a
 Level 10 agenda with time boxes, (c) an IDS pass on the top recurring issue.
 
-**Decide with the user:** Which 5-7 Rocks make the quarter (cap at seven)? Who owns each? What weekly cadence for the Level 10, and who facilitates?
+**Decide with the user:** Which 3-7 Rocks make the quarter (fewer is better)? Who owns each? What weekly cadence for the Level 10, and who facilitates?
 
 **Artifact:** Create docs/OPERATIONS.md with `## Vision/Traction Summary`, `## Rocks (this quarter)` (Rock | Owner | Binary done-condition | Status), and `## Meeting Cadence` (Meeting | Rhythm | Agenda). Update the tracker.
 
-**Done when:** OPERATIONS.md holds 5-7 owned binary Rocks tied to the proximate objective and a scheduled Level 10 cadence the user has committed to.
+**Done when:** OPERATIONS.md holds 3-7 owned binary Rocks tied to the proximate objective and a scheduled Level 10 cadence the user has committed to.
 
 ### Phase 3 — Manage for output, not activity (high-output-management)
 
@@ -195,9 +195,9 @@ Ackerman plan with a non-monetary concession — never concede without getting s
 
 **Decide with the user:** For each big negotiation: the target and walk-away, the concessions you will trade (never for free), and the real driver (Black Swan) behind the price threat.
 
-**Artifact:** Extend docs/CUSTOMER.md: add to `## Competing Alternatives` (the competing bids customers cite and their real weaknesses) and `## Interview Evidence` (concrete facts and Black Swans surfaced in the renewal — what the customer actually values). Update the tracker.
+**Artifact:** Extend docs/CUSTOMER.md: add to `## Competing Alternatives` (the competing bids customers cite and their real weaknesses) and `## Interview Evidence` (concrete facts and Black Swans surfaced in the renewal — what the customer actually values). Extend docs/OFFER.md: under `## Price Metric` add `### Price-Holding Playbook` (accusation audit, calibrated questions, Ackerman plan). Update the tracker.
 
-**Done when:** the negotiation is prepped with an accusation audit, calibrated questions, and an Ackerman plan, and CUSTOMER.md records the real drivers surfaced.
+**Done when:** OFFER.md `### Price-Holding Playbook` holds the prep for the negotiation, with an accusation audit, calibrated questions, and an Ackerman plan, and CUSTOMER.md records the real drivers surfaced.
 
 ### Phase 8 — Reprice around delivered value (monetizing-innovation)
 
@@ -252,7 +252,7 @@ Exit checklist:
 - [ ] docs/METRICS.md names one OMTM, a counter-metric, and a line in the sand
 - [ ] docs/OFFER.md is repriced from validated WTP, and docs/CUSTOMER.md records the real drivers surfaced in renewals
 
-Close the tracker: every phase `done` or `skipped: reason`, and carry each open Next Action into the relevant artifact as a checkbox or table row with an owner. Then route forward:
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, and carry each open Next Action into the relevant artifact as a checkbox or table row with an owner. Then route forward:
 
 - When the fundamentals work again and the goal shifts to expansion, continue with the `grow-business` skill.
 - When the product itself is what drags the business down, continue with the `improve-app` skill.

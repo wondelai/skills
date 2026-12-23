@@ -22,8 +22,8 @@ Ask for something small first. Once the person complies, they're significantly m
 
 | Study | Small Request | Large Request | Result |
 |-------|--------------|---------------|--------|
-| Freedman & Fraser (1966) | Sign a small petition | Place large sign in yard | 76% compliance (vs. 17% control) |
-| Cialdini et al. | Answer a short survey | Allow 6 researchers into home for 2 hours | 53% compliance (vs. 22% control) |
+| Freedman & Fraser (1966), study 2 | Display a small safe-driving sign | Place a large safe-driving sign in the yard | 76% compliance (vs. 17% control); about 48% when the small request was a petition instead of a sign, or was about another issue |
+| Freedman & Fraser (1966), study 1 | Answer a short phone survey | Allow 5-6 researchers into home for 2 hours | 53% compliance (vs. 22% control) |
 | Pliner et al. | Wear a small lapel pin | Donate to charity canvass | 2x increase in donations |
 
 ### Digital Foot-in-the-Door Sequence
@@ -47,7 +47,7 @@ Ask for something small first. Once the person complies, they're significantly m
 | **Example** | Setting a personal goal in an app | Sharing a goal on social media |
 | **Product use** | Saved preferences, private settings | Published reviews, shared progress |
 
-**Design implication**: Whenever possible, make commitments public. A user who tells their team "I'm switching us to [product]" is far more committed than one who silently starts a trial.
+**Design implication**: Invite people to make a commitment public, and leave the choice to them. A user who tells their team "I'm switching us to [product]" is far more committed than one who silently starts a trial.
 
 ### Written vs. Verbal Commitments
 

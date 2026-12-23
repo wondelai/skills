@@ -48,6 +48,8 @@ Today these look the same, but billing validation and shipping validation are go
 
 ## The Four Types of Duplication
 
+These four are the first edition's categories, by cause. The 20th Anniversary Edition groups its examples by where duplication occurs: code, documentation, data, representation, and between developers.
+
 ### 1. Imposed Duplication
 
 The environment or tooling forces duplication.

@@ -1,6 +1,6 @@
 # Artifact Templates — create-business
 
-Skeletons this metaskill creates in the user's `docs/` folder. Extend-only artifacts are governed by the section headings named in each phase. Read the file before writing; create only if missing, otherwise extend — add or update your own sections, preserve everyone else's. Headings are a cross-skill contract: do not rename or reorder them.
+Skeletons for every docs/ file this journey writes. If a file exists, extend it under the headings each phase names and preserve everyone else's sections; if it is missing, create it from the skeleton below, copied in full. The headings are shared with other journeys: do not rename or reorder them.
 
 ## docs/CREATE-BUSINESS-PLAN.md (tracker)
 
@@ -199,4 +199,59 @@ Core offer · Bonuses · Guarantee · Scarcity/urgency (real only) · Name.
 
 ## Price Metric
 What we charge per, and why.
+```
+
+## docs/MARKETING.md
+
+Created by the optional one-page-marketing phase; extended by predictable-revenue.
+
+```markdown
+# Marketing
+
+## Target Market & Avatar
+PVP niche choice · one-paragraph avatar.
+
+## Before / During / After Grid
+| Phase | Square | Current state | Plan |
+|---|---|---|---|
+
+## Channels
+| Channel | Approach | Owner | Status |
+|---|---|---|---|
+
+## Word-of-Mouth (STEPPS)
+| Lever | Idea | Status |
+|---|---|---|
+
+## Outbound Process
+Roles, sequences, qualification, handoff.
+
+## Referral & Invite Mechanics
+
+## Nurture Sequences
+```
+
+## docs/METRICS.md
+
+Created by the optional lean-analytics phase.
+
+```markdown
+# Metrics
+
+## Stage & One Metric That Matters
+OMTM · counter-metric · why now.
+
+## KPI Definitions
+| Metric | Definition | Actionable ratio? | Owner |
+|---|---|---|---|
+
+## Baselines & Targets
+| Metric | Baseline (date) | Target | Line in the sand (miss response) |
+|---|---|---|---|
+
+## Funnel
+| Stage | Conversion | Benchmark | Bottleneck? |
+|---|---|---|---|
+
+## Cohort Notes
 ```

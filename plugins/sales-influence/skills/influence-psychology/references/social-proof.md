@@ -92,7 +92,7 @@ This reference covers every major type of social proof, implementation strategie
 
 | Format | Example | Impact |
 |--------|---------|--------|
-| Security certifications | SOC 2, ISO 27001, GDPR compliant | Critical for enterprise sales |
+| Security certifications | SOC 2, ISO 27001 ("GDPR compliant" is a claim, not a certification) | Critical for enterprise sales |
 | Industry awards | "App of the Year", "Best in Category" | Strong for consumer products |
 | Review platform badges | G2 Leader, Capterra Top Rated | Strong for B2B SaaS |
 | Marketplace badges | "Shopify Plus Partner", "AWS Advanced" | Strong for platform ecosystems |
@@ -168,7 +168,12 @@ Negative social proof happens when you accidentally communicate that the undesir
 
 ### The Rule
 
-Never frame the undesired behavior as common. Always frame the desired behavior as the norm, even if statistically it isn't.
+Never frame the undesired behavior as common. If the desired behavior is not the majority, don't claim it is; that is fabricated social proof. Say something true instead:
+
+- **A real subset:** "Most teams your size that finish setup do it in the first week"
+- **A real trend:** "Twice as many people flossed daily this year as last"
+- **What people approve of:** "Our community expects reviews to be honest"
+- **No number at all:** state the benefit and drop the comparison
 
 ## Real-Time Social Proof Techniques
 

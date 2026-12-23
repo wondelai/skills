@@ -41,7 +41,7 @@ Lean Analytics sequences a startup's life into five stages — **Empathy, Sticki
 
 **The question:** do people use the product repeatedly, of their own accord?
 
-**What to measure:** retention cohorts on the core value action (not logins), DAU/MAU for habit-shaped products, time-to-value for new users, and frequency of the core action among retained users. Two cross-checks help calibrate: the Sean Ellis product-market-fit survey ("how would you feel if you could no longer use this?" — around 40%+ answering "very disappointed" is the classic threshold), and for apps, the 30/10/10 heuristic — roughly 30% of signups active monthly, 10% daily is a strong showing.
+**What to measure:** retention cohorts on the core value action (not logins), DAU/MAU for habit-shaped products, time-to-value for new users, and frequency of the core action among retained users. Two cross-checks help calibrate: the Sean Ellis product-market-fit survey ("how would you feel if you could no longer use this?" — around 40%+ answering "very disappointed" is the classic threshold), and for apps, the 30/10/10 heuristic — roughly 30% of signups active monthly, 10% active daily, and, for real-time services, peak concurrent users around 10% of the daily actives. Meeting it is a strong showing.
 
 **Exit criteria:**
 

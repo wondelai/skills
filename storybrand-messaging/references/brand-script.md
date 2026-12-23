@@ -177,8 +177,8 @@ They'll miss out on: _________________________________
 Using your answers above, complete:
 
 ```
-We help [CHARACTER] who struggle with [PROBLEM]
-achieve [SOLUTION] so they can [RESULT].
+Most [CHARACTER] struggle with [PROBLEM].
+We [SOLUTION], so they can [RESULT].
 ```
 
 **Your one-liner:**

@@ -141,9 +141,9 @@ class OrderPresenterLogic:
     def present(self, response: OrderResponse) -> OrderViewModel:
         return OrderViewModel(
             title=f"Order #{response.order_id}",
-            total=f"${response.total:.2f}",
+            total=f"${response.total}",  # already a formatted string
             status_color="green" if response.status == "completed" else "yellow",
-            items=[f"{i.name} x{i.qty}" for i in response.items],
+            items=[f"{i.product_name} x{i.quantity}" for i in response.items],
         )
 
 # Humble: View that just renders the ViewModel (no logic to test)

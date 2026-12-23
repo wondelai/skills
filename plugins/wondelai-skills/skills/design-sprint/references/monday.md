@@ -275,4 +275,4 @@ Before leaving for the day, confirm:
 ### No Decider in the Room
 
 **Problem:** The person with authority is "available by phone" or will "review the decisions tomorrow."
-**Fix:** Do not start the sprint. The Decider must be present for all key decisions, especially target selection. Reschedule if necessary.
+**Fix:** Do not start the sprint. The Decider must be in the room for the key decisions, starting with today's target selection. If they cannot stay all week, they name a delegate whose calls they will not reopen. No Decider today and no such delegate means reschedule.

@@ -130,13 +130,11 @@ Is the segment large enough to build a business but small enough to dominate?
 
 | Score | Description |
 |-------|-------------|
-| 1 | Fewer than 20 potential customers; cannot sustain a business |
+| 1 | Fewer than 20 potential customers (cannot sustain a business), or more than 5,000 (too broad; subdivide) |
 | 2 | 20-50 customers; very small but possible |
-| 3 | 50-200 customers; good size for beachhead |
-| 4 | 200-1,000 customers; strong beachhead with room to grow |
-| 5 | 1,000-5,000 customers; large beachhead, may be difficult to dominate |
-
-**Note on size:** A segment of 5,000+ companies is likely too broad and should be subdivided. A score of 5 can actually be a warning sign.
+| 3 | 1,000-5,000 customers; hard to dominate, so look for a narrower cut |
+| 4 | 50-200 customers; easy to dominate, limited revenue |
+| 5 | 200-1,000 customers; big enough to matter, small enough to dominate |
 
 ## Segment Evaluation Scorecard Template
 
@@ -147,7 +145,9 @@ Is the segment large enough to build a business but small enough to dominate?
 | Healthcare claims | 4 (8) | 2 (4) | 2 (2) | 4 (4) | 3 (6) | 3 (3) | 27 |
 | *[Your segment]* | | | | | | | |
 
-**Interpretation:**
+**Gate first:** a segment that scores 1-2 on Pain, Whole Product, or Access is out, whatever its total. In the table above, Healthcare claims fails on Whole Product and Access. Rank only the segments that pass.
+
+**Interpretation (segments that passed the gate):**
 - 35-45: Strong beachhead candidate -- investigate further
 - 25-34: Possible but has significant weaknesses to address
 - Below 25: Likely not a viable beachhead

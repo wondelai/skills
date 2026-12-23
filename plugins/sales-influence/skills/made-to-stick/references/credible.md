@@ -83,7 +83,7 @@ The key to sticky statistics is making them relatable. Translate numbers into th
 | Raw Statistic | Human-Scale Version | Technique Used |
 |--------------|--------------------|-|
 | "37 grams of saturated fat" | "More saturated fat than a bacon-and-eggs breakfast, a Big Mac with fries, and a steak dinner — combined" | **Comparison to known quantities** |
-| "10 TB of storage" | "Every book ever written in every language, stored 100 times over" | **Familiar reference point** |
+| "10 TB of storage" | "The text of about 10 million books" (at roughly 1 MB of plain text per book) | **Familiar reference point** |
 | "2.5 million data points per second" | "Imagine every person in Chicago sending you a message at the same time. We handle that, every second." | **Population analogy** |
 | "$1.2M in savings" | "That is 8 new full-time hires, or a new office, or 3 years of your marketing budget" | **Alternative uses** |
 | "99.99% uptime" | "Less than 53 minutes of downtime per year — you probably lose more time making coffee" | **Time translation** |
@@ -179,7 +179,7 @@ New companies face a credibility gap. They have no track record, no famous custo
 > "The best project management tool for modern teams."
 
 **After:**
-> "The project management tool that helped Stripe ship 3x faster. Try it free."
+> "The project management tool that helped [named customer] ship [measured result]. Try it free."
 
 ### Sales Email
 

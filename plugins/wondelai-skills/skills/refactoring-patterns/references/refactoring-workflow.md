@@ -171,7 +171,7 @@ def test_weird_edge_case():
 1. **Before starting:** Run all tests. If any fail, fix them first.
 2. **After each refactoring step:** Run tests. All must pass.
 3. **If a test fails:** Revert immediately. Don't debug.
-4. **After completing a logical group of refactorings:** Commit.
+4. **After each green step:** Commit. Squash related commits before merging if the history is too fine.
 5. **If you discover a bug during refactoring:** Stop refactoring. Fix the bug (adding-function hat). Then resume refactoring.
 
 ---
@@ -361,7 +361,7 @@ Use this checklist before, during, and after refactoring sessions:
 - [ ] Tests run after every step
 - [ ] You revert immediately if tests fail (don't debug)
 - [ ] You're wearing only the refactoring hat (no new features)
-- [ ] You commit after each logical group of steps
+- [ ] You commit after every green step
 
 ### After Completing
 

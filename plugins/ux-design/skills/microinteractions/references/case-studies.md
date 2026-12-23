@@ -122,7 +122,7 @@ A toggle is a binary microinteraction: on or off. Despite its apparent simplicit
 |-------------|---------------|
 | **ARIA role** | `role="switch"` with `aria-checked="true/false"` |
 | **Focus indicator** | 2px blue outline around entire toggle on Tab focus |
-| **Keyboard** | Space bar toggles; no Enter (per switch role spec) |
+| **Keyboard** | Space toggles (required); Enter may toggle too (optional in the ARIA switch pattern) |
 | **Screen reader** | "Wi-Fi, switch, on" -- announces label, role, and state |
 | **Reduced motion** | Skip animation; instant state change |
 | **Touch target** | Minimum 44x44pt including padding around toggle |
@@ -219,7 +219,7 @@ Loading is not a single microinteraction but a family of patterns for communicat
 **Trigger:** System trigger -- content request initiated.
 
 **Rules:**
-1. Show skeleton immediately on navigation (within 100ms)
+1. Use a skeleton for loads expected to take over ~1s (see the table above), and hold it back ~300ms so a fast response never flashes it
 2. Skeleton shapes must match the final layout precisely
 3. Use subtle pulse animation on skeleton shapes (opacity 0.3 to 0.6, 1.5s loop)
 4. Load content progressively: text first, then images

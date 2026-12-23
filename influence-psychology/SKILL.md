@@ -1,10 +1,10 @@
 ---
 name: influence-psychology
-description: 'Apply the seven principles of ethical persuasion (reciprocity, commitment, social proof, authority, liking, scarcity, unity) to product design, copy, and sales. Use when the user mentions "social proof", "persuasive copy", "why users dont convert", "ethical persuasion", "reciprocity", "scarcity tactics", "commitment and consistency", "shared identity", "in-group", "make my copy more persuasive", "increase trust", or "get more people to say yes". Also trigger when designing testimonial sections, crafting urgency messaging, or improving trust signals on landing pages. Covers the principles, when each applies, and ethical limits. For deal negotiation tactics, see negotiation. For viral word-of-mouth, see contagious.'
+description: 'Make copy, pages, and product flows more persuasive without dark patterns. Use for testimonials and social proof, urgency or low-stock messages, trust signals, ''why don''t users convert'', and ''get more people to say yes''. For a deal or a raise, use negotiation.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # Influence Psychology Framework
@@ -17,12 +17,12 @@ Apply six decades of persuasion science — Cialdini's research into why people 
 
 ## Scoring
 
-**Goal: 10/10.** When reviewing or creating persuasive elements (features, copy, flows, campaigns), run the Quick Diagnostic, then score against the bands below and apply the ethics gate. Always report the current score and the specific change needed to reach 10/10.
+**Goal: 10/10.** When reviewing or creating persuasive elements (features, copy, flows, campaigns), run the seven-row Quick Diagnostic: `score = round(rows passed / 7 × 10)`. Then apply the ethics gate: any fabricated proof, fake scarcity, coercion, or hidden-cost dark pattern caps the score at 3 regardless of other strengths. Always report the score, the failed rows, and the specific change needed to reach 10/10.
 
-- **9-10** — Multiple principles deliberately layered; every claim truthful; users can reverse the decision; passes the transparency test (still works if the user knows the strategy); safe for vulnerable users.
-- **7-8** — Principles deliberately layered and honest, but one gap (e.g. weak reversibility, or a single principle where layering was possible).
-- **5-6** — One principle present but generic, or leverage left on the table.
-- **<=3** — No principle deliberately designed (relying on luck), OR any tactic is deceptive/coercive. Any fabricated proof, fake scarcity, or hidden-cost dark pattern caps the score at 3 regardless of other strengths.
+- **9-10** (6-7 rows) — Deliberate, honest, reversible, and still effective if the user knows the strategy.
+- **7-8** (5 rows) — Honest and deliberate, with two gaps to close (e.g. weak reversibility).
+- **4-6** (3-4 rows) — A principle is present but generic, or its effect on the user is unexamined.
+- **<=3** (0-2 rows, or the gate) — Relying on luck, or deceptive.
 
 ## The Seven Principles of Influence
 
@@ -148,7 +148,7 @@ See [references/social-proof.md](references/social-proof.md) when building testi
 |---------|------------------|---------|
 | **About page** | Founder and team expertise | "Built by ex-Google engineers" |
 | **Content** | Original research, citations | "State of [Industry] 2026 Report" |
-| **Partnerships** | Security certs, integration badges | "SOC 2 Type II", "GDPR compliant" |
+| **Partnerships** | Security certs, integration badges | "SOC 2 Type II", "ISO 27001" |
 
 **Copy patterns:**
 - "Trusted by [authority figure/company]"
@@ -187,7 +187,7 @@ See [references/authority.md](references/authority.md) when writing About pages,
 - "We built this because we were frustrated with..."
 - Casual, warm language ("Hey", "Awesome!", "We got you")
 
-See [references/liking.md](references/liking.md) when setting brand voice or writing support replies — liking factors and tone guidelines. For ready-to-adapt persuasive copy across all seven principles, see [references/copywriting.md](references/copywriting.md).
+See [references/liking.md](references/liking.md) when setting brand voice or writing support replies — liking factors and tone guidelines. For ready-to-adapt persuasive copy for the other six principles, see [references/copywriting.md](references/copywriting.md).
 
 ### 6. Scarcity
 
@@ -196,7 +196,7 @@ See [references/liking.md](references/liking.md) when setting brand voice or wri
 **Why it works:** Loss aversion is stronger than gain seeking — FOMO triggers urgency, and psychological reactance makes us want what threatens to become unavailable.
 
 **Key insights:**
-- Scarcity of time > scarcity of quantity; newly scarce > always scarce (loss framing)
+- Limit whichever is really limited, time or quantity (a 2023 meta-analysis found no significant difference between them); newly scarce > always scarce (loss framing)
 - Competition increases value — if others want it, I want it
 - Exclusive access is more valuable than open access
 
@@ -292,8 +292,8 @@ Audit any persuasive element:
 
 | Question | If No | Action |
 |----------|-------|--------|
-| Which principle(s) am I using? | You're relying on luck | Explicitly design for influence |
-| Am I combining principles? | Missing leverage | Layer multiple principles |
+| Is at least one principle designed in on purpose? | You're relying on luck | Pick the one that answers the user's main doubt |
+| Is a second principle used where it fits, or left out for a reason? | Missing leverage | Add one that answers another real doubt, never just more pressure |
 | Is this claim/tactic truthful? | You're manipulating | Remove or replace with truth |
 | Does it help the user (not just convert)? | You're exploiting, not persuading | Realign the tactic with the user's goal |
 | Would it still work if the user knew the strategy? | The tactic relies on deception | Replace with a transparent version |
@@ -304,7 +304,7 @@ Audit any persuasive element:
 
 Based on Robert Cialdini's research and books:
 
-- [*"Influence: The Psychology of Persuasion"*](https://www.amazon.com/Influence-Psychology-Persuasion-Robert-Cialdini/dp/006124189X?tag=wondelai00-20) by Robert B. Cialdini (Original + Expanded Edition with Unity principle)
+- [*"Influence: The Psychology of Persuasion"*](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650?tag=wondelai00-20) by Robert B. Cialdini (New and Expanded edition, 2021, which adds the Unity principle)
 - [*"Pre-Suasion: A Revolutionary Way to Influence and Persuade"*](https://www.amazon.com/Pre-Suasion-Revolutionary-Way-Influence-Persuade/dp/1501109790?tag=wondelai00-20) by Robert B. Cialdini (Advanced: creating privileged moments for influence)
 
 ## About the Author

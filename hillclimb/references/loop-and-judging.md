@@ -128,9 +128,10 @@ Job: [the one thing it must make the reader do, know or decide].
 Settled, not to be judged as defects: [facts, brand, design system, length limit].
 Depth: [what to operate: widths, states, checks].
 
-Scorecard: [every lens with its rows, numbered].
+Scorecard: [path to a file with every lens and its rows, numbered]. Do not open it until Part 1 is
+written to the output file.
 
-Part 1, the read. Before you look at the scorecard, use the artifact as this reader would. Then
+Part 1, the read. Use the artifact as this reader would. Then
 write a score from 0 to 10 for how well it does its job (10 means you cannot name a change that
 would help this reader), and up to three changes that would most raise that score, the most
 valuable first. Stay inside the settled ground.
@@ -143,7 +144,7 @@ job or would harm the owner.
 Write both parts to [file path]: the read, then a table of row | evidence | verdict. No rewriting.
 ```
 
-Put the scorecard last in the brief, so the read is written before the rows are seen.
+The scorecard sits in its own file because a judge reads its whole brief before it writes a word: rows pasted into the brief shape the read. Where the judge cannot open files, send Part 1 alone first and the rows after the read comes back.
 
 Ranking pass (the read from the second judge pass on, and a T3 restart):
 

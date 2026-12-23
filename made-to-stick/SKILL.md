@@ -1,10 +1,10 @@
 ---
 name: made-to-stick
-description: 'Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use when the user mentions "make it memorable", "no one remembers our pitch", "tagline", "value proposition", "why the message isnt landing", "curse of knowledge", or "concrete language". Also trigger when writing a pitch deck, simplifying a complex product explanation, or making a presentation more compelling. Covers the six SUCCESs traits and the curse of knowledge. For narrative brand frameworks, see storybrand-messaging. For viral sharing, see contagious.'
+description: 'Make a pitch, talk, tagline, or announcement clear and hard to forget. Use for "nobody remembers our pitch", "this is too abstract", "explain this to non-experts", or "my presentation is boring". For a website''s overall message and customer story, use storybrand-messaging.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Made to Stick Framework
@@ -17,7 +17,7 @@ A framework for crafting ideas and messages that are understood, remembered, and
 
 ## Scoring
 
-**Goal: 10/10.** Score any messaging (copy, presentations, campaigns, onboarding) by running the [Quick Diagnostic](#quick-diagnostic): rate each of the six traits 1-10, then map the 6-60 total to a band (50-60 = 9-10, extremely sticky; 35-49 = 7-8, strong; 20-34 = 4-6, forgettable; below 20 = ≤3, won't stick). Always state the current score, which traits scored lowest, and the specific fix from the diagnostic's Fix column.
+**Goal: 10/10.** Score any messaging (copy, presentations, campaigns, onboarding) by running the [Quick Diagnostic](#quick-diagnostic): rate each of the six traits 1-10, then map the 6-60 total to a band (50-60 = 9-10, extremely sticky; 35-49 = 7-8, strong; 20-34 = 4-6, forgettable; below 20 = ≤3, won't stick). If the format leaves no room for a trait (a tagline rarely carries a story), mark it n/a and scale: total = sum ÷ traits scored × 6. Always state the current score, which traits scored lowest, and the specific fix from the diagnostic's Fix column.
 
 ## The SUCCESs Framework
 
@@ -60,7 +60,7 @@ See [references/simple.md](references/simple.md) when you can't reduce a message
 | Category | Expected | Unexpected (Sticky) |
 |----------|----------|---------------------|
 | **Product launch** | "Introducing our new feature" | "We removed your favorite feature. Here's why." |
-| **Statistics** | "Obesity is growing" | "A bag of movie popcorn has more fat than a bacon-and-eggs breakfast, Big Mac and fries, and steak dinner — combined" |
+| **Statistics** | "Obesity is growing" | "A bag of movie popcorn has more saturated fat than a bacon-and-eggs breakfast, Big Mac and fries, and steak dinner — combined" |
 | **Value prop** | "Save money on insurance" | "15 minutes could save you 15%" (specific, unexpected) |
 
 **Creating curiosity gaps** — open a gap in knowledge, create the desire to fill it:
@@ -122,13 +122,15 @@ See [references/concrete.md](references/concrete.md) when a message stays abstra
 | Technique | How It Works | Example |
 |-----------|-------------|---------|
 | **Vivid details** | Specificity implies truth | "On Tuesday at 3pm, in the conference room on the 4th floor..." |
-| **Human-scale statistics** | Relate numbers to experience | Not "10TB of data" but "every book ever written, 100 times" |
+| **Human-scale statistics** | Relate numbers to experience | Not "10TB of data" but "the text of about 10 million books" |
 | **The Sinatra Test** | One example so good it proves everything | "If I can make it there, I can make it anywhere" |
 | **Testable credential** | Let them verify | "Try it free for 14 days" |
 
 **The Sinatra Test:** one reference so impressive it handles all objections—"We secured the White House" (security), "We handle Super Bowl traffic" (scalability), "Used by Apple, Google, and Microsoft" (quality).
 
-**Making statistics stick:** put them in a context people understand—not "37 grams of saturated fat" but "more saturated fat than a Big Mac, fries, and milkshake combined."
+**Making statistics stick:** put them in a context people understand—not "37 grams of saturated fat" but "more saturated fat than a bacon-and-eggs breakfast, a Big Mac and fries, and a steak dinner combined."
+
+**Specific must also be true:** precise numbers, named customers, and quotes persuade because readers assume they were checked. Take them from the user; when a fact is missing, leave a labelled gap such as `[hours saved: ask]` instead of a plausible detail. Figures and names in this skill's examples are illustrative.
 
 See [references/credible.md](references/credible.md) when a claim sounds unbelievable—it has authority types, the Sinatra Test, and methods for making statistics human-scale.
 
@@ -153,7 +155,7 @@ See [references/credible.md](references/credible.md) when a claim sounds unbelie
 | "I care about my health" | Food product | "Made with ingredients you can pronounce" |
 | "I'm a serious professional" | B2B service | "The tool Fortune 500 CTOs rely on" |
 
-**Avoid the "semantic stretch":** don't over-abstract the emotion—"Support the troops" beats "Support our national defense infrastructure."
+**Avoid the "semantic stretch":** an emotional word used for everything stops meaning anything ("unique", "revolutionary", "world-class"). Drop the worn-out word and tie the message to a fresh, specific feeling, the way "Honoring the Game" replaced a diluted "sportsmanship."
 
 See [references/emotional.md](references/emotional.md) when a message is all logic and no feeling—it has the individual-focus, identity, and self-interest appeal frameworks.
 
@@ -209,7 +211,7 @@ See [references/curse-of-knowledge.md](references/curse-of-knowledge.md) when yo
 - **Credible:** "Join 5,000 teams already using..."
 - **Emotional + Stories:** celebrate first success; "here's how [user] got started..."
 
-See [references/applications.md](references/applications.md) when applying SUCCESs to a specific format—it has element-by-element tables, fill-in templates, and before/after examples for landing pages, demos, onboarding, presentations, email campaigns, internal comms, and documentation. See [references/case-studies.md](references/case-studies.md) for full worked teardowns (JFK's moonshot, the Subway diet, Don't Mess with Texas) when you want to see all six traits operating together in a famous message.
+See [references/applications.md](references/applications.md) when applying SUCCESs to a specific format—it has element-by-element tables, fill-in templates, and before/after examples for landing pages, demos, onboarding, presentations, email campaigns, internal comms, and documentation. See [references/case-studies.md](references/case-studies.md) for full worked teardowns (JFK's moonshot, Don't Mess with Texas, the Nordstrom tires) when you want to see all six traits operating together in a famous message.
 
 ## Common Mistakes
 
@@ -245,4 +247,4 @@ For the complete framework and research:
 
 ## About the Authors
 
-**Chip Heath** is a professor at Stanford Graduate School of Business, and **Dan Heath** is a senior fellow at Duke University's CASE center. Together they have written four New York Times bestsellers; *Made to Stick* spent over two years on the list, and its SUCCESs framework is used by educators, marketers, nonprofits, and product teams worldwide.
+**Chip Heath** is a professor emeritus at Stanford Graduate School of Business, and **Dan Heath** is a senior fellow at Duke University's CASE center. Together they have written four New York Times bestsellers; *Made to Stick* spent over two years on the list, and its SUCCESs framework is used by educators, marketers, nonprofits, and product teams worldwide.

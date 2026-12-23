@@ -21,7 +21,7 @@ Brief overviews of frequently encountered system designs. Each section covers th
 
 | Decision | Options | Recommendation |
 |----------|---------|----------------|
-| **ID generation** | Auto-increment + base62, hash (MD5/SHA), pre-generated IDs | Auto-increment + base62 for simplicity; pre-generated ranges for distributed |
+| **ID generation** | Auto-increment + base62, hash (MD5/SHA), pre-generated IDs | Auto-increment + base62 for simplicity; pre-generated ranges for distributed. Sequential codes can be enumerated: use random codes where that matters, and protect private targets with access control, not with the code |
 | **Redirect type** | 301 (permanent) vs 302 (temporary) | 302 if you need analytics (browser doesn't cache); 301 for maximum performance |
 | **Storage** | SQL vs NoSQL | NoSQL key-value (simple lookup, massive scale) |
 | **Read optimization** | Cache layer | Cache-aside with Redis; short URLs follow power-law (few URLs get most traffic) |
@@ -217,13 +217,14 @@ Brief overviews of frequently encountered system designs. Each section covers th
 
 | Approach | Format | Pros | Cons |
 |----------|--------|------|------|
-| **UUID** | 128-bit random | Simple, no coordination | 128-bit (too large), not sortable |
+| **UUIDv4** | 128-bit random | Simple, no coordination | 128-bit, not sortable, scatters inserts across a B-tree index |
+| **UUIDv7** | 128-bit: millisecond timestamp + random (RFC 9562) | Time-sortable, no coordination, built into PostgreSQL 18 | 128-bit; reveals creation time |
 | **Auto-increment (single DB)** | Sequential integer | Simple, sortable | Single point of failure, doesn't scale |
 | **Auto-increment (multi DB)** | Even/odd or ranges per DB | Scales writes | Gaps in sequence, coordination for ranges |
 | **Snowflake** | 64-bit: timestamp + datacenter + machine + sequence | Time-sortable, distributed, 64-bit | Clock sync dependency |
 | **ULID** | 128-bit: timestamp + random | Sortable, simple | 128-bit |
 
-### Snowflake ID Structure (Recommended for Most Systems)
+### Snowflake ID Structure (When IDs Must Fit in 64 Bits)
 
 ```
 | 1 bit unused | 41 bits timestamp | 5 bits datacenter | 5 bits machine | 12 bits sequence |
@@ -233,7 +234,7 @@ Brief overviews of frequently encountered system designs. Each section covers th
 - **5-bit datacenter ID:** Up to 32 datacenters
 - **5-bit machine ID:** Up to 32 machines per datacenter
 - **12-bit sequence:** Up to 4,096 IDs per millisecond per machine
-- **Total capacity:** 4,096 x 32 x 32 = ~4 million IDs/second system-wide
+- **Total capacity:** 4,096 x 32 x 32 = ~4.2 million IDs per millisecond system-wide (~4 billion/second)
 
 ### Design Decisions
 - **Clock sync:** Use NTP; if clock goes backward, wait or reject (never generate duplicate)

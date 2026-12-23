@@ -213,7 +213,7 @@ Expanding before dominating the beachhead is the most common expansion mistake. 
 
 | Pin | Segment | Year | Key Move |
 |-----|---------|------|----------|
-| 1 | Inside sales at SaaS startups | 1999-2002 | "No Software" positioning, free trials |
+| 1 | Inside sales at small B2B tech companies | 1999-2002 | "No Software" positioning, free trials |
 | 2 | Inside sales at mid-market tech | 2002-2004 | Added reporting, team management |
 | 3 | All sales teams at tech companies | 2004-2006 | AppExchange launched, field sales features |
 | 4 | Sales teams across all industries | 2006-2008 | Enterprise features, Gartner leadership |

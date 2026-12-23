@@ -112,7 +112,7 @@ Build product identity through four layers:
 | Inside jokes | Community memes, references | Exclusive shared knowledge |
 | Leaderboards | Contribution rankings | Status within the tribe |
 
-**Layer 4: Shared Enemies and Differentiation**
+**Layer 4: Shared Problems and Differentiation**
 
 | Approach | Example | Unity Effect |
 |----------|---------|-------------|
@@ -161,15 +161,15 @@ Both approaches work. Inclusive unity builds larger communities. Exclusive unity
 
 1. **Name the tribe**: Give your audience an identity label
 2. **Define the worldview**: What does this tribe believe?
-3. **Identify the enemy**: What does this tribe stand against?
+3. **Name the shared problem**: What practice or frustration does this tribe want gone? Name a problem, never a group of people
 4. **Create rituals**: What does this tribe do regularly?
 5. **Provide symbols**: How does this tribe signal membership?
 
 ### Identity Marketing by Audience
 
-| Audience | Identity Label | Worldview | Enemy |
+| Audience | Identity Label | Worldview | Shared Problem |
 |----------|---------------|-----------|-------|
-| Startup founders | "Builders" | "Ship fast, learn fast" | Bureaucracy, slow corporations |
+| Startup founders | "Builders" | "Ship fast, learn fast" | Bureaucracy, slow approvals |
 | Designers | "Creatives" | "Design matters" | Ugly, thoughtless products |
 | Developers | "Makers" | "Code should be clean" | Technical debt, bloatware |
 | Marketers | "Growth minds" | "Data drives decisions" | Vanity metrics, guesswork |

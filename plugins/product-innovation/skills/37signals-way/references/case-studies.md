@@ -1,5 +1,7 @@
 # Case Studies: 37signals Principles in Practice
 
+> These scenarios are illustrative: no source backs the companies or the figures. Use them as models to follow, never as evidence to cite.
+
 ## Table of Contents
 
 - [Case Study 1: From Scrum to Shape Up](#case-study-1-from-scrum-to-shape-up)
@@ -15,7 +17,7 @@ A 25-person B2B SaaS company builds project management software for construction
 
 ### The Problems
 
-**Sprint planning consumed 20% of productive time.** Every two weeks, the team spent a full day on sprint planning: grooming the backlog, estimating story points, debating priorities, assigning tasks. With two-week sprints, this meant one day out of every ten was spent on ceremony rather than building.
+**Sprint planning consumed 20% of productive time.** Every two weeks, the team spent two full days on sprint planning: grooming the backlog, estimating story points, debating priorities, assigning tasks. With two-week sprints, this meant two days out of every ten were spent on ceremony rather than building.
 
 **The backlog had 847 items.** Over three years, the backlog had grown from a focused list to an unmanageable graveyard. The team spent hours each month grooming items they would never build. The backlog created a constant sense of being behind — there was always more to do than could ever be done.
 
@@ -46,9 +48,9 @@ Results of the first cycle:
 - The team that hit the circuit breaker initially resisted, but after reflecting, agreed the pitch needed reshaping (the rabbit holes were larger than anticipated)
 - Total ceremony time dropped from 20% to approximately 3% (one betting table meeting every 8 weeks)
 
-**Phase 4: Iterate and stabilize (Cycles 2-4)**
+**Phase 4: Iterate and stabilize (Cycles 2-3)**
 
-Over the next three cycles (18 weeks), the company refined their approach:
+Over the next two cycles (16 weeks with cool-downs), the company refined their approach:
 - Shaping improved — rabbit holes were caught earlier, appetites were more realistic
 - Teams learned to cut scope proactively rather than requesting extensions
 - Hill charts replaced standup meetings — the team posted updates twice per week
@@ -200,7 +202,7 @@ The hill chart made the risk visible two weeks earlier and prompted a scope-cutt
 
 | Metric | Before | After |
 |--------|--------|-------|
-| Time in status meetings per week | 3.25 hrs/person (1hr weekly + 0.75hr standups) | 0.5 hrs/person (20min review + 10min async updates) |
+| Time in status meetings per week | 2.25 hrs/person (1hr weekly + 1.25hr standups) | 0.5 hrs/person (20min review + 10min async updates) |
 | Time to surface a stuck scope | 1-2 weeks (at next status meeting) | 2-3 days (next hill chart update) |
 | "Surprise" project problems per quarter | 4-5 | 0-1 |
 | Meeting preparation time per week | 30 min (slides) | 2 min (drag dots) |

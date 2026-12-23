@@ -96,7 +96,7 @@ Detection improves when you know why bad strategy gets written despite everyone 
 
 A practical procedure for auditing a strategy document, deck, or annual plan:
 
-1. **Inventory.** List every section/slide. Classify each as: *diagnosis, guiding policy, action, goal, evidence, fluff, other.* Most decks classify as 60% goals + fluff, 0% diagnosis.
+1. **Inventory.** List every section/slide. Classify each as: *diagnosis, guiding policy, action, goal, evidence, fluff, other.* Report the count per class; zero diagnosis slides is itself the headline finding.
 2. **Hunt the diagnosis.** Is there one falsifiable paragraph naming the critical challenge? If absent, the audit's top finding is already written.
 3. **Test the policy.** Apply the negation test and the competitor-paste test (would this read as false in the rival's deck?). List what the policy rules out; if nothing, flag it.
 4. **Test the actions.** Coherence (do they reinforce each other?), resourcing (owners, budgets, dates?), and traceability (does each serve the policy?). Orphan actions reveal the real, unstated strategy: momentum.

@@ -2,13 +2,13 @@
 
 Word-of-mouth is the most powerful form of marketing. It drives 20-50% of all purchasing decisions and is up to 10 times more effective than traditional advertising. Yet most companies invest 90%+ of their marketing budget in channels other than WOM. Understanding how word-of-mouth actually works — especially the dominance of offline WOM — is essential to engineering contagious products and ideas.
 
-## The Offline Dominance: 93% vs. 7%
+## The Offline Dominance
 
-One of the most surprising findings from Jonah Berger's research is the distribution of word-of-mouth:
+The most surprising figure in *Contagious* comes from the Keller Fay Group's tracking of US brand conversations:
 
-**93% of word-of-mouth happens offline.** Only 7% happens online.
+**About 93% of word-of-mouth happened offline** and only 7% online. The research dates from around 2010, before messaging apps and short video took over, so quote it with its date and never as today's split. What still holds is the direction: people badly underestimate spoken word-of-mouth because it leaves no trace.
 
-This finding runs counter to the prevailing obsession with social media, viral videos, and online sharing. While online WOM is visible and measurable, the vast majority of brand conversations happen face-to-face: over coffee, at dinner, in the car, at the office, on the phone.
+This finding runs counter to the prevailing obsession with social media, viral videos, and online sharing. While online WOM is visible and measurable, a large part of brand conversation happens face-to-face: over coffee, at dinner, in the car, at the office, on the phone.
 
 ### Why Offline WOM Dominates
 
@@ -23,7 +23,7 @@ This finding runs counter to the prevailing obsession with social media, viral v
 
 ### The Measurement Trap
 
-Because online WOM is easy to measure (likes, shares, retweets, comments), companies focus on optimizing it. Meanwhile, the much larger offline channel remains invisible and unoptimized. This creates a dangerous illusion: companies think they understand their WOM based on online metrics, but they're seeing only 7% of the picture.
+Because online WOM is easy to measure (likes, shares, retweets, comments), companies focus on optimizing it. Meanwhile, the much larger offline channel remains invisible and unoptimized. This creates a dangerous illusion: companies think they understand their WOM based on online metrics, but they're seeing only the part that leaves a trace.
 
 **What this means for strategy:**
 - Don't optimize exclusively for online sharing
@@ -36,15 +36,14 @@ Because online WOM is easy to measure (likes, shares, retweets, comments), compa
 | Statistic | Source/Context |
 |-----------|---------------|
 | People have ~16 word-of-mouth conversations per day | Berger's research |
-| 93% of WOM is face-to-face or voice-to-voice | Keller Fay Group / Berger |
+| 93% of WOM is face-to-face or voice-to-voice | Keller Fay Group, US, around 2010 (dated) |
 | WOM drives 20-50% of purchasing decisions | McKinsey |
-| WOM is 10x more effective than traditional advertising | Research compilation |
-| A personal recommendation is 2-10x more trusted than a brand message | Nielsen |
-| Offline WOM generates 5x the sales of paid advertising | Berger / various studies |
+| 92% of consumers trust recommendations from people they know | Nielsen global survey, 2012 |
+| One offline WOM impression drives at least 5x the sales of one paid media impression | WOMMA study, 2014 (funded by brands and agencies) |
 
 ## Why Offline WOM Matters More
 
-Beyond the 93% volume advantage, offline WOM has qualitative advantages that make it more impactful per interaction.
+Beyond volume, offline WOM has qualitative advantages that make it more impactful per interaction.
 
 ### Trust and Persuasion
 
@@ -190,6 +189,8 @@ A comprehensive audit to evaluate your product's WOM health across both channels
 
 ### Audit Scoring
 
+Add the 11 scores from Parts 1 and 2 (maximum 110) and divide by 1.1 to get a 0-100 result. Part 3 is not scored; use it to choose where to act.
+
 - **0-30:** WOM-poor. Product relies on paid channels. Major opportunity to engineer sharing.
 - **31-50:** WOM-moderate. Some organic discussion. Significant room to amplify.
 - **51-70:** WOM-healthy. Regular organic conversations driving growth. Optimize and sustain.
@@ -197,7 +198,7 @@ A comprehensive audit to evaluate your product's WOM health across both channels
 
 ## Strategies to Amplify Offline WOM
 
-Since 93% of WOM is offline, here are strategies specifically designed to increase face-to-face brand conversations.
+Since spoken WOM is large and easy to overlook, here are strategies specifically designed to increase face-to-face brand conversations.
 
 ### Strategy 1: Create Tangible Conversation Starters
 

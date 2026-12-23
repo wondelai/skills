@@ -93,7 +93,7 @@ When a node is added or removed, only the keys between adjacent nodes are reassi
 
 ### Virtual Nodes (Vnodes)
 
-Each physical node is assigned multiple positions (virtual nodes) on the ring, typically 256 per node. This:
+Each physical node is assigned multiple positions (virtual nodes) on the ring, often tens to hundreds per node (Cassandra now defaults to 16; older versions used 256). This:
 - Distributes data more evenly (random positions may cluster otherwise)
 - Enables proportional assignment (a more powerful node gets more virtual nodes)
 - Smooths rebalancing (adding a node moves small chunks from many existing nodes)
@@ -170,7 +170,7 @@ Query: SELECT * WHERE color = 'red'
 - Index updates are often asynchronous, meaning the index may be stale
 - More complex distributed transaction requirements
 
-**Used by:** DynamoDB (global secondary indexes), Amazon Aurora
+**Used by:** DynamoDB (global secondary indexes, updated asynchronously), CockroachDB and Spanner (updated inside the transaction)
 
 ---
 

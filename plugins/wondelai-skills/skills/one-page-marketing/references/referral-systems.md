@@ -4,14 +4,12 @@ Referred customers convert at higher rates, have higher lifetime value, cost les
 
 ## Why Referrals Are the Best Acquisition Channel
 
-| Metric | Referred Customers | Non-Referred Customers |
-|--------|-------------------|----------------------|
-| Conversion rate | 3-5x higher | Baseline |
-| Customer acquisition cost | 50-80% lower | Baseline |
-| Lifetime value | 16-25% higher | Baseline |
-| Retention rate | 18-37% higher | Baseline |
-| Sales cycle length | 30-50% shorter | Baseline |
-| Trust at first contact | High (borrowed from referrer) | Low (must be built from scratch) |
+| Metric | Referred vs. Non-Referred Customers |
+|--------|-------------------------------------|
+| Lifetime value | At least 16% higher in a study of about 10,000 customers of a German bank (Schmitt, Skiera & Van den Bulte, 2011) |
+| Retention rate | Higher, and the gap persisted over time (same study) |
+| Conversion rate, CAC, sales cycle | Usually better, but it varies by business: tag the source on every lead and compare your own numbers |
+| Trust at first contact | High (borrowed from the referrer) instead of built from scratch |
 
 The reason is simple: a recommendation from a trusted friend or colleague carries more weight than any ad, landing page, or sales pitch. The prospect arrives pre-sold and pre-trusting.
 
@@ -140,7 +138,7 @@ An affiliate program formalizes referrals at scale by paying a commission to any
 
 ### Affiliate Program Launch Checklist
 
-- [ ] Choose an affiliate tracking platform (Reflio, PartnerStack, FirstPromoter, Post Affiliate Pro, or built-in to your platform)
+- [ ] Choose an affiliate tracking platform (PartnerStack, FirstPromoter, Post Affiliate Pro, or built-in to your platform)
 - [ ] Define commission structure (type, rate, cookie duration, payment terms)
 - [ ] Create affiliate onboarding materials (how the program works, how to promote, brand guidelines)
 - [ ] Build a resource library for affiliates (email swipes, social media posts, banner ads, product screenshots)
@@ -162,7 +160,7 @@ The number one reason customers do not refer is that they are never asked. Not t
 | After a 5-star review | They just publicly endorsed you | "Thank you for the amazing review! If you know anyone who is struggling with [problem], I would love to help them too. Here is a link you can share that gives them [incentive]." |
 | At a milestone | Celebration creates positive emotion | "Congratulations on [milestone]! We love working with you. If anyone in your network could use similar results, here is how to refer them." |
 | During a QBR/check-in | Structured time, professional context | "We have covered your results and next steps. One last thing — we grow primarily through referrals from happy clients like you. Is there anyone in your network who might benefit from what we do?" |
-| After resolving a problem | Service recovery creates extra loyalty | "I am glad we could resolve that quickly. We take your experience seriously. If you are ever talking to someone who needs [your service], we would be honored to help them." |
+| After resolving a problem | Your fix is fresh in their mind; ask only once they confirm it worked | "I am glad we could resolve that quickly. We take your experience seriously. If you are ever talking to someone who needs [your service], we would be honored to help them." |
 
 ### How to Ask: The Three-Step Referral Script
 
@@ -216,28 +214,6 @@ Every month, review your referral dashboard and take these actions:
 | No referrals in 30 days | Send a referral reminder to your happiest customers |
 | A new partner sent significant referrals | Schedule a call to deepen the relationship and explore expansion |
 | Referred customers have higher LTV | Increase investment in referral incentives — you can afford to pay more |
-
-## Exercises
-
-### Exercise 1: Referral Program Design
-
-Design your referral program using the Three Elements framework (Trigger, Mechanism, Incentive). Define the two-sided incentive structure. Write the exact offer for both the referrer and the referred.
-
-### Exercise 2: Referral Scripts
-
-Write scripts for three referral-ask scenarios using the Three-Step Script format. Practice them out loud until they feel natural. Identify the three best timing opportunities from the "When to Ask" table for your business.
-
-### Exercise 3: Partner Identification
-
-List ten potential partners who serve your same target market with complementary offerings. Score each using the Partner Evaluation Matrix. Reach out to the top three with the Partnership Outreach Template.
-
-### Exercise 4: Affiliate Program Evaluation
-
-Determine whether an affiliate program makes sense for your business. If yes, work through the Affiliate Program Launch Checklist. If you already have one, audit it against the checklist and identify gaps.
-
-### Exercise 5: Referral Tracking Setup
-
-Implement at least two referral tracking methods from the list. Set up a monthly referral review cadence. Create a simple dashboard (even in a spreadsheet) with the key metrics from the Referral Tracking Dashboard.
 
 ## Checklist: Referral Systems Complete
 

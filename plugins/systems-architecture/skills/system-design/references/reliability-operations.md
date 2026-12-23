@@ -43,20 +43,20 @@ Returns 503 if:
 **Readiness probe (`/readyz` or `/ready`):**
 ```
 Returns 200 if:
-  - Database connection is active
-  - Cache connection is active
-  - Required downstream services are reachable
   - Startup initialization is complete
+  - This instance's own resources are usable (disk, memory, worker threads)
 
 Returns 503 if:
-  - Any critical dependency is unreachable
   - Still warming up (loading cache, running migrations)
+  - Shutting down (draining connections)
+  - This instance is broken in a way its peers are not
+  - A dependency that no request can be served without is unreachable (only if the load balancer fails open)
 ```
 
 ### Best Practices
 
 - Liveness checks should be simple and fast (< 100ms) -- don't check external dependencies
-- Readiness checks should verify all critical dependencies
+- Keep shared dependencies out of readiness by default: when one goes down, all instances leave the load balancer at once. Check one there only if no request can be served without it and the load balancer fails open. Report dependency state on a separate endpoint and alert on it
 - Set appropriate thresholds: don't restart on a single failure (3 consecutive failures is typical)
 - Include version and build info in health check response for debugging
 - Separate health check endpoints for different concerns (database, cache, queue)

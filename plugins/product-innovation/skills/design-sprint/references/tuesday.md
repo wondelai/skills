@@ -156,7 +156,7 @@ This is the core of Tuesday. Four progressively focused exercises move each pers
 - Spending 4 minutes on panel 1 and rushing the rest (use a timer that beeps every minute)
 - Giving up because you "can't draw" (stick figures and words are enough)
 
-### Step 4: Solution Sketch (60-90 minutes)
+### Step 4: Solution Sketch (30-90 minutes)
 
 **What to do:**
 

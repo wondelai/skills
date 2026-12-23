@@ -62,7 +62,7 @@ Mobile context changes the Ability Chain:
 |----------|-------------|---------|
 | **Widget** | Creates context prompt on home screen | Fitness app shows today's progress on widget |
 | **Quick actions** | Reduces time and physical effort | 3D Touch / long press for common actions |
-| **Smart notifications** | Action prompts at the right moment | "Your commute takes 25 min today" (maps app, event-based) |
+| **Smart notifications** | Context prompts at the right moment | "Your commute takes 25 min today" (maps app, event-based) |
 | **Offline-first** | Removes ability barrier (connectivity) | Note-taking app works offline, syncs later |
 | **Biometric login** | Eliminates time + mental effort of passwords | FaceID / TouchID opens directly to content |
 
@@ -170,7 +170,7 @@ Duolingo is the gold standard for learning retention because it systematically o
 - **Ability:** 5-minute lessons, tap-to-answer, no typing required for beginners
 - **Prompt:** Daily notification ("Don't lose your streak!"), streak widget, perfectly timed
 
-**Critical insight:** Duolingo's streak is not primarily a motivation tool — it's a prompt tool. "Don't break your streak" is an internal Person Prompt that fires every day at the same time.
+**Critical insight:** Duolingo's streak is not primarily a motivation tool — it's a prompt tool. The streak count on the widget and in the daily notification is a Context Prompt the user meets every day.
 
 ---
 

@@ -73,7 +73,6 @@ Tom Dickson, founder of Blendtec, created a YouTube series where he blended incr
 
 **Examples:**
 - Blendtec blending an iPhone (extreme blending)
-- FedEx delivering a package to the top of Mount Everest (extreme delivery)
 - Gorilla Glass surviving extreme drop tests (extreme durability)
 
 **How to apply:** What is the most extreme, surprising, or impressive thing your product can do? That's your story.

@@ -55,7 +55,7 @@ Platform comparison, conditional logic patterns, PDF generation, and integration
 
 ### Simple Additive Scoring
 
-Each answer adds points to a total.
+Each answer adds points to a total. In every pattern below, `answers` maps a question id to the chosen option's `value`, for example `{ q1: 'always' }`. Look the points up from your own question list on the server: points sent by the browser can be edited.
 
 ```javascript
 const questions = [
@@ -69,10 +69,26 @@ const questions = [
   }
 ];
 
-function calculateScore(answers) {
-  return Object.values(answers).reduce((total, answer) => {
-    return total + answer.points;
-  }, 0);
+function pointsFor(question, answers) {
+  const option = question.options.find(o => o.value === answers[question.id]);
+  return option?.points ?? 0;
+}
+
+function maxPoints(question) {
+  return Math.max(...question.options.map(o => o.points));
+}
+
+// Skips qualifying questions (no points) and questions hidden by branching.
+// shouldShowQuestion is defined under Question Branching.
+function scoredQuestions(answers, questions) {
+  return questions.filter(q =>
+    q.options.every(o => o.points !== undefined) && shouldShowQuestion(q, answers)
+  );
+}
+
+function calculateScore(answers, questions) {
+  return scoredQuestions(answers, questions)
+    .reduce((total, q) => total + pointsFor(q, answers), 0);
 }
 ```
 
@@ -101,16 +117,13 @@ const questions = [
 function calculateCategoryScores(answers, questions) {
   const categories = {};
 
-  questions.forEach(q => {
+  scoredQuestions(answers, questions).forEach(q => {
     if (!categories[q.category]) {
       categories[q.category] = { total: 0, max: 0 };
     }
 
-    const answer = answers[q.id];
-    const maxPoints = Math.max(...q.options.map(o => o.points));
-
-    categories[q.category].total += answer.points;
-    categories[q.category].max += maxPoints;
+    categories[q.category].total += pointsFor(q, answers);
+    categories[q.category].max += maxPoints(q);
   });
 
   // Convert to percentages
@@ -146,12 +159,11 @@ function calculateWeightedScore(answers, questions) {
   let weightedTotal = 0;
   let maxWeightedTotal = 0;
 
-  questions.forEach(q => {
-    const answer = answers[q.id];
-    const maxPoints = Math.max(...q.options.map(o => o.points));
+  scoredQuestions(answers, questions).forEach(q => {
+    const weight = q.weight ?? 1;
 
-    weightedTotal += answer.points * q.weight;
-    maxWeightedTotal += maxPoints * q.weight;
+    weightedTotal += pointsFor(q, answers) * weight;
+    maxWeightedTotal += maxPoints(q) * weight;
   });
 
   return Math.round((weightedTotal / maxWeightedTotal) * 100);
@@ -160,29 +172,33 @@ function calculateWeightedScore(answers, questions) {
 
 ### Tier Assignment
 
-Map scores to meaningful tiers.
+Map percentage scores to meaningful tiers. Keep the thresholds in one function so results, emails, and CRM segments agree.
 
 ```javascript
-function getTier(score) {
-  if (score >= 80) return { name: 'Advanced', level: 3 };
-  if (score >= 50) return { name: 'Intermediate', level: 2 };
-  return { name: 'Beginner', level: 1 };
+// 0-40 low, 41-70 medium, 71-100 high
+function tierKey(score) {
+  if (score > 70) return 'high';
+  if (score > 40) return 'medium';
+  return 'low';
 }
 
-// Category-specific tiers
-function getCategoryTier(categoryScore) {
-  const tiers = {
-    marketing: [
-      { min: 0, max: 40, name: 'Foundation' },
-      { min: 41, max: 70, name: 'Growing' },
-      { min: 71, max: 100, name: 'Optimized' },
-    ],
-    // Different tiers per category if needed
-  };
+const TIER_NAMES = {
+  overall: { low: 'Beginner', medium: 'Intermediate', high: 'Advanced' },
+  // Different names per category if needed
+  marketing: { low: 'Foundation', medium: 'Growing', high: 'Optimized' },
+};
 
-  return tiers[category].find(t =>
-    categoryScore >= t.min && categoryScore <= t.max
-  );
+function getTierName(score, scope = 'overall') {
+  return (TIER_NAMES[scope] ?? TIER_NAMES.overall)[tierKey(score)];
+}
+
+function scoreAnswers(answers, questions) {
+  const overall = calculateWeightedScore(answers, questions);
+  return {
+    overall,
+    tier: getTierName(overall),
+    categories: calculateCategoryScores(answers, questions),
+  };
 }
 ```
 
@@ -199,17 +215,19 @@ const questions = [
   {
     id: 'business_type',
     text: 'What type of business are you?',
-    options: ['B2B', 'B2C', 'Both']
+    options: [{ value: 'B2B' }, { value: 'B2C' }, { value: 'Both' }]  // Qualifying: no points
   },
   {
     id: 'b2b_sales',
     text: 'How long is your typical sales cycle?',
-    showIf: { business_type: ['B2B', 'Both'] }
+    showIf: { business_type: ['B2B', 'Both'] },
+    options: [...]
   },
   {
     id: 'b2c_volume',
     text: 'How many customers do you serve monthly?',
-    showIf: { business_type: ['B2C', 'Both'] }
+    showIf: { business_type: ['B2C', 'Both'] },
+    options: [...]
   }
 ];
 
@@ -255,15 +273,13 @@ const resultContent = {
   }
 };
 
+// scores comes from scoreAnswers()
 function getResultContent(scores) {
-  const tier = scores.overall < 40 ? 'low' :
-               scores.overall < 70 ? 'medium' : 'high';
-
   return {
-    overall: resultContent.overall[tier],
-    categories: Object.entries(scores.categories).map(([cat, score]) => ({
+    overall: resultContent.overall[tierKey(scores.overall)],
+    categories: Object.entries(scores.categories).map(([cat, { percentage }]) => ({
       category: cat,
-      content: resultContent.categories[cat][getTier(score)]
+      content: resultContent.categories[cat][tierKey(percentage)]
     }))
   };
 }
@@ -282,7 +298,6 @@ function getResultContent(scores) {
 | Puppeteer | Node.js | HTML-to-PDF, complex layouts |
 | PDFKit | Node.js | Programmatic PDF creation |
 | WeasyPrint | Python | CSS-based PDF |
-| wkhtmltopdf | CLI | Simple HTML-to-PDF |
 | React-pdf | Node.js/React | React-based templates |
 
 ### Puppeteer Example
@@ -292,21 +307,21 @@ const puppeteer = require('puppeteer');
 
 async function generatePDF(data) {
   const browser = await puppeteer.launch();
-  const page = await browser.newPage();
+  try {
+    const page = await browser.newPage();
 
-  // Load HTML template with data
-  const html = renderTemplate('report.html', data);
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+    // renderTemplate must HTML-escape values: names and answers are user input
+    const html = renderTemplate('report.html', data);
+    await page.setContent(html, { waitUntil: 'networkidle0' });
 
-  // Generate PDF
-  const pdf = await page.pdf({
-    format: 'A4',
-    printBackground: true,
-    margin: { top: '1cm', right: '1cm', bottom: '1cm', left: '1cm' }
-  });
-
-  await browser.close();
-  return pdf;
+    return await page.pdf({
+      format: 'A4',
+      printBackground: true,
+      margin: { top: '1cm', right: '1cm', bottom: '1cm', left: '1cm' }
+    });
+  } finally {
+    await browser.close(); // Runs on errors too, so no orphaned browsers
+  }
 }
 ```
 
@@ -396,11 +411,12 @@ If building is too complex:
 ```javascript
 // On quiz completion
 async function handleQuizComplete(data) {
-  const { answers, scores, contact } = data;
+  const { answers, contact } = data;
+  const scores = scoreAnswers(answers, questions); // Never trust scores from the browser
 
   // 1. Generate PDF
   const pdf = await generatePDF({ scores, contact });
-  const pdfUrl = await uploadPDF(pdf, contact.email);
+  const pdfUrl = await uploadPDF(pdf, crypto.randomUUID()); // Unguessable name: the report is personal data
 
   // 2. Send to CRM
   await crmClient.createContact({
@@ -495,21 +511,24 @@ function loadProgress() {
 ### Abandonment Recovery
 
 ```javascript
-// Capture email early
-const emailCaptureAt = 3; // After question 3
+// Scheduled server job, for example hourly. The lead form comes before question 1,
+// so an abandoned lead is one that started but never completed.
+async function remindAbandonedLeads() {
+  const leads = await db.leads.find({
+    startedBefore: new Date(Date.now() - 4 * 60 * 60 * 1000),
+    completedAt: null,
+    reminderSentAt: null,
+    marketingConsent: true
+  });
 
-// On abandonment
-window.addEventListener('beforeunload', () => {
-  if (currentQuestion > emailCaptureAt && email) {
-    // Trigger abandonment workflow
-    navigator.sendBeacon('/api/quiz-abandoned', JSON.stringify({
-      email,
-      progress: answers,
-      lastQuestion: currentQuestion
-    }));
+  for (const lead of leads) {
+    await emailClient.send({ to: lead.email, template: 'finish-your-scorecard' });
+    await db.leads.update(lead.id, { reminderSentAt: new Date() });
   }
-});
+}
 ```
+
+Don't detect abandonment with `beforeunload`: it is unreliable on mobile and also fires on refresh and after completion.
 
 ---
 
@@ -547,7 +566,7 @@ app.post('/api/submit-quiz', rateLimiter, handleSubmit);
 
 ```javascript
 // Server-side validation
-function validateSubmission(data) {
+function validateSubmission(data, questions) {
   const errors = [];
 
   // Required fields
@@ -555,8 +574,8 @@ function validateSubmission(data) {
     errors.push('Valid email required');
   }
 
-  // Answer validation
-  questions.forEach(q => {
+  // Answer validation: only questions this respondent was shown
+  questions.filter(q => shouldShowQuestion(q, data.answers)).forEach(q => {
     const answer = data.answers[q.id];
     if (!q.options.some(o => o.value === answer)) {
       errors.push(`Invalid answer for ${q.id}`);

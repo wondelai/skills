@@ -56,7 +56,7 @@ The repository interface belongs in the domain layer. It speaks the ubiquitous l
 
 ### Collection-Oriented vs. Persistence-Oriented Repositories
 
-Eric Evans described two flavors of repository, each modeling a different metaphor:
+Vaughn Vernon (*Implementing Domain-Driven Design*, chapter 12) describes two flavors of repository, each modeling a different metaphor:
 
 #### Collection-Oriented Repository
 

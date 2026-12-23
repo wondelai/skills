@@ -143,8 +143,7 @@ These signals often appear before metrics confirm the need:
 
 **Before:** Burbn, a location-based check-in app with photo sharing, gaming elements, and social features. Feature-rich but unfocused.
 
-**Signal:** Users largely ignored check-ins and games but heavily used photo sharing and filters. Analytics showed 80%+ of engagement was photo-related.
-
+**Signal:** Users largely ignored check-ins and games but heavily used photo sharing and filters.
 **Pivot:** Stripped everything except photo sharing with filters. Renamed to Instagram.
 
 **After:** 25,000 signups on day one. Acquired by Facebook for $1 billion within 2 years.
@@ -187,7 +186,7 @@ These signals often appear before metrics confirm the need:
 
 **Pivot:** Abandoned the podcast platform. Built the short messaging service as Twitter.
 
-**After:** IPO at $31 billion market cap. Became a global communication platform.
+**After:** IPO in November 2013; worth about $24 billion at the first-day close (about $31 billion fully diluted). Became a global communication platform.
 
 ## Pivot Planning Process
 

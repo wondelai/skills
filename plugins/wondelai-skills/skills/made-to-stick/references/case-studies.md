@@ -20,7 +20,7 @@ This single sentence mobilized an entire nation, directed billions of dollars in
 | **Unexpected** | Yes | In 1961, the U.S. was behind the Soviet Union in space. Committing to the moon was audaciously counterintuitive. |
 | **Concrete** | Yes | "Landing a man on the moon and returning him safely." Not "space exploration leadership." You can picture a person standing on the moon. |
 | **Credible** | Yes | The President of the United States, speaking before Congress, staking his presidency on the claim. |
-| **Emotional** | Yes | National pride, Cold War urgency, the spirit of exploration. "We choose to go to the moon not because it is easy, but because it is hard." |
+| **Emotional** | Yes | National pride, Cold War urgency, the spirit of exploration. In 1962 at Rice University he added the line that the goals were chosen "not because they are easy, but because they are hard." |
 | **Stories** | Partial | The speech itself was not a story, but it launched a decade of stories — every mission, every astronaut, every triumph and failure became part of the narrative. |
 
 ### Lessons
@@ -31,13 +31,15 @@ This single sentence mobilized an entire nation, directed billions of dollars in
 
 ## Case Study 2: Subway's Jared Diet Story
 
+> **Study the structure only. Never cite this story in a deliverable or suggest it as a model to an audience.** In 2015 Fogle was sentenced to more than 15 years in prison for child sex offenses.
+
 ### The Idea
 
-Jared Fogle, a college student weighing 425 pounds, lost 245 pounds by eating Subway sandwiches twice a day for a year.
+Jared Fogle, a college student weighing 425 pounds, lost 245 pounds in about a year on two Subway sandwiches a day and a lot of walking.
 
 ### Why It Stuck
 
-Subway's advertising agency initially rejected the story. Too simple, too weird, too risky. But a local franchise owner championed it, and the campaign ran for over a decade, contributing to Subway becoming the largest restaurant chain in the world by number of locations.
+Subway's national marketing director turned the story down after running it past the company's lawyers. But a local franchise owner and the ad agency championed it, the agency shot the first commercial for free, regional franchisees paid to air it, and the campaign ran for over a decade, contributing to Subway becoming the largest restaurant chain in the world by number of locations.
 
 ### SUCCESs Analysis
 
@@ -48,7 +50,7 @@ Subway's advertising agency initially rejected the story. Too simple, too weird,
 | **Concrete** | Yes | 425 pounds to 180 pounds. Pants with a 60-inch waist held up as a prop. Two specific sandwiches (6-inch turkey, 12-inch veggie). |
 | **Credible** | Yes | Anti-authority credibility. Jared was not a doctor or a nutritionist — he was a regular guy who did it himself. His old pants were the testable credential. |
 | **Emotional** | Yes | Jared's transformation was deeply personal. Anyone who has struggled with weight could identify with him. |
-| **Stories** | Yes | This IS a story. Character (Jared, a struggling college student), problem (extreme obesity), journey (ate Subway for a year), outcome (lost 245 pounds, got his life back). |
+| **Stories** | Yes | This IS a story. Character (Jared, a struggling college student), problem (extreme obesity), journey (a year of Subway and walking), outcome (lost 245 pounds, got his life back). |
 
 ### Lessons
 
@@ -56,6 +58,7 @@ Subway's advertising agency initially rejected the story. Too simple, too weird,
 - Concrete proof props (the old pants) are more memorable than any statistic
 - Stories that seem too simple or too good often are the stickiest — if they are true
 - The Sinatra Test: if Subway could help someone lose 245 pounds, it can probably help you eat healthier
+- A story tied to one person inherits that person's reputation: collect several customer stories, and be ready to retire one
 
 ## Case Study 3: "Don't Mess with Texas" Anti-Littering Campaign
 
@@ -65,7 +68,7 @@ A public anti-littering campaign that reframed littering as a violation of Texas
 
 ### Why It Stuck
 
-Previous anti-littering campaigns in Texas used guilt and environmental messaging. They failed completely with the target demographic: young men aged 18-35 who drove pickup trucks and did not respond to guilt. "Don't Mess with Texas" reduced littering by 72% in the first year.
+Previous anti-littering campaigns in Texas used guilt and environmental messaging. They failed completely with the target demographic: young men aged 18-35 who drove pickup trucks and did not respond to guilt. After "Don't Mess with Texas" launched, roadside litter fell 29% within a year, and by 1990 it was down 72% from 1986.
 
 ### SUCCESs Analysis
 
@@ -93,7 +96,7 @@ A customer walked into a Nordstrom store and asked to return a set of tires. Nor
 
 ### Why It Stuck
 
-This story has been told and retold inside and outside Nordstrom for decades. It may or may not be literally true, but it perfectly encapsulates Nordstrom's commitment to customer service. It is a generative story — it tells every Nordstrom employee how to behave in ambiguous situations.
+This story has been told and retold inside and outside Nordstrom for decades. It really happened: in the 1970s, at a Fairbanks, Alaska store that Nordstrom had taken over from a company that did sell tires. It perfectly encapsulates Nordstrom's commitment to customer service. It is a generative story — it tells every Nordstrom employee how to behave in ambiguous situations.
 
 ### SUCCESs Analysis
 
@@ -102,13 +105,13 @@ This story has been told and retold inside and outside Nordstrom for decades. It
 | **Simple** | Yes | The core message is crystal clear: at Nordstrom, the customer is always right. Always. No exceptions. |
 | **Unexpected** | Yes | Refunding tires at a store that does not sell tires is absurd. That absurdity is what makes it memorable. |
 | **Concrete** | Yes | Tires. Not "a product." Not "an item." Tires. You can see them, smell the rubber, picture the confused employee and the determined customer. |
-| **Credible** | Partial | The story's credibility comes from its specificity and from Nordstrom's real reputation for service. But the literal truth is debated. |
+| **Credible** | Partial | The story's credibility comes from its specificity and from Nordstrom's real reputation for service. Nordstrom confirms it, but retellings disagree on the date and the refund amount. |
 | **Emotional** | Yes | It inspires both admiration (what a company!) and aspiration (I want to work/shop there). |
 | **Stories** | Yes | This is a pure story. Character (employee + customer), problem (unreasonable request), resolution (do it anyway), outcome (legendary service reputation). |
 
 ### Lessons
 
-- Stories do not need to be literally true to be organizationally true — they encode values
+- Check a legend before retelling it: this one survives checking, and a true story keeps working after someone looks it up
 - The more extreme the example, the stronger the behavioral guidance it provides
 - One concrete story is worth a thousand pages of company values documents
 - Generative stories teach people what to do in situations they have never encountered
@@ -145,7 +148,7 @@ This story has circulated in various forms since the 1990s across dozens of coun
 
 ### The Idea
 
-Horace Greeley, a local newspaper editor, told his reporters that the secret to a successful local paper was "names, names, names" — publish as many local names as possible.
+Hoover Adams, founder of the Daily Record in Dunn, North Carolina, told his reporters that the secret to a successful local paper was "names, names, names" — publish as many local names as possible.
 
 ### Why It Stuck
 
@@ -183,9 +186,9 @@ Competing MP3 players advertised storage capacity in megabytes and gigabytes. No
 
 | Principle | Present? | How It Was Used |
 |-----------|----------|----------------|
-| **Simple** | Yes | Six words. One idea. No technical jargon. |
+| **Simple** | Yes | Five words. One idea. No technical jargon. |
 | **Unexpected** | Yes | In 2001, carrying 1,000 songs was genuinely surprising. Music collections lived on shelves and in CD binders, not in pockets. |
-| **Concrete** | Yes | "1,000 songs" — you can picture your music library. "In your pocket" — you can feel it. Two concrete images in six words. |
+| **Concrete** | Yes | "1,000 songs" — you can picture your music library. "In your pocket" — you can feel it. Two concrete images in five words. |
 | **Credible** | Yes | It was Steve Jobs on stage with the physical product. You could hold it. |
 | **Emotional** | Yes | Freedom, joy, personal identity. Your music — all of it — with you everywhere. Music is deeply emotional to most people. |
 | **Stories** | Partial | Not a narrative, but it implies a story: imagine walking down the street with your entire music collection. |
@@ -208,7 +211,7 @@ Every single case study uses concrete language. This is not a coincidence. Abstr
 
 ### Pattern 2: Emotional Resonance Drives Sharing
 
-Ideas spread when they make people feel something. Fear (kidney heist), pride (Don't Mess with Texas), inspiration (JFK), aspiration (Jared), delight (iPod). The feeling does not need to be positive — it needs to be strong.
+Ideas spread when they make people feel something. Fear (kidney heist), pride (Don't Mess with Texas), inspiration (JFK), admiration (the Nordstrom tires), delight (iPod). The feeling does not need to be positive — it needs to be strong.
 
 ### Pattern 3: Simple Does Not Mean Short
 
@@ -216,7 +219,7 @@ JFK's moonshot sentence is long. But it has one idea. Simplicity is about the nu
 
 ### Pattern 4: Stories Are the Ultimate Vehicle
 
-Five of the seven case studies are primarily stories. Stories combine all other principles naturally: they require characters (concrete), events (unexpected), outcomes (credible), and emotions (emotional). If you can only use one principle, use stories.
+Three of the seven case studies are pure stories (Subway, the Nordstrom tires, the kidney heist), and most of the others borrow story elements. Stories combine all other principles naturally: they require characters (concrete), events (unexpected), outcomes (credible), and emotions (emotional). If you can only use one principle, use stories.
 
 ### Pattern 5: Stickiness Is Testable
 
@@ -264,7 +267,7 @@ What specific technique can you borrow for your own communication?
 Take the technique and apply it directly:
 
 - **Your moonshot:** "We will [specific, concrete outcome] by [date]"
-- **Your Jared:** "Meet [real person] who [dramatic transformation using your product]"
+- **Your customer story:** "Meet [real person, with their permission] who [dramatic transformation using your product]"
 - **Your identity frame:** "[Your audience identity] does not [undesirable behavior]"
 - **Your Nordstrom story:** "One time, we [extreme example of your core value]"
 - **Your vivid details:** "On [specific day], at [specific place], [specific thing happened]"
@@ -273,21 +276,6 @@ Take the technique and apply it directly:
 
 ## Stickiness Scoring Exercise
 
-Take your current most important message and score it:
-
-| Principle | Score (0-10) | Evidence |
-|-----------|-------------|---------|
-| Simple | | |
-| Unexpected | | |
-| Concrete | | |
-| Credible | | |
-| Emotional | | |
-| Stories | | |
-| **Total** | **/60** | |
-
-- **45-60:** Extremely sticky. This message will endure.
-- **30-44:** Strong. A few improvements could make it exceptional.
-- **15-29:** Average. Significant rework needed on weak principles.
-- **Below 15:** Will not stick. Fundamental reimagining required.
+Take your current most important message and score it with the Quick Diagnostic and Scoring bands in SKILL.md, writing one line of evidence per trait.
 
 Now look at your lowest-scoring principle. That is where the biggest improvement opportunity lies. Raise your weakest principle by even 3 points and the entire message gets stronger.

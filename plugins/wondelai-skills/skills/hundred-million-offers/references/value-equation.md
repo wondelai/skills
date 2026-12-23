@@ -130,18 +130,20 @@ Rate your offer on each lever (1-10) and calculate the composite:
 |-------|-------------------|--------|
 | Dream Outcome | ___ | Numerator (multiply) |
 | Perceived Likelihood | ___ | Numerator (multiply) |
-| Time Delay (invert: 10 = fast) | ___ | Denominator (divide) |
-| Effort & Sacrifice (invert: 10 = easy) | ___ | Denominator (divide) |
+| Time Delay (10 = fast) | ___ | Denominator (divide by 11 minus the score) |
+| Effort & Sacrifice (10 = easy) | ___ | Denominator (divide by 11 minus the score) |
 
-**Composite formula:** (Dream Outcome x Perceived Likelihood) / (Time Delay inverted x Effort inverted)
+**Composite formula:** (Dream Outcome x Perceived Likelihood) / ((11 - Time Delay score) x (11 - Effort score))
 
-Where "inverted" means: if your Time Delay score is 8 (fast), use 8. A perfect score on all four levers yields (10 x 10) / (1 x 1) = 100. A poor score yields (2 x 2) / (8 x 8) = 0.06.
+The two bottom levers are scored so that 10 is best, so subtract each from 11 before dividing: a fast, easy offer has a small denominator. A perfect score on all four levers yields (10 x 10) / (1 x 1) = 100. All 7s yield 49 / 16 = 3.1. All 2s yield 4 / 81 = 0.05.
 
 **Interpretation:**
-- 50-100: Grand Slam Offer territory. You can charge premium prices.
-- 20-49: Strong offer. Room to optimize one or two levers.
-- 5-19: Average offer. Multiple levers need work.
-- Below 5: Weak offer. Likely competing on price. Needs fundamental redesign.
+- 20 or more: Grand Slam Offer territory (all levers around 9 or better). You can charge premium prices.
+- 6 to under 20: Strong offer (levers around 8). Room to optimize one or two levers.
+- 1.4 to under 6: Average offer (levers around 6-7). Multiple levers need work.
+- Below 1.4: Weak offer. Likely competing on price. Needs fundamental redesign.
+
+Use the number to compare versions of the same offer and to find the lever that moves it most, not as a forecast.
 
 ## Lever Interaction Effects
 

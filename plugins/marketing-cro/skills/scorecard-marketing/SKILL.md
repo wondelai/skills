@@ -1,10 +1,10 @@
 ---
 name: scorecard-marketing
-description: 'Build quiz and assessment funnels that generate qualified leads at 30-50% conversion. Use when the user mentions "quiz funnel", "scorecard", "lead magnet", "score-based segmentation", or "lead qualification". Also trigger when designing self-assessment tools, building calculators or graders for marketing, or creating personalized result pages that drive conversions. Covers concept hooks, question design, dynamic results by tier, and automated follow-up sequences. For landing page conversion, see cro-methodology. For full marketing plans, see one-page-marketing.'
+description: 'Design a quiz, assessment, or calculator that turns visitors into qualified leads, with scored questions and a personal result. Use for "build a quiz for my website", "nobody downloads our PDF", or "tell serious leads from tyre-kickers". To fix a normal landing page, use cro-methodology.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Scorecard Marketing Skill
@@ -19,7 +19,7 @@ A proven 4-step system for generating qualified leads through interactive assess
 
 ## Scoring
 
-**Goal: 10/10.** Score a funnel against the six [Quick Diagnostic](#quick-diagnostic) rows: `score = round(satisfied_rows / 6 × 10)`. Read the bands as: **9-10** = all six pass (dormant-desire hook, email captured first, scored categories, unique per-tier content and CTA, tier-segmented follow-up); **5-7** = the funnel exists but generic results or late email capture cost it 2-3 rows; **≤3** = no concept hook or no scoring. Always give the current score and the specific rows to close to reach 10/10.
+**Goal: 10/10.** Score a funnel against the six [Quick Diagnostic](#quick-diagnostic) rows: `score = round(satisfied_rows / 6 × 10)`. Read the bands as: **10** = all six pass (dormant-desire hook, email captured first, scored categories, unique per-tier content and CTA, tier-segmented follow-up); **7-8** = one or two rows fail, often the segmented follow-up; **5** = the funnel exists but generic results or late email capture cost it three rows; **≤3** = at most two rows pass, so it is a form rather than a scorecard. Always give the current score and the specific rows to close to reach 10/10.
 
 ## The 4-Step Scorecard System
 
@@ -157,6 +157,8 @@ See [references/analytics-optimization.md](references/analytics-optimization.md)
 - Scorecard/quiz funnels: 30-50% conversion
 - Top performers: 70%+ with optimized landing pages
 
+These ranges come from quiz-software vendors and practitioners, not independent studies. Never present them to a client as a forecast: measure the funnel's own baseline and improve from there.
+
 ## Psychology Behind Why This Works
 
 1. **Tension creation:** Questions surface dormant desires
@@ -171,7 +173,7 @@ See [references/analytics-optimization.md](references/analytics-optimization.md)
 1. [ ] Define ideal customer and their desired outcome
 2. [ ] Choose a concept hook (one of the 5 types from the Landing Page section)
 3. [ ] Write 2-7 scoring categories based on your methodology
-4. [ ] Create 10-40 questions with point values
+4. [ ] Create questions with point values: 8-15 for cold traffic (counts for warmer stages are in the Questionnaire section)
 5. [ ] Set up 3 scoring tiers with dynamic content
 6. [ ] Write landing page with 3 Cs (Clarity, Credibility, Connection)
 7. [ ] Configure lead form fields

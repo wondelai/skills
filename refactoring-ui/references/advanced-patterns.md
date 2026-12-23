@@ -1,6 +1,6 @@
 # Advanced Design Patterns
 
-Extended reference for complex scenarios. Load only when deeper guidance needed.
+Component-level rules for states, forms, overlays, menus, and navigation.
 
 ## Table of Contents
 1. [Empty States](#empty-states)
@@ -10,6 +10,11 @@ Extended reference for complex scenarios. Load only when deeper guidance needed.
 5. [Interaction States](#interaction-states)
 6. [Color Psychology](#color-psychology)
 7. [Border Radius System](#border-radius-system)
+8. [Text Wrapping & Truncation](#text-wrapping--truncation)
+9. [Responsive Breakpoints](#responsive-breakpoints)
+10. [Modal and Overlay Patterns](#modal-and-overlay-patterns)
+11. [Dropdown and Menu Design](#dropdown-and-menu-design)
+12. [Navigation Patterns](#navigation-patterns)
 
 ---
 
@@ -47,7 +52,7 @@ Match input width to expected content:
 
 ### Placeholder vs. Label
 
-**Never use placeholder as the only label.** Placeholders disappear on focus. Always have a visible label.
+**Never use placeholder as the only label.** Placeholders disappear as soon as the user types. Always have a visible label.
 
 Placeholders work for:
 - Format hints: "MM/DD/YYYY"
@@ -92,7 +97,7 @@ Danger:     Red but not screaming (bg-red-600 for confirm, text-red-600 for trig
 
 **Solutions:**
 1. Semi-transparent overlay: `bg-black/50`
-2. Gradient overlay: `bg-gradient-to-t from-black/80 to-transparent`
+2. Gradient overlay: `bg-linear-to-t from-black/80 to-transparent` (`bg-gradient-to-t` in Tailwind v3)
 3. Text shadow: `text-shadow: 0 2px 4px rgba(0,0,0,0.5)`
 4. Solid color box behind text
 5. Choose images with natural dark/simple areas for text
@@ -335,11 +340,13 @@ xl:  1280px (desktops)
 /* Fade + Scale */
 .modal {
   opacity: 0;
+  visibility: hidden; /* keeps the closed modal out of the tab order */
   transform: scale(0.95);
-  transition: opacity 200ms ease-out, transform 200ms ease-out;
+  transition: opacity 200ms ease-out, transform 200ms ease-out, visibility 200ms;
 }
 .modal.open {
   opacity: 1;
+  visibility: visible;
   transform: scale(1);
 }
 ```
@@ -462,8 +469,8 @@ Home  >  Category  >  Subcategory  >  Current Page
 }
 
 .tab.active {
-  border-bottom-color: #3b82f6;
-  color: #3b82f6;
+  border-bottom-color: #2563eb;
+  color: #2563eb; /* 5.2:1 on white; #3b82f6 is only 3.7:1 */
 }
 ```
 

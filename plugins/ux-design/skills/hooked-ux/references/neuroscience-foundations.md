@@ -2,32 +2,32 @@
 
 The brain science behind habit formation, dopamine, and variable reinforcement schedules.
 
-## Dopamine and Anticipation
+## Dopamine and Prediction Error
 
 ### The Key Insight
 
-**Dopamine is released in anticipation of reward, not upon receiving it.**
+**Dopamine neurons signal reward prediction error: the difference between the reward expected and the reward received.**
 
 This is the central insight that makes variable rewards powerful:
-- The brain craves the pursuit, not the prize
-- Unpredictability heightens dopamine response
-- Certainty reduces dopamine (habituation)
+- Better than expected: activity rises
+- Exactly as expected: activity stays at baseline
+- Worse than expected, or missing: activity drops
 
 ### The Dopamine Cycle
 
 ```
-Trigger → Anticipation (dopamine spike) → Action → Reward → New baseline
-              ↑                                              │
-              └──────────────── Reset ─────────────────────┘
+Trigger → Expectation → Action → Reward → Prediction error
+              ↑                                  │
+              └──────── expectation updated ─────┘
 ```
 
 When reward is predictable:
-- Dopamine spike happens at trigger
-- Spike diminishes over time (habituation)
+- With learning, the response moves from the reward to the cue that predicts it
+- The reward itself no longer adds a response
 
 When reward is variable:
-- Dopamine spike maintained through action
-- Never fully habituates
+- Each reward can still beat or miss the expectation
+- The response at the reward persists
 
 ---
 

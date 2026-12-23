@@ -11,8 +11,8 @@ EOS implementation follows a structured sequence of sessions over roughly two ye
 | Session | Timing | Duration | Focus |
 |---------|--------|----------|-------|
 | **Focus Day** | Month 0 | Full day (8 hours) | Accountability Chart, Rocks, Scorecard, Level 10 Meeting |
-| **Vision Building Day 1** | Month 1 | Full day (8 hours) | Core Values, Core Focus, 10-Year Target, Marketing Strategy |
-| **Vision Building Day 2** | Month 2 | Full day (8 hours) | 3-Year Picture, 1-Year Plan, Quarterly Rocks, Issues List |
+| **Vision Building Day 1** | Month 1 | Full day (8 hours) | Core Values, Core Focus, 10-Year Target |
+| **Vision Building Day 2** | Month 2 | Full day (8 hours) | Marketing Strategy, 3-Year Picture, 1-Year Plan, Quarterly Rocks, Issues List |
 | **Quarterly Session 1** | Month 5 | Full day (8 hours) | Rock review, new rocks, IDS strategic issues |
 | **Quarterly Session 2** | Month 8 | Full day (8 hours) | Rock review, new rocks, process documentation |
 | **Annual Planning** | Month 11 | 2 days (16 hours) | Full V/TO review, 1-Year Plan, Q1 rocks for Year 2 |
@@ -58,43 +58,42 @@ The Focus Day is the starting point. It installs the foundational tools that cre
 
 ## Vision Building Day 1: Agenda and Outcomes
 
-VB1 focuses on the Vision side of the V/TO: the long-term identity and direction of the company.
+VB1 sharpens the Focus Day tools, then starts the V/TO: who the company is, what it does, and where it is headed.
 
 ### VB1 Agenda
 
 | Time | Activity | Details |
 |------|----------|---------|
 | 8:00-8:30 | **Check-In** | How is EOS going? Wins, struggles, questions since Focus Day. |
-| 8:30-10:30 | **Core Values** | Discovery exercise: generate 50+, consolidate to themes, narrow to 3-7. Define behavioral indicators. |
-| 10:30-10:45 | Break | |
-| 10:45-12:00 | **Core Focus** | Define purpose/cause/passion and niche. Test against current business activities. |
+| 8:30-10:00 | **Focus Day Tools Review** | Sharpen the Accountability Chart, Rocks, Scorecard, and Level 10. |
+| 10:00-10:15 | Break | |
+| 10:15-12:00 | **Core Values** | Discovery exercise: generate 50+, consolidate to themes, narrow to 3-7. Define behavioral indicators. |
 | 12:00-1:00 | Lunch | |
-| 1:00-2:30 | **10-Year Target** | Set the BHAG. Ensure it is specific, measurable, and inspiring. |
+| 1:00-2:30 | **Core Focus** | Define purpose/cause/passion and niche. Test against current business activities. |
 | 2:30-2:45 | Break | |
-| 2:45-4:30 | **Marketing Strategy** | Define target market, three uniques, proven process, guarantee. |
-| 4:30-5:00 | **Wrap-Up** | Review Vision page of V/TO. Confirm completeness. Schedule VB2. |
+| 2:45-4:30 | **10-Year Target** | Set the BHAG. Ensure it is specific, measurable, and inspiring. |
+| 4:30-5:00 | **Wrap-Up** | Review the V/TO so far. Schedule VB2. |
 
 ### VB1 Outcomes
 
 - [ ] 3-7 Core Values defined with behavioral indicators
 - [ ] Core Focus statement (purpose + niche) completed
 - [ ] 10-Year Target set
-- [ ] Marketing Strategy defined (all four parts)
-- [ ] Vision page of V/TO complete
 
 ## Vision Building Day 2: Agenda and Outcomes
 
-VB2 focuses on the Traction side of the V/TO: the near-term execution plan.
+VB2 completes the V/TO: the Marketing Strategy, then the Traction side, the near-term execution plan.
 
 ### VB2 Agenda
 
 | Time | Activity | Details |
 |------|----------|---------|
 | 8:00-8:30 | **Check-In** | Review VB1 decisions. Any adjustments needed? Level 10 meeting feedback. |
-| 8:30-10:00 | **3-Year Picture** | Paint a vivid, specific picture of the company in three years. Revenue, profit, headcount, key metrics, qualitative description. |
+| 8:30-10:00 | **Marketing Strategy** | Define target market, three uniques, proven process, guarantee. |
 | 10:00-10:15 | Break | |
-| 10:15-12:00 | **1-Year Plan** | Set revenue, profit, and 3-7 specific goals for the next twelve months. |
-| 12:00-1:00 | Lunch | |
+| 10:15-11:15 | **3-Year Picture** | Paint a vivid, specific picture of the company in three years. Revenue, profit, headcount, key metrics, qualitative description. |
+| 11:15-12:15 | **1-Year Plan** | Set revenue, profit, and 3-7 specific goals for the next twelve months. |
+| 12:15-1:00 | Lunch | |
 | 1:00-2:30 | **Quarterly Rocks** | Review and refine rocks set on Focus Day (or set new ones if Q1 has ended). Apply SMART criteria. |
 | 2:30-2:45 | Break | |
 | 2:45-4:00 | **Issues List** | Build the long-term and short-term Issues Lists. IDS the top 3 strategic issues. |
@@ -103,6 +102,7 @@ VB2 focuses on the Traction side of the V/TO: the near-term execution plan.
 
 ### VB2 Outcomes
 
+- [ ] Marketing Strategy defined (all four parts)
 - [ ] 3-Year Picture completed
 - [ ] 1-Year Plan with specific goals set
 - [ ] Quarterly Rocks confirmed or updated
@@ -258,7 +258,7 @@ After the company-wide meeting, each department head runs a department-level ses
 
 ## EOS Maturity Assessment
 
-Use this assessment quarterly to track your EOS implementation progress. Rate each item 1-5 (1 = not started, 5 = mastered).
+Use this assessment quarterly to track your EOS implementation progress.
 
 Rate each item 1-5 (1 = not started, 5 = mastered). 30 items total across all six components.
 
@@ -275,5 +275,4 @@ Rate each item 1-5 (1 = not started, 5 = mastered). 30 items total across all si
 - **120-150:** EOS mastery. Fully embedded.
 - **90-119:** Strong adoption. Close remaining gaps.
 - **60-89:** Good progress. Focus on lowest-scoring areas.
-- **30-59:** Early implementation. Stay the course.
-- **Below 30:** Just starting. Commit to the two-year journey.
+- **30-59:** Just starting (30 is the minimum). Commit to the two-year journey.

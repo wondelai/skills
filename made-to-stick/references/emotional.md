@@ -89,7 +89,7 @@ The solution: Appeal to their identity as Texans. "Don't Mess with Texas" refram
 
 ## Maslow's Hierarchy Applied to Messaging
 
-Abraham Maslow's hierarchy of needs provides a framework for understanding which emotional level to target. People must satisfy lower needs before they care about higher ones.
+Abraham Maslow's hierarchy of needs provides a framework for understanding which emotional level to target. Don't read it as a ladder: people pursue several levels at once, and it is easy to assume that others care only about the lowest ones (money, safety) while you yourself are moved by the higher ones. Test a higher-level appeal before defaulting to savings or fear.
 
 | Maslow Level | Need | Messaging Approach | Example |
 |-------------|------|-------------------|---------|
@@ -111,21 +111,19 @@ Abraham Maslow's hierarchy of needs provides a framework for understanding which
 
 ## The Semantic Stretch Problem
 
-The "semantic stretch" happens when you over-abstract an emotional appeal until it loses all power. It is the opposite of concreteness — and it kills emotional resonance.
+The "semantic stretch" happens when an emotionally charged word is used for so many things that it loses its charge. Overuse, not abstraction alone, is what wears it out.
 
 ### How Semantic Stretch Works
 
-1. Start with a concrete, emotional idea: "Support soldiers recovering from combat injuries"
-2. Stretch it: "Support our veterans"
-3. Stretch more: "Support our troops"
-4. Stretch more: "Support national defense"
-5. Stretch too far: "Promote freedom and security"
+1. A word earns emotional force: "sportsmanship" once meant generosity toward an opponent
+2. Everyone borrows it: soon it covers merely not shouting at the referee
+3. The word no longer moves anyone, so repeating it louder does nothing
 
-Each step up the abstraction ladder loses emotional power. "Promote freedom and security" makes no one feel anything. "Support soldiers recovering from combat injuries" makes people feel a specific empathy.
+**Two ways out:** move to unused territory (a youth-sports group replaced "sportsmanship" with "Honoring the Game"), or drop the word and show the specific situation that makes people feel it.
 
 ### Semantic Stretch in Product Messaging
 
-| Over-Abstracted (Stretched) | Emotionally Concrete |
+| Worn Out by Overuse (Stretched) | Emotionally Concrete |
 |---------------------------|---------------------|
 | "Empower your organization" | "Help your team ship the feature they have been stuck on for 3 months" |
 | "Transform the customer experience" | "Make sure no customer ever waits on hold for more than 30 seconds" |

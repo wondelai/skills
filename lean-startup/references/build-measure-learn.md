@@ -166,7 +166,7 @@ Next hypothesis: _______________
 
 **Symptom:** Team keeps building without measuring. "Just one more feature and then we will launch."
 
-**Fix:** Enforce a maximum build time-box of 2 weeks. If you cannot test a hypothesis in 2 weeks of building, the hypothesis is too big. Break it down.
+**Fix:** Give each loop a build time-box of 2 weeks at most. If you cannot test a hypothesis in 2 weeks of building, the hypothesis is too big. Break it down. The 3-4 week limit elsewhere in this skill covers the first MVP, which may bundle more than one loop.
 
 ### Failure 2: Vanity Metric Loop
 

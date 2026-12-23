@@ -118,7 +118,7 @@ TaskFlow is a project management SaaS built specifically for creative agencies (
 │ into generic   │ forcing creative  │ Budget: $8K/month       │
 │ PM tools built │ work into tools   │                         │
 │ for IT teams   │ built for IT? We  │ Target CAC: $800        │
-│                │ built TaskFlow    │ (LTV $7,200 = 9:1)      │
+│                │ built TaskFlow    │ (GM LTV $5,760 = 7:1)   │
 │ PVP Score:     │ specifically for  │                         │
 │ P:9 V:8 P:8   │ creative workflows│ Tracking: UTM params    │
 │ Total: 25/30   │ so teams ship     │ + CRM source field +   │
@@ -159,8 +159,8 @@ TaskFlow is a project management SaaS built specifically for creative agencies (
 │                │ VALUE             │                         │
 │                │                   │                         │
 │ Moments of     │ Current LTV:      │ Trigger: After 90-day   │
-│ truth:         │ $7,200 (avg $200/ │ NPS survey if score     │
-│ 1. Onboarding  │ mo x 36 months)   │ is 9-10                 │
+│ truth:         │ $5,760 ($200/mo x │ NPS survey if score     │
+│ 1. Onboarding  │ 36 mo x 80% GM)   │ is 9-10                 │
 │ (concierge     │                   │                         │
 │ setup call)    │ Ascension:        │ Referrer gets: 1 month  │
 │ 2. First       │ Entry: $49/mo     │ free + "Agency Partner" │
@@ -168,7 +168,7 @@ TaskFlow is a project management SaaS built specifically for creative agencies (
 │ completion     │ Premium: $349/mo  │                         │
 │ 3. First       │ Enterprise: $800+ │ Referred gets: Extended  │
 │ support ticket │                   │ 30-day trial + free     │
-│                │ LTV:CAC = 9:1     │ onboarding call         │
+│                │ LTV:CAC = 7:1     │ onboarding call         │
 │ NPS target: 50+│                   │                         │
 │                │ Retention target: │ Partnerships: 3         │
 │ Wow: Personal  │ 92% annual        │ (design tool, stock     │
@@ -212,7 +212,7 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │ #1 problem:    │ "You know how     │ Budget: $3K/month       │
 │ Finding a      │ busy professionals│                         │
 │ reliable,      │ can never find    │ Target CAC: $150        │
-│ trustworthy,   │ cleaning that is  │ (LTV $4,800 = 32:1)    │
+│ trustworthy,   │ cleaning that is  │ (GM LTV $5,200 = 35:1)  │
 │ consistent     │ reliable AND      │                         │
 │ cleaning       │ thorough? We use  │ Tracking: Call          │
 │ service that   │ our 50-Point      │ tracking numbers per    │
@@ -247,14 +247,14 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │ .com/checklist │ local Austin recs │ 1. "Too expensive"      │
 │                │                   │ 2. "Trust/security"     │
 │ CRM: Jobber    │ Channels: Email + │ 3. "They won't clean    │
-│                │ SMS + Nextdoor    │    the way I like"      │
-│ Target opt-in: │                   │                         │
+│                │ SMS (opted-in) +  │    the way I like"      │
+│ Target opt-in: │ Nextdoor          │                         │
 │ 25%            │ Value:ask = 3:1   │ Close rate target: 40%  │
 │                │                   │ (estimate to booking)   │
 │ Speed-to-lead: │                   │                         │
 │ 3 minutes      │                   │                         │
-│ (auto SMS +    │                   │                         │
-│ email)         │                   │                         │
+│ (auto email;   │                   │                         │
+│ SMS if opt-in) │                   │                         │
 ├────────────────┴───────────────────┴─────────────────────────┤
 │                         AFTER                                 │
 │                    (Target: Customer)                         │
@@ -263,14 +263,14 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │                │ VALUE             │                         │
 │                │                   │                         │
 │ Moments of     │ Current LTV:      │ Trigger: After 3rd      │
-│ truth:         │ $4,800 (avg $200/ │ clean if rating is 5/5  │
-│ 1. First clean │ visit x biweekly  │ OR after any 5-star     │
-│ (team intro,   │ x 24 mo)          │ Google review           │
+│ truth:         │ $5,200 ($250 x 52 │ clean if rating is 5/5  │
+│ 1. First clean │ biweekly visits   │ OR after any 5-star     │
+│ (team intro,   │ in 24 mo x 40% GM)│ Google review           │
 │ walkthrough,   │                   │                         │
 │ checklist      │ Ascension:        │ Referrer gets: $50      │
 │ review)        │ Entry: Single $250│ credit per referral     │
 │ 2. Post-clean  │ Core: Biweekly    │ (stacks unlimited)      │
-│ quality check  │ $200/visit        │                         │
+│ quality check  │ $250/visit        │                         │
 │ (same-day      │ Premium: Weekly   │ Referred gets: First    │
 │ text: "How'd   │ $200 + quarterly  │ clean free (up to $250  │
 │ we do? 1-5")   │ deep clean        │ value)                  │
@@ -278,7 +278,7 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │ recovery (if   │ laundry + fridge  │ Partnerships: 3         │
 │ below 4, mgr   │ $350/visit        │ (real estate agents,    │
 │ calls within   │                   │ interior designers,     │
-│ 2 hours)       │ LTV:CAC = 32:1    │ property managers)      │
+│ 2 hours)       │ LTV:CAC = 35:1    │ property managers)      │
 │                │                   │                         │
 │ NPS target: 70+│ Retention target: │ Tracking: Referral      │
 │                │ 88% annual        │ cards with QR codes +   │
@@ -295,6 +295,8 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │                │ for 12mo+         │                         │
 └────────────────┴───────────────────┴─────────────────────────┘
 ```
+
+GM LTV = lifetime revenue x gross margin, the figure to compare with CAC. At 35:1 SparkleHome is under-investing in acquisition: it can raise its budget and accept a much higher CAC to reach 300 customers.
 
 ## Planning Exercise Guide
 
@@ -319,7 +321,7 @@ Use this guided exercise to complete your own 1-Page Marketing Plan. Block 2-3 h
 #### Square 2: Message (20 minutes)
 
 1. Complete the "Only" statement: "We are the only _____ that _____ for _____."
-2. Write your elevator pitch using the formula: "You know how [target] struggles with [problem]? We [solution] so they can [outcome]."
+2. Write your elevator pitch using the formula: "You know how [target] struggles with [problem]? What we do is [solution], so they can [outcome]. In fact, [real proof]."
 3. Identify your key differentiator (specialization, unique mechanism, bold guarantee, proprietary process, or underserved niche)
 4. Fill in the Message square on your template
 

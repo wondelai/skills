@@ -1,10 +1,10 @@
 ---
 name: negotiation
-description: 'Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. Use when the user mentions "salary negotiation", "contract terms", "handling objections", "mirroring and labeling", "difficult conversation", "deal terms", "BATNA", "anchoring", "how do I ask for a raise", "get a better deal", or "they wont budge on price". Also trigger when preparing for a vendor negotiation, resolving a pricing dispute, or navigating a high-stakes conversation where both sides need to feel heard. Covers accusation audits, Black Swan discovery, and the "Thats Right" technique. For persuasion in product and marketing, see influence-psychology.'
+description: 'Prepare and script a negotiation. Use for ''how do I ask for a raise'', a job offer, a vendor or contract price, ''they won''t budge'', a pricing dispute, or a difficult conversation. For persuasive marketing copy, use influence-psychology.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Negotiation
@@ -17,7 +17,7 @@ Tactical empathy-based negotiation framework from FBI hostage negotiator Chris V
 
 ## Scoring
 
-**Goal: 10/10.** Score 1 point per satisfied Quick Diagnostic row (6 rows), plus up to 4 points for execution quality: emotions labeled out loud (+1), "That's right" earned not "You're right" (+1), no "Why?" / no splitting the difference / no chasing "yes" (+1), at least one Black Swan surfaced (+1). Bands: **9-10** = audit delivered, calibrated questions and BATNA prepared, "That's right" achieved, Black Swans hunted; **5-6** = some prep but arguing the position or chasing "yes"; **<=3** = no audit, no BATNA, splitting the difference. Always state the current score and the specific gaps to reach 10/10.
+**Goal: 10/10.** For a **plan**, use the 6-row Quick Diagnostic: `score = round(rows passed / 6 × 10)`. For a **conversation that already happened**, add four rows and score 1 point per row out of 10: emotions labeled out loud; "That's right" earned, not "You're right"; no "Why?", splitting the difference, or chasing "yes"; at least one Black Swan surfaced. Bands: **9-10** = every row, or all but one after the conversation; **7-8** = solid, with one to three gaps; **4-6** = some prep, but likely to argue the position or chase "yes"; **<=3** = no audit, no walk-away point, splitting the difference. Always state the score, which mode you used, and the specific gaps to reach 10/10.
 
 ## Framework
 
@@ -38,16 +38,16 @@ Tactical empathy-based negotiation framework from FBI hostage negotiator Chris V
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **Customer support** | Acknowledge frustration before solving | "I understand this outage is affecting your team's deadline" |
+| **Customer support** | Acknowledge frustration before solving | "It sounds like this outage is putting your team's deadline at risk" |
 | **Sales calls** | Voice the prospect's pressures | "It sounds like you're under pressure to show results this quarter" |
-| **Pricing conversations** | Acknowledge budget constraints upfront | "I know adding another tool to the stack feels risky right now" |
+| **Pricing conversations** | Acknowledge budget constraints upfront | "It seems like adding another tool to the stack feels risky right now" |
 
 **Copy patterns:**
-- "I understand you're dealing with..."
+- "It sounds like you're dealing with..."
 - "It seems like this is creating pressure for your team..."
 - "Before we talk about next steps, I want to make sure I understand where you're coming from..."
 
-See [references/techniques.md](references/techniques.md) for the full 21-technique reference -- each section below points to the part you need at the moment you need it. Open it now for The Power of Apology and Pause, which has no section here.
+See [references/techniques.md](references/techniques.md) for the full technique reference -- each section below points to the part you need at the moment you need it. When asked to prepare a negotiation, deliver the one-page prep sheet in its section 22. Open section 5 for The Power of Apology and Pause, which has no section here.
 
 ### 2. Mirroring
 
@@ -81,7 +81,7 @@ See [references/techniques.md](references/techniques.md) for the full 21-techniq
 **Why it works:** Naming emotions validates them -- labeling negative emotions diffuses their power, labeling positive emotions reinforces them. The tentative phrasing gives room to correct you, which deepens the conversation either way.
 
 **Key insights:**
-- Always use third-person phrasing ("It seems like..."), never "I think you..."
+- Always use third-person phrasing ("It seems like..."), never "I think you..." or "I understand", which invites "no, you don't"
 - After labeling, be silent -- let them respond
 - A wrong label still pays: their correction is valuable information
 - Watch for emotional shifts that signal you've hit the mark
@@ -97,7 +97,7 @@ See [references/techniques.md](references/techniques.md) for the full 21-techniq
 **Copy patterns:**
 - "It seems like..."
 - "It sounds like you're feeling..."
-- "If I'm reading this right, it feels like..."
+- "It looks like..."
 
 ### 4. Calibrated Questions
 
@@ -144,12 +144,12 @@ For No-oriented questions ("Would it be unreasonable to...?") and tactical misla
 | Context | Application | Example |
 |---------|-------------|---------|
 | **Price increase announcement** | Preempt anger before explaining | "You're probably thinking we don't value your loyalty..." |
-| **Sales cold outreach** | Acknowledge the intrusion | "I know you're busy and the last thing you want is another sales pitch..." |
+| **Sales cold outreach** | Acknowledge the intrusion | "You're probably busy, and the last thing you want is another sales pitch..." |
 | **Service failure recovery** | Own the failure fully | "You're probably furious, and you have every right to be..." |
 
 **Copy patterns:**
 - "You probably think..."
-- "I know this might seem like..."
+- "This might seem like..."
 - "You might be wondering why you should even listen to..."
 
 ### 6. "That's Right"
@@ -174,19 +174,21 @@ For No-oriented questions ("Would it be unreasonable to...?") and tactical misla
 
 **Copy patterns:**
 - "Let me make sure I understand..."
-- "If I'm hearing you correctly..."
+- "It seems like the part that matters most is..."
 - "It sounds like [complete summary of their position including emotions]..."
 
 For the three types of Yes (counterfeit, confirmation, commitment) and the Rule of Three confirmation sequence, see techniques.md sections 10-11 when closing or locking in a commitment.
 
 ### 7. Ackerman Bargaining
 
-**Core concept:** A systematic monetary negotiation method: calculated offers in decreasing increments (65% -> 85% -> 95% -> 100% of target) with precise non-round numbers and a non-monetary bonus at the end.
+**Core concept:** A systematic monetary negotiation method for the side that pays: calculated offers in decreasing increments (65% -> 85% -> 95% -> 100% of target) with precise non-round numbers and a non-monetary bonus at the end.
 
 **Why it works:** Decreasing increments signal you're approaching your limit, and precise numbers ($47,235 vs $47,000) feel calculated and final. The closing non-monetary gift signals generosity at the limit, making it psychologically harder to ask for more.
 
 **Key insights:**
 - Set your target price first, then open at 65% and raise in decreasing increments: 85% -> 95% -> 100%
+- Between raises, make them move first: label, then a calibrated "no" ("How am I supposed to do that?"). Never raise against your own offer
+- Selling, or asking for a raise? The ladder runs down toward your target, never up from below it
 - Use precise, non-round numbers on the final offer ($10,230 not $10,000)
 - Attach a non-monetary bonus to the final offer ("...and I'll include X")
 - Never make a concession without getting something in return
@@ -195,20 +197,20 @@ For the three types of Yes (counterfeit, confirmation, commitment) and the Rule 
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **Salary negotiation** | Structure counter-offers systematically | Target $120K: open at $78K, move to $102K, $114K, final $120,350 + extra PTO |
+| **Salary or raise (you are the one being paid)** | Give a sourced range whose low end is your target, then trade non-salary terms | Target $120K: "Similar roles here pay $120K to $140K", then bonus, title, PTO, review date |
 | **Vendor pricing** | Methodical price reduction | Target $50K: start $32.5K, move to $42.5K, $47.5K, final $49,850 + extended payment terms |
 | **SaaS enterprise deals** | Multi-year pricing negotiations | Decreasing discount increments across contract years |
 
 **Copy patterns:**
 - "Based on our analysis, we can offer $[precise number]..."
 - "We've stretched as far as we can -- $[precise number], and we'll include [non-monetary bonus]"
-- "I've gone back to my team and the absolute best we can do is $[precise number]"
+- "I've gone back to my team and the absolute best we can do is $[precise number]" (only when it is true)
 
-For setting the opening anchor, soft range-anchoring, and framing loss aversion, see techniques.md section 14 before you name the first number.
+For setting the opening anchor, soft range-anchoring, and framing loss aversion, see techniques.md section 14 before you name the first number. For a salary or raise, follow the steps at the end of section 15.
 
 ### 8. Black Swans
 
-**Core concept:** Hidden, game-changing pieces of information that transform a negotiation once discovered. Every negotiation has approximately three lurking.
+**Core concept:** Hidden, game-changing pieces of information that transform a negotiation once discovered. Assume each side holds at least three.
 
 **Why it works:** Negotiations stall or fail when critical information stays hidden. Black Swans -- the unknown unknowns -- explain seemingly irrational behavior, and discovering even one can turn a stalemate into a breakthrough.
 
@@ -255,7 +257,7 @@ For applying the three leverage types, reading pronoun shifts that reveal who re
 - **Default voice**: Positive, warm, light-hearted (with a smile)
 - **Critical moments**: Late-Night DJ Voice -- slow, calm, downward inflection
 - **After key statements**: Pause 4+ seconds (tactical silence)
-- **Watch their nonverbals**: 7% words, 38% tone, 55% body language
+- **Watch their nonverbals**: when words and tone disagree, trust the tone and label it
 
 See techniques.md sections 4 and 19 when you need the full Late-Night DJ Voice mechanics and the cues to read in their body language.
 
@@ -277,7 +279,7 @@ See techniques.md sections 4 and 19 when you need the full Late-Night DJ Voice m
 |----------|-------|--------|
 | Have I prepared an accusation audit? | Objections will blindside you | List every negative they might think; address early |
 | Do I have 3-5 calibrated questions ready? | You'll default to arguing | Draft "How" and "What" questions targeting their needs |
-| Have I identified my BATNA? | You'll accept a bad deal under pressure | Define your walk-away point before negotiating |
+| Do I know what I'll do without a deal (my BATNA) and my walk-away point? | You'll accept a bad deal under pressure | Write down the alternative first, then the terms at which it beats this deal |
 | Am I aiming for "That's right"? | You'll chase counterfeit "yes" | Summarize their position until they affirm genuinely |
 | Have I considered their negotiation style? | One-size-fits-all will misfire | Assess if they're Analyst, Accommodator, or Assertive |
 | Am I hunting for Black Swans? | You'll miss game-changing information | Stay curious; watch for anomalies; ask about the unexpected |

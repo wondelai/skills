@@ -71,7 +71,7 @@ Two modules share knowledge that is not part of either interface, often through 
 
 ```python
 # Module A writes:
-with open("data.csv") as f:
+with open("data.csv", "a") as f:
     f.write(f"{user.id},{user.name},{user.email}\n")
 
 # Module B reads (far away in the codebase):

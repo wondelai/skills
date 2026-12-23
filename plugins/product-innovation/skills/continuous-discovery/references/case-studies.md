@@ -65,13 +65,13 @@ The team decided to focus on "Account creator can't get team members to adopt th
 2. **Team adoption dashboard:** Show the creator which team members have logged in, completed tasks, etc.
 3. **Magic invite link:** Pre-populate the invited member's view with their first assigned task so they immediately see why they need to log in
 
-For the "magic invite link" solution, the riskiest assumption was: "Team members will engage if they see an assigned task rather than an empty dashboard." They designed a painted-door test: existing invite emails were A/B tested. Version A was the current generic invite. Version B said "You have a task waiting for you in [Product]" (the task was the standard onboarding tutorial, reframed).
+For the "magic invite link" solution, the riskiest assumption was: "Team members will engage if they see an assigned task rather than an empty dashboard." They ran an A/B test on the existing invite email. Version A was the current generic invite. Version B said "You have a task waiting for you in [Product]" (the task was the standard onboarding tutorial, reframed). Before sending, they wrote down the bar: validated if version B lifts day-1 activation by at least 15% over two weeks of invites.
 
-**Result:** Version B had 34% higher click-through and 22% higher day-1 activation. The assumption was validated.
+**Result:** Version B had 34% higher click-through and 22% higher day-1 activation. It cleared the bar, so the assumption was validated.
 
 ### Outcome
 
-Over 8 weeks, the team shipped an improved invite flow based on validated assumptions. After one quarter of continuous discovery, 90-day retention moved from 62% to 71%. Not yet at the 75% target, but the team had clear evidence pointing to the next opportunities to pursue.
+Over 8 weeks, the team shipped an improved invite flow based on validated assumptions. Two quarters later, once the first cohorts on the new flow had reached day 90, 90-day retention had moved from 62% to 71%. Not yet at the 75% target, but the team had clear evidence pointing to the next opportunities to pursue.
 
 ---
 
@@ -132,9 +132,9 @@ The team focused on "I don't have a plan -- every day feels like starting over" 
 
 **Riskiest assumption:** "Users will follow a prescribed daily plan instead of browsing on their own."
 
-**Test:** They created a Wizard of Oz test. For 20 users who opted in, Ava manually selected a daily workout based on their profile and sent a push notification each morning: "Today's workout: [name] (25 min, upper body). Tap to start." Marcus tracked how many tapped the notification and completed the workout.
+**Test:** They created a Wizard of Oz test. For 20 users who opted in, Ava manually selected a daily workout based on their profile and sent a push notification each morning: "Today's workout: [name] (25 min, upper body). Tap to start." Marcus tracked how many tapped the notification and completed the workout. The bar, set in advance: validated if at least 8 of 20 still follow the plan on day 7.
 
-**Result:** 14 of 20 users (70%) completed the recommended workout on day 1. By day 7, 11 of 20 (55%) were still following the daily plan. Compared to the 25% baseline retention, this was a dramatic improvement.
+**Result:** 14 of 20 users (70%) completed the recommended workout on day 1. By day 7, 11 of 20 (55%) were still following the daily plan. That cleared the bar. The team did not compare it with the 25% baseline: people who opt in to a trial are more motivated than the average new user, so the number justified building a first version, not a retention forecast.
 
 ### Outcome
 
@@ -162,12 +162,12 @@ The team set up a weekly "Deploy Stories" interview. Every Thursday, they invite
 
 The team assumed the slow deployment was a CI/CD pipeline problem. The experience map told a different story:
 
-1. **Write code and get it reviewed** (15 min, well-understood)
+1. **Get the code reviewed** (before the 45-minute clock starts, well-understood)
 2. **Merge to main** (2 min, no pain)
 3. **Wait for CI to run** (8 min -- the part the team expected to be the bottleneck)
 4. **Manually check 3 dashboards to verify the deploy is healthy** (12 min -- unexpected)
 5. **Write a deploy summary in Slack for the on-call engineer** (5 min -- unknown to the platform team)
-6. **Wait for the on-call engineer to acknowledge** (variable: 3-20 min -- the actual bottleneck)
+6. **Wait for the on-call engineer to acknowledge** (3-40 min, 18 on average -- the actual bottleneck)
 
 Steps 4, 5, and 6 accounted for more time than CI (step 3) and were entirely manual. The platform team had been investing in CI speed while the real time sinks were elsewhere.
 
@@ -192,7 +192,7 @@ Outcome: Reduce deployment time from 45 min to under 15 min
 
 Instead of optimizing CI (which would have saved 2-3 minutes at best), the team focused on the deploy verification and handoff steps. They tested a simple assumption: "Developers will trust an automated health check if it shows the same metrics they currently check manually."
 
-They built a prototype that aggregated the three dashboards into a single deploy health summary posted automatically in Slack. Seven developers tested it for one week. Six of seven said they no longer needed to check the dashboards separately. The seventh wanted one additional metric included.
+They built a prototype that aggregated the three dashboards into a single deploy health summary posted automatically in Slack. They set the bar first: validated if at least 5 of 7 developers stop opening the dashboards. Seven developers tested it for one week. Six of the seven stopped opening the dashboards. The seventh wanted one additional metric included.
 
 ### Outcome
 
@@ -257,11 +257,11 @@ For the primary focus opportunity, the team generated three solutions:
 2. **Verified review badges:** Show which reviews come from verified purchases
 3. **Seller story cards:** Short profiles showing the artisan's workshop and process
 
-The riskiest assumption for seller story cards was: "Seeing the artisan's story will increase buyer confidence in product quality." They tested this with a simple experiment: for 500 product views, they added a one-line artisan bio with a workshop photo at the top of the listing. For another 500 views (control), the listing was unchanged.
+The riskiest assumption for seller story cards was: "Seeing the artisan's story will increase buyer confidence in product quality." They tested this with a simple experiment: for 10,000 product views, they added a one-line artisan bio with a workshop photo at the top of the listing. For another 10,000 views (control), the listing was unchanged. The bar, set in advance: validated if add-to-cart rises by at least 10%.
 
-**Result:** Listings with artisan context had 18% higher add-to-cart rates and 11% higher checkout completion. Buyers spent an average of 8 seconds longer on the listing -- suggesting they were reading the context and it influenced their decision.
+**Result:** Add-to-cart rose from 8.0% to 9.4%, an 18% lift, which cleared the bar. Purchases per arm were too few to judge, so the team made no claim about checkout.
 
-For the shipping cost opportunity, they tested upfront shipping display. The assumption: "Showing shipping costs on the product listing page (instead of at checkout) will reduce cart abandonment without significantly reducing add-to-cart rates." They ran an A/B test on 2,000 product views.
+With that opportunity settled, the team took shipping costs as its next target and tested upfront shipping display. The assumption: "Showing shipping costs on the product listing page (instead of at checkout) will reduce cart abandonment without significantly reducing add-to-cart rates." They ran an A/B test on 60,000 product views per arm. The bar: validated if completed purchases rise and add-to-cart falls by no more than 10%.
 
 **Result:** Showing shipping costs upfront reduced add-to-cart by 5% but increased checkout completion by 23%. Net effect: more completed purchases. The transparency removed the unpleasant surprise.
 
@@ -284,13 +284,13 @@ Over 10 weeks, the team shipped artisan context cards, verified review badges, a
 
 ### 2. Interviews Reveal What Data Cannot
 
-Analytics showed the platform team that deployments took 45 minutes. Only interviews revealed that 25 of those minutes were spent on manual steps invisible to the deployment pipeline.
+Analytics showed the platform team that deployments took 45 minutes. Only interviews revealed that 35 of those minutes were spent on manual steps invisible to the deployment pipeline.
 
 **Lesson:** Quantitative data tells you what is happening. Qualitative interviews tell you why.
 
 ### 3. Small Tests Prevent Big Mistakes
 
-Every team ran cheap tests before committing to building. The fitness team's Wizard of Oz test cost zero engineering effort. The marketplace team's artisan story card test was a simple content addition.
+Every team ran cheap tests before committing to building. Each wrote down what would count as success before seeing results. The fitness team's Wizard of Oz test cost zero engineering effort. The marketplace team's artisan story card test was a simple content addition.
 
 **Lesson:** The cheapest test that generates evidence is always the right first step.
 

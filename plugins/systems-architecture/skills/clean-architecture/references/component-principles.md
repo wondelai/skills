@@ -71,9 +71,9 @@ REP, CCP, and CRP are in tension with each other:
 - **REP + CCP** push toward larger components (group things that are released and changed together)
 - **CRP** pushes toward smaller components (don't include things that aren't used together)
 - **Early in development:** Favor CCP (minimize redeployment cost as code churns)
-- **As the system matures:** Shift toward CRP (minimize unnecessary coupling as the system stabilizes)
+- **As other projects start to reuse it:** Shift toward REP (release and version what consumers depend on), and use CRP to split off what they do not need
 
-A component's composition typically evolves over time, starting broad (CCP-oriented) and narrowing (CRP-oriented) as the system matures.
+A component's composition typically evolves over time, from ease of development (CCP) toward ease of reuse (REP).
 
 ## Component Coupling: Relationships Between Components
 
@@ -171,13 +171,14 @@ Plot each component on a graph with Instability (I) on the x-axis and Abstractne
 
 ```
 A (Abstractness)
-1 |  * Zone of Uselessness
-  |    \
-  |      \  <-- Main Sequence
+1 |\           * Zone of Uselessness (1,1)
+  |  \
+  |    \  <-- Main Sequence
+  |      \
   |        \
-  |          \
-0 |____________* Zone of Pain
-  0          1
+0 |*_________\
+  0           1
+  ^ Zone of Pain (0,0)
     I (Instability)
 ```
 
@@ -188,7 +189,7 @@ A (Abstractness)
 **The Main Sequence:** Components should fall near the line from (0,1) to (1,0). Stable components should be abstract. Unstable components should be concrete.
 
 **Distance from the Main Sequence:**
-D = |A + I - 1|, where D ranges from 0 (on the line) to ~0.7 (in a zone).
+D = |A + I - 1|, where D ranges from 0 (on the line) to 1 (at the corner of a zone).
 
 Components with high D values warrant investigation.
 
@@ -241,7 +242,7 @@ When components are properly decoupled:
 | JavaScript/TypeScript | Dependency Cruiser, Madge | Visualize and validate module dependencies |
 | Python | import-linter, pydeps | Enforce import rules, visualize package dependencies |
 | .NET | NDepend | Component metrics, dependency analysis |
-| Go | `go vet`, custom linters | Package dependency validation |
+| Go | go-arch-lint, depguard (golangci-lint) | Package dependency validation |
 | General | SonarQube | Cross-language dependency and quality analysis |
 
 These tools automate the detection of cycles, stability violations, and components in the Zone of Pain or Zone of Uselessness. Integrate them into CI/CD pipelines to prevent architectural drift.

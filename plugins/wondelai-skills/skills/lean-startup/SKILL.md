@@ -1,10 +1,10 @@
 ---
 name: lean-startup
-description: 'Design MVPs, validated learning experiments, and pivot-or-persevere decisions using Build-Measure-Learn. Use when the user mentions "MVP scope", "validated learning", "pivot or persevere", "vanity metrics", "test assumptions", "innovation accounting", "build-measure-learn", "minimum viable experiment", "should we pivot", "test a business idea cheaply", or "build the smallest version first". Also trigger when deciding what to include in a first version, measuring startup progress, or evaluating whether to change direction on a product bet. Covers innovation accounting and actionable metrics. For 5-day prototype testing, see design-sprint. For customer motivation analysis, see jobs-to-be-done.'
+description: 'Decide the smallest version to build, how to test a business idea cheaply, and whether to pivot or persevere. Use for "what should the MVP include", "is this traction real or vanity metrics", or "should we change direction". For a 5-day prototype test, see design-sprint.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Lean Startup Methodology
@@ -20,7 +20,8 @@ A systematic approach to building startups and launching new products that short
 **Goal: 10/10.** Score a plan, experiment, or metric set by the five Quick Diagnostic rows—**1 point each** when the answer is yes, **2 points** when it is also backed by evidence on the Validation Ladder (Level 3+):
 
 - **9-10:** every leap-of-faith assumption named and ranked by risk, the riskiest tested by a real MVP, actionable metrics defined, and explicit pivot criteria set before building.
-- **5-6:** a hypothesis and some MVP exist, but metrics are vanity or pivot criteria are undefined—decisions can't be made from the data.
+- **7-8:** every row is a yes and two or three are backed by evidence; the rest still rest on opinion.
+- **5-6:** a complete plan with no evidence yet, or a tested MVP whose metrics are vanity or pivot criteria undefined—decisions can't be made from the data.
 - **≤3:** waterfall thinking—building the full product first, asking customers what they want, or scaling before product/market fit.
 
 State the current score and the lowest-scoring diagnostic row to fix next.
@@ -62,7 +63,7 @@ The version of a new product that allows maximum validated learning with the lea
 
 | Type | What It Is | When to Use | Example |
 |------|------------|-------------|---------|
-| **Concierge** | Manual service pretending to be automated | Test if solution is valuable | Food on the Table (manual meal planning) |
+| **Concierge** | Openly manual service, delivered by hand to a few customers | Test if solution is valuable | Food on the Table (manual meal planning) |
 | **Wizard of Oz** | Fake automation, manual backend | Test if automation is needed | Zappos (no inventory, bought shoes retail) |
 | **Smoke test** | Landing page + signup, no product | Test demand before building | Dropbox video (explained concept, measured signups) |
 | **Single feature** | One core feature only | Test which feature is most valuable | Twitter (just status updates) |
@@ -136,17 +137,17 @@ A pivot is a structured course correction designed to test a new hypothesis abou
 | Pivot Type | What Changes | Example |
 |------------|-------------|---------|
 | **Zoom-in** | Single feature becomes the whole product | Instagram (photo filters from Burbn) |
-| **Zoom-out** | Product becomes a single feature | Flickr (photo-sharing from Game Neverending) |
-| **Customer segment** | Same problem, different customer | Groupon (activism platform → local deals) |
+| **Zoom-out** | Product becomes a single feature | Freelancer task timer becomes one feature of a management suite |
+| **Customer segment** | Same problem, different customer | Fitness app for gym-goers → HR wellness programs |
 | **Customer need** | Same customer, different problem | Potbelly (antique store → sandwiches) |
-| **Platform** | App ↔ Platform | YouTube (dating site → video platform) |
-| **Business architecture** | High margin/low volume ↔ low margin/high volume | Salesforce (software → SaaS) |
-| **Value capture** | Monetization model change | Android (paid → free + app revenue) |
-| **Engine of growth** | Viral, sticky, or paid model | Facebook (viral in colleges → paid advertising) |
-| **Channel** | How you reach customers | Salesforce (direct sales → self-service) |
+| **Platform** | App ↔ Platform | Analytics tool → infrastructure others build analytics on |
+| **Business architecture** | High margin/low volume ↔ low margin/high volume | Consumer photo editor → white-label B2B image editing |
+| **Value capture** | Monetization model change | Monthly subscription → pay per transaction |
+| **Engine of growth** | Viral, sticky, or paid model | Viral loop stuck at K = 0.3 → paid acquisition |
+| **Channel** | How you reach customers | Direct-to-consumer brand → retail partners |
 | **Technology** | Different technology, same solution | Apple (Intel → ARM chips) |
 
-**Cadence:** Successful startups commonly pivot 1-5 times before product-market fit. **Anti-pattern:** "pivoting" without validating that the new direction solves the core problem.
+**Cadence:** In Startup Genome's study of 650+ web startups, those that pivoted once or twice outperformed those that never pivoted or pivoted more often. **Anti-pattern:** "pivoting" without validating that the new direction solves the core problem.
 
 See [references/pivots.md](references/pivots.md) when the data suggests a pivot—the data-driven pivot signals, a structured pivot-meeting agenda, leading indicators, and the Instagram/Slack/YouTube pivot stories.
 
@@ -231,11 +232,11 @@ Audit any product development plan:
 
 | Question | If No | Action |
 |----------|-------|--------|
-| What's the riskiest assumption? | Building on shaky ground | Map leap-of-faith assumptions |
-| How will you test it? | You're guessing | Design MVP to test the assumption |
-| What metric will validate/invalidate? | You won't learn | Define actionable metrics |
-| Can you test with less than this? | Over-building | Shrink the MVP further |
-| What will you do if the experiment fails? | No pivot criteria | Define pivot triggers upfront |
+| Is the riskiest assumption named and ranked first? | Building on shaky ground | Map leap-of-faith assumptions |
+| Is there an MVP designed to test it? | You're guessing | Design MVP to test the assumption |
+| Is there an actionable metric that validates or invalidates it? | You won't learn | Define actionable metrics |
+| Is this the smallest test that answers the question? | Over-building | Shrink the MVP further |
+| Is the response to a failed experiment decided in advance? | No pivot criteria | Define pivot triggers upfront |
 
 ## Further Reading
 
@@ -246,4 +247,4 @@ For the complete framework, research, and case studies:
 
 ## About the Author
 
-**Eric Ries** is an entrepreneur and author who developed the Lean Startup methodology as co-founder and CTO of IMVU, where he pioneered the continuous deployment and customer development practices behind it. *The Lean Startup* has been translated into over 30 languages and shaped startup culture worldwide. He later created the Long-Term Stock Exchange (LTSE).
+**Eric Ries** is an entrepreneur and author who developed the Lean Startup methodology as co-founder and CTO of IMVU, where he pioneered continuous deployment and applied Steve Blank's customer development. *The Lean Startup* has been translated into over 30 languages and shaped startup culture worldwide. He later created the Long-Term Stock Exchange (LTSE).

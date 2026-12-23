@@ -12,7 +12,7 @@ Great copy doesn't just communicate; it persuades. The most effective copywritin
 |-------------|---------------------|
 | **Headline** | Lead with the value you're giving away |
 | **Body** | Teach something actionable before the pitch |
-| **CTA** | Frame the action as receiving, not paying |
+| **CTA** | Frame the action as receiving; the exception is the button that places a paid order, which must say so ("Order and pay $49") |
 | **Email subject** | Promise a specific gift or insight |
 
 ### Commitment Copy Framework
@@ -220,10 +220,10 @@ Structure each section around a primary influence principle:
 
 | Email | Subject Line | Primary Principle | Goal |
 |-------|-------------|------------------|------|
-| 1 | "We miss you (and so does your data)" | Liking + Commitment | Remind of sunk investment |
+| 1 | "We miss you (and so does your data)" | Liking + Commitment | Show what is still there and what they could do with it next |
 | 2 | "While you were away, [X] teams joined" | Social Proof | Show momentum they're missing |
 | 3 | "A gift for coming back" | Reciprocity | Offer incentive to return |
-| 4 | "Last chance: your [data/progress] expires [date]" | Scarcity + Commitment | Create genuine urgency |
+| 4 | "We delete inactive accounts on [date]. Export or keep yours" | Scarcity (only if the deletion is real) | Give fair notice, with export as easy as return |
 
 ## A/B Testing Copy for Influence Effectiveness
 
@@ -266,7 +266,7 @@ Structure each section around a primary influence principle:
 1. Every piece of copy should deliberately apply at least one influence principle
 2. Templates are starting points; adapt language to match your audience's vocabulary and tone
 3. Headlines carry disproportionate weight; test principle-level variations, not just word choices
-4. CTAs should be framed as receiving value (reciprocity) or joining a group (social proof/unity), not as spending
+4. CTAs should be framed as receiving value (reciprocity) or joining a group (social proof/unity). The order button is the exception: it states the payment, and in the EU a button that hides it leaves the consumer unbound (Consumer Rights Directive, Article 8(2))
 5. Email sequences should layer principles across messages, building from reciprocity to commitment to scarcity
 6. Before/after examples reveal the gap between generic copy and influence-driven copy; audit your existing copy
 7. A/B test principles, not just phrases; the goal is to learn which psychological triggers your audience responds to

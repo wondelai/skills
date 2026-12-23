@@ -63,7 +63,7 @@ Max contrast in dark mode is harsher than in light mode.
 /* Text colors for dark mode */
 --text-primary: #fafafa;   /* ~95% white, not 100% */
 --text-secondary: #a1a1aa; /* Muted text */
---text-tertiary: #71717a;  /* Subtle text */
+--text-tertiary: #94949e;  /* Subtle text; 4.5:1+ on surfaces up to #27272a */
 ```
 
 **3. Desaturate colors**
@@ -224,12 +224,13 @@ function initTheme() {
   <body class="bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-50">
 ```
 
-```javascript
-// tailwind.config.js
-module.exports = {
-  darkMode: 'class', // or 'media' for system preference only
-}
+```css
+/* Tailwind v4: without this line, dark: follows the system preference only */
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 ```
+
+In Tailwind v3, set `darkMode: 'class'` in `tailwind.config.js` instead.
 
 ---
 
@@ -276,8 +277,8 @@ module.exports = {
 }
 
 [data-theme="dark"] .btn-primary {
-  /* Often same or slightly adjusted */
   background: var(--primary-dark);
+  color: var(--gray-950); /* white on a lightened primary falls below 4.5:1 */
 }
 
 /* Secondary button */

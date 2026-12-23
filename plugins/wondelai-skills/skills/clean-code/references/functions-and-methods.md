@@ -25,7 +25,7 @@ Comprehensive guide to writing small, focused functions that do one thing well. 
 A well-written function:
 - Fits on one screen (ideally 4-10 lines)
 - Has a name that describes exactly what it does
-- Takes few arguments (zero is best, three is the maximum)
+- Takes zero to two arguments (three is the maximum)
 - Has no side effects
 - Operates at a single level of abstraction
 
@@ -225,10 +225,11 @@ function processOrders(orders: Order[]) {
       let total = 0;
       for (const item of order.items) {
         if (item.inStock) {
-          total += item.price * item.quantity;
+          let itemPrice = item.price * item.quantity;
           if (item.quantity > 10) {
-            total *= 0.9; // bulk discount
+            itemPrice *= 0.9; // bulk discount
           }
+          total += itemPrice;
         }
       }
       if (total > 0) {

@@ -119,7 +119,7 @@ Prototypes are the primary tool of product discovery. Different prototype types 
 - Cover the core user flow
 - Do not require real data or backend
 
-**Tools:** Figma, Framer, Principle, InVision.
+**Tools:** Figma, Framer, Principle.
 
 **When to use:**
 - New user flows or interactions
@@ -204,12 +204,12 @@ The single most important rule of customer interviews: **ask about behavior, not
 **3. Triggers and Motivation (10 minutes)**
 - "What prompted you to start doing it that way?"
 - "Have you tried other approaches? What happened?"
-- "What would make you change your current approach?"
+- "When did you last change how you do this? What set it off?"
 
 **4. Consequences and Workarounds (10 minutes)**
 - "What happens when [current approach] doesn't work well?"
 - "How do you work around the limitations?"
-- "What do you wish was different?"
+- "What have you already tried to make this easier? What happened?"
 
 **5. Closing (5 minutes)**
 - "Is there anything I didn't ask about that's important?"

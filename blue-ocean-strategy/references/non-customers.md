@@ -21,14 +21,13 @@ Most companies obsess over existing customers: satisfaction scores, retention ra
 
 **The math of non-customers:**
 
-| Metric | Typical Industry |
-|--------|-----------------|
-| Your market share | 5-30% of existing market |
-| Existing market | 10-40% of potential market |
-| Your actual reach | 0.5-12% of potential demand |
-| Non-customers available | 88-99.5% of potential demand |
+Run it on your own market:
 
-The ocean of non-customers is almost always larger than the pool of existing customers. Even a small conversion rate from non-customers can dwarf the gains from winning competitors' customers.
+1. Count everyone with the underlying need, whatever they use today
+2. Count those who buy from the industry
+3. The difference is the non-customer pool. Compare 5% of that pool with 5% taken from competitors
+
+If the pool is no larger than the existing market, say so; the case for looking past current customers is then weaker.
 
 ## The Three Tiers
 
@@ -78,11 +77,15 @@ Tier 1 non-customers of music purchasing were people who bought one or two songs
 
 **Real-World Example: JCDecaux**
 
-Cities were Tier 2 non-customers of outdoor advertising. Municipal governments had evaluated billboard-style advertising and rejected it: too ugly, too commercial, too costly to maintain. JCDecaux created a blue ocean by offering free, beautifully designed bus shelters with integrated advertising panels. Cities got free street furniture and maintenance. JCDecaux got premium advertising space. The "refusing" non-customers became enthusiastic partners.
+Many companies, especially lesser-known ones, were Tier 2 non-customers of outdoor advertising. They refused billboards and transit ads because people only glimpsed them, too briefly to introduce a new name or product. JCDecaux found places where people stand and wait: it gave cities free bus shelters and upkeep in exchange for the right to sell the advertising panels on them. The refusal reason disappeared, and companies that had avoided the medium started buying.
 
 **Real-World Example: Robinhood**
 
 Tier 2 non-customers of stock brokerage were young people who knew about investing but refused because of high commissions ($7-10 per trade), complex platforms, and account minimums. Robinhood eliminated commissions, removed minimums, and created a mobile-first, simple interface. Millions of people who had refused brokerage services became active traders.
+
+**Real-World Example: Callaway Big Bertha**
+
+The golf equipment industry focused on people who already played. Tier 2 non-customers were sports enthusiasts who had looked at golf and stayed away because hitting the ball seemed too hard. Callaway's Big Bertha driver had an oversized head that made contact much easier, removing the reason for the refusal.
 
 ### Tier 3: "Unexplored" Non-Customers
 
@@ -101,10 +104,6 @@ Tier 2 non-customers of stock brokerage were young people who knew about investi
 - Use cases the industry has never considered
 - People solving the underlying need in a completely different way
 - People who do not solve the underlying need at all (non-consumption)
-
-**Real-World Example: Callaway Big Bertha**
-
-The golf equipment industry was entirely focused on serious golfers who played regularly. Tier 3 non-customers were occasional golfers and complete beginners who found traditional clubs difficult to use. Callaway's Big Bertha driver had an oversized head that made it much easier to hit the ball, converting people who had never considered buying premium golf equipment into buyers.
 
 **Real-World Example: Nintendo Wii**
 
@@ -270,7 +269,7 @@ This approach only counts existing customers and divides them among existing com
 
 ```
 Current Market: Existing industry customers
-Tier 1 Expansion: Soon-to-be non-customers convertible with small changes
+Tier 1 Expansion: Added spend from soon-to-be non-customers (their current spend is already in Current Market)
 Tier 2 Expansion: Refusing non-customers convertible with barrier removal
 Tier 3 Expansion: Unexplored non-customers convertible with reframing
 Blue Ocean TAM = Current Market + Tier 1 + Tier 2 + Tier 3
@@ -281,16 +280,15 @@ Blue Ocean TAM = Current Market + Tier 1 + Tier 2 + Tier 3
 | Segment | Estimated Size | Conversion Requirements | Revenue Potential |
 |---------|---------------|------------------------|-------------------|
 | Current market customers | | Already buying | |
-| Tier 1: Soon-to-be non-customers | | Small offering adjustments | |
+| Tier 1: Soon-to-be non-customers (added spend only) | | Small offering adjustments | |
 | Tier 2: Refusing non-customers | | Barrier removal, ERRC changes | |
 | Tier 3: Unexplored non-customers | | Category reframing | |
 | **Blue Ocean TAM** | | | |
 
 ### Sizing Tips
 
-- Tier 1 is usually 1-3x the size of your current customer base
-- Tier 2 is often 3-10x the size of the current market
-- Tier 3 can be 10-100x the size of the current market (but hardest to convert)
+- Count each tier from the bottom up: people or companies with the need x share you could convert x yearly spend. Never apply a generic multiplier to the current market
+- Name the source of each count (public data, survey, interviews) and mark guesses as guesses
 - Start with Tier 1 for quick wins, then expand to Tier 2 and Tier 3
 - Use non-customer interviews to validate size estimates
 

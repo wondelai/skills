@@ -85,7 +85,7 @@ Being first matters far less than being the first to deliver value innovation. F
 
 | Dimension | Incremental Improvement | Value Innovation |
 |-----------|------------------------|------------------|
-| **Magnitude** | 10-20% better | 2x-10x different |
+| **Magnitude** | Somewhat better on the same factors | A leap in value for buyers, at lower cost |
 | **Factors** | Improve existing factors | Create new factors, eliminate old ones |
 | **Competition** | Still competing on same terms | Changes the terms of competition |
 | **Curve** | Same shape, slightly higher | Completely different shape |

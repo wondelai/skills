@@ -85,7 +85,7 @@ Equally important is the **zero** — the anti-magic moment: opening the app to 
 
 ## Instrumenting the Magic Moment
 
-1. **Correlate.** Among your earliest users, find week-one behaviors that predict month-three retention. Classic illustrations: Slack found teams that exchanged about 2,000 messages stuck around; early Facebook drove every new user to ten friends in seven days. Yours will differ — derive it from your data rather than copying theirs.
+1. **Correlate.** Among your earliest users, find week-one behaviors that predict month-three retention. Classic illustrations: Slack found teams that exchanged about 2,000 messages stuck around; early Facebook drove every new user to seven friends in ten days. Yours will differ — derive it from your data rather than copying theirs.
 2. **Pick the leading indicator.** One number per network — not per user — that marks the network as "live": for example, "5+ members active three days a week" or "fill rate above 80% for two consecutive weeks."
 3. **Set the activation bar at the network level.** Users activate inside networks; a network activates when enough members hit the magic moment that the group sustains itself.
 4. **Dashboard per network.** Aggregate metrics hide dead networks inside healthy averages. List every network (team, city, category) with a status: live, forming, or dead.
@@ -95,7 +95,7 @@ Equally important is the **zero** — the anti-magic moment: opening the app to 
 
 In the cartoon, Fred Flintstone's car runs because his feet pedal under the chassis. Flintstoning is powering the product's missing side with manual human effort until the network can do the job itself:
 
-- **Founders as supply.** Reddit's founders seeded the front page with pseudonymous posts until the tone and volume attracted real contributors. DoorDash's founders took orders and drove the deliveries themselves.
+- **Founders as supply.** DoorDash's founders took orders and drove the deliveries themselves. Reddit's founders filled an empty front page through invented accounts; that breaks rule 1 below, so seed content under your own names or label it.
 - **Concierge matchmaking.** Manually pair the first buyers and sellers, mentors and mentees, guests and hosts — by phone, spreadsheet, and text message if necessary.
 - **Hired or contracted supply.** Pay contractors to be available (drivers on guaranteed hourly rates, on-call tutors) so the easy side never sees a zero.
 - **Imported content.** License, partner, or aggregate existing content so first sessions aren't empty — then taper as native contribution grows.

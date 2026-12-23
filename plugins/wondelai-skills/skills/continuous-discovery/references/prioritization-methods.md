@@ -21,7 +21,7 @@ Teresa Torres recommends comparing opportunities head-to-head rather than scorin
 1. Take your top opportunities from the OST (ideally 5-7, no more than 10)
 2. Compare each pair of opportunities across several dimensions
 3. Through successive comparisons, a ranking emerges
-4. The top-ranked opportunities become the team's focus
+4. The top-ranked opportunity becomes the team's target
 
 ### Comparison Dimensions
 
@@ -30,9 +30,12 @@ Teresa Torres recommends comparing opportunities head-to-head rather than scorin
 | **Opportunity size** | How many customers are affected? | Analytics data, segment sizes, interview frequency |
 | **Frequency** | How often do customers encounter this need? | Interview stories, support ticket volume, usage data |
 | **Severity** | How painful is this when it happens? | Emotional intensity in interviews, workaround complexity |
-| **Strategic alignment** | Does this support our company's current strategy? | Team/company OKRs, leadership direction |
+| **Market factors** | Is this table stakes or a differentiator? | Competitor coverage, market trends |
+| **Company factors** | Does this support our strategy, and are we suited to solve it? | Team/company OKRs, leadership direction, team capability |
+| **Customer factors** | How important is this to customers, and how satisfied are they today? | Interview stories, satisfaction with current workarounds |
 | **Evidence strength** | How much do we know about this opportunity? | Number of supporting interviews, data points |
-| **Solution readiness** | Do we have promising solution ideas? | Quality and diversity of solutions mapped to this opportunity |
+
+Leave effort and solution ideas out at this stage. They belong to solutions, and one opportunity can have both a cheap and an expensive one.
 
 ### Running a Comparison Session
 
@@ -54,10 +57,10 @@ Teresa Torres recommends comparing opportunities head-to-head rather than scorin
 
 3. **Round 3 -- Stack rank (20 min):**
    - Based on the pair comparisons and discussion, create a rough rank order
-   - The team doesn't need a perfect ranking -- they need to identify the top 2-3 opportunities to focus on
+   - The team doesn't need a perfect ranking -- they need to agree on the top one
 
 4. **Decide (10 min):**
-   - Commit to a primary opportunity and a secondary opportunity
+   - Commit to one target opportunity; note the runner-up for when the target is solved or disproved
    - Identify any "must-know" questions before committing further (these become interview questions for the next week)
 
 ### Example Comparison
@@ -76,15 +79,15 @@ Teresa Torres recommends comparing opportunities head-to-head rather than scorin
 
 **Discussion:** A affects more total interactions (daily * 70% of users), but B affects a critical moment (first-use experience). If users never complete their first project, they never become the daily users who'd benefit from search improvements. The team decides B is higher priority because it gates everything else.
 
-## Opportunity Scoring
+## Scoring Solutions, Not Opportunities
 
-For teams that need a lightweight quantitative approach, opportunity scoring provides a structured framework. This works well when you need to communicate priorities to stakeholders who expect numeric justification.
+Compare opportunities head-to-head, as above; Torres argues against scoring them. Use the score below only after the team has chosen a target opportunity, to compare solution ideas for it or to show stakeholders how those ideas differ.
 
 ### Scoring Criteria
 
 | Criterion | Scale | How to Score |
 |-----------|-------|-------------|
-| **Reach** | 1-5 | How many customers will this affect in a given time period? |
+| **Reach** | 1-5 | How many customers with the target opportunity will this solution affect in a given time period? |
 | **Impact** | 1-5 | How much will this improve the target outcome? |
 | **Confidence** | 1-5 | How much evidence do we have? (Interviews, data, test results) |
 | **Effort** | 1-5 (inverted) | How much work is required? (5 = very little effort) |
@@ -107,8 +110,8 @@ Confidence deserves special attention because it reflects the strength of your e
 
 Scoring methods have real limitations:
 - **False precision:** A score of 3.7 vs. 3.5 is meaningless noise, not a real difference
-- **Dimension conflation:** Averaging across dimensions hides tradeoffs (a high-reach, low-impact opportunity looks the same as a low-reach, high-impact one)
-- **Gaming:** Teams unconsciously inflate scores for opportunities they already prefer
+- **Dimension conflation:** Averaging across dimensions hides tradeoffs (a high-reach, low-impact solution looks the same as a low-reach, high-impact one)
+- **Gaming:** Teams unconsciously inflate scores for solutions they already prefer
 - **Missing context:** Numbers don't capture the strategic narrative
 
 **Recommendation:** Use scoring as a starting point for discussion, not as a final decision. If the scores are close, switch to compare-and-contrast to resolve the tie.

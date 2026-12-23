@@ -1,11 +1,11 @@
 # Accessibility Deep Dive
 
-Comprehensive WCAG 2.1 AA compliance checklist with practical implementation guidance.
+WCAG 2.2 AA compliance checklist with practical implementation guidance.
 
 
 ## Table of Contents
 1. [Accessibility Philosophy](#accessibility-philosophy)
-2. [WCAG 2.1 AA Checklist](#wcag-21-aa-checklist)
+2. [WCAG 2.2 AA Checklist](#wcag-22-aa-checklist)
 3. [Focus Management](#focus-management)
 4. [Screen Reader Considerations](#screen-reader-considerations)
 5. [Testing Tools](#testing-tools)
@@ -23,7 +23,15 @@ Accessibility isn't just compliance—it improves UX for everyone:
 
 ---
 
-## WCAG 2.1 AA Checklist
+## WCAG 2.2 AA Checklist
+
+**New in 2.2 (A and AA), often missed:**
+- 2.4.11 Focus not obscured: sticky headers and footers must not fully cover the focused element (`scroll-padding` helps)
+- 2.5.7 Dragging: every drag action also works with single taps or clicks
+- 2.5.8 Target size: at least 24×24 CSS px, or equivalent spacing around smaller targets (links inside a sentence are exempt)
+- 3.2.6 Consistent help: help links stay in the same place on every page
+- 3.3.7 Redundant entry: do not ask for the same information twice in one process
+- 3.3.8 Accessible authentication: no memory or puzzle test; allow paste and password managers
 
 ### Perceivable
 
@@ -117,21 +125,21 @@ Users must be able to perceive content.
 
 | Content Type | Minimum Ratio | Tool |
 |--------------|---------------|------|
-| Normal text (<18px) | 4.5:1 | WebAIM Contrast Checker |
-| Large text (≥18px or ≥14px bold) | 3:1 | |
+| Normal text (<24px, or <18.7px bold) | 4.5:1 | WebAIM Contrast Checker |
+| Large text (≥24px, or ≥18.7px bold; WCAG says 18pt / 14pt bold) | 3:1 | |
 | UI components & graphics | 3:1 | |
 
 **Common contrast fixes:**
 
 ```css
 /* Too light - fails */
-.text-light { color: #9ca3af; } /* gray-400: 3.1:1 on white */
+.text-light { color: #9ca3af; } /* gray-400: 2.5:1 on white */
 
 /* Passes AA */
-.text-muted { color: #6b7280; } /* gray-500: 4.6:1 on white */
+.text-muted { color: #6b7280; } /* gray-500: 4.8:1 on white */
 
 /* Passes AAA */
-.text-strong { color: #374151; } /* gray-700: 9.1:1 on white */
+.text-strong { color: #374151; } /* gray-700: 10.3:1 on white */
 ```
 
 **Don't rely on color alone:**
@@ -197,32 +205,18 @@ Users must be able to operate the interface.
 - But must have a way to exit (Escape key, close button)
 
 ```jsx
-// Focus trap for modals
+// Native <dialog>: showModal() makes the page behind inert, closes on Escape,
+// and returns focus to the trigger on close
 function Modal({ isOpen, onClose, children }) {
-  const modalRef = useRef();
+  const dialogRef = useRef(null);
 
   useEffect(() => {
-    if (isOpen) {
-      // Focus first focusable element
-      const firstFocusable = modalRef.current.querySelector('button, input, a');
-      firstFocusable?.focus();
-
-      // Trap focus inside
-      const handleTab = (e) => {
-        if (e.key === 'Tab') {
-          // ... trap logic
-        }
-        if (e.key === 'Escape') {
-          onClose();
-        }
-      };
-
-      document.addEventListener('keydown', handleTab);
-      return () => document.removeEventListener('keydown', handleTab);
-    }
+    const dialog = dialogRef.current;
+    if (isOpen && !dialog.open) dialog.showModal();
+    if (!isOpen && dialog.open) dialog.close();
   }, [isOpen]);
 
-  // Return focus on close
+  return <dialog ref={dialogRef} onClose={onClose}>{children}</dialog>;
 }
 ```
 
@@ -338,10 +332,7 @@ Content must work with current and future technologies.
 
 #### 4.1 Compatible
 
-**Valid HTML:**
-- Unique IDs
-- Complete start/end tags
-- Proper nesting
+**Unique IDs:** a duplicate breaks the `for` and `aria-*` attributes that point to it.
 
 **ARIA usage:**
 ```html
@@ -400,13 +391,17 @@ function closeModal() {
 function Tabs({ tabs }) {
   const [activeIndex, setActiveIndex] = useState(0);
 
+  const tabRefs = useRef([]);
+
+  // Move focus only in response to a key, never during render
+  const activate = (index) => {
+    setActiveIndex(index);
+    tabRefs.current[index]?.focus();
+  };
+
   const handleKeyDown = (e) => {
-    if (e.key === 'ArrowRight') {
-      setActiveIndex((activeIndex + 1) % tabs.length);
-    }
-    if (e.key === 'ArrowLeft') {
-      setActiveIndex((activeIndex - 1 + tabs.length) % tabs.length);
-    }
+    if (e.key === 'ArrowRight') activate((activeIndex + 1) % tabs.length);
+    if (e.key === 'ArrowLeft') activate((activeIndex - 1 + tabs.length) % tabs.length);
   };
 
   return (
@@ -417,7 +412,8 @@ function Tabs({ tabs }) {
           role="tab"
           tabIndex={i === activeIndex ? 0 : -1}
           aria-selected={i === activeIndex}
-          ref={i === activeIndex ? (el) => el?.focus() : null}
+          ref={(el) => { tabRefs.current[i] = el; }}
+          onClick={() => setActiveIndex(i)}
         >
           {tab.label}
         </button>
@@ -507,7 +503,7 @@ Automated tools miss ~70% of issues. Manual testing needed for:
 | Issue | Fix |
 |-------|-----|
 | Missing alt text | Add descriptive alt or `alt=""` for decorative |
-| Low contrast | Use gray-600+ for text on white |
+| Low contrast | Use gray-500 or darker on white, gray-600 or darker on tinted surfaces |
 | Missing focus style | Add `focus-visible` ring/outline |
 | Click-only interaction | Add keyboard handler + focusability |
 | Missing form labels | Add `<label>` with `for` attribute |

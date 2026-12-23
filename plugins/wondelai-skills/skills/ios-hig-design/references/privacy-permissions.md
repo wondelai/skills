@@ -34,7 +34,7 @@ Request permissions when the user takes an action that requires them, not at app
 
 ### The Pre-Permission Pattern
 
-Before the system dialog, show a custom screen explaining the value.
+When the context alone does not explain the request, show one custom screen first. It has a single button, titled "Continue" or "Next" (never "Allow"), that always opens the system dialog. Don't add a skip or close option: Apple treats it as manipulation, and App Review can reject it (5.1.1(iv)).
 
 ```
 ┌─────────────────────────────────────────┐
@@ -49,18 +49,15 @@ Before the system dialog, show a custom screen explaining the value.
 │    device.                              │
 │                                         │
 │    ┌─────────────────────────────────┐  │
-│    │        Allow Camera             │  │
+│    │          Continue               │  │
 │    └─────────────────────────────────┘  │
-│                                         │
-│            Maybe Later                  │
 │                                         │
 └─────────────────────────────────────────┘
 ```
 
 **Benefits:**
 - Explains value before system dialog
-- "Maybe Later" doesn't trigger system denial
-- Higher acceptance rates
+- Users who are not ready never reach it, because you ask only when they start the task
 - Better user understanding
 
 ### System Permission Dialog
@@ -162,7 +159,7 @@ locationManager.requestAlwaysAuthorization()
 
 **When to request:** After user has experienced app value
 
-**Usage string example:**
+**In-app explanation example** (the system alert has no custom text):
 "[App] sends notifications for messages from your team and important updates."
 
 **Best practices:**
@@ -224,11 +221,13 @@ UNUserNotificationCenter.current().requestAuthorization(
 ATTrackingManager.requestTrackingAuthorization { status in
     switch status {
     case .authorized:
-        // Enable tracking
+        break // Enable tracking
     case .denied, .restricted:
-        // Disable tracking
+        break // Disable tracking
     case .notDetermined:
-        // Request hasn't been shown yet
+        break // Request hasn't been shown yet
+    @unknown default:
+        break
     }
 }
 ```
@@ -288,7 +287,7 @@ func openAppSettings() {
 
 ### Don't Ask Again (Within Session)
 
-If user taps "Maybe Later" on pre-permission screen, don't immediately ask again.
+If the user taps "Not Now" on the Open Settings screen above, don't show that screen again right away.
 
 ```swift
 // Track dismissal

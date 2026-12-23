@@ -161,7 +161,7 @@ Categorize each solution from Step 4:
 | Costs the customer will save | _______________ | $_______ |
 | Time saved (hours x hourly rate) | _______________ | $_______ |
 | Risk or loss avoided | _______________ | $_______ |
-| Opportunity cost of not solving | _______________ | $_______ |
+| Opportunity cost of not solving (only what the rows above don't already count) | _______________ | $_______ |
 | **Total estimated value** | | **$_______** |
 
 ### Price Calculation
@@ -227,13 +227,13 @@ Categorize each solution from Step 4:
 | **Your Price** | **$_______** |
 | **Value-to-Price Ratio** | **___:1** |
 
-**Check: Is the value-to-price ratio at least 10:1?** [ ] Yes [ ] No (if no, add bonuses or increase value of existing ones)
+**Check: Is the value-to-price ratio at least 10:1?** [ ] Yes [ ] No (if no, improve the outcome, speed, or ease, or lower the price; never raise a stated value just to reach the ratio)
 
 ## Step 8: Choose Your Guarantee
 
 ### Guarantee Template
 
-**Guarantee type** (circle one): Unconditional / Conditional / Anti-Guarantee / Implied / Performance-Based
+**Guarantee type** (circle one): Unconditional / Conditional / Anti-Guarantee / Trust-Based / Performance-Based (implied)
 
 **Guarantee name:** "The _______________ Guarantee"
 

@@ -21,7 +21,7 @@ Most marketers think of emotion as a simple positive/negative spectrum. They ass
 - Sad content (positive intent, like charity ads) often fails to spread because sadness is low-arousal — people feel deflated and withdrawn, not activated
 - Angry content (negative valence) often spreads widely because anger is high-arousal — people feel fired up and compelled to act
 - Content that makes people feel content and satisfied generates almost no sharing — there's no urgency to act
-- Awe-inspiring content is the single most shared type because awe is both positive and extremely high-arousal
+- Awe-inspiring content is the most shared *positive* type because awe is extremely high-arousal; anger spreads at least as well (+34% vs. +30% odds of making the most-emailed list per standard deviation in Berger and Milkman, 2012)
 
 ### Detailed Emotion Profiles
 
@@ -40,7 +40,7 @@ Most marketers think of emotion as a simple positive/negative spectrum. They ass
 
 ## Awe Engineering
 
-Awe is the most powerful sharing emotion. It is the feeling of being in the presence of something vast that transcends your current frame of reference. Awe makes people feel small in the best way — connected to something larger than themselves — and that feeling is so powerful they need to share it.
+Awe is the most powerful positive sharing emotion. It is the feeling of being in the presence of something vast that transcends your current frame of reference. Awe makes people feel small in the best way — connected to something larger than themselves — and that feeling is so powerful they need to share it.
 
 ### What Triggers Awe
 

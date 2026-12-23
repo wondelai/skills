@@ -87,7 +87,7 @@ The ultimate test. Money is the most reliable signal because it is the most cost
 **How to ask for money commitments:**
 - "We're offering early access at 40% off for our first 10 customers. Would you want one of those spots?"
 - "Would you be willing to put down a $100 refundable deposit to lock in your place?"
-- "We're validating demand -- if we build this, would you pre-order at $X?"
+- "Pre-orders are open at $X, refundable until we ship. Shall I send you the payment link now?"
 - "Can I send you a letter of intent for a pilot? No obligation, but it helps us prioritize."
 
 **Red flags:**

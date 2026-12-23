@@ -1,10 +1,10 @@
 ---
 name: inspired-product
-description: 'Build empowered product teams using discovery and delivery dual-track. Use when the user mentions "product discovery", "empowered teams", "feature factory", "opportunity assessment", "product vision", "product strategy", "what should we build", or "our roadmap is just a feature list". Also trigger when restructuring teams away from output-driven models, or deciding what to build next based on outcomes. Covers discovery techniques, team structure, opportunity assessment, vision/strategy, and continuous delivery. For customer interviews, see mom-test. For ongoing discovery systems, see continuous-discovery.'
+description: 'Fix how a product team decides and works. Use for "our roadmap is just a feature list", "leadership dictates features", how to staff and empower product teams, writing a product vision, or judging if an idea is worth building. For a weekly customer research habit, see continuous-discovery.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Empowered Product Teams Framework
@@ -19,7 +19,7 @@ Most product failures come not from bad engineering or design but from building 
 
 ## Scoring
 
-**Goal: 7/7.** Score product team structures, discovery practices, or delivery processes by the Quick Diagnostic below -- **1 point per satisfied row**, scored 0-7. Bands: **6-7** = empowered teams own outcomes and discovery runs continuously with engineers; **4-5** = discovery happens but inconsistently, or teams own output with partial outcome accountability; **<=3** = a feature factory: teams receive a roadmap of dated features and skip discovery. Always state the current score and the specific failed diagnostic rows to fix to reach 7/7.
+**Goal: 10/10.** Score product team structures, discovery practices, or delivery processes by the seven-row Quick Diagnostic below: `score = round(rows satisfied / 7 × 10)`. Bands: **9-10** (6-7 rows) = empowered teams own outcomes and discovery runs continuously with engineers; **7-8** (5 rows) = the model is in place with one or two weak habits; **5-6** (4 rows) = discovery happens but inconsistently, or teams own output with partial outcome accountability; **<=4** (0-3 rows) = a feature factory: teams receive a roadmap of dated features and skip discovery. Always state the current score and the specific failed diagnostic rows to fix to reach 10/10.
 
 ## Framework
 
@@ -32,7 +32,7 @@ Most product failures come not from bad engineering or design but from building 
 **Key insights:**
 - Discovery answers four risks: value (will customers use it?), usability (can they figure it out?), feasibility (can we build it?), viability (does it work for the business?)
 - Discovery output is validated ideas backed by evidence, not PRDs or specifications
-- Run 10-20 discovery iterations per feature that reaches delivery -- most ideas won't work, so fail fast and cheap
+- Aim for 10-20 discovery iterations per week, where an iteration tries at least one new idea or approach -- most ideas won't work, so fail fast and cheap
 - Discovery is not a phase; it runs continuously alongside delivery, with engineers participating
 
 **Product applications:**
@@ -79,7 +79,7 @@ See [references/empowered-teams.md](references/empowered-teams.md) when staffing
 **Why it works:** Ideas are assumptions; without rapid testing, teams build for months on untested assumptions and discover failure only after launch. Discovery techniques compress learning cycles from months to days.
 
 **Key insights:**
-- Prototypes are the primary tool: high-fidelity for usability, live-data for feasibility, Wizard of Oz for value
+- Prototypes are the primary tool: high-fidelity user prototypes for usability, engineer-built feasibility prototypes for technical risk, live-data or Wizard of Oz prototypes for value
 - Test with real target users, not colleagues; qualitative testing (5 users) reveals problems, quantitative validates at scale
 - Interview for behavior (what they did), not opinion (what they say they want)
 - Data reveals patterns but not causes -- pair it with qualitative discovery
@@ -94,7 +94,7 @@ See [references/empowered-teams.md](references/empowered-teams.md) when staffing
 | Value | Fake door or Wizard of Oz test | Button for unbuilt feature, measure click-through |
 | Feasibility | Engineering spike | Two-day investigation of real-time sync risk |
 
-**Ethical boundary:** Never deceive users beyond what valid results require -- Wizard of Oz prototypes are acceptable; collecting payment for non-existent products is not.
+**Ethical boundary:** Never deceive users beyond what valid results require -- Wizard of Oz prototypes are acceptable; taking money for a product that isn't built yet is acceptable only when the buyer is told so and can get a refund.
 
 ### 4. Opportunity Assessment
 
@@ -203,4 +203,4 @@ For the complete methodology, case studies, and deeper insights:
 
 ## About the Author
 
-**Marty Cagan** is the founder of Silicon Valley Product Group (SVPG) and a former VP of Product at eBay, with senior product roles at HP, Netscape, and AOL. His book *Inspired* (2008; 2nd ed. 2017) became the definitive guide to modern product management, and *Empowered* (2020) extends the framework to product leadership. Through SVPG he coaches product teams from startups to Fortune 500 enterprises.
+**Marty Cagan** is the founder of Silicon Valley Product Group (SVPG) and a former senior vice president of product and design at eBay, after product leadership at Netscape and engineering at HP Labs. His book *Inspired* (2008; 2nd ed. 2017) became the definitive guide to modern product management, and *Empowered* (2020) and *Transformed* (2024) extend the framework to product leadership and to moving a company to the product model. Through SVPG he coaches product teams from startups to Fortune 500 enterprises.

@@ -1,5 +1,7 @@
 # Case Studies: Cold Start Principles in Practice
 
+The companies below are unnamed and unsourced: reuse the reasoning, and never cite their figures as benchmarks or evidence.
+
 ## Table of Contents
 
 - [Case Study 1: A B2B Collaboration Tool Finds Its Atomic Network](#case-study-1-a-b2b-collaboration-tool-finds-its-atomic-network)

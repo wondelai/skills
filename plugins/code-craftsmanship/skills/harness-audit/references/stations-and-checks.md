@@ -68,7 +68,7 @@ Each check evaluates observable files on disk and assigns one of four statuses:
 | --- | --- | --- | --- |
 | `graph.worktree-isolation` | 35 | Worktree scripts (`bin/wt`, `scripts/wt*`), `.worktreeinclude`, package scripts, or worktree guidance in root brief | **Pass** with committed worktree tooling/config. **Warn** if only prose-documented. **Fail** if absent. |
 | `graph.port-and-state-isolation` | 35 | Configurable `PORT` variables in `.env.example`/`.wt-env` and ephemeral local state (Miniflare, Docker, SQLite, Testcontainers, `tmpdir`) | **Pass** when ports and/or ephemeral state are isolated. **Info** for pure CLI/libraries without dev server ports. **Warn** for web/API apps with hardcoded shared ports/state. |
-| `graph.subagent-definitions` | 20 | `.claude/agents/*.md`, `.cursor/agents/*.md`, `.codex/agents/*.md`, `.factory/`, `loops.yaml`, `docs/agents/` | **Pass** when versioned agent/loop specs exist. **Warn** if only agent workflow docs exist. **Info** otherwise (optional below Level 4). |
+| `graph.subagent-definitions` | 20 | `.claude/agents/*.md`, `.cursor/agents/*.md`, `.codex/agents/*.toml`, `.factory/`, `loops.yaml`, `docs/agents/` | **Pass** when versioned agent/loop specs exist. **Warn** if only agent workflow docs exist. **Info** otherwise (optional below Level 4). |
 | `graph.workspace-boundaries` | 10 | `pnpm-workspace.yaml`, `package.json` `workspaces`, `Cargo.toml` `[workspace]`, `turbo.json`, `nx.json`, `go.work`, `ARCHITECTURE.md`, or module boundary table in `AGENTS.md` | **Pass** when explicit boundaries exist. **Fail** in a monorepo without them. **Warn** in a single repo without them. |
 
 ### Station 5 — Verification (`verification`, 20% of overall score)

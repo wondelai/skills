@@ -1,10 +1,10 @@
 ---
 name: improve-retention
-description: 'Diagnose and fix retention problems using behavior design (B=MAP). Use when the user mentions "users sign up but dont stick around", "activation rate", "onboarding friction", "retention metrics", "why users dont complete", "churn analysis", or "aha moment". Also trigger when analyzing cohort retention curves, designing activation milestones, reducing time-to-value for new users, or investigating why users quit after their first session. Covers the Ability Chain, prompt design, and tiny behaviors that compound. For habit loops and variable rewards, see hooked-ux. For intrinsic motivation, see drive-motivation.'
+description: 'Find why users do not do what you hoped and make it easier. Use when people sign up but do not stick around, quit after the first session, stall in onboarding, ignore notifications, or churn. For streaks, rewards, and engagement loops, see hooked-ux.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Behavior Design Framework
@@ -16,27 +16,27 @@ Framework for designing products that reliably change behavior. Behavior is not 
 **The Fogg Behavior Model** = B=MAP. Behavior happens when Motivation, Ability, and a Prompt converge at the same moment.
 
 ```
-            HIGH ┃
-                 ┃   ★ Behavior happens
-                 ┃  (above the Action Line)
-                 ┃
-  Motivation     ┃━━━━━━━━━━━━━━━━━━━━━━━ ← Action Line
-                 ┃
-                 ┃   ✗ Behavior fails
-                 ┃  (below the Action Line)
-            LOW  ┃
-                 ┗━━━━━━━━━━━━━━━━━━━━━━━━━
-                 HARD                    EASY
-                        Ability
+     HIGH ┃ ╲
+          ┃  ╲
+          ┃   ╲        ★ Behavior happens
+          ┃    ╲         (above the Action Line)
+Motivation┃     ╲__
+          ┃        ╲___
+          ┃ ✗ Behavior ╲______
+          ┃   fails           ╲__________ ← Action Line
+     LOW  ┃
+          ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+           HARD                      EASY
+                      Ability
 ```
 
 **The Action Line:** When motivation and ability are sufficient, a prompt causes the behavior; below the line, no prompt works. High motivation compensates for low ability and vice versa. The reliable strategy is making behaviors easier (move right), not pumping up motivation (move up).
 
-See: [references/behavior-model.md](references/behavior-model.md) when you need the curve mechanics behind this model — the full Action Line math, behavior types (dot/span/path), and a step-by-step failure diagnostic for a behavior that isn't happening.
+See: [references/behavior-model.md](references/behavior-model.md) when you need the curve mechanics behind this model — how the Action Line curves, behavior types (dot/span/path), and a step-by-step failure diagnostic for a behavior that isn't happening.
 
 ## Scoring
 
-**Goal: 10/10.** The six Quick Diagnostic rows are the single source of score-movers. Rate each pass/fail, then start at 10 and subtract per failing row: low motivation or below the Action Line (rows 1-2) cost **-2** each; prompts, celebration, bottleneck, and scaling (rows 3-6) cost **-1.5** each. A design that passes all six scores 10; one that fails every row scores 0. Map to bands: **9-10** = behavior reliably crosses the Action Line at low motivation, prompts are event/anchor-tied, key actions are celebrated; **5-6** = depends on a motivation spike or optimizes a non-bottleneck factor; **<=3** = core action below the Action Line, prompts are spam, no habit wiring. Always state the score and name the specific failing rows.
+**Goal: 10/10.** The six Quick Diagnostic rows are the single source of score-movers. Rate each pass/fail, then start at 10 and subtract per failing row: low motivation or below the Action Line (rows 1-2) cost **-2** each; prompts, celebration, bottleneck, and scaling (rows 3-6) cost **-1.5** each. A design that passes all six scores 10; one that fails every row scores 0. Round down to a whole number, then map to bands: **9-10** = behavior reliably crosses the Action Line at low motivation, prompts are event/anchor-tied, key actions are celebrated; **7-8** = one or two rows fail; if row 1 or 2 is among them, fix it first; **5-6** = depends on a motivation spike or optimizes a non-bottleneck factor; **<=4** = core action below the Action Line, prompts are spam, no habit wiring. Always state the score and name the specific failing rows.
 
 ## The Three Elements
 
@@ -101,7 +101,7 @@ See: [references/ability-chain.md](references/ability-chain.md) for the six fact
 
 ### 3. Prompt
 
-**Core concept:** The prompt says "do it now." Without one, behavior doesn't happen regardless of motivation and ability. Three types: Person Prompts (internal reminders), Context Prompts (environmental cues), Action Prompts (designed triggers from the product).
+**Core concept:** The prompt says "do it now." Without one, behavior doesn't happen regardless of motivation and ability. Three types: Person Prompts (the user remembers on their own; least reliable), Context Prompts (anything in the environment, including your notifications, emails, and badges), Action Prompts (something the user already does that cues the new behavior — the Anchor below; most reliable).
 
 **Why it works:** Teams assume motivation + ability is enough — it isn't, not without a well-timed prompt. But prompts only work above the Action Line: a push notification to someone lacking motivation or ability is spam.
 
@@ -120,7 +120,7 @@ See: [references/ability-chain.md](references/ability-chain.md) for the six fact
 
 **Copy patterns:**
 - "Your weekly report is ready" (context prompt — real event)
-- "One thing left to complete your setup" (action prompt with progress)
+- "One thing left to complete your setup" (context prompt with progress)
 - Never: "We miss you!" (product need, not user need)
 
 **Ethical boundary:** Every prompt must pass the test "Would I appreciate receiving this right now?" — if it serves a product metric (DAU, re-engagement) but not the user's current goal, cut it.
@@ -188,14 +188,14 @@ See: [references/product-applications.md](references/product-applications.md) wh
 
 ### Retention Diagnostics with B=MAP
 
-Map B=MAP to product metrics:
+Diagnose a missing behavior in this order: prompt (did they get one, and notice it?), then ability (could they do it easily?), then motivation. Change motivation last. Map B=MAP to product metrics:
 
 | Metric | B=MAP Diagnosis | Action |
 |--------|----------------|--------|
 | **Low activation** | First action below the Action Line | Shrink onboarding to Starter Step; fix weakest Ability Chain link |
 | **Day-1 drop-off** | Prompt failed or mistimed | Redesign first-day prompts; anchor to an existing routine |
 | **Day-7 drop-off** | Motivation wave receded, behavior too hard | Reduce core action difficulty |
-| **Day-30 drop-off** | Habit didn't form, no internal prompt | Create tiny habit recipe; add celebration loops |
+| **Day-30 drop-off** | Habit didn't form, no routine cues it | Create tiny habit recipe; add celebration loops |
 | **Low feature adoption** | Feature below the Action Line for most users | Friction-audit it; prompt only when motivation is present |
 | **Notification fatigue** | Prompts sent below the Action Line | Cut volume; send only with motivation + ability |
 

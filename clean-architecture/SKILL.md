@@ -1,10 +1,10 @@
 ---
 name: clean-architecture
-description: 'Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions "architecture layers", "dependency rule", "ports and adapters (hexagonal)", "onion architecture", "screaming architecture", "where should business logic go", "decouple from the database", "swap the framework without a rewrite", or "keep business rules independent". Also trigger when deciding which layer code belongs in, isolating core logic from infrastructure, defining module boundaries, or debating whether the framework should call your code or the reverse. Covers component principles, boundaries, and SOLID. For code-level quality, see clean-code. For domain modeling, see domain-driven-design.'
+description: 'Decide where logic belongs in the code, so business rules don''t depend on the framework or database. Use for ''where should this logic go'', fat controllers, untestable code tied to the ORM, folder structure, or switching frameworks. Modeling the business itself: domain-driven-design.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Clean Architecture Framework
@@ -17,7 +17,7 @@ A disciplined approach to structuring software so that business rules remain ind
 
 ## Scoring
 
-**Goal: 10/10.** Score one point for each of the seven Quick Diagnostic rows the architecture satisfies (0-7), then map to a 0-10 band: 6-7 satisfied = **9-10** (Dependency Rule holds, business logic is framework- and DB-independent); 4-5 = **6-8** (core is testable but some details leak inward); 2-3 = **3-5** (framework or persistence dictates structure); 0-1 = **0-2** (no boundaries — business rules live in controllers and ORM models). Report the score, the failed diagnostic rows, and the specific inversion needed to fix each.
+**Goal: 10/10.** `score = round(rows passed / 7 × 10)` over the seven Quick Diagnostic rows. Bands: **9-10** (6-7 rows) = Dependency Rule holds, business logic is framework- and DB-independent; **7-8** (5 rows) = core is testable but some details leak inward; **4-6** (3-4 rows) = framework or persistence dictates structure; **<=3** (0-2 rows) = the rule is not applied (no boundaries — business rules live in controllers and ORM models). Report the score, the failed diagnostic rows, and the specific inversion needed to fix each.
 
 ### 1. Dependency Rule and Concentric Circles
 

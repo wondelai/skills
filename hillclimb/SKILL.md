@@ -1,10 +1,10 @@
 ---
 name: hillclimb
-description: 'Use every time you create, write, design, or build a document, artifact, or interface (page, screen, deck, email, report): make it, then run this quality loop before delivering. It scores the output 0-10 against the rubrics of every relevant installed skill, makes the highest-gain fix, re-scores, keeps only what scores higher, and stops at a target set by how much the output matters to its owner (stakes tiers from disposable to critical). Also use when the user says "hillclimb this" or you need to: (1) polish an existing draft, (2) answer "is this good enough?" with a score and evidence, (3) iterate "until it is great" or "get this to 8/10", (4) decide how much effort an output deserves. For a codebase, see improve-code-quality. For one conversion flow with live traffic, see conversion-optimization. For a single framework review, invoke that skill directly.'
+description: 'Score a document, page, screen, deck, or email 0-10 and improve it round by round until it is good enough for its stakes. Use whenever you create one, or when asked "is this good enough?", "polish this", "get it to 8/10". For one live signup or checkout flow, use conversion-optimization.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Hillclimb
@@ -111,8 +111,8 @@ Ask one question first only when a missing fact could move the result by two tie
    | P4 | Every fact, number, name and link is correct and has a source the owner would stand behind |
    | P5 | Every section or element serves the job; removing any one would cost the reader something |
 
-5. **Clean up:** drop rows that cannot apply to this artifact, move rows whose evidence lies outside it (research, analytics, how the team worked) to *Not judged*, merge duplicates (keep the stricter wording), and where two rows conflict let Purpose win, then the lens closest to the job.
-6. **Freeze.** From here a row is added only when a blocker was missed or the judge names a gap (see [Judging](#judging)), and no row is dropped or reworded because it fails.
+5. **Clean up:** drop rows that cannot apply to this artifact, move rows whose evidence lies outside it (research, analytics, how the team worked) to *Not judged* unless the owner supplies that evidence, merge duplicates (keep the stricter wording), and where two rows conflict let Purpose win, then the lens closest to the job.
+6. **Freeze.** From here a row is added only when a blocker was missed, the judge names a gap (see [Judging](#judging)) or the run moves up a tier, and no row is dropped or reworded because it fails.
 
 With fewer relevant skills installed than the tier calls for, fill the gap from the built-in rubrics.
 

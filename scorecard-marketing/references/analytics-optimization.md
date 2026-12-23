@@ -107,17 +107,16 @@ Metrics, A/B testing elements, funnel analysis, and CRM integration for scorecar
 ### The Scorecard Funnel
 
 ```
-Traffic → Landing Page → Start Quiz → Complete Questions → Email Capture → Results View → CTA Click → Sale
+Traffic → Landing Page → Email Capture → Questions Completed → Results View → CTA Click → Sale
 ```
 
 ### Identifying Bottlenecks
 
 | Stage | Healthy Rate | Warning Signs |
 |-------|--------------|---------------|
-| Landing → Start | >30% | <20%: Landing page problem |
-| Start → Complete | >60% | <40%: Question/UX problem |
-| Complete → Email | >70% | <50%: Value proposition problem |
-| Email → Results | >80% | <60%: Delivery problem |
+| Landing → Email captured | >30% | <20%: Landing page or lead form problem |
+| Email captured → Complete | >60% | <40%: Question/UX problem |
+| Complete → Results | >80% | <60%: Delivery problem |
 | Results → CTA | >15% | <10%: Results/offer mismatch |
 
 ### Question-Level Drop-off Analysis
@@ -159,9 +158,9 @@ Example insight: "LinkedIn traffic has 40% higher completion rate but 20% lower 
 
 | Segment | Score Range | Characteristics | Follow-up Strategy |
 |---------|-------------|-----------------|-------------------|
-| **Low scorers** | 0-33% | Need fundamentals | Educational content, introductory offers |
-| **Mid scorers** | 34-66% | Have foundation, gaps to fill | Specific solutions, consultation |
-| **High scorers** | 67-100% | Advanced, optimization focused | Premium offers, strategic services |
+| **Low scorers** | 0-40% | Need fundamentals | Educational content, introductory offers |
+| **Mid scorers** | 41-70% | Have foundation, gaps to fill | Specific solutions, consultation |
+| **High scorers** | 71-100% | Advanced, optimization focused | Premium offers, strategic services |
 
 ### Category-Level Segmentation
 
@@ -311,7 +310,7 @@ Use tools like Hotjar or FullStory to:
 ┌──────────────────────────────────────────────────────────────┐
 │ SCORECARD PERFORMANCE (Last 30 Days)                         │
 ├──────────────────────────────────────────────────────────────┤
-│ Visitors:        5,234    │  Leads Generated:     1,832     │
+│ Visitors:        5,234    │  Leads Generated:     2,366     │
 │ Start Rate:      45.2%    │  Lead Quality Score:  7.4/10    │
 │ Completion Rate: 77.4%    │  CTA Click Rate:      23.1%     │
 │ Lead Cost:       $2.47    │  Pipeline Generated:  $127,500  │

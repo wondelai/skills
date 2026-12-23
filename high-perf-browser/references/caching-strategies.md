@@ -65,7 +65,7 @@ The browser caches the document but revalidates on every request. Combined with 
 ```
 Cache-Control: max-age=0, stale-while-revalidate=60
 ```
-Always revalidate, but if the origin is slow, serve the cached response and update in the background.
+For 60 seconds after the response, the cached copy is served at once and refreshed in the background, so a user can see data up to 60 seconds old. After that the browser waits for the network. Use `no-cache` when every read must be current.
 
 **Sensitive content:**
 ```
@@ -191,11 +191,16 @@ Try the network; fall back to cache if offline:
 
 ```javascript
 self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET') return;  // cache.put rejects other methods
   event.respondWith(
     fetch(event.request)
       .then(response => {
-        const clone = response.clone();
-        caches.open('dynamic').then(cache => cache.put(event.request, clone));
+        if (response.ok) {  // do not cache error pages
+          const clone = response.clone();
+          event.waitUntil(
+            caches.open('dynamic').then(cache => cache.put(event.request, clone))
+          );
+        }
         return response;
       })
       .catch(() => caches.match(event.request))
@@ -211,13 +216,20 @@ Serve from cache immediately; update cache in the background:
 
 ```javascript
 self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET') return;
   event.respondWith(
     caches.match(event.request).then(cached => {
       const fetchPromise = fetch(event.request).then(response => {
-        const clone = response.clone();
-        caches.open('dynamic').then(cache => cache.put(event.request, clone));
+        if (response.ok) {
+          const clone = response.clone();
+          event.waitUntil(
+            caches.open('dynamic').then(cache => cache.put(event.request, clone))
+          );
+        }
         return response;
       });
+      // Keep the worker alive for the background refresh; ignore it when offline
+      event.waitUntil(fetchPromise.catch(() => {}));
       return cached || fetchPromise;
     })
   );
@@ -257,7 +269,7 @@ self.addEventListener('activate', event => {
     caches.keys().then(keys =>
       Promise.all(
         keys
-          .filter(key => key !== CACHE_NAME)
+          .filter(key => ![CACHE_NAME, 'dynamic'].includes(key))
           .map(key => caches.delete(key))
       )
     )

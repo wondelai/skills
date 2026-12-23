@@ -192,7 +192,7 @@ The biggest reason teams stop doing weekly interviews is that recruitment is pai
 
 ### The Ideal Recruitment System
 
-1. **Trigger:** An in-app message appears to users who match your target criteria (e.g., users in their first week, users who haven't used feature X, users who recently churned)
+1. **Trigger:** An in-app message appears to users who match your target criteria (e.g., users in their first week, users who haven't used feature X). Reach churned users by email: they no longer open the app
 2. **Opt-in:** The message says: "Help us make [product] better for you. Chat for 20-30 minutes and receive [incentive]."
 3. **Scheduling:** Clicking the message opens a scheduling tool with the team's available slots
 4. **Reminder:** Automatic email reminder 24 hours and 1 hour before the session

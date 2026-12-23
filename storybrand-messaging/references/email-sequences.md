@@ -26,7 +26,7 @@ Email isn't about broadcasting—it's about building a relationship with a poten
 
 ## The Welcome Sequence (5-Email Foundation)
 
-Triggered when someone joins your email list. This sequence is critical—50%+ of your email engagement happens here.
+Triggered when someone joins your email list. This sequence is critical: the reader has just asked to hear from you, so attention is at its peak.
 
 ### Email 1: Deliver and Welcome (Day 0)
 
@@ -113,7 +113,7 @@ This isn't magic. It's a process:
 
 [Social proof: mention credentials, clients served, media features]
 
-Tomorrow I'll share [specific tactic or next topic].
+In my next email I'll share [specific tactic or next topic].
 
 [Signature]
 ```
@@ -379,10 +379,10 @@ If [achieving outcome] is a priority for you, now's the time.
 
 | Segment | Email Strategy |
 |---------|----------------|
-| Opened but didn't click | Send reminder with different angle |
+| No click on the last email | Send reminder with different angle |
 | Clicked but didn't buy | Send case study, address objections |
 | Bought product A | Cross-sell product B |
-| Inactive 30+ days | Re-engagement campaign |
+| No click, reply, or purchase in 60+ days | Re-engagement campaign |
 | High engagement | VIP offers, early access |
 
 ### Segment by Source
@@ -398,7 +398,7 @@ If [achieving outcome] is a priority for you, now's the time.
 
 ## Re-Engagement Sequence
 
-For subscribers who haven't opened in 60+ days.
+For subscribers with no click, reply, or purchase in 60+ days. Don't trigger on opens: Apple Mail Privacy Protection preloads tracking pixels, so an "open" may not be a person and a non-open proves little.
 
 ### Email 1: "Miss You" (Day 0)
 
@@ -407,7 +407,7 @@ Subject: Did I do something wrong?
 
 Hi [Name],
 
-I noticed you haven't opened my emails lately.
+I haven't heard from you in a while.
 
 I get it—inbox overwhelm is real.
 
@@ -469,7 +469,7 @@ Thanks for being part of this community.
 
 | Metric | Benchmark | What It Indicates |
 |--------|-----------|-------------------|
-| Open rate | 20-30% | Subject line + sender trust |
+| Open rate | Your own trend only (inflated by Apple Mail Privacy Protection) | Subject line + sender trust |
 | Click rate | 2-5% | Content relevance + CTA strength |
 | Unsubscribe rate | <0.5% | Content/frequency mismatch |
 | Reply rate | 1-3% | Engagement depth |
@@ -480,4 +480,4 @@ Thanks for being part of this community.
 - Open rate declining: Subject lines or sender fatigue
 - Clicks but no conversions: Misaligned offer or landing page problem
 - High unsubscribes after specific email: Content missed the mark
-- Low opens after signup: Welcome sequence needs work
+- Low clicks after signup: Welcome sequence needs work

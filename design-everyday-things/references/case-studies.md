@@ -72,7 +72,7 @@ The system image fails because traditional thermostats show only the target numb
 - Show current temperature AND target temperature side by side.
 - Show "Heating to 72..." with an animated indicator.
 - Show estimated time to reach target: "~15 minutes."
-- Nest smart thermostats (like Nest) show all of this and learned the pattern early.
+- Smart thermostats such as Nest show the current temperature, the target, and the estimated time.
 
 ### Lesson
 
@@ -136,7 +136,7 @@ Commercial aircraft autopilot and flight management systems.
 
 ### Design Problem
 
-Pilots perform the correct action for the wrong mode, or fail to notice a mode change, leading to altitude deviations, speed errors, or in extreme cases, accidents. The 1994 Nagoya A300 crash and the 2009 Air France 447 disaster both involved mode confusion.
+Pilots perform the correct action for the wrong mode, or fail to notice a mode change, leading to altitude deviations, speed errors, or in extreme cases, accidents. In the 1992 Air Inter 148 crash, investigators judged it likely that a descent value meant for flight-path-angle mode was entered in vertical-speed mode; the 1994 Nagoya A300 crash followed an unintended go-around mode.
 
 ### Principles Violated
 

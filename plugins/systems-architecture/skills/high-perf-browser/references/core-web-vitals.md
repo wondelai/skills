@@ -59,11 +59,11 @@ Fixes:
 
 Fixes:
 ```html
-<!-- Preload the LCP image -->
-<link rel="preload" href="/hero.webp" as="image" fetchpriority="high">
-
-<!-- Or use fetchpriority directly -->
+<!-- Best: an <img> in the initial HTML, which the preload scanner finds by itself -->
 <img src="/hero.webp" fetchpriority="high" alt="Hero" width="1200" height="600">
+
+<!-- Preload only when the image is referenced from CSS or JavaScript -->
+<link rel="preload" href="/hero.webp" as="image" fetchpriority="high">
 ```
 
 **Render-blocking resources:** CSS and synchronous JavaScript delay rendering.
@@ -93,7 +93,7 @@ Fixes:
 
 - [ ] TTFB under 800ms
 - [ ] LCP resource discoverable in HTML source (not CSS or JS)
-- [ ] LCP resource preloaded with `fetchpriority="high"`
+- [ ] LCP image has `fetchpriority="high"`; preloaded only if CSS or JS references it
 - [ ] No render-blocking resources before LCP
 - [ ] LCP image optimized (format, compression, responsive)
 - [ ] LCP image served from CDN
@@ -128,16 +128,17 @@ async function processAllItems(items) {
   for (const item of items) {
     heavyOperation(item);
     // Yield to let the browser handle pending interactions
-    await scheduler.yield();
+    await yieldToMain();
   }
 }
 ```
 
-If `scheduler.yield()` is not available, use a polyfill pattern:
+Safari has no `scheduler.yield()`, and an unguarded call throws there. Use a helper with a fallback:
 
 ```javascript
 function yieldToMain() {
-  return new Promise(resolve => setTimeout(resolve, 0));
+  return globalThis.scheduler?.yield?.()
+    ?? new Promise(resolve => setTimeout(resolve, 0));
 }
 
 async function processAllItems(items) {
@@ -152,7 +153,9 @@ async function processAllItems(items) {
 
 ```javascript
 // Use requestIdleCallback for work that does not need to happen immediately
-requestIdleCallback(() => {
+// (not Baseline, so fall back to setTimeout)
+const whenIdle = window.requestIdleCallback ?? (cb => setTimeout(cb, 1));
+whenIdle(() => {
   analytics.track('page_view');
   prefetchNextPage();
 });
@@ -167,13 +170,16 @@ button.addEventListener('click', () => {
   updateDOM(result);                       // 50ms
 });
 
-// GOOD: Show immediate feedback, defer heavy work
+// GOOD: Paint the feedback first, then run the heavy work in a later task.
+// requestAnimationFrame alone runs before the next paint, so it would still delay it.
 button.addEventListener('click', () => {
   showLoadingState();                      // 5ms - immediate feedback
   requestAnimationFrame(() => {
-    const result = expensiveCalculation();
-    updateDOM(result);
-    hideLoadingState();
+    setTimeout(() => {
+      const result = expensiveCalculation();
+      updateDOM(result);
+      hideLoadingState();
+    }, 0);
   });
 });
 ```
@@ -258,7 +264,7 @@ CLS measures how much visible content shifts unexpectedly during the page lifecy
 @font-face {
   font-family: 'Custom Font';
   src: url('font.woff2') format('woff2');
-  font-display: optional;  /* Uses font only if already cached */
+  font-display: optional;  /* Uses the font only if it loads within ~100ms; never swaps later */
 }
 ```
 
@@ -269,11 +275,19 @@ Alternatively, use `font-display: swap` with font metric overrides to match fall
   font-family: 'Custom Font';
   src: url('font.woff2') format('woff2');
   font-display: swap;
+}
+
+/* The overrides go on a local fallback, tuned to the web font's metrics */
+@font-face {
+  font-family: 'Custom Font Fallback';
+  src: local('Arial');
   size-adjust: 105%;
   ascent-override: 95%;
   descent-override: 22%;
   line-gap-override: 0%;
 }
+
+body { font-family: 'Custom Font', 'Custom Font Fallback', sans-serif; }
 ```
 
 **Insert dynamic content below the viewport or with explicit reservations:**
@@ -433,11 +447,11 @@ Implement the fix, measure in lab, deploy, and verify with field data (allow 28 
 | Optimization | LCP | INP | CLS | Effort |
 |-------------|-----|-----|-----|--------|
 | Add CDN | High | -- | -- | Low |
-| Preload LCP resource | High | -- | -- | Low |
+| Make the LCP image discoverable in the HTML (preload if CSS or JS sets it) | High | -- | -- | Low |
 | Inline critical CSS | High | -- | -- | Medium |
 | Code-split JavaScript | Medium | High | -- | Medium |
 | Set image dimensions | -- | -- | High | Low |
-| Use `font-display: swap` | -- | -- | Medium | Low |
+| Use `font-display: optional`, or `swap` with metric overrides | -- | -- | Medium | Low |
 | Defer third-party scripts | Medium | High | Medium | Low |
 | Implement streaming SSR | High | Medium | -- | High |
 | Break up long tasks | -- | High | -- | Medium |

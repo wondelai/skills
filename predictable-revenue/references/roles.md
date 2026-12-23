@@ -52,7 +52,7 @@ Specialization fixes both problems by giving each function to a dedicated role.
 | Metric | Target | Cadence |
 |--------|--------|---------|
 | Emails sent per day | 50-100 | Daily |
-| Response rate | 9-15% | Weekly |
+| Response rate | 7-12% | Weekly |
 | Qualified meetings booked per week | 3-5 | Weekly |
 | Qualified opportunities per month | 10-20 | Monthly |
 | Pipeline value generated per month | Company-specific | Monthly |
@@ -218,45 +218,27 @@ SDR (6-18 months)
 4. "You have 3x pipeline coverage but your win rate is 15%. What do you do?" (Tests analytical thinking.)
 5. "Tell me about a deal you lost. What happened, and what would you do differently?" (Tests self-awareness.)
 
-## Compensation Benchmarks
+## Compensation Structure
 
-### SDR Compensation
+Pay levels change every year and differ by city, stage, and deal size, so take base and on-target earnings (OTE) from a dated salary survey for the user's market, and name the survey and its year. The split between base and variable pay is more stable:
 
-| Level | Base Salary | Variable (OTE) | Total OTE | Split |
-|-------|------------|-----------------|-----------|-------|
-| SDR (entry) | $45K-$55K | $20K-$30K | $65K-$85K | 65/35 |
-| SDR (experienced) | $55K-$65K | $25K-$35K | $80K-$100K | 65/35 |
-| Senior SDR | $60K-$75K | $30K-$40K | $90K-$115K | 60/40 |
-| SDR Manager | $80K-$100K | $30K-$50K | $110K-$150K | 65/35 |
-
-### AE Compensation
-
-| Level | Base Salary | Variable (OTE) | Total OTE | Split |
-|-------|------------|-----------------|-----------|-------|
-| AE (mid-market) | $70K-$90K | $70K-$90K | $140K-$180K | 50/50 |
-| AE (enterprise) | $100K-$130K | $100K-$130K | $200K-$260K | 50/50 |
-| Senior AE | $120K-$150K | $120K-$150K | $240K-$300K | 50/50 |
-
-### CSM Compensation
-
-| Level | Base Salary | Variable (OTE) | Total OTE | Split |
-|-------|------------|-----------------|-----------|-------|
-| CSM | $65K-$85K | $15K-$25K | $80K-$110K | 75/25 |
-| Senior CSM | $85K-$110K | $20K-$35K | $105K-$145K | 75/25 |
-| CSM Manager | $100K-$130K | $25K-$45K | $125K-$175K | 75/25 |
-
-Note: These are US-based benchmarks. Adjust for geography, company stage, and market conditions.
+| Role | Base / variable split of OTE | Variable pay tied to |
+|------|------------------------------|----------------------|
+| SDR, SDR Manager | 65/35 | Qualified opportunities accepted by AEs |
+| Senior SDR | 60/40 | Qualified opportunities accepted by AEs |
+| AE | 50/50 | Closed revenue |
+| CSM, CSM Manager | 75/25 | Renewals and expansion |
 
 ## Team Sizing: SDR-to-AE Ratios
 
 ### General Guidelines
 
-| Deal Size | Recommended SDR:AE Ratio | Rationale |
+| Deal Size | AEs Fed by One SDR | Rationale |
 |-----------|--------------------------|-----------|
-| < $10K ACV | 3:1 | High volume, AEs need lots of pipeline |
-| $10K-$50K ACV | 2:1 | Balanced volume and deal complexity |
-| $50K-$200K ACV | 1:1 or 2:1 | Larger deals need more AE attention |
-| > $200K ACV | 1:1 | Strategic selling, fewer but larger deals |
+| < $10K ACV | 3 | Quick to qualify, so one SDR books for several AEs |
+| $10K-$50K ACV | 2 | Balanced volume and deal complexity |
+| $50K-$200K ACV | 1-2 | More research and more contacts per account |
+| > $200K ACV | 1 | Account-based work in an SDR-AE pod |
 
 ### When to Hire Your Next SDR
 

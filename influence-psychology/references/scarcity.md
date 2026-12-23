@@ -30,7 +30,7 @@ This reference covers the five types of scarcity, the ethical line between persu
 | Registration deadlines | "Registration closes January 31" | Event has legitimate planning needs |
 | Flash sales | "24-hour sale" | Genuinely limited to stated window |
 
-**Key psychology**: Time scarcity is generally more powerful than quantity scarcity because deadlines are absolute. You can sometimes find more stock, but you can't find more time.
+**Key psychology**: Deadlines are absolute, but time limits are not stronger than quantity limits. In Aggarwal, Jun, and Huh's 2011 experiments limited quantity beat limited time; a 2023 meta-analysis (Ladeira et al.) found no significant difference. Use whichever constraint is real.
 
 ### 3. Access Scarcity
 
@@ -200,7 +200,7 @@ For any scarcity tactic, ask these questions in order:
 - **Scarcity signal**: "We can't serve everyone" implies high demand
 - **Commitment device**: Joining a waitlist is a micro-commitment
 - **Social proof**: Waitlist count shows others want it too
-- **Anticipation**: Waiting increases desire (the "Zeigarnik effect")
+- **Anticipation**: Looking forward to something can make it feel more valuable
 
 ### Waitlist Design Elements
 
@@ -261,7 +261,7 @@ Fake scarcity tactics are increasingly regulated:
 
 - **FTC (US)**: Can fine companies for deceptive advertising practices
 - **CMA (UK)**: Has cracked down on fake urgency on travel sites
-- **EU Consumer Rights Directive**: Requires that announced price reductions be genuine
+- **EU Price Indication Directive (Article 6a)**: An announced discount must be measured against the lowest price of at least the previous 30 days
 - **California Consumer Protection**: Specifically targets "drip pricing" and fake deadlines
 - **Dark Patterns legislation**: Growing movement to outlaw manipulative design patterns
 
@@ -282,7 +282,7 @@ Fake scarcity tactics are increasingly regulated:
 
 1. Scarcity is one of the most powerful influence principles and one of the most abused
 2. The ethical line is clear: real scarcity communicated accurately is ethical; fake scarcity is manipulation
-3. Time scarcity is generally stronger than quantity scarcity; access scarcity taps into identity
+3. Neither time nor quantity scarcity is reliably stronger, so use the one that is true; access scarcity taps into identity
 4. Always follow through when deadlines pass or stock depletes; breaking your own scarcity destroys trust
 5. Countdown timers are ethical when they count down to a real event and unethical when they reset or fabricate
 6. Waitlists combine scarcity, commitment, and social proof into a single powerful mechanism

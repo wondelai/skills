@@ -112,7 +112,7 @@ Modes are temporary by design. The canonical evolution patterns:
 
 **Facilitating → nothing.** The enabling engagement ends and the teams stop interacting, by design. Trigger: exit criteria met. (If the relationship instead morphs into "just keep helping", return to the playbook's hard rules.)
 
-**Collaboration as adoption accelerant.** When a platform ships a major new capability, briefly collaborating with the first one or two consuming teams beats documentation alone — the platform team learns where the friction is, and the early consumers become references for the rest.
+**Collaboration as adoption accelerant.** When a platform ships a major new capability, briefly collaborating with the first consuming team, then the next one, beats documentation alone — the platform team learns where the friction is, and the early consumers become references for the rest.
 
 **Triggers to switch, summarized:**
 

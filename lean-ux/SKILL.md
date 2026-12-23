@@ -1,10 +1,10 @@
 ---
 name: lean-ux
-description: 'Apply lean thinking to UX: hypothesis-driven design, collaborative sketching, and rapid experiments instead of heavy deliverables. Use when the user mentions "Lean UX", "design hypothesis", "outcome over output", "design studio method", "assumption mapping", "lightweight research", "too much design documentation", or "get the team designing together". Also trigger when reducing design-documentation overhead, getting cross-functional teams to co-design, or running fast usability experiments. Covers hypothesis statements, MVPs for UX, and cross-functional collaboration. For Build-Measure-Learn, see lean-startup. For usability audits, see ux-heuristics.'
+description: 'Turn a design idea into a testable bet and the cheapest experiment to settle it. Use when a team argues about designs without evidence, writes specs nobody reads, wants to sketch together, or must fit user research into sprints. To test a business idea or scope an MVP, see lean-startup.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Lean UX Framework
@@ -19,11 +19,12 @@ A practice-driven approach to UX that replaces heavy deliverables with rapid exp
 
 ## Scoring
 
-**Goal: 10/10.** Score a UX process, design plan, or team workflow by the eight-row Quick Diagnostic below: award ~1.25 points per row answered "yes" (8 yeses = 10). Bands:
+**Goal: 10/10.** Score a UX process, design plan, or team workflow by the eight-row Quick Diagnostic below: award 1.25 points per row answered "yes" (8 yeses = 10) and round to a whole number. Bands:
 
 - **9-10** — assumptions declared, hypotheses with pre-committed success criteria, lowest-fidelity experiments, whole-team design, weekly research, outcome (not output) metrics, dual-track agile, and a recently invalidated hypothesis on the books.
+- **7-8** — experiments run regularly with pre-committed criteria, two rows missing.
 - **5-6** — hypotheses exist but criteria are vague or fidelity is over-invested; design and research still partly siloed.
-- **<=3** — heavy deliverables, untested assumptions, output-counting, no experiment log.
+- **<=4** — heavy deliverables, untested assumptions, output-counting, no experiment log.
 
 Always state the current score, the diagnostic rows that failed, and the specific fix for each.
 
@@ -60,8 +61,8 @@ See [references/hypothesis-canvas.md](references/hypothesis-canvas.md) when runn
 **Why it works:** Hypotheses force precision—instead of "make onboarding better," the team commits to a prediction that can be proven or disproven, which prevents scope creep and makes the learn step unambiguous.
 
 **Key insights:**
-- Standard format: "We believe [outcome] will happen if [persona] achieves [action] with [feature]"
-- Every hypothesis specifies persona, action, outcome, and measurable signal
+- Standard format: "We believe [outcome] will happen if [persona] attains [benefit] with [feature]"
+- Every hypothesis specifies persona, benefit, outcome, and measurable signal
 - Sub-hypotheses break a large bet into independently testable parts
 - Agree on what "validated" and "invalidated" look like before running the experiment
 
@@ -70,7 +71,7 @@ See [references/hypothesis-canvas.md](references/hypothesis-canvas.md) when runn
 | Context | Application | Example |
 |---------|-------------|---------|
 | **Feature design** | Write hypothesis before wireframing | "We believe trial-to-paid conversion will rise 10% if new users complete a guided setup wizard" |
-| **A/B tests** | Formalize test rationale | "We believe click-through will rise 15% if we move the CTA above the fold" |
+| **A/B tests** | Formalize test rationale | "We believe click-through will rise 15% if first-time visitors see the CTA above the fold" |
 | **Sprint planning** | Attach hypothesis to each story | Story: "filter by date." Hypothesis: "task completion time drops 30%" |
 
 **Ethical boundary:** Never cherry-pick metrics after the fact to declare a hypothesis validated—pre-commit to success criteria.
@@ -84,7 +85,7 @@ See [references/outcome-metrics.md](references/outcome-metrics.md) when picking 
 **Why it works:** A paper prototype tested with five users in a hallway can invalidate a hypothesis that would otherwise consume a full engineering sprint; matching experiment fidelity to assumption risk maximizes learning per unit of effort.
 
 **Key insights:**
-- Experiments range from low fidelity (paper prototypes, concierge tests) to high fidelity (coded A/B tests, Wizard of Oz)
+- Experiments range from low fidelity (paper prototypes, clickable mockups) to high fidelity (concierge, Wizard of Oz, coded A/B tests)
 - Choose the lowest-fidelity experiment that can answer the question
 - A good experiment has a clear hypothesis, defined audience, measurable signal, and time box
 - Proto-personas can stand in for full research when speed matters, but must be validated later
@@ -151,12 +152,12 @@ See [references/collaborative-design.md](references/collaborative-design.md) whe
 
 ### 6. Integration with Agile
 
-**Core concept:** Lean UX works inside Agile via dual-track development: discovery (learning what to build) and delivery (building it) run in parallel.
+**Core concept:** Lean UX works inside Agile via dual-track development: one team with one backlog does discovery (learning what to build) and delivery (building it) in the same iteration.
 
-**Why it works:** Design work doesn't fit neatly into a delivery sprint; running discovery one sprint ahead means validated designs are ready when the delivery sprint begins, instead of design forever catching up.
+**Why it works:** Design work doesn't fit neatly into a delivery sprint; when the same people learn and build side by side, evidence changes the plan within days and nothing is lost in a handoff.
 
 **Key insights:**
-- The discovery track (research + design) feeds the delivery track (engineering + QA), staggered one sprint ahead
+- Designers, engineers, and PM share both kinds of work. Design working a sprint ahead ("staggered sprints") is a transition step, or a fallback where you cannot release often; it turns into a mini-waterfall once the sides talk by handoff
 - User stories gain a hypothesis and success metric alongside acceptance criteria
 - "Definition of Done" for UX includes validated learning, not just shipped pixels
 - Backlog items from invalidated hypotheses are removed, not deferred
@@ -171,7 +172,7 @@ See [references/collaborative-design.md](references/collaborative-design.md) whe
 
 **Ethical boundary:** Never use Lean UX as an excuse to skip accessibility, security, or compliance—these are non-negotiable quality standards, not assumptions to test.
 
-See [references/agile-integration.md](references/agile-integration.md) when fitting discovery into a delivery cadence — the staggered dual-track sprint mechanics, how stories carry a hypothesis, and a UX Definition of Done.
+See [references/agile-integration.md](references/agile-integration.md) when fitting discovery into a delivery cadence — the one-team dual-track mechanics, how stories carry a hypothesis, and a UX Definition of Done.
 
 See [references/case-studies.md](references/case-studies.md) when you want a worked end-to-end example to model an engagement on — four composite scenarios (enterprise, startup, agency, internal tools) showing assumptions, experiments, and before/after outcome metrics.
 
@@ -200,7 +201,7 @@ Audit any UX process or design plan:
 | Does the whole team participate in design? | Handoff waste and misalignment | Schedule a Design Studio session |
 | Is research happening every sprint? | Feedback loop too slow | Establish a weekly testing cadence |
 | Are you tracking outcomes, not just outputs? | Shipping without learning | Define behavior-change metrics per feature |
-| Does UX work feed into Agile smoothly? | Design bottleneck or sprint-zero trap | Implement dual-track agile with staggered sprints |
+| Does UX work feed into Agile smoothly? | Design bottleneck or sprint-zero trap | Put discovery and delivery work in one backlog, done by one team in the same sprint |
 | Can you point to a recently invalidated hypothesis? | Not learning; confirmation bias | Review the experiment log and celebrate a pivot |
 
 ## Further Reading
@@ -212,4 +213,4 @@ For the complete methodology, research, and case studies:
 
 ## About the Authors
 
-**Jeff Gothelf** is an organizational designer, coach, and author who spent over 15 years leading UX teams at companies including TheLadders and Neo Innovation; watching teams waste months on unvalidated deliverables led him to create Lean UX. **Josh Seiden** is a designer and product strategist with 25+ years of experience who co-founded the interaction design practice at Cooper and was Managing Director at Neo Innovation. Together they co-authored *Lean UX* and *Sense and Respond*.
+**Jeff Gothelf** is an organizational designer, coach, and author who spent over 15 years leading UX teams at companies including TheLadders and Neo Innovation; watching teams waste months on unvalidated deliverables led him to create Lean UX. **Josh Seiden** is a designer and product strategist who led design work at Cooper and was a founder and principal at Neo Innovation. Together they co-authored *Lean UX* and *Sense and Respond*.

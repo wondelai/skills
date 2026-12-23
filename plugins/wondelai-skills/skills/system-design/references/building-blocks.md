@@ -129,7 +129,7 @@ Caching can exist at every layer of the stack:
 | **CDN** | Static assets, pre-rendered pages | CloudFront, Cloudflare, Akamai | 5-50 ms |
 | **Web server** | Full page responses | Nginx cache, Varnish | 1-5 ms |
 | **Application** | Computed results, DB query results | Redis, Memcached | 1-5 ms |
-| **Database** | Query plans, buffer pool | Built-in query cache | Varies |
+| **Database** | Query plans, buffer pool | Built-in buffer pool and plan cache (MySQL 8.0 removed its query cache) | Varies |
 
 ### Cache Strategies
 
@@ -242,7 +242,7 @@ Solution: map each physical server to multiple virtual nodes on the ring.
 
 | Use Case | Why Consistent Hashing |
 |----------|----------------------|
-| **Distributed cache (Memcached, Redis cluster)** | Add/remove nodes without invalidating most cached data |
+| **Distributed cache (Memcached clients)** | Add/remove nodes without invalidating most cached data. Redis Cluster does not use a ring: it maps keys to 16,384 fixed hash slots and moves slots between nodes |
 | **Database sharding** | Rebalance with minimal data movement |
 | **CDN routing** | Route requests to nearest/appropriate edge server |
 | **Load balancing** | Sticky sessions without storing session maps |

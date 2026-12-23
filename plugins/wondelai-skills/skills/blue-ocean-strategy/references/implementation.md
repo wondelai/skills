@@ -87,7 +87,7 @@ In every organization, there are people, activities, and factors that exercise d
 
 | Tactic | How It Works | Example |
 |--------|-------------|---------|
-| **Ride-along** | Have leaders experience the customer's pain directly | Police Commissioner Bill Bratton made senior NYPD officers ride the subway to experience crime firsthand |
+| **Ride-along** | Have leaders experience the customer's pain directly | As head of the New York City Transit Police, Bill Bratton made his senior officers ride the subway to see what riders faced |
 | **Customer immersion** | Bring decision-makers face-to-face with unhappy customers or non-customers | Have executives staff the support line for a day |
 | **Competitive exposure** | Show leaders the competitor or alternative that is winning | Visit a competitor's store, use their product, interview their customers |
 | **Data made visceral** | Transform abstract metrics into tangible experiences | Instead of "30% churn rate," introduce leaders to 30 customers who left and let them explain why |

@@ -1,10 +1,10 @@
 ---
 name: grow-app
-description: 'Guided journey from an app people sign up for and then quietly abandon to a sealed retention engine with a habit loop, an activated first run, and one metric the whole team trusts. Orchestrates eight skills phase by phase - hooked-ux, improve-retention, continuous-discovery, lean-ux, inspired-product, lean-analytics, microinteractions, drive-motivation - asking the user questions at every decision point and recording results in the project docs/ folder (PRODUCT.md, METRICS.md, GROW-APP-PLAN.md) so the journey resumes across sessions. Use when the user wants to lift activation and retention, design a habit loop, fix a leaky onboarding funnel, or says ''users sign up then disappear''. Do not use to fix broken UX or performance that no engagement mechanic can paper over - run improve-app first; if there is no app yet, use create-app. For one framework in isolation, invoke that skill directly.'
+description: 'Get app users to come back, step by step: fix activation, build habits and track retention. Use for ''users sign up then disappear'', low day-7 or day-30 retention, flat daily use, or people not returning after onboarding. App feels clumsy or confusing to use: improve-app.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.2"
+  version: "1.1.0"
 ---
 
 # Grow an App
@@ -39,14 +39,14 @@ Phases 1-2 seal the loop and the funnel; 3-5 steer with evidence; 6 is the instr
 5. **In-phase decisions.** Ask every question under "Decide with the user" — with concrete options and your recommendation. Record the choice in the tracker's Key Decisions. A decision made silently is a defect.
 6. **Phase exit.** Present the draft artifact content for sign-off before writing. On approval: write or extend the docs/ files, update the tracker (status, Key Decisions, Next Actions). Done when the files are written and the phase row shows `done`.
 7. **Artifact discipline.** Read before writing; create a file only if missing, otherwise extend — add or update your sections, preserve everyone else's. Files are UPPERCASE in `docs/`. Every recommendation lands as a checkbox or a table row with owner and priority. See [references/artifact-templates.md](references/artifact-templates.md) when creating a docs/ file for the first time — create it from the full skeleton (all section headings), then fill the sections your phase names.
-8. **Retention before acquisition.** Acquisition-oriented phases — the optional cold-start-problem, contagious, and crossing-the-chasm, plus any paid-growth work — stay locked while activation and retention sit below the bar set at intake; unlock them only once the cohort curve clears that bar. Every habit loop and reward must pass the Manipulation Matrix: build only what the maker would use and honestly believes materially improves users. When a tactic needs manufactured anxiety or loss aversion, replace it with one built on real value.
+8. **Retention before acquisition.** Acquisition-oriented phases — the optional cold-start-problem, contagious, and crossing-the-chasm, plus any paid-growth work — stay locked while activation and retention sit below the bar set in Phase 6; unlock them only once the cohort curve clears that bar. Every habit loop and reward must pass the Manipulation Matrix: build only what the maker would use and honestly believes materially improves users. When a tactic needs manufactured anxiety or loss aversion, replace it with one built on real value.
 
 ## Intake
 
 Run only on first start (no tracker). Ask:
 
 1. What does the app do, and what core action does a retained user repeat? (defines the Hook loop and the OMTM)
-2. What are the current retention numbers — day-1/7/30 or week-4 cohorts? (sets the Rule 8 acquisition bar; feeds lean-analytics)
+2. What are the current retention numbers — day-1/7/30 or week-4 cohorts? (the baseline from which Phase 6 sets the Rule 8 acquisition bar)
 3. Where does the activation funnel leak, and what is the first-run flow? (gates improve-retention)
 4. Solo/small team or a full product trio (PM, designer, engineer)? (scales continuous-discovery and inspired-product)
 5. Is the app a network/marketplace product, and do engaged users fail to convert to revenue? (flags optional cold-start-problem / monetizing-innovation)
@@ -132,7 +132,7 @@ Done when `docs/GROW-APP-PLAN.md` exists with every phase statused and the user 
 
 **Purpose:** Move the team from feature factory to outcome ownership — problems to solve, not features to ship.
 
-**Brief (fallback):** Empowered teams get problems, not backlogs, and answer for outcomes. Dual-track: discovery (what's worth building — addressing value, usability, feasibility, viability) runs continuously alongside delivery. Expect 10-20 discovery iterations per shipped feature. Give the team a product vision and an outcome-based roadmap so it can decide autonomously.
+**Brief (fallback):** Empowered teams get problems, not backlogs, and answer for outcomes. Dual-track: discovery (what's worth building — addressing value, usability, feasibility, viability) runs continuously alongside delivery. Strong teams run 10-20 discovery iterations a week. Give the team a product vision and an outcome-based roadmap so it can decide autonomously.
 
 **Invoke:** Use the `inspired-product` skill with the top three backlog requests and the current roadmap. Ask for an opportunity assessment of each (objective, target user, problem, success measure, alternatives) and a one-paragraph vision plus a quarter of outcome-based roadmap items.
 
@@ -224,9 +224,9 @@ Optional phases follow the same operating rules — load and use each listed ski
 - [ ] PRODUCT.md holds a Hook loop with the weakest phase fixed, an activation Starter Step, a living Opportunity Solution Tree, and an AMP-clean engagement design.
 - [ ] METRICS.md names the Stickiness-stage OMTM plus a counter-metric with a line in the sand (target, date, miss response).
 - [ ] At least one lean-ux experiment has resolved with a recorded verdict, and invalidated ideas are out of the backlog.
-- [ ] The retention bar set at intake is met — or the remaining gap is quantified — before any acquisition phase runs.
+- [ ] The retention bar set in Phase 6 is met — or the remaining gap is quantified — before any acquisition phase runs.
 
-Close the tracker: every phase `done` or `skipped`, with Next Actions carried into PRODUCT.md, METRICS.md, and EXPERIMENTS.md. Then route forward:
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, with Next Actions carried into PRODUCT.md, METRICS.md, and EXPERIMENTS.md. Then route forward:
 
 - When engagement mechanics cannot fix a product held back by broken UX or performance, continue with the `improve-app` skill.
 - When the app is sticking and the business around it must keep pace — revenue, channels, operations — continue with the `grow-business` skill.

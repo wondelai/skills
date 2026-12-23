@@ -107,11 +107,11 @@ List all alternatives buyers consider (not just direct competitors):
 
 | Alternative | Type | Price Range | Volume of Buyers |
 |-------------|------|-------------|-----------------|
-| | Same form, different industry | | |
+| | Same form | | |
 | | Different form, same function | | |
 | | Different form, different function, same objective | | |
 
-**Same form, different industry:** Products that look like yours but come from a different industry category. Example: For a digital learning platform, this includes physical textbooks and in-person courses.
+**Same form:** Products that look like yours and do the same job. Example: For a digital learning platform, this includes other online course platforms.
 
 **Different form, same function:** Products that serve the same function in a different way. Example: For a project management tool, this includes spreadsheets and email.
 
@@ -124,7 +124,7 @@ Once you have mapped the corridor, choose where to price based on two factors:
 | Factor | Higher Price Within Corridor | Lower Price Within Corridor |
 |--------|-----------------------------|-----------------------------|
 | **Legal protection** | Strong IP/patent protection | Weak protection, easy to copy |
-| **Network effects** | Strong network effects | No network effects |
+| **Network effects and scale economies** | Weak: each new buyer adds little value and saves little cost | Strong: volume makes the offer better or much cheaper to deliver, so win the mass first |
 | **Resource barrier** | Expensive to replicate (exclusive partnerships, infrastructure) | Low barrier to replication |
 | **Switching costs** | High switching costs once adopted | Easy to switch away |
 
@@ -213,6 +213,7 @@ Desired Profit Margin:              ___________%
 Target Cost:                        $___________
 
 Cost Breakdown:
+  Current industry unit cost:         $___________
   Cost saved from Eliminate actions: $___________
   Cost saved from Reduce actions:    $___________
   Cost added from Raise actions:     $___________
@@ -223,7 +224,7 @@ Cost Breakdown:
   Pricing model adjustment:          $___________
 
 Achievable Cost:                     $___________
-Gap (Target - Achievable):           $___________
+Gap (Achievable - Target):           $___________
 
 If gap > 0: Revisit ERRC or pricing model
 If gap <= 0: Proceed to Gate 4

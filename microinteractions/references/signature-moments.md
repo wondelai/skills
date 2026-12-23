@@ -1,6 +1,6 @@
 # Signature Moments in Microinteractions
 
-A signature moment is a microinteraction so distinctive, so perfectly crafted, that it becomes inseparable from the product's identity. When someone describes Slack to a friend, they might mention the loading messages. When they think of the iPhone, they think of slide-to-unlock. When they use Stripe, they remember the animated checkmark on payment success. These are not features -- they are feelings, encoded in tiny interactive moments.
+A signature moment is a microinteraction so distinctive, so perfectly crafted, that it becomes inseparable from the product's identity. When someone describes Slack to a friend, they might mention the loading messages. When they think of the iPhone, they think of slide-to-unlock. These are not features -- they are feelings, encoded in tiny interactive moments.
 
 ## What Makes a Moment "Signature"
 
@@ -23,7 +23,7 @@ Not every polished microinteraction is a signature moment. Signature moments hav
 |-------|-------------|---------|
 | **Functional only** | Works correctly, no distinctive personality | Standard progress bar |
 | **Polished** | Well-designed, pleasant, but generic | Smooth animation on button press |
-| **Distinctive** | Noticeably different from competitors | Stripe's animated gradient on payment processing |
+| **Distinctive** | Noticeably different from competitors | A branded gradient that animates while a payment processes |
 | **Signature** | Iconic, inseparable from product identity | Facebook Like animation, Slack loading messages |
 
 ---
@@ -61,7 +61,7 @@ Not every polished microinteraction is a signature moment. Signature moments hav
 | **Long loop** | Different message each load; users see hundreds over time | Infinite variability keeps it fresh |
 | **Utility** | Makes loading feel shorter through engagement | Perceived wait time decreases when users are reading |
 
-### Stripe Payment Success
+### Payment Success (Common Pattern)
 
 | Aspect | Design Decision | Why It Works |
 |--------|----------------|-------------|
@@ -69,7 +69,7 @@ Not every polished microinteraction is a signature moment. Signature moments hav
 | **Animation** | Animated checkmark draws itself; confetti particles | Celebratory without being excessive |
 | **Timing** | Appears after brief deliberate pause | Pause creates anticipation; arrival creates reward |
 | **Color** | Green on white with subtle gradient | Clean, trustworthy, reassuring |
-| **Brand alignment** | Professional, polished, detail-oriented | Communicates Stripe's reliability and craft |
+| **Brand alignment** | Professional, polished, detail-oriented | Communicates reliability and craft |
 
 ### GitHub 404 Page
 
@@ -92,7 +92,7 @@ Not every microinteraction can or should be a signature moment. Focus signature 
 | Location | Why It Works | Risk Level | Example |
 |----------|-------------|-----------|---------|
 | **Loading/waiting states** | Users are idle and receptive; transforms negative time | Low (does not affect core task) | Slack loading messages, branded spinners |
-| **Success confirmations** | Emotional peak after completing a task | Low (celebration after success) | Stripe checkmark, Mailchimp high-five |
+| **Success confirmations** | Emotional peak after completing a task | Low (celebration after success) | Payment checkmark, Mailchimp high-five |
 | **Onboarding first action** | First impression shapes perception | Medium (must not confuse) | Duolingo's first lesson completion animation |
 | **Empty states** | Opportunity to show personality and guide next action | Low (no data at risk) | Dropbox illustrated empty states |
 | **Primary product action** | The thing users do most often | High (must not add friction) | Twitter/X pull-to-refresh, Instagram double-tap |

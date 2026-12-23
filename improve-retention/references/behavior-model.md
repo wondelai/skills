@@ -9,22 +9,22 @@ The Fogg Behavior Model is the foundation of behavior design. Every behavior —
 All three elements must converge at the same moment for behavior to occur. If any one is missing, the behavior doesn't happen.
 
 ```
-            HIGH ┃
-                 ┃     ★ ★ ★ ★
-                 ┃   ★         ★
-                 ┃  ★            ★
-  Motivation     ┃━★━━━━━━━━━━━━━━★━━━ ← Action Line
-                 ┃                  ★
-                 ┃   ✗ ✗ ✗          ★
-                 ┃                    ★
-            LOW  ┃
-                 ┗━━━━━━━━━━━━━━━━━━━━━━
-                 HARD              EASY
-                        Ability
+     HIGH ┃ ╲
+          ┃  ╲
+          ┃   ╲        ★ Behavior happens
+          ┃    ╲         (above the Action Line)
+Motivation┃     ╲__
+          ┃        ╲___
+          ┃ ✗ Behavior ╲______
+          ┃   fails           ╲__________ ← Action Line
+     LOW  ┃
+          ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+           HARD                      EASY
+                      Ability
 ```
 
-Stars above the line: behavior happens when prompted.
-X marks below the line: behavior fails regardless of prompt.
+Above the line: behavior happens when prompted.
+Below the line: behavior fails regardless of prompt.
 
 ---
 
@@ -61,9 +61,13 @@ Behaviors you want to happen once:
 
 **Design approach:** Spike motivation (urgency, social proof) and reduce friction. One-time behaviors can tolerate higher motivation requirements because you only need the wave once.
 
-### Habitual Behaviors (Span Behaviors)
+### Behaviors for a Set Period (Span Behaviors)
 
-Behaviors you want to happen repeatedly:
+Behaviors with an end date: a 14-day trial checklist, a 30-day challenge. Motivation can carry a short span; plan the prompt for each day of a longer one.
+
+### Habitual Behaviors (Path Behaviors)
+
+Behaviors you want to happen from now on:
 - Check the dashboard daily
 - Review weekly reports
 - Use the collaboration tool
@@ -74,11 +78,11 @@ Behaviors you want to happen repeatedly:
 ### Stop Behaviors
 
 Behaviors you want to stop:
-- Churning from the product
+- Re-entering data by hand
 - Skipping onboarding steps
-- Ignoring notifications
+- Working around the product in a spreadsheet
 
-**Design approach:** Stopping a behavior requires removing the prompt, reducing motivation for the unwanted behavior, or making it harder (increasing friction on the unwanted path).
+**Design approach:** Stopping a behavior requires removing the prompt, reducing motivation for the unwanted behavior, or making it harder. Never apply this to cancelling: treat churn as a sign that the wanted behavior is failing, and keep the exit easy.
 
 ---
 
@@ -147,7 +151,7 @@ For each key behavior:
 3. **Rate Ability (1-5)** — How easy is the behavior? Which Ability Chain factor is weakest?
 4. **Rate Prompt (1-5)** — Is the prompt present, well-timed, and clear?
 5. **Action Line assessment** — Is the combined M+A above the threshold?
-6. **Fix priority** — Address the weakest element first (usually Ability)
+6. **Fix priority** — Fix in the order prompt, ability, motivation
 
 ---
 

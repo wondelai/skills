@@ -135,7 +135,6 @@ The prototype must sit in a narrow quality band. Too rough, and customers cannot
 |------|----------|---------------|----------|
 | Figma | Most common choice. Teams often already use it | Medium | High |
 | Keynote / PowerPoint | Quick click-through with linked slides | Low | Medium |
-| InVision | Uploading static screens with hotspots | Low | Medium |
 | Framer | Interactive prototypes with real components | High | Very high |
 
 ### Physical Products
@@ -232,9 +231,9 @@ While the team builds, the Interviewer writes the script for Friday. The script 
 
 | Section | Duration | Content |
 |---------|----------|---------|
-| Welcome | 2 min | Introduction, consent for recording, think-aloud instructions |
+| Welcome | 5 min | Introduction, consent for recording, think-aloud instructions |
 | Background | 5 min | Questions about the participant's current behavior and context |
-| First impression | 3 min | Show the first screen, ask "What is this? What would you do?" |
+| First impression | 5 min | Show the first screen, ask "What is this? What would you do?" |
 | Task completion | 15 min | 2-3 specific tasks to complete using the prototype |
 | Debrief | 5 min | Overall impressions, who is this for, what worked, what confused |
 

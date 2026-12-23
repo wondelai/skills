@@ -35,14 +35,15 @@ class Order(db.Model):  # Inherits from SQLAlchemy
 
 # RIGHT: Pure domain entity
 class Order:
-    def __init__(self, order_id: str, items: list[OrderItem], customer_id: str):
+    def __init__(self, order_id: str, items: list[OrderItem], customer_id: str,
+                 status: OrderStatus = OrderStatus.PENDING):
         self._id = order_id
         self._items = items
         self._customer_id = customer_id
-        self._status = OrderStatus.PENDING
+        self._status = status
 
     def calculate_total(self) -> Money:
-        subtotal = sum(item.price * item.quantity for item in self._items)
+        subtotal = sum((item.price * item.quantity for item in self._items), start=Money("0"))
         return subtotal + self._calculate_tax(subtotal)
 
     def _calculate_tax(self, subtotal: Money) -> Money:
@@ -137,8 +138,9 @@ class PlaceOrderOutput(ABC):
 
 # Interactor -- implements Input Port, uses Output Port
 class PlaceOrderInteractor(PlaceOrderInput):
-    def __init__(self, order_repo: OrderRepository, presenter: PlaceOrderOutput):
+    def __init__(self, order_repo: OrderRepository, prices: PriceCatalog, presenter: PlaceOrderOutput):
         self._order_repo = order_repo
+        self._prices = prices
         self._presenter = presenter
 
     def execute(self, request: PlaceOrderRequest) -> None:
@@ -148,7 +150,11 @@ class PlaceOrderInteractor(PlaceOrderInput):
             return
 
         order = Order.create(
-            items=[OrderItem(i.product_id, i.quantity, i.price) for i in request.items],
+            # Prices come from our catalog, never from the client
+            items=[
+                OrderItem(i.product_id, self._prices.price_of(i.product_id), i.quantity)
+                for i in request.items
+            ],
             customer_id=request.customer_id,
         )
 
@@ -156,7 +162,7 @@ class PlaceOrderInteractor(PlaceOrderInput):
 
         response = OrderResponse(
             order_id=order.id,
-            total=order.calculate_total(),
+            total=str(order.calculate_total()),
             status=order.status.value,
         )
         self._presenter.present_success(response)
@@ -187,7 +193,7 @@ class PlaceOrderInteractor:
 
         order = Order.create(...)
         self._order_repo.save(order)
-        return Success(OrderResponse(order.id, order.calculate_total()))
+        return Success(OrderResponse(order.id, str(order.calculate_total()), order.status.value))
 ```
 
 This is simpler and often sufficient. Use the full Output Port pattern when the presentation logic is complex or when you need to support multiple presentation formats from the same use case.
@@ -215,8 +221,7 @@ class PlaceOrderRequest:
 @dataclass(frozen=True)
 class OrderItemRequest:
     product_id: str
-    quantity: int
-    unit_price: str  # String to avoid floating-point; Use Case converts to Money
+    quantity: int  # No price: the Use Case looks it up, so a client cannot set it
 ```
 
 ### Response Models
@@ -234,8 +239,8 @@ class OrderResponse:
     order_id: str
     total: str  # Formatted money value
     status: str
-    estimated_delivery: str | None
-    items: list[OrderItemResponse]
+    estimated_delivery: str | None = None
+    items: list[OrderItemResponse] = field(default_factory=list)
 
 @dataclass(frozen=True)
 class OrderItemResponse:
@@ -284,20 +289,19 @@ Each Use Case should represent a single application operation. If you find a Use
 
 Sometimes one application operation involves multiple steps that could be their own use cases. Two approaches:
 
-**1. Use Case calls Use Case (simple composition):**
+**1. Use Case calls Use Case (simple composition).** This needs the return-based form, because the Output Port form returns nothing. `PlaceOrderUseCase` is the input port whose `execute()` returns the result:
 
 ```python
-class PlaceOrderAndSendConfirmation:
-    def __init__(self, place_order: PlaceOrderInput, send_confirmation: SendConfirmationInput):
+class Checkout:
+    def __init__(self, place_order: PlaceOrderUseCase, send_confirmation: SendConfirmationInput):
         self._place_order = place_order
         self._send_confirmation = send_confirmation
 
-    def execute(self, request: PlaceOrderRequest) -> None:
-        order_result = self._place_order.execute(request)
-        if order_result.is_success:
-            self._send_confirmation.execute(
-                SendConfirmationRequest(order_result.order_id)
-            )
+    def execute(self, request: PlaceOrderRequest) -> Result[OrderResponse, OrderError]:
+        result = self._place_order.execute(request)
+        if isinstance(result, Success):
+            self._send_confirmation.execute(SendConfirmationRequest(result.value.order_id))
+        return result
 ```
 
 **2. Domain events (loose coupling):**
@@ -327,11 +331,12 @@ def test_place_order_calculates_total_and_saves():
     # Arrange
     mock_repo = MockOrderRepository()
     mock_presenter = MockPlaceOrderPresenter()
-    interactor = PlaceOrderInteractor(mock_repo, mock_presenter)
+    prices = FakePriceCatalog({"prod-1": Money("25.00")})
+    interactor = PlaceOrderInteractor(mock_repo, prices, mock_presenter)
 
     request = PlaceOrderRequest(
         customer_id="cust-1",
-        items=[OrderItemRequest("prod-1", quantity=2, unit_price="25.00")],
+        items=[OrderItemRequest("prod-1", quantity=2)],
         shipping_address=AddressRequest("123 Main", "Springfield", "62704"),
     )
 

@@ -56,7 +56,7 @@ The production budget per video was approximately $50-100 — the cost of the bl
 
 ### Background
 
-Barclay Prime was a new upscale steakhouse opening in Philadelphia in 2004. Philadelphia is one of the most competitive restaurant markets in the US, and the city is especially proud of its cheesesteak — a working-class sandwich typically costing $5-10. Restaurant owner Howard Wein needed to generate buzz for a new, expensive restaurant with no existing reputation.
+Barclay Prime was a new upscale steakhouse opening in Philadelphia in 2004. Philadelphia is one of the most competitive restaurant markets in the US, and the city is especially proud of its cheesesteak — a working-class sandwich typically costing $5-10. Howard Wein, who ran operations for owner Stephen Starr's restaurant group, needed to generate buzz for a new, expensive restaurant with no existing reputation.
 
 ### What They Did
 
@@ -81,14 +81,13 @@ Wein created a $100 cheesesteak. Not a $100 steak — a $100 cheesesteak. It was
 
 **Social Currency multiplied.** People who ordered it earned extreme social currency — "I had the $100 cheesesteak at Barclay Prime" is a dinner party story that signals adventurousness, affluence, and insider knowledge. But even people who didn't order it gained social currency from knowing about it.
 
-**Media amplification.** The $100 cheesesteak was covered by every food blogger, local news outlet, and eventually national media. The media earned social currency by covering it (their audiences would find it remarkable), creating a virtuous cycle.
+**Media amplification.** The $100 cheesesteak was covered locally and then nationally, including on David Letterman's show. The media earned social currency by covering it (their audiences would find it remarkable), creating a virtuous cycle.
 
 ### Results
 
 - Barclay Prime became one of the most talked-about restaurants in Philadelphia from opening day
-- The $100 cheesesteak generated millions of dollars in free media coverage
-- The restaurant's other (regularly priced) menu items benefited from the foot traffic and reputation
-- The concept has been copied by restaurants worldwide (the "loss-leader remarkable item" strategy)
+- The $100 cheesesteak brought heavy press coverage without an ad campaign
+- It stayed on the menu for two decades, with the price rising to $140
 
 ### Transferable Lessons
 
@@ -105,7 +104,7 @@ By 2007, Kit Kat was a mature brand with declining sales. The candy bar market i
 
 ### What They Did
 
-Kit Kat repositioned around coffee breaks. The existing tagline "Have a break, have a Kit Kat" was paired systematically with coffee imagery and messaging. Every advertisement, in-store display, and promotional material showed Kit Kat alongside coffee. The association was repeated relentlessly across all channels.
+Kit Kat repositioned around coffee breaks. The existing tagline "Have a break, have a Kit Kat" was paired systematically with coffee imagery and messaging. The vehicle was modest: a low-budget radio campaign that kept putting a Kit Kat next to a cup of coffee. The repetition of one pairing did the work, not the size of the spend.
 
 ### STEPPS Analysis
 
@@ -128,7 +127,7 @@ Kit Kat repositioned around coffee breaks. The existing tagline "Have a break, h
 
 ### Results
 
-- Kit Kat sales reversed their decline and grew significantly
+- Sales were up about 8% by the end of the year and about a third after twelve months, as Berger reports it
 - The brand solidified its association with coffee breaks in consumer memory
 - The strategy has been maintained for years, reinforcing the trigger with each new campaign
 
@@ -143,7 +142,7 @@ Kit Kat repositioned around coffee breaks. The existing tagline "Have a break, h
 
 ### Background
 
-In 2004, Nike and the Lance Armstrong Foundation (now the Livestrong Foundation) wanted to raise awareness and funds for cancer research. They needed something that would spread beyond the cycling and cancer communities.
+In 2004, Nike and the Lance Armstrong Foundation (now the Livestrong Foundation) wanted to raise awareness and funds for people affected by cancer. They needed something that would spread beyond the cycling and cancer communities.
 
 ### What They Did
 
@@ -153,7 +152,7 @@ They created a simple yellow silicone wristband, sold for $1. The bright yellow 
 
 | Principle | How It Was Activated | Strength |
 |-----------|---------------------|----------|
-| **Social Currency** | Wearing the band signaled "I care about cancer research" — positive identity signal | Strong |
+| **Social Currency** | Wearing the band signaled "I support people with cancer" — positive identity signal | Strong |
 | **Triggers** | Seeing the yellow band on anyone's wrist triggered awareness | Strong |
 | **Emotion** | Inspiration and hope (high-arousal positive) | Strong |
 | **Public** | The wristband was visible on the wrist during all daily activities — maximum observability | Very Strong |
@@ -168,12 +167,12 @@ They created a simple yellow silicone wristband, sold for $1. The bright yellow 
 
 **Self-reinforcing visibility loop.** As more people wore the bands, more people noticed them, asked about them, and bought their own. Visibility created demand, which created more visibility.
 
-**Identity signaling without cost.** For $1, anyone could signal "I care about cancer research." The barrier to entry was essentially zero, which maximized adoption.
+**Identity signaling without cost.** For $1, anyone could signal "I support people with cancer." The barrier to entry was essentially zero, which maximized adoption.
 
 ### Results
 
 - 85 million wristbands sold (17x the original goal)
-- Raised $100+ million for cancer research
+- At $1 each, that is roughly $85 million in gross sales
 - Spawned an entire industry of cause-related wristbands (pink for breast cancer, etc.)
 - The yellow wristband became a universal symbol of cancer awareness
 
@@ -183,6 +182,7 @@ They created a simple yellow silicone wristband, sold for $1. The bright yellow 
 2. **Use a distinctive visual signature.** The bright yellow color stood out against any clothing or background. It was identifiable from across a room.
 3. **Minimize the barrier to entry.** At $1, the wristband removed all financial friction. More people participating = more visibility = more adoption.
 4. **Pair with a powerful story.** The Livestrong wristband was connected to Lance Armstrong's cancer survival narrative, giving the band emotional weight beyond a simple accessory.
+5. **A story tied to one person inherits that person's scandals.** When Armstrong's doping came out in 2012 he left the foundation's leadership, and Nike ended its Livestrong line after the 2013 holiday season. The same wristband now told a different story. Anchor the story in the cause or the customers, and keep any single face replaceable.
 
 ## Case Study 5: Dove "Real Beauty" Campaign
 
@@ -217,7 +217,7 @@ Dove launched the "Campaign for Real Beauty," which featured real women (not mod
 
 ### Results
 
-- "Real Beauty Sketches" became the most-watched ad of all time with 180+ million views
+- "Real Beauty Sketches" was called the most-watched online video ad of all time in 2013; Unilever later reported over 163 million views
 - Dove's sales increased from $2.5 billion to $4 billion in the campaign's first decade
 - The campaign has run for 20+ years, continuously evolving
 - Spawned industry-wide conversation about beauty standards in advertising
@@ -270,7 +270,7 @@ They added a simple line at the bottom of every email sent by a Hotmail user: "G
 ### Transferable Lessons
 
 1. **Make your product self-advertising.** If your product produces output that others see, brand that output.
-2. **Make the advertising default, not opt-in.** Users had to actively remove the Hotmail signature. Most didn't bother. Default = maximum exposure.
+2. **Make the advertising default, not opt-in.** Hotmail appended the line automatically; no user had to decide to promote it. This applies to the product's own branding, not to a user's personal data or activity.
 3. **Embed the value proposition in the advertisement.** "Get your free email" is simultaneously a brand exposure and a clear value proposition. The ad does double duty.
 4. **Every user touchpoint with a non-user is a marketing opportunity.** Identify every moment your product touches someone who isn't a user, and make sure it includes a brand signal and value proposition.
 
@@ -280,7 +280,7 @@ They added a simple line at the bottom of every email sent by a Hotmail user: "G
 |---------|----------|--------------|---------|-----------|------|---------|
 | Product IS the story | Yes | Yes | No | Partially | Yes | No |
 | Activates 3+ STEPPS | Yes | Yes | No (mainly Triggers) | Yes | Yes | Yes |
-| Low-cost to execute | Yes | Yes | No (major ad spend) | Yes ($1 product) | No (major campaign) | Yes (free) |
+| Low-cost to execute | Yes | Yes | Yes (low-budget radio) | Yes ($1 product) | No (major campaign) | Yes (free) |
 | Creates a series/ongoing | Yes | No (single item) | Yes (ongoing campaign) | No (single product) | Yes (ongoing campaign) | Yes (every email) |
 | Brand integral to retelling | Yes | Yes | Yes | Yes | Yes | Yes |
 | Self-reinforcing loop | Yes (more views = more shares) | Yes (more buzz = more diners = more stories) | Yes (more coffee = more Kit Kat thoughts) | Yes (more wristbands = more visibility = more sales) | Yes (more sharing = more awareness = more sales) | Yes (more users = more emails = more users) |

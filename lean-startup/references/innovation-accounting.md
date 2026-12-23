@@ -117,8 +117,8 @@ Aggregate metrics lie. If you are growing, total numbers go up even if the produ
 | Month | Total Users | Total Active Users | Active Rate |
 |-------|------------|-------------------|-------------|
 | January | 100 | 40 | 40% |
-| February | 250 | 80 | 32% |
-| March | 500 | 130 | 26% |
+| February | 250 | 78 | 31% |
+| March | 500 | 120 | 24% |
 
 Active rate is declining, but total active users are increasing. Without cohort analysis, the team might celebrate growth while the product is actually deteriorating.
 

@@ -46,7 +46,7 @@ Commit 3, replace direct `Mailer.getInstance()` calls inside methods with the in
 
 **4. Write characterization tests.** Nine pin tests against `placeOrder()`: happy path, declined card, out-of-stock, coupon applied, free order, three quantity boundaries, malformed address. One genuine surprise: on a declined card, stock is decremented and *never restored*. The team pins it as-is with a `BUG?` comment and files a ticket — fixing it now would be an unreviewed behavior change hiding inside the safety-net step.
 
-**5. Make the change.** The loyalty logic is not woven into `placeOrder()`'s 190 lines. It is a Sprout Class — `LoyaltyLedger`, written test-first in isolation with seven specification tests — and the legacy file gains exactly two lines:
+**5. Make the change.** The loyalty logic is not woven into `placeOrder()`'s 190 lines. It is a Sprout Class — `LoyaltyLedger`, written test-first in isolation with seven specification tests — and the legacy file gains three lines: the injected `loyalty` constructor parameter and these two calls:
 
 ```typescript
 // in placeOrder(), after capture succeeds:
@@ -145,13 +145,13 @@ The autouse reset matters as much as the setter: without it, one test's fake con
 
 ```python
 def quote_price(items, country, *, config=None, flags=None, db=None):
-    config = config or Config.instance()
-    flags = flags or FeatureFlags.instance()
-    db = db or get_db()
+    config = config if config is not None else Config.instance()
+    flags = flags if flags is not None else FeatureFlags.instance()
+    db = db if db is not None else get_db()
     ...
 ```
 
-Production callers are untouched; tests pass plain fakes with no patching.
+Production callers are untouched; tests pass plain fakes with no patching. Test for `None` rather than using `config or ...`: an empty fake is falsy, and `or` would swap it for the production instance.
 
 **4. Characterize.** Fourteen pin tests across countries, flag combinations, and date boundaries, with `freezegun` freezing the clock for date-dependent rates. One surprise pinned: an obsolete flag still silently zeroes VAT for one legacy country path — ticketed, not fixed.
 

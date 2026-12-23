@@ -63,18 +63,18 @@ THE INDUSTRY STANDARD
 ├── Power: Most capable animation library
 ├── Performance: Optimized for 60fps
 ├── Ecosystem: ScrollTrigger, SplitText, MorphSVG
-└── License: Free for most uses, paid for some plugins
+└── License: Free including commercial use, all plugins included (not for no-code animation builders that compete with Webflow)
 
 INSTALLATION
 npm install gsap
 
-CORE PLUGINS (free)
+CORE PLUGINS
 ├── ScrollTrigger - scroll-based animations
 ├── Observer - scroll/touch/pointer tracking
 ├── Draggable - drag interactions
 └── MotionPath - animate along SVG paths
 
-CLUB PLUGINS (paid)
+MORE PLUGINS (all free as of GSAP 3.13)
 ├── SplitText - text splitting for animation
 ├── MorphSVG - shape morphing
 ├── DrawSVG - line drawing effects
@@ -166,22 +166,20 @@ npm install animejs
 ```
 
 ```javascript
-import anime from 'animejs';
+import { animate, stagger } from 'animejs';
 
-anime({
-  targets: '.element',
+animate('.element', {
   translateX: 250,
   rotate: '1turn',
   duration: 800,
-  easing: 'easeOutExpo'
+  ease: 'outExpo'
 });
 
 // Stagger
-anime({
-  targets: '.grid-item',
+animate('.grid-item', {
   translateY: [50, 0],
   opacity: [0, 1],
-  delay: anime.stagger(100)
+  delay: stagger(100)
 });
 ```
 
@@ -197,7 +195,7 @@ MODERN & LIGHTWEIGHT
 ├── Native scroll (accessibility preserved)
 ├── GSAP integration
 ├── Performant
-└── Actively maintained by Studio Freight
+└── Actively maintained by darkroom.engineering
 
 INSTALLATION
 npm install lenis
@@ -217,6 +215,9 @@ const lenis = new Lenis({
   infinite: false,
 });
 
+// Drive Lenis from ONE loop. Running both advances it twice per frame.
+
+// Option A: without GSAP
 function raf(time) {
   lenis.raf(time);
   requestAnimationFrame(raf);
@@ -224,7 +225,7 @@ function raf(time) {
 
 requestAnimationFrame(raf);
 
-// GSAP integration
+// Option B: with GSAP (use instead of A)
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -254,15 +255,13 @@ npm install locomotive-scroll
 ```javascript
 import LocomotiveScroll from 'locomotive-scroll';
 
-const scroll = new LocomotiveScroll({
-  el: document.querySelector('[data-scroll-container]'),
-  smooth: true,
-  multiplier: 1,
-  lerp: 0.1
-});
+import 'locomotive-scroll/dist/locomotive-scroll.css';
+
+// v5 is built on Lenis and needs no container element
+const scroll = new LocomotiveScroll();
 
 // Data attribute usage
-// <div data-scroll data-scroll-speed="2">Parallax element</div>
+// <div data-scroll data-scroll-speed="0.5">Parallax element</div>
 ```
 
 ---
@@ -485,9 +484,12 @@ export default {
 ### Critical CSS
 
 ```javascript
-// Extract critical CSS with Critters (Vite plugin)
-// npm install critters
-import critters from 'critters';
+// Extract critical CSS with Beasties, the maintained fork of Critters
+// npm install -D vite-plugin-beasties
+// vite.config.js
+import { defineConfig } from 'vite';
+import { beasties } from 'vite-plugin-beasties';
+export default defineConfig({ plugins: [beasties()] });
 
 // Or inline critical styles manually
 <style>

@@ -1,10 +1,10 @@
 ---
 name: software-design-philosophy
-description: 'Manage software complexity through deep modules, information hiding, and strategic programming. Use when the user mentions "module design", "API too complex", "shallow class", "complexity budget", "strategic vs tactical", "deep module", "information leakage", "pass-through method", "this code is over-engineered", or "simplify this design". Also trigger when reviewing an interface for simplicity, evaluating whether an abstraction is pulling its weight, deciding whether a comment is worth writing, or choosing between general-purpose and special-purpose approaches. Covers deep vs shallow modules, red flags for complexity, and comments as design documentation. For code quality, see clean-code. For architecture boundaries, see clean-architecture.'
+description: 'Judge whether a module, class or API is well designed: simple interface, hidden details, no needless layers. Use for "this API is too complex", "is this abstraction worth it", "over-engineered", or "too many small classes". For line-level readability, see clean-code.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # A Philosophy of Software Design Framework
@@ -17,9 +17,9 @@ A practical framework for managing the fundamental challenge of software enginee
 
 ## Scoring
 
-**Goal: 10/10.** When reviewing or creating a design, score it by counting how many of the eight Quick Diagnostic rows it satisfies (≈1.25 points each), then sanity-check against the bands:
+**Goal: 10/10.** When reviewing or creating a design, score it by how many of the eight Quick Diagnostic rows it satisfies: `score = round(passed / 8 × 10)`. When only code is available, leave out the two process rows (design discussion in reviews, time spent on design) and divide by the rows left. Bands:
 
-- **9-10** — deep modules with interfaces far simpler than implementations; no information leakage (an implementation can change without touching callers); interface comments capture design intent; design improvement is routine. All eight diagnostics pass.
+- **9-10** — deep modules with interfaces far simpler than implementations; no information leakage (an implementation can change without touching callers); interface comments capture design intent; design improvement is routine. 7-8 diagnostics pass.
 - **6-8** — mostly deep, but one or two leaks, shallow classes, or undocumented abstractions. 5-6 diagnostics pass.
 - **3-5** — classitis or temporal decomposition, recurring leakage, comments that only restate code. 2-4 diagnostics pass.
 - **≤2** — tactical-tornado code: shallow modules, pervasive leakage, no design intent recorded. 0-1 diagnostics pass.
@@ -60,8 +60,9 @@ See [references/complexity-symptoms.md](references/complexity-symptoms.md) when 
 **Key insights:**
 - Depth = functionality provided / interface complexity imposed (Unix file I/O is deep; thin Java I/O wrappers are shallow)
 - "Classitis": the disease of creating too many small, shallow classes — each interface adds cognitive load
-- Small methods are not inherently good; depth matters more than size
+- Small methods are not inherently good; depth matters more than size. Extract when the new function has a simpler interface than its body; otherwise leave the code inline
 - The best abstractions hide significant complexity behind a few simple concepts
+- Design it twice: sketch at least two genuinely different interfaces and compare them before building, even when the first looks fine
 
 **Code applications:**
 
@@ -106,6 +107,7 @@ See [references/information-hiding.md](references/information-hiding.md) when a 
 - Push complexity downward: lower-level modules should handle hard cases so upper levels stay simple
 - Configuration parameters often represent a failure to decide — each parameter is complexity pushed onto the caller
 - When in doubt, implement the simpler, more general-purpose approach first
+- Define errors out of existence: choose semantics that make the special case normal (deleting a missing key succeeds; a range past the end returns the overlap) instead of throwing an exception every caller must handle
 
 **Code applications:**
 
@@ -126,6 +128,7 @@ See [references/general-vs-special.md](references/general-vs-special.md) when ch
 **Key insights:**
 - Four types: interface comments (most important — they define the abstraction), data structure member comments, implementation comments, cross-module comments
 - Write comments first (comment-driven design) to clarify thinking before code
+- Write the comment when it states something the signature cannot: units, invariants, side conditions, the reason for a choice. This rule and the extraction rule in section 2 also settle conflicts with clean-code, which favors small functions and few comments
 - Don't repeat what the code makes clear; keep comments next to the code they describe and update them together
 - If a comment is hard to write, the design may be too complex
 
@@ -196,4 +199,4 @@ For the complete methodology with detailed examples:
 
 ## About the Author
 
-**John Ousterhout** is the Bosack Lerner Professor of Computer Science at Stanford and the creator of the Tcl scripting language and Tk toolkit. He developed *A Philosophy of Software Design* from his Stanford CS 190 course, distilling decades of systems-building experience into principles that apply across languages and scales.
+**John Ousterhout** is a professor of computer science at Stanford, now retired from teaching, and the creator of the Tcl scripting language and Tk toolkit. He developed *A Philosophy of Software Design* from his Stanford CS 190 course, distilling decades of systems-building experience into principles that apply across languages and scales.

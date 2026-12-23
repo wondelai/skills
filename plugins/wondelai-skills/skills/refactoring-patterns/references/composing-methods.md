@@ -170,8 +170,8 @@ return order.quantity * order.itemPrice -
 ```javascript
 const basePrice = order.quantity * order.itemPrice;
 const quantityDiscount = Math.max(0, order.quantity - 500) * order.itemPrice * 0.05;
-const shippingCap = Math.min(basePrice * 0.1, 100);
-return basePrice - quantityDiscount + shippingCap;
+const shippingCharge = Math.min(basePrice * 0.1, 100);
+return basePrice - quantityDiscount + shippingCharge;
 ```
 
 ---

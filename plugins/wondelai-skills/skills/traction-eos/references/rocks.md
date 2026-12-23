@@ -11,7 +11,7 @@ The 90-day cycle is the heartbeat of EOS. It works because of human psychology a
 - **Natural rhythm** that aligns with quarterly business cycles
 - **Frequent reset** that prevents stale priorities and allows course correction
 
-Research on goal-setting consistently shows that shorter time horizons with clear deadlines produce higher completion rates than annual goals.
+A slipping 90-day goal shows within weeks, while there is still time to act. A slipping annual goal often shows at year end.
 
 ## SMART Rocks
 
@@ -24,7 +24,7 @@ Every rock must pass the SMART test. If it fails any criterion, rewrite it befor
 | **Specific** | What exactly will be accomplished? | "Improve marketing" | "Launch LinkedIn content program with 3 posts per week" |
 | **Measurable** | How will you know it is done? | "Get more leads" | "Generate 200 MQLs from LinkedIn by end of quarter" |
 | **Achievable** | Can it be done in 90 days? | "Build and launch a new product line" | "Complete MVP and run beta with 10 customers" |
-| **Realistic** | Given current resources and constraints? | "Double revenue" (from $5M to $10M in one quarter) | "Increase revenue 15% through upsell program" |
+| **Realistic** | Given current resources and constraints? | "Double revenue" (from $5M to $10M in one quarter) | "Launch upsell program to the top 50 accounts" |
 | **Time-bound** | Clear deadline? | "Sometime this quarter" | "Complete by March 31" |
 
 ### The Binary Test
@@ -65,7 +65,7 @@ DEPARTMENT ROCKS (3-7 per department)
   Set by department head, aligned to company rocks
   Example: "Hire 2 customer success managers and onboard them"
       ↓
-INDIVIDUAL ROCKS (3-7 per person)
+INDIVIDUAL ROCKS (1-3 per person; 3-7 only for the leadership team)
   Set by individual with manager, aligned to department rocks
   Example: "Complete CS manager interview process and extend 2 offers by March 15"
 ```
@@ -111,7 +111,7 @@ Each level should clearly support the level above it. If an individual rock does
 | Product | Ship v2.0 with top 5 customer-requested features |
 | Operations | Document and train team on 3 core processes |
 | Finance | Implement monthly financial reporting package |
-| People | Hire VP of Sales and complete 90-day onboarding |
+| People | Hire VP of Sales (offer signed, start date set) |
 
 ### Growth Stage ($5M-$20M revenue, 30-100 employees)
 
@@ -214,7 +214,7 @@ Rock status at mid-quarter:
 ├── At risk → IDS the obstacle, get support, recommit
 └── Off track → Three options:
     ├── 1. Recommit with adjusted approach (still achievable)
-    ├── 2. Reduce scope to core deliverable (partial but meaningful)
+    ├── 2. Reduce scope to core deliverable (still worth shipping, but the original rock is scored Not Done)
     └── 3. Accept the miss and learn from it (do not carry forward automatically)
 ```
 

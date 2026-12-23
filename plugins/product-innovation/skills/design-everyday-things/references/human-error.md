@@ -273,7 +273,7 @@ For every critical action, ensure at least 3 layers of defense. If any single la
 
 ### Recovery
 
-- [ ] Undo is available for all non-destructive actions.
+- [ ] Undo is available for every reversible action, destructive ones first (delete, overwrite, bulk edit).
 - [ ] Deleted items go to a recoverable trash/archive.
 - [ ] Form data is preserved on error (fields are not cleared).
 - [ ] Autosave prevents data loss from crashes and timeouts.

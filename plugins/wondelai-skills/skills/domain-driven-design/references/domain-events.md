@@ -164,8 +164,8 @@ The most reliable way to publish domain events is the transactional outbox:
 When a domain event crosses a bounded context boundary, it should be translated into an integration event that uses the published language:
 
 1. **Order context** raises `OrderPlaced` (domain event, internal language)
-2. **Anti-corruption layer** translates to `PurchaseCompleted` (integration event, published language)
-3. **Shipping context** receives `PurchaseCompleted` and translates to `ShipmentRequested` (domain event, shipping language)
+2. **Order context's Open Host Service** publishes it as `PurchaseCompleted` (integration event, published language)
+3. **Shipping context's anti-corruption layer** receives `PurchaseCompleted` and translates it to `ShipmentRequested` (domain event, shipping language)
 
 This translation prevents internal model changes from breaking external consumers.
 
@@ -235,7 +235,7 @@ currentState = OrderDelivered.apply(currentState)
 
 Every event handler must be safe to execute multiple times with the same event. Strategies:
 
-- **Idempotency key:** Store processed event IDs; skip duplicates
+- **Idempotency key:** Store processed event IDs in the same transaction as the handler's own write; skip duplicates. In separate transactions, a crash between the two loses the event or applies it twice
 - **Idempotent operations:** Design the operation itself to be naturally idempotent (e.g., "set balance to X" instead of "add Y to balance")
 - **Conditional writes:** Use optimistic concurrency (version checks) to prevent double-application
 

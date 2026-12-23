@@ -4,12 +4,14 @@
 
 The tab bar provides access to main app destinations.
 
-- **Position**: Bottom of screen, always visible (except modals/keyboards)
+- **Position**: Floats above content at the bottom on iPhone; near the top on iPad, where it can convert to a sidebar (`.tabViewStyle(.sidebarAdaptable)`)
+- **Visibility**: Present on every screen except modals; it may minimize while scrolling (`.tabBarMinimizeBehavior(.onScrollDown)`)
 - **Items**: 2-5 tabs maximum
-- **Overflow**: Use "More" tab if >5 destinations needed
+- **Overflow**: Avoid a "More" tab, since its items are hard to find; merge sections, or use a sidebar on iPad
+- **Search**: Can be its own tab at the trailing end (`Tab(role: .search)`)
 - **Selected state**: Fill color indicates active tab
 - **Labels**: 10pt SF text
-- **Background**: Slightly translucent with background blur ("frosted glass")
+- **Background**: Liquid Glass drawn by the system; add no background or blur of your own
 
 **Behavior**:
 - Each tab remembers its navigation state
@@ -52,9 +54,9 @@ Use modals for focused tasks that shouldn't interrupt context completely.
 
 | Context | Placement |
 |---------|-----------|
-| Primary search (core feature) | Navigation bar, persistent |
-| Secondary search | Below nav, hidden on scroll |
-| List filtering | Above list, inline |
+| Search is a main destination | Search tab, trailing end of the tab bar |
+| Search supports the current screens | Bottom toolbar; top toolbar only when bottom content must stay clear |
+| Filtering one list | Inline above that list |
 
 ### Search Behavior
 
@@ -66,11 +68,8 @@ Use modals for focused tasks that shouldn't interrupt context completely.
 
 **SwiftUI implementation:**
 ```swift
-.searchable(
-    text: $searchText,
-    placement: .navigationBarDrawer(displayMode: .always),
-    prompt: "Search items"
-)
+// On a NavigationStack, the default placement lets the system choose the right spot
+.searchable(text: $searchText, prompt: "Search items")
 ```
 
 ### Search Suggestions

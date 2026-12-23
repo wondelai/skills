@@ -1,10 +1,10 @@
 ---
 name: architecture-optimization
-description: 'Guided journey from a working codebase grown slow and tangled to one measurably fast, cleanly bounded, and readable. Orchestrates eight skills phase by phase - working-with-legacy-code, clean-architecture, software-design-philosophy, refactoring-patterns, system-design, ddia-systems, release-it, pragmatic-programmer - every phase carries its method inline so it runs standalone, asking the user questions at every decision point and recording results in the project docs/ folder (PERFORMANCE.md, ARCHITECTURE.md, ARCHITECTURE-OPTIMIZATION-PLAN.md) so the journey resumes across sessions. Use when the user wants to make an app faster, untangle drifted boundaries, fix slow endpoints and queries, or says ''it works but it is slow and getting worse''. For an untested prototype, improve-code-quality; for an aged codebase you fear to touch, remove-technical-debt; for greenfield structure, design-code-architecture; for marketing-site page speed, improve-website. For one framework in isolation, invoke that skill directly.'
+description: 'Make a working app faster and untangle its structure, with measurements before and after each change. Use when endpoints or queries are slow, pages time out as data grows, or "it works but keeps getting slower". For code people are afraid to change at all, use remove-technical-debt.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Architecture Optimization
@@ -67,7 +67,7 @@ Then create `docs/ARCHITECTURE-OPTIMIZATION-PLAN.md` from the template and confi
 
 ## Phases
 
-Phases run in the listed order — each assumes the previous phase's artifact exists. Structure before speed is deliberate: Phases 2-4 make the hot paths safe and cheap to change, which is what makes the Phase 5-6 optimizations small diffs instead of surgery. Any phase can be entered, skipped, or deferred per the Operating Rules, but Phase 1 gates them all — as two independent nets: pinned behavior unlocks Phases 2-4, and a recorded baseline unlocks Phases 5-6, so structure work need not wait on a profile that takes weeks to gather. Phases 5 and 6 may be swapped when the Phase 1 profile shows the database dominating: fixing an N+1 or a missing index before adding a cache is the skill's own cheapest-first law. When running any phase from its Brief (constituent skill not installed), read [references/methods.md](references/methods.md) first — it carries each phase's full method, checklists, formulas, and heuristics; the Brief is only the summary.
+Phases run in the listed order — each assumes the previous phase's artifact exists. Structure before speed is deliberate: Phases 2-4 make the hot paths safe and cheap to change, which is what makes the Phase 5-6 optimizations small diffs instead of surgery. Any phase can be entered, skipped, or deferred per the Operating Rules, but Phase 1 gates them all — as two independent nets: pinned behavior unlocks Phases 2-4, and a recorded baseline unlocks Phases 5-6, so structure work need not wait on a profile that takes weeks to gather. Phases 5 and 6 may be swapped when the Phase 1 profile shows the database dominating: fixing an N+1 or a missing index before adding a cache is the skill's own cheapest-first law. When running any phase from its Brief (constituent skill not installed), read [references/methods.md](references/methods.md) first — it carries each phase's full method, checklists, formulas, and heuristics; the Brief is only the summary. With the skills installed, still read its §1 (Amdahl split) and §5 (Little's law and pool sizing).
 
 ### Phase 1 — Pin it and measure it (working-with-legacy-code) — GATE
 
@@ -185,7 +185,7 @@ queries; index predicate and sort columns, but every index taxes writes), unboun
 (paginate every list), SELECT * over wide rows, and deep offset pagination (use keyset). Storage
 engines trade reads against writes (LSM write-throughput versus B-tree read-latency) — match the model
 to the access pattern before buying hardware. Correctness under concurrency: most databases default to
-read-committed or snapshot, not serializable — read-then-write paths get write skew; lock explicitly
+read-committed or snapshot, not serializable — read-then-write paths lose updates or get write skew; lock explicitly
 (`SELECT ... FOR UPDATE`) or use a serializable transaction where invariants demand it. A second read
 pattern (search, analytics, feeds) justifies derived data kept in sync by CDC — never dual writes; and
 replicas from Phase 5 force deliberate read-your-writes.
@@ -265,7 +265,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 
 ## Completing the Journey
 
-Match the dose to the pain: a slow-endpoint complaint may need only Phases 1, 5, and 6 — baseline, bottleneck, queries — a few days that pay immediately; a codebase where every change is slow and risky wants the structure phases first, because clean boundaries are what make the optimizations small. Either way the ledger keeps score: kept changes beat their baselines, everything else was reverted.
+Match the dose to the pain: a slow-endpoint complaint leans on Phases 1, 5, and 6 — baseline, bottleneck, queries — with 2-3 as the audit-only pass from Intake and the rest `deferred: reason`, a few days that pay immediately; a codebase where every change is slow and risky wants the structure phases first, because clean boundaries are what make the optimizations small. Either way the ledger keeps score: kept changes beat their baselines, everything else was reverted.
 
 Exit checklist — every box tied to an artifact:
 

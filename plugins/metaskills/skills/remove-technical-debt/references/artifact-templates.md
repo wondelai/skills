@@ -1,6 +1,6 @@
 # Artifact Templates — remove-technical-debt
 
-Skeletons this metaskill creates in the user's docs/ folder. Extend-only artifacts (ARCHITECTURE.md, RELIABILITY.md) are governed by the section headings named in each phase, not skeletons duplicated here.
+Skeletons this metaskill creates in the user's docs/ folder. OPERATIONS.md (optional team-topologies phase) is governed by the section heading named there, not duplicated here. Copy a skeleton the first time you create its file; if the file exists, extend it and preserve everyone else's sections.
 
 ## Tracker: docs/REMOVE-TECHNICAL-DEBT-PLAN.md
 
@@ -76,4 +76,55 @@ Code added beside legacy (to fold back in later).
 Time per iteration; what gets fixed now vs boarded up with a ticket.
 
 ## Adopted Conventions
+```
+
+## docs/ARCHITECTURE.md
+
+Created in Phase 5; extended in Phase 8. System structure and decisions — includes the domain model and data decisions (no separate DATA.md or DOMAIN.md).
+
+```markdown
+# Architecture
+
+## System Context
+What the system does, key integrations, load reality (back-of-envelope numbers).
+
+## Layer Map & Dependency Rule
+Layers, what depends on what, current violations.
+| Violation | Location | Fix | Status |
+|---|---|---|---|
+
+## Bounded Contexts & Context Map
+Contexts, relationships, anti-corruption layers.
+
+## Domain Glossary (Ubiquitous Language)
+| Term | Meaning | Code name |
+|---|---|---|
+
+## Data & Storage Decisions
+Data models, storage engines, isolation levels, replication, system-of-record vs derived data.
+
+## Decision Log
+| Date | Decision | Why | Alternatives rejected |
+|---|---|---|---|
+```
+
+## docs/RELIABILITY.md
+
+Created in Phase 7. Production hardening status.
+
+```markdown
+# Reliability
+
+## Integration-Point Audit
+| Dependency | Timeout | Circuit breaker | Bulkhead | Retry policy | Status |
+|---|---|---|---|---|---|
+
+## Query & Resource Findings
+Unbounded result sets, missing LIMITs/pagination, blocked threads.
+
+## Health Checks & Metrics
+Deep health checks · RED metrics · symptom-based alerts.
+
+## Deploy vs Release
+Feature flags, expand-contract migrations, rollback plan.
 ```

@@ -1,10 +1,10 @@
 ---
 name: one-page-marketing
-description: 'Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user mentions "marketing plan", "marketing strategy", "target market", "USP", "lead nurture", "customer lifetime value", "PVP Index", or "I dont know where to start with marketing". Also trigger when building a marketing plan from scratch, choosing acquisition channels, or designing end-to-end customer-lifecycle campaigns. Covers the PVP Index, channel selection, and advocacy systems. For brand messaging, see storybrand-messaging. For conversion optimization, see cro-methodology.'
+description: 'Build a simple marketing plan for a small business, from picking a target customer to referrals. Use for "I don''t know where to start with marketing", "which channels should we use", "we need a marketing plan", or "leads go cold". To fix one page that doesn''t convert, use cro-methodology.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # The 1-Page Marketing Plan Framework
@@ -19,7 +19,7 @@ Most businesses treat marketing as disconnected tactics: an ad here, a social po
 
 ## Scoring
 
-**Goal: 10/10.** Score by counting how many of the nine squares are filled in *specifically and measurably* -- a square counts only when it would pass its row in the Quick Diagnostic (e.g. square 1 counts only if you can describe the ideal customer in one specific paragraph; square 2 only if you can complete "We are the only ___ that ___"). Map the count to the band below. Always state the current score and the specific improvements needed to reach 10/10.
+**Goal: 10/10.** Score by counting how many of the nine squares are filled in *specifically and measurably* -- a square counts only when it would pass its row in the Quick Diagnostic (e.g. square 1 counts only if you can describe the ideal customer in one specific paragraph; square 2 only if you can complete "We are the only ___ that ___"). The diagnostic has one row per square, in order. Map the count to the band below. Always state the current score and the specific improvements needed to reach 10/10.
 
 | Score | Squares passing the diagnostic | Meaning |
 |-------|-------------------------------|---------|
@@ -74,7 +74,7 @@ See [references/target-market.md](references/target-market.md) when selecting th
 **Key insights:**
 - A USP is not a slogan -- it is a defensible, provable market position
 - Build it around specialization, a unique mechanism, a bold guarantee, a proprietary process, or an underserved niche
-- Elevator pitch in under 30 seconds: "You know how [target market] struggles with [problem]? What we do is [solution], so that [outcome]."
+- Elevator pitch in under 30 seconds: "You know how [target market] struggles with [problem]? What we do is [solution], so that [outcome]. In fact, [real proof]."
 - Swap test: if a competitor's name fits your message, it is too generic
 
 **Product applications:**
@@ -86,7 +86,7 @@ See [references/target-market.md](references/target-market.md) when selecting th
 | Retail brand | Bold guarantee | "If your shoes wear out in under 2 years, we replace them free" |
 
 **Copy patterns:**
-- "You know how [target] struggles with [pain]? We [solution] so they can [outcome]."
+- "You know how [target] struggles with [pain]? We [solution] so they can [outcome]. In fact, [real proof]."
 - "The only [category] that [unique differentiator]"
 - "We guarantee [specific result] or [risk reversal]"
 
@@ -160,7 +160,7 @@ See [references/capture-leads.md](references/capture-leads.md) when designing th
 - Cadence: educate, entertain, inspire, then offer -- roughly a 3:1 value-to-ask ratio
 - Email is the backbone; reinforce with retargeting ads, social media, direct mail, SMS
 - Segment by behavior (clicks, downloads, views), not just demographics
-- The fortune is in the follow-up -- most sales happen between the 5th and 12th contact
+- The fortune is in the follow-up -- keep going past the first contacts until the lead buys, declines, or opts out
 
 **Product applications:**
 
@@ -168,7 +168,7 @@ See [references/capture-leads.md](references/capture-leads.md) when designing th
 |---------|-------------|---------|
 | SaaS | Onboarding emails + in-app messages | 7-day welcome series showing one feature per day |
 | E-commerce | Browse/cart abandonment sequences | "Still thinking about it?" email with social proof |
-| Local service | Seasonal reminder emails + SMS | "Spring is here -- time for your annual AC check-up" |
+| Local service | Seasonal reminder emails + SMS to those who opted in | "Spring is here -- time for your annual AC check-up" |
 
 **Copy patterns:**
 - "Here is the #1 mistake [target market] makes with [topic] — and how to fix it"
@@ -331,6 +331,9 @@ The direct-response doctrine that underpins all nine squares -- every campaign s
 | Do you know your CAC per channel? | Flying blind on media spend | Set up per-channel tracking; calculate CAC weekly |
 | Do you have a lead magnet converting at 20%+ on its landing page? | Lead capture is underperforming | Test new lead magnets; optimize the opt-in page |
 | Do you have an automated 5+ email sequence for new leads? | Leads go cold without nurture | Build a welcome sequence from the nurture templates |
+| Do you have a guarantee, prepared answers to your top 3 objections, and a known close rate? | Warm leads stall at the decision | Add risk reversal; script the objections; track lead-to-sale rate |
+| Have you mapped 3-5 moments of truth, each with an owner, and do you measure satisfaction (NPS or similar)? | Experience is left to luck | Map the journey; assign owners; survey customers |
+| Do you know your gross-margin LTV, and is LTV:CAC at least 3:1? | You can't tell how much a customer is worth buying | Calculate LTV with margin; raise price, retention, or ascension |
 | Do you proactively ask for referrals with a script and system? | Your best channel is left to chance | Design a referral program from the referral frameworks |
 
 ## Further Reading

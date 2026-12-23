@@ -101,7 +101,7 @@ For each surviving attribute, document the evidence:
 | Attribute | Evidence Type | Specific Evidence |
 |-----------|--------------|-------------------|
 | Real-time processing of 200+ data sources | Technical spec | Architecture documentation, benchmark tests |
-| Only vendor with SOC 2 + HIPAA + FedRAMP | Certification | Certificates on file, listed on compliance registries |
+| Only vendor with SOC 2 + FedRAMP that also signs HIPAA BAAs | Certification | Reports on file, FedRAMP Marketplace listing, signed BAAs |
 | Founded by 3 former hospital CMOs | Company fact | Founder bios, LinkedIn profiles |
 | 98.5% customer retention rate | Metric | Internal data, can be verified by reference customers |
 
@@ -119,9 +119,9 @@ Group related attributes into clusters. These clusters will become the foundatio
 
 | Cluster Name | Attributes in Cluster |
 |-------------|----------------------|
-| "Purpose-built for healthcare" | HIPAA certified, founded by CMOs, medical terminology NLP, EHR integrations |
+| "Purpose-built for healthcare" | HIPAA-compliant with signed BAAs, founded by CMOs, medical terminology NLP, EHR integrations |
 | "Real-time intelligence" | Sub-second data processing, 200+ data source connectors, live anomaly detection |
-| "Enterprise-grade reliability" | 99.99% uptime SLA, SOC 2 Type II, dedicated customer success manager |
+| "Your data never leaves" | Only option that runs inside the customer's own network, customer-held encryption keys, works offline |
 
 **Phase 5: Prioritize (10 minutes)**
 

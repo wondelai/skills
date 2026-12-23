@@ -75,9 +75,9 @@ A Customer Relationship Management (CRM) system is the central nervous system of
 
 | Business Type | Recommended CRM Tier | Examples |
 |--------------|---------------------|----------|
-| Solopreneur/Freelancer | Simple, low-cost | HubSpot Free, Notion, Google Sheets (temporary) |
+| Solopreneur/Freelancer | Simple, low-cost | HubSpot Free, Notion |
 | Small business (1-10 employees) | Mid-tier with automation | HubSpot Starter, ActiveCampaign, Keap |
-| Growing business (10-50 employees) | Full-featured with pipeline management | HubSpot Professional, Salesforce Essentials, Pipedrive |
+| Growing business (10-50 employees) | Full-featured with pipeline management | HubSpot Professional, Salesforce Starter Suite, Pipedrive |
 | Enterprise (50+) | Enterprise-grade with customization | Salesforce, HubSpot Enterprise, Microsoft Dynamics |
 
 ### Essential CRM Fields
@@ -159,7 +159,7 @@ Speed-to-lead is the time between when a lead fills out a form and when they rec
 ### Speed-to-Lead Implementation
 
 1. **Instant:** Automated email delivering the lead magnet within seconds of opt-in
-2. **Within 5 minutes:** Automated SMS or email with a personal touch ("Thanks for downloading! Any questions?")
+2. **Within 5 minutes:** Automated email with a personal touch, or SMS if they opted in to texts ("Thanks for downloading! Any questions?")
 3. **Within 1 hour:** For high-value leads, a phone call from your sales team
 4. **Within 24 hours:** Follow-up email with additional value related to the lead magnet topic
 
@@ -167,7 +167,7 @@ Speed-to-lead is the time between when a lead fills out a form and when they rec
 
 | Component | Purpose | Examples |
 |-----------|---------|----------|
-| Email automation | Deliver lead magnet instantly | ActiveCampaign, Mailchimp, ConvertKit |
+| Email automation | Deliver lead magnet instantly | ActiveCampaign, Mailchimp, Kit (formerly ConvertKit) |
 | SMS automation | Follow up within minutes | Twilio, SimpleTexting, Salesmsg |
 | CRM notification | Alert sales team of new leads | HubSpot, Salesforce, Pipedrive |
 | Calendar booking | Let leads schedule calls immediately | Calendly, SavvyCal, HubSpot Meetings |
@@ -209,28 +209,6 @@ Not all leads are equal. Lead scoring assigns a numerical value to each lead bas
 | 21-50 | Warm | Increase touchpoints, add to retargeting |
 | 51-80 | Hot | Personal outreach from sales team |
 | 80+ | Sales-Ready | Immediate sales contact, priority follow-up |
-
-## Exercises
-
-### Exercise 1: Lead Magnet Selection
-
-Brainstorm five potential lead magnets for your target market. For each, note the specific problem it solves, the format, and how it leads to your paid offer. Select the one that best balances value-to-prospect with ease-of-creation.
-
-### Exercise 2: Opt-In Page Wireframe
-
-Sketch (on paper or in a tool) your opt-in page using the anatomy framework. Write the headline, sub-headline, three bullet points, and CTA button text. Show it to three people in your target market and ask: "Would you give your email for this?"
-
-### Exercise 3: Speed-to-Lead Audit
-
-Time your current lead response process. How long does it take from form submission to first contact? Map out the steps and identify where you can automate or accelerate.
-
-### Exercise 4: CRM Health Check
-
-If you have a CRM, audit it: Are all leads being captured? Are lead sources tracked? Are there duplicates? Is your pipeline stages defined? If you do not have a CRM, set one up this week.
-
-### Exercise 5: Lead Scoring Design
-
-Using the behavioral and profile scoring tables as templates, customize a lead scoring model for your business. Identify which behaviors and attributes signal readiness to buy in your specific context.
 
 ## Checklist: Lead Capture Complete
 

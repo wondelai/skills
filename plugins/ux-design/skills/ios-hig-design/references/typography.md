@@ -1,6 +1,6 @@
 # iOS Typography Reference
 
-SKILL.md section 2 covers the sizes, weights, and the six type rules (min 11pt, 1.3x line height, 35-50 chars, left-aligned, weight-over-size, 4.5:1). This file adds what it does not carry: exact light-mode color values and the Dark Mode color mapping.
+SKILL.md section 2 covers the sizes, weights, and the six type rules (min 11pt, 1.3x line height, 35-50 chars, leading-aligned, weight-over-size, 4.5:1). This file adds what it does not carry: exact light-mode color values and the Dark Mode color mapping.
 
 ## System Font: San Francisco
 
@@ -15,12 +15,12 @@ The point sizes live in SKILL.md; these are the hex values iOS resolves each sem
 | Large Title / Title / Body | `.largeTitle` `.title` `.body` | `#000000` (label) |
 | Secondary text | `.subheadline` + `.secondary` | `#3C3C43` @ 60% (secondaryLabel) |
 | Caption / Tertiary | `.caption` + `.secondary` | `#3C3C43` @ 60% |
-| Tab bar labels (unselected) | 10pt | `#8A8A8E` (tertiaryLabel) |
+| Tab bar labels (unselected) | 10pt | Set by the system on Liquid Glass; don't hardcode |
 
 ```swift
 Text("Caption")
     .font(.caption)
-    .foregroundColor(.secondary)   // resolves to secondaryLabel in both modes
+    .foregroundStyle(.secondary)   // resolves to secondaryLabel in both modes
 ```
 
 ## Dark Mode Color Mapping

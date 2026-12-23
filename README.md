@@ -129,8 +129,8 @@ The same collections also ship in the open [Agent Plugins](https://agent-plugins
 | [refactoring-ui](https://skills.wondel.ai/skills/refactoring-ui/) | Practical UI design system | [Adam Wathan](https://x.com/adamwathan) & [Steve Schoger](https://x.com/steveschoger)'s [*"Refactoring UI"*](https://www.refactoringui.com/) |
 | [ios-hig-design](https://skills.wondel.ai/skills/ios-hig-design/) | Native iOS app design guidelines | [Apple](https://x.com/Apple)'s [*Human Interface Guidelines*](https://developer.apple.com/design/human-interface-guidelines/) |
 | [scorecard-marketing](https://skills.wondel.ai/skills/scorecard-marketing/) | Quiz/assessment funnel lead generation | [Daniel Priestley](https://x.com/DanielPriestley)'s [*"Scorecard Marketing"*](https://www.amazon.com/Scorecard-Marketing-four-step-playbook-getting/dp/1781337195?tag=wondelai00-20) |
-| [storybrand-messaging](https://skills.wondel.ai/skills/storybrand-messaging/) | Clear brand messaging using story structure | [Donald Miller](https://x.com/donlonemiller)'s [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329?tag=wondelai00-20) |
-| [hooked-ux](https://skills.wondel.ai/skills/hooked-ux/) | Habit-forming product design | [Nir Eyal](https://x.com/naboreeyal)'s [*"Hooked"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788?tag=wondelai00-20) |
+| [storybrand-messaging](https://skills.wondel.ai/skills/storybrand-messaging/) | Clear brand messaging using story structure | [Donald Miller](https://x.com/donaldmiller)'s [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329?tag=wondelai00-20) |
+| [hooked-ux](https://skills.wondel.ai/skills/hooked-ux/) | Habit-forming product design | [Nir Eyal](https://x.com/nireyal)'s [*"Hooked"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788?tag=wondelai00-20) |
 | [improve-retention](https://skills.wondel.ai/skills/improve-retention/) | Behavior design for user retention using B=MAP | [BJ Fogg](https://x.com/bjfogg)'s [*"Tiny Habits"*](https://www.amazon.com/Tiny-Habits-Small-Changes-Everything/dp/0358003326?tag=wondelai00-20) |
 | [ux-heuristics](https://skills.wondel.ai/skills/ux-heuristics/) | Usability evaluation and principles | [Steve Krug](https://x.com/skrug)'s [*"Don't Make Me Think"*](https://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515?tag=wondelai00-20) & [Jakob Nielsen](https://x.com/nngroup)'s [10 Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) |
 | [web-typography](https://skills.wondel.ai/skills/web-typography/) | Web typography principles and implementation | [Jason Santa Maria](https://x.com/jasonsantamaria)'s [*"On Web Typography"*](https://www.amazon.com/Web-Typography-Jason-Santa-Maria/dp/1937557065?tag=wondelai00-20) |
@@ -142,16 +142,16 @@ The same collections also ship in the open [Agent Plugins](https://agent-plugins
 | [crossing-the-chasm](https://skills.wondel.ai/skills/crossing-the-chasm/) | Technology adoption lifecycle and go-to-market for tech products | [Geoffrey Moore](https://x.com/geoffreyamoore)'s [*"Crossing the Chasm"*](https://www.amazon.com/Crossing-Chasm-3rd-Disruptive-Mainstream/dp/0062292986?tag=wondelai00-20) |
 | [blue-ocean-strategy](https://skills.wondel.ai/skills/blue-ocean-strategy/) | Create uncontested market space with value innovation | W. Chan Kim & Renée Mauborgne's [*"Blue Ocean Strategy"*](https://www.amazon.com/Blue-Ocean-Strategy-Expanded-Uncontested/dp/1625274491?tag=wondelai00-20) |
 | [traction-eos](https://skills.wondel.ai/skills/traction-eos/) | Entrepreneurial Operating System for running a business | [Gino Wickman](https://x.com/ginowickman)'s [*"Traction"*](https://www.amazon.com/Traction-Get-Grip-Your-Business/dp/1936661837?tag=wondelai00-20) |
-| [design-everyday-things](https://skills.wondel.ai/skills/design-everyday-things/) | Foundational design principles: affordances, signifiers, feedback | [Don Norman](https://x.com/jabornik)'s [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654?tag=wondelai00-20) |
+| [design-everyday-things](https://skills.wondel.ai/skills/design-everyday-things/) | Foundational design principles: affordances, signifiers, feedback | [Don Norman](https://x.com/jnd1er)'s [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654?tag=wondelai00-20) |
 | [predictable-revenue](https://skills.wondel.ai/skills/predictable-revenue/) | Outbound sales process and Cold Calling 2.0 methodology | [Aaron Ross](https://x.com/motoceo)'s [*"Predictable Revenue"*](https://www.amazon.com/Predictable-Revenue-Business-Practices-Salesforce-com/dp/0984380213?tag=wondelai00-20) |
-| [made-to-stick](https://skills.wondel.ai/skills/made-to-stick/) | SUCCESs framework for creating memorable messaging | [Chip Heath](https://x.com/chipheath) & Dan Heath's [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287?tag=wondelai00-20) |
+| [made-to-stick](https://skills.wondel.ai/skills/made-to-stick/) | SUCCESs framework for creating memorable messaging | Chip Heath & Dan Heath's [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287?tag=wondelai00-20) |
 | [drive-motivation](https://skills.wondel.ai/skills/drive-motivation/) | Intrinsic motivation science: Autonomy, Mastery, Purpose | [Daniel Pink](https://x.com/DanielPink)'s [*"Drive"*](https://www.amazon.com/Drive-Surprising-Truth-About-Motivates/dp/1594484805?tag=wondelai00-20) |
 | [hundred-million-offers](https://skills.wondel.ai/skills/hundred-million-offers/) | Grand Slam Offer creation: Value Equation, pricing, bonuses, guarantees, scarcity | [Alex Hormozi](https://x.com/AlexHormozi)'s [*"$100M Offers"*](https://www.amazon.com/100M-Offers-People-Cant-Refuse/dp/1737475731?tag=wondelai00-20) |
 | [obviously-awesome](https://skills.wondel.ai/skills/obviously-awesome/) | Product positioning: competitive alternatives, unique value, target customers, market category | [April Dunford](https://x.com/aprildunford)'s [*"Obviously Awesome"*](https://www.amazon.com/Obviously-Awesome-Product-Positioning-Customers/dp/1999023005?tag=wondelai00-20) |
 | [contagious](https://skills.wondel.ai/skills/contagious/) | Word-of-mouth and virality using the STEPPS framework | [Jonah Berger](https://x.com/j1berger)'s [*"Contagious"*](https://www.amazon.com/Contagious-Things-Catch-Jonah-Berger/dp/1451686587?tag=wondelai00-20) |
-| [one-page-marketing](https://skills.wondel.ai/skills/one-page-marketing/) | End-to-end marketing plan: 9-square grid from prospect to raving fan | [Allan Dib](https://x.com/successwise)'s [*"The 1-Page Marketing Plan"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013?tag=wondelai00-20) |
+| [one-page-marketing](https://skills.wondel.ai/skills/one-page-marketing/) | End-to-end marketing plan: 9-square grid from prospect to raving fan | [Allan Dib](https://x.com/allandib)'s [*"The 1-Page Marketing Plan"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013?tag=wondelai00-20) |
 | [mom-test](https://skills.wondel.ai/skills/mom-test/) | Customer interview framework: talk about their life, not your idea | [Rob Fitzpatrick](https://x.com/robfitz)'s [*"The Mom Test"*](https://www.amazon.com/Mom-Test-customers-business-everyone/dp/1492180742?tag=wondelai00-20) |
-| [inspired-product](https://skills.wondel.ai/skills/inspired-product/) | Empowered product teams with discovery and delivery dual-track | [Marty Cagan](https://x.com/caborez)'s [*"Inspired"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507?tag=wondelai00-20) |
+| [inspired-product](https://skills.wondel.ai/skills/inspired-product/) | Empowered product teams with discovery and delivery dual-track | [Marty Cagan](https://x.com/cagan)'s [*"Inspired"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507?tag=wondelai00-20) |
 | [lean-ux](https://skills.wondel.ai/skills/lean-ux/) | Hypothesis-driven UX design with rapid experiments | [Jeff Gothelf](https://x.com/jboogie)'s [*"Lean UX"*](https://www.amazon.com/Lean-UX-Applying-Principles-Experience/dp/1098116305?tag=wondelai00-20) |
 | [continuous-discovery](https://skills.wondel.ai/skills/continuous-discovery/) | Weekly customer touchpoints using Opportunity Solution Trees | [Teresa Torres](https://x.com/ttorres)'s [*"Continuous Discovery Habits"*](https://www.amazon.com/Continuous-Discovery-Habits-Discover-Products/dp/1736633309?tag=wondelai00-20) |
 | [microinteractions](https://skills.wondel.ai/skills/microinteractions/) | Design triggers, rules, feedback, loops and modes for interaction polish | [Dan Saffer](https://x.com/odannyboy)'s [*"Microinteractions"*](https://www.amazon.com/Microinteractions-Full-Color-Designing-Details/dp/1491945923?tag=wondelai00-20) |
@@ -161,7 +161,7 @@ The same collections also ship in the open [Agent Plugins](https://agent-plugins
 | [pragmatic-programmer](https://skills.wondel.ai/skills/pragmatic-programmer/) | Meta-principles: DRY, orthogonality, tracer bullets, design by contract | [Andrew Hunt](https://x.com/pragmaticandy) & David Thomas's [*"The Pragmatic Programmer"*](https://www.amazon.com/Pragmatic-Programmer-journey-mastery-Anniversary/dp/0135957052?tag=wondelai00-20) |
 | [domain-driven-design](https://skills.wondel.ai/skills/domain-driven-design/) | Model software around business domains with bounded contexts and aggregates | [Eric Evans](https://x.com/ericevans0)'s [*"Domain-Driven Design"*](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215?tag=wondelai00-20) |
 | [ddia-systems](https://skills.wondel.ai/skills/ddia-systems/) | Data system design: storage engines, replication, partitioning, consistency | [Martin Kleppmann](https://x.com/martinkl)'s [*"Designing Data-Intensive Applications"*](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321?tag=wondelai00-20) |
-| [system-design](https://skills.wondel.ai/skills/system-design/) | Scalable distributed systems: load balancing, caching, database scaling | [Alex Xu](https://x.com/aleaborysov)'s [*"System Design Interview"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF?tag=wondelai00-20) |
+| [system-design](https://skills.wondel.ai/skills/system-design/) | Scalable distributed systems: load balancing, caching, database scaling | [Alex Xu](https://x.com/alexxubyte)'s [*"System Design Interview"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF?tag=wondelai00-20) |
 | [clean-architecture](https://skills.wondel.ai/skills/clean-architecture/) | The Dependency Rule: dependencies point inward from frameworks to entities | [Robert C. Martin](https://x.com/unclebobmartin)'s [*"Clean Architecture"*](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164?tag=wondelai00-20) |
 | [release-it](https://skills.wondel.ai/skills/release-it/) | Production-ready systems: circuit breakers, bulkheads, timeouts, retry logic | [Michael Nygard](https://x.com/mtnygard)'s [*"Release It!"*](https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software/dp/1680502395?tag=wondelai00-20) |
 | [high-perf-browser](https://skills.wondel.ai/skills/high-perf-browser/) | Web performance: network protocols, resource loading, browser rendering | [Ilya Grigorik](https://x.com/igrigorik)'s [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763?tag=wondelai00-20) |
@@ -192,7 +192,7 @@ The same collections also ship in the open [Agent Plugins](https://agent-plugins
 | [architecture-optimization](https://skills.wondel.ai/skills/architecture-optimization/) | Guided journey: make a working codebase measurably faster and cleaner | Orchestrates 8 skills, from working-with-legacy-code to pragmatic-programmer |
 | [hillclimb](https://skills.wondel.ai/skills/hillclimb/) | Quality loop: score any document, artifact, or interface 0-10, fix the biggest gap, repeat to a stakes-based target | Uses every relevant installed skill as a scoring lens; built-in rubrics when none fits |
 
-> **Looking for real-world scenarios?** See [EXAMPLES.md](EXAMPLES.md) for 96 copy-pasteable prompts organized by persona (founders, PMs, marketers, designers, sales, copywriters, solopreneurs) — including one for each guided journey.
+> **Looking for real-world scenarios?** See [EXAMPLES.md](EXAMPLES.md) for 98 copy-pasteable prompts organized by persona (founders, PMs, marketers, designers, sales, copywriters, solopreneurs) — including one for each guided journey.
 
 ---
 
@@ -298,7 +298,7 @@ Design native iOS apps that feel intuitive and aligned with Apple's platform con
 
 ### [scorecard-marketing](https://skills.wondel.ai/skills/scorecard-marketing/)
 
-Lead generation system using interactive quiz/assessment funnels. Converts 30-50% vs 3-10% for traditional PDF lead magnets by creating psychological tension and self-qualification.
+Lead generation system using interactive quiz/assessment funnels. Quiz-software vendors and practitioners report 30-50% conversion versus 3-10% for traditional PDF lead magnets; the format works by creating psychological tension and self-qualification.
 
 **About the author:** [Daniel Priestley](https://x.com/DanielPriestley) is a serial entrepreneur who has built and sold multiple businesses. He founded Dent Global, one of the world's leading business accelerators for entrepreneurs, and co-founded ScoreApp, a marketing software platform serving over 150,000 businesses globally. Priestley has won major business awards and authored seven books on entrepreneurship, including bestsellers *Key Person of Influence*, *Entrepreneur Revolution*, *Oversubscribed*, and *24 Assets*. [*"Scorecard Marketing"*](https://www.amazon.com/Scorecard-Marketing-four-step-playbook-getting/dp/1781337195?tag=wondelai00-20), co-authored with Glen Carlson, distills the methodology that powers ScoreApp into a practical playbook for generating qualified leads at scale.
 
@@ -324,7 +324,7 @@ Lead generation system using interactive quiz/assessment funnels. Converts 30-50
 
 StoryBrand framework for clarifying your message so customers will listen. Positions your customer as the hero and your brand as the guide in a story structure that resonates.
 
-**About the author:** [Donald Miller](https://x.com/donlonemiller) is the CEO of StoryBrand, a company that has helped more than 10,000 businesses clarify their messaging. His StoryBrand Framework is used by brands ranging from small startups to Fortune 500 companies. Miller is a New York Times bestselling author and popular keynote speaker. [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329?tag=wondelai00-20) has become one of the most influential marketing books of the past decade, teaching the 7-part framework that transforms confusing messaging into clear, compelling communication.
+**About the author:** [Donald Miller](https://x.com/donaldmiller) is the CEO of StoryBrand, a company that has helped more than 10,000 businesses clarify their messaging. His StoryBrand Framework is used by brands ranging from small startups to Fortune 500 companies. Miller is a New York Times bestselling author and popular keynote speaker. [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329?tag=wondelai00-20) has become one of the most influential marketing books of the past decade, teaching the 7-part framework that transforms confusing messaging into clear, compelling communication.
 
 **Use when you need to:**
 - Clarify your brand message so customers understand it instantly
@@ -349,7 +349,7 @@ StoryBrand framework for clarifying your message so customers will listen. Posit
 
 Hook Model framework for building habit-forming products. The four-phase process (Trigger → Action → Variable Reward → Investment) that connects users to your product through successive cycles.
 
-**About the author:** [Nir Eyal](https://x.com/naboreeyal) is an author, lecturer, and investor who writes about the intersection of psychology, technology, and business. He previously taught at Stanford Graduate School of Business and has worked in the video gaming and advertising industries. [*"Hooked: How to Build Habit-Forming Products"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788?tag=wondelai00-20) has become essential reading for product designers and entrepreneurs, providing a practical framework for creating products that users return to repeatedly. His work has influenced product design at companies from startups to Fortune 500.
+**About the author:** [Nir Eyal](https://x.com/nireyal) is an author, lecturer, and investor who writes about the intersection of psychology, technology, and business. He previously taught at Stanford Graduate School of Business and has worked in the video gaming and advertising industries. [*"Hooked: How to Build Habit-Forming Products"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788?tag=wondelai00-20) has become essential reading for product designers and entrepreneurs, providing a practical framework for creating products that users return to repeatedly. His work has influenced product design at companies from startups to Fortune 500.
 
 **Use when you need to:**
 - Increase user engagement and retention
@@ -525,7 +525,7 @@ Persuasion science framework applying Robert Cialdini's seven universal principl
 
 Build-Measure-Learn methodology for startups and new products. Test assumptions with MVPs, measure with actionable metrics, and decide when to pivot or persevere.
 
-**About the author:** [Eric Ries](https://x.com/ericries) is an entrepreneur and author who co-founded IMVU, where he pioneered continuous deployment and customer development practices that became the foundation of Lean Startup. [*"The Lean Startup"*](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898?tag=wondelai00-20) has been translated into over 30 languages and has influenced startup culture worldwide. Ries is also the creator of the Long-Term Stock Exchange (LTSE).
+**About the author:** [Eric Ries](https://x.com/ericries) is an entrepreneur and author who co-founded IMVU, where he pioneered continuous deployment and applied Steve Blank's customer development, the practices behind Lean Startup. [*"The Lean Startup"*](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898?tag=wondelai00-20) has been translated into over 30 languages and has influenced startup culture worldwide. Ries is also the creator of the Long-Term Stock Exchange (LTSE).
 
 **Use when you need to:**
 - Design MVP scope for new product ideas
@@ -640,7 +640,7 @@ Complete Entrepreneurial Operating System (EOS) for running a business. Covers V
 
 Foundational design principles: affordances, signifiers, mappings, constraints, feedback, and conceptual models. The "bible of UX" for creating intuitive, discoverable products.
 
-**About the author:** [Don Norman, PhD](https://x.com/jabornik) is co-founder of the Nielsen Norman Group and coined the term "user experience" while at Apple. [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654?tag=wondelai00-20) (originally 1988, revised 2013) is considered the most influential design book ever written and is required reading in virtually every design program worldwide.
+**About the author:** [Don Norman, PhD](https://x.com/jnd1er) is co-founder of the Nielsen Norman Group and coined the term "user experience" while at Apple. [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654?tag=wondelai00-20) (originally 1988, revised 2013) is considered the most influential design book ever written and is required reading in virtually every design program worldwide.
 
 **Use when you need to:**
 - Design affordances and signifiers into interfaces
@@ -686,7 +686,7 @@ Outbound sales process and Cold Calling 2.0 methodology. Build a scalable sales 
 
 SUCCESs framework for creating memorable, impactful messaging. Make ideas stick using Simple, Unexpected, Concrete, Credible, Emotional, Stories principles.
 
-**About the authors:** [Chip Heath](https://x.com/chipheath) is a professor at Stanford Graduate School of Business, and **Dan Heath** is a senior fellow at Duke University's CASE center. [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287?tag=wondelai00-20) spent over 2 years on the New York Times bestseller list. The SUCCESs framework is used by educators, marketers, nonprofits, and product teams worldwide.
+**About the authors:** Chip Heath is a professor emeritus at Stanford Graduate School of Business, and **Dan Heath** is a senior fellow at Duke University's CASE center. [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287?tag=wondelai00-20) spent over 2 years on the New York Times bestseller list. The SUCCESs framework is used by educators, marketers, nonprofits, and product teams worldwide.
 
 **Use when you need to:**
 - Make product messaging more memorable
@@ -809,7 +809,7 @@ Word-of-mouth and virality framework using the STEPPS model (Social Currency, Tr
 
 Complete end-to-end marketing plan on a single page using Allan Dib's 9-square grid. Covers the full customer journey from prospect to raving fan across three phases: Before (target market, message, media), During (capture, nurture, convert), and After (experience, lifetime value, referrals).
 
-**About the author:** [Allan Dib](https://x.com/successwise) is a serial entrepreneur, rebellious marketer, and technology expert who has started, grown, and successfully exited multiple businesses in various industries. He is the founder of Successwise, a business coaching and education company. [*"The 1-Page Marketing Plan: Get New Customers, Make More Money, And Stand Out From The Crowd"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013?tag=wondelai00-20) is an international bestseller that has been translated into numerous languages and has helped hundreds of thousands of business owners create a simple, actionable marketing plan. His follow-up, *Lean Marketing*, applies lean principles to marketing execution.
+**About the author:** [Allan Dib](https://x.com/allandib) is a serial entrepreneur, rebellious marketer, and technology expert who has started, grown, and successfully exited multiple businesses in various industries. He is the founder of Successwise, a business coaching and education company. [*"The 1-Page Marketing Plan: Get New Customers, Make More Money, And Stand Out From The Crowd"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013?tag=wondelai00-20) is an international bestseller that has been translated into numerous languages and has helped hundreds of thousands of business owners create a simple, actionable marketing plan. His follow-up, *Lean Marketing*, applies lean principles to marketing execution.
 
 **Use when you need to:**
 - Create a complete marketing plan from scratch
@@ -858,7 +858,7 @@ Customer interview framework that teaches you to talk about customers' lives ins
 
 Build empowered product teams using discovery and delivery dual-track. Replace feature factories with teams that discover solutions customers love, that work for the business.
 
-**About the author:** [Marty Cagan](https://x.com/caborez) is the founder of Silicon Valley Product Group (SVPG) and a former product executive at eBay, Netscape, and HP. [*"Inspired"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507?tag=wondelai00-20) is considered essential reading for product managers worldwide.
+**About the author:** [Marty Cagan](https://x.com/cagan) is the founder of Silicon Valley Product Group (SVPG) and a former senior vice president of product and design at eBay, after product leadership at Netscape and engineering at HP Labs. [*"Inspired"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507?tag=wondelai00-20) is considered essential reading for product managers worldwide.
 
 **Use when you need to:**
 - Structure empowered product teams (PM, designer, engineers)
@@ -984,7 +984,7 @@ Apply named refactoring transformations to improve code structure without changi
 
 Manage software complexity through deep modules, information hiding, and strategic programming. Complexity is the root cause of most software problems.
 
-**About the author:** [John Ousterhout](https://x.com/JohnOusterhout) is a professor of computer science at Stanford University and creator of Tcl/Tk. [*"A Philosophy of Software Design"*](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X?tag=wondelai00-20) distills decades of teaching and practice into actionable design principles.
+**About the author:** [John Ousterhout](https://x.com/JohnOusterhout) is a professor of computer science at Stanford University, now retired from teaching, and the creator of Tcl/Tk. [*"A Philosophy of Software Design"*](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X?tag=wondelai00-20) distills decades of teaching and practice into actionable design principles.
 
 **Use when you need to:**
 - Evaluate whether a module is too shallow or deep
@@ -1068,7 +1068,7 @@ Design data systems by understanding storage engines, replication, partitioning,
 
 Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues.
 
-**About the author:** [Alex Xu](https://x.com/aleaborysov) is the author of the bestselling System Design Interview series. [*"System Design Interview"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF?tag=wondelai00-20) (Volumes 1 & 2) has helped millions of engineers prepare for system design challenges.
+**About the author:** [Alex Xu](https://x.com/alexxubyte) is the author of the bestselling System Design Interview series. [*"System Design Interview"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF?tag=wondelai00-20) (Volumes 1 & 2) is a standard way to prepare for system design interviews.
 
 **Use when you need to:**
 - Design a system from requirements to architecture
@@ -1220,7 +1220,7 @@ Formulate and audit real strategy using the kernel — an honest diagnosis of th
 
 Design the product around the price instead of bolting a price onto a finished product: validate willingness to pay early, segment by value, package with leader/filler/killer logic, pick the right monetization model, and avoid the four monetization failures — feature shock, minivation, hidden gems, and undead products.
 
-**About the authors:** Madhavan Ramanujam is a board member and partner at Simon-Kucher & Partners, the world's leading pricing consultancy, and has advised dozens of unicorns on monetization. Georg Tacke was co-CEO of Simon-Kucher. Together they wrote [*"Monetizing Innovation"*](https://www.amazon.com/Monetizing-Innovation-Companies-Design-Product/dp/1119240867?tag=wondelai00-20).
+**About the authors:** Madhavan Ramanujam is a general partner and co-founder of 49 Palms Ventures and a former partner at Simon-Kucher & Partners, where he advised dozens of unicorns on monetization. Georg Tacke was co-CEO of Simon-Kucher. Together they wrote [*"Monetizing Innovation"*](https://www.amazon.com/Monetizing-Innovation-Companies-Design-Product/dp/1119240867?tag=wondelai00-20).
 
 **Use when you need to:**
 - Set or change pricing for a product, plan, or feature

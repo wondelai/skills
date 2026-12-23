@@ -23,9 +23,9 @@ Analysis of five successful products using the Fogg Behavior Model (B=MAP). Unli
 **Key insight:** Instagram succeeded because it made photography effortless. Before Instagram, sharing a quality photo required a camera, editing software, and a hosting platform. Instagram collapsed all six Ability Chain factors simultaneously. Filters were the breakthrough: they reduced mental effort (no editing skill needed) and physical effort (no desktop software) while increasing quality — making the behavior both easier AND more rewarding.
 
 **Prompt analysis:**
-- Action Prompts: Notifications ("X liked your photo", "X started following you")
-- Context Prompts: Red badge count on app icon
-- Person Prompts (formed over time): See something interesting → instinct to capture and share
+- Context Prompts (sent): Notifications ("X liked your photo", "X started following you")
+- Context Prompts (ambient): Red badge count on app icon
+- Action Prompts (formed over time): Taking a photo cues sharing it
 
 **Fogg diagnosis:** Instagram's retention comes from extremely high Ability, not motivation. The behavior survives motivation troughs because posting is so easy. The filters were an Ability innovation, not a motivation one.
 
@@ -52,14 +52,14 @@ Analysis of five successful products using the Fogg Behavior Model (B=MAP). Unli
 **Key insight:** Duolingo is the purest implementation of Tiny Habits in a product. The 5-minute lesson is a Starter Step — small enough to survive any motivation trough. Users who "just do one lesson" often do three or four (natural scaling). The genius is that the product delivers value at the tiny level, not just at the ambitious level.
 
 **Prompt analysis:**
-- Action Prompts: "Don't lose your streak!" notification (precisely timed)
-- Context Prompts: Streak widget on phone home screen
-- Person Prompts: "After I pour my morning coffee, I do one Duolingo lesson" (user-formed anchor)
+- Context Prompts (sent): "Don't lose your streak!" notification (precisely timed)
+- Context Prompts (ambient): Streak widget on phone home screen
+- Action Prompts: "After I pour my morning coffee, I do one Duolingo lesson" (user-formed anchor)
 
 **The streak as a prompt, not a motivation tool:**
-Most analyses frame the streak as motivation (gamification). Through Fogg's lens, the streak is primarily a Person Prompt. After 30+ days, "don't break the streak" becomes an internal trigger that fires at the same time every day. The motivation effect (loss aversion) is secondary to the prompt effect (automatic reminder).
+Most analyses frame the streak as motivation (gamification). Through Fogg's lens, the streak is primarily a Context Prompt: the count on the widget and in the notification asks for the behavior every day. The motivation effect (loss aversion) is secondary to the prompt effect (automatic reminder).
 
-**Fogg diagnosis:** Duolingo succeeds because it designed the behavior to be tiny enough to survive any motivation level. The streak creates a Person Prompt. The 5-minute lesson is the Starter Step that naturally scales. When Duolingo tried longer lessons, retention dropped — confirming that Ability, not Motivation, drives sustained behavior.
+**Fogg diagnosis:** Duolingo succeeds because it designed the behavior to be tiny enough to survive any motivation level. The streak is a daily Context Prompt. The 5-minute lesson is the Starter Step that naturally scales: Ability, not Motivation, drives sustained behavior.
 
 ---
 
@@ -84,11 +84,10 @@ Most analyses frame the streak as motivation (gamification). Through Fogg's lens
 **Key insight:** Slack's biggest Ability Chain challenge is Social Deviance and Non-Routine — not for the individual user, but for the team. One person can't use Slack alone; the behavior depends on the team adopting it. Slack solved this with the "invite your team" flow and by making the first team messages happen in the onboarding itself.
 
 **Prompt analysis:**
-- Action Prompts: Desktop notifications for @mentions and DMs
-- Context Prompts: App always open in taskbar, persistent badge counts
-- Person Prompts: Hearing the notification sound triggers checking Slack
+- Context Prompts (sent): Desktop notifications and sounds for @mentions and DMs
+- Context Prompts (ambient): App always open in taskbar, persistent badge counts
 
-**Fogg diagnosis:** Slack's retention challenge is a team Ability problem (social deviance), not an individual one. Once the team commits, Slack's always-on desktop presence creates powerful Context Prompts. The sound notification becomes a Person Prompt within days — users report reflexively checking Slack when they hear the sound. Slack's Ability breakthrough was making messages shorter and more casual than email, reducing both time and mental effort per message.
+**Fogg diagnosis:** Slack's retention challenge is a team Ability problem (social deviance), not an individual one. Once the team commits, Slack's always-on desktop presence creates powerful Context Prompts. The notification sound works the same way: it is a cue in the environment that users learn to answer by reflex. Slack's Ability breakthrough was making messages shorter and more casual than email, reducing both time and mental effort per message.
 
 ---
 
@@ -113,9 +112,8 @@ Most analyses frame the streak as motivation (gamification). Through Fogg's lens
 **Key insight:** Calm's Ability Chain bottleneck is mental effort for beginners. Meditation is paradoxically "easy" physically (just sit) but "hard" mentally (quiet your mind). Calm solved this with guided meditations — the instructor removes mental effort by telling you exactly what to do moment by moment. The "Daily Calm" (one specific session each day) eliminates decision fatigue (which session should I pick?).
 
 **Prompt analysis:**
-- Action Prompts: Daily reminder notification (user-set time)
-- Context Prompts: Evening routine association, sleep timer
-- Person Prompts: "After I get into bed, I open Calm" (bedtime anchor)
+- Context Prompts: Daily reminder notification (user-set time), sleep timer
+- Action Prompts: "After I get into bed, I open Calm" (bedtime anchor)
 
 **The bedtime anchor:**
 Calm's most powerful retention mechanism is the bedtime anchor. Sleep Stories tied meditation to an existing routine (getting into bed) that happens every single day. This is textbook Tiny Habits: existing anchor (bedtime) + tiny behavior (press play) + celebration (falling asleep feeling good).
@@ -136,7 +134,7 @@ Calm's most powerful retention mechanism is the bedtime anchor. Sleep Stories ti
 
 **Ability analysis (Ability Chain):**
 - Time: 20-45 minute commitment per session
-- Money: High ($1,400+ bike + $44/month subscription)
+- Money: High ($1,695 bike + $49.99/month membership, October 2025)
 - Physical effort: High (it's a workout)
 - Mental effort: Low (instructor tells you exactly what to do)
 - Social deviance: Low-moderate (home fitness is mainstream)
@@ -145,14 +143,13 @@ Calm's most powerful retention mechanism is the bedtime anchor. Sleep Stories ti
 **Key insight:** Peloton breaks a core Fogg principle — it's a high-motivation, low-ability product. Exercise is hard (physically and time-wise) and expensive. Peloton survives because it maximizes every motivation lever simultaneously: live social pressure (belonging), instructor charisma (sensation), personal records (anticipation), and real-time leaderboard (all three motivators at once).
 
 **Prompt analysis:**
-- Action Prompts: Push notifications for favorite instructor's live classes
-- Context Prompts: Physical bike in the home (the most powerful context prompt)
-- Person Prompts: Scheduled class time becomes a routine
+- Context Prompts (sent): Push notifications for favorite instructor's live classes
+- Context Prompts (ambient): Physical bike in the home (the most powerful context prompt), scheduled class times
 
 **The physical product as a prompt:**
-Peloton's most underrated design decision: the bike is always visible in your home. It is a permanent Context Prompt. Unlike an app you can delete or a gym membership you can forget, the bike occupies physical space and creates a visual cue every time you walk past it. This is why Peloton's retention exceeds most fitness apps — the prompt is inescapable.
+Peloton's most underrated design decision: the bike is always visible in your home. It is a permanent Context Prompt. Unlike an app you can delete or a gym membership you can forget, the bike occupies physical space and creates a visual cue every time you walk past it. The prompt is inescapable.
 
-**Fogg diagnosis:** Peloton is the exception that proves the rule. When you can't make the behavior easy (exercise is inherently hard), you must maximize motivation and create inescapable prompts. Peloton does both — live social motivation, instructor energy, and a physical product that serves as a permanent context prompt. However, this high-motivation dependency shows in the data: when motivation drops (post-pandemic, lifestyle change), retention suffers more than ability-first products like Duolingo.
+**Fogg diagnosis:** Peloton is the exception that proves the rule. When you can't make the behavior easy (exercise is inherently hard), you must maximize motivation and create inescapable prompts. Peloton does both — live social motivation, instructor energy, and a physical product that serves as a permanent context prompt. The dependency on motivation is also the risk: when motivation drops (a lifestyle change, a lost routine), nothing about the behavior gets easier to compensate.
 
 ---
 
@@ -168,4 +165,4 @@ Peloton's most underrated design decision: the bike is always visible in your ho
 
 ### Key Takeaway
 
-Products with Ability-first design (Instagram, Duolingo) have the most durable retention. Products with Motivation-first design (Peloton) have impressive engagement but higher vulnerability to motivation fluctuations. The ideal: design for Ability first, then layer on Motivation boosters and smart Prompts.
+Ability-first design (Instagram, Duolingo) keeps the behavior possible when motivation dips. Motivation-first design (Peloton) is more exposed to motivation swings. The ideal: design for Ability first, then layer on Motivation boosters and smart Prompts.

@@ -24,7 +24,7 @@ Most people intuitively believe the large batch approach is faster. They are wro
 | Feedback speed | After all 100 are done | After each one is done |
 | Flexibility | Cannot change approach mid-batch | Can adapt approach after each item |
 
-The envelope experiment has been replicated hundreds of times. Small batches win every time. The advantage increases as complexity increases.
+The one-at-a-time stack usually finishes first, which surprises people because it feels slower: sorting, stacking, and moving the piles takes time that the batch plan hides. The harder the steps, the more a late-found mistake costs in the large batch.
 
 ### Applied to Startups
 
@@ -257,14 +257,13 @@ Amazon decomposed its monolithic application into hundreds of independent servic
 
 **Result:** Amazon can ship thousands of changes per day. Each change is small, independently deployable, and independently reversible.
 
-### Etsy: From Quarterly to Continuous
+### Etsy: From Painful Pushes to Continuous
 
-Etsy transformed from quarterly "big bang" releases to continuous deployment over several years.
+Etsy moved from slow, painful releases to continuous deployment over several years.
 
-**Before (quarterly releases):**
-- 4 deploys per year
-- Each deploy was a massive batch of hundreds of changes
-- Deploys required multi-day "war rooms" to manage
+**Before:**
+- About two deploys per week, each taking over four hours
+- Developers wrote the code and a separate ops team deployed it
 - Bugs were hard to isolate because so many changes were bundled
 
 **After (continuous deployment):**

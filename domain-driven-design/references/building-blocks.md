@@ -18,7 +18,7 @@ Ask: "If all the attributes change, is it still the same thing?"
 
 | Strategy | How It Works | When to Use |
 |----------|-------------|-------------|
-| Natural key | Use a real-world identifier (SSN, ISBN, VIN) | When a stable, unique external identifier exists |
+| Natural key | Use a real-world identifier (ISBN, VIN) | When a stable, unique external identifier exists. Never a national ID such as an SSN: it can change and it is personal data |
 | Surrogate key | Generate a synthetic ID (UUID, auto-increment) | When no natural key exists or the natural key can change |
 | Composite key | Combine multiple attributes | When identity is defined by a relationship (e.g., student + course = enrollment) |
 
@@ -68,7 +68,7 @@ Value Objects are the unsung heroes of domain models. Most developers default to
 ### Value Object Design Rules
 
 1. **Immutable.** All fields are set at construction and never change. No setters.
-2. **Self-validating.** A `Money` object with a negative amount or null currency should throw on construction. If it exists, it is valid.
+2. **Self-validating.** A `Money` object with a null currency should throw on construction (sign rules go on the concept that needs them, such as `Price`: balances and refunds can be negative). If it exists, it is valid.
 3. **Equality by attributes.** Override `equals()` and `hashCode()` to compare all attributes.
 4. **Side-effect-free methods.** `money.add(other)` returns a new `Money`; it does not mutate the original.
 5. **Replace, don't modify.** To change an address, create a new `Address` and assign it. `customer.changeAddress(newAddress)`.
@@ -177,7 +177,7 @@ Identify every business invariant. Group objects that participate in the same in
 | "An order total must equal the sum of its lines" | Order, OrderLineItem | Order aggregate |
 | "A product must have at least one category" | Product, Category | Product aggregate (Category is a value object or ID reference) |
 | "An account balance must never go below the overdraft limit" | Account | Account aggregate (single entity) |
-| "A reservation cannot overlap with another for the same room" | Reservation | Reservation aggregate (overlap check is a domain service or repository query, not a cross-aggregate invariant) |
+| "A reservation cannot overlap with another for the same room" | Reservation | A `RoomCalendar` aggregate that holds the room's reservations and is versioned; or a database exclusion constraint on room and date range. A query before saving is not enough: two concurrent requests both pass it |
 
 #### The Transaction Boundary Test
 
@@ -220,6 +220,12 @@ order.calculateTotal()
 | Updating multiple aggregates in one transaction | Distributed lock contention; scaling bottleneck | Use domain events for cross-aggregate consistency |
 | Putting all logic in services instead of the aggregate root | Anemic aggregate; invariants not enforced | Move invariant-enforcing logic into the aggregate root |
 | Creating aggregates based on database tables | Data model drives domain model (backward) | Design aggregates from domain invariants, then map to persistence |
+
+## Domain Services
+
+Some domain rules belong to no single entity or value object: a transfer between two accounts, or a price that depends on customer, contract, and calendar. Put such a rule in a **domain service**: a stateless class in the domain layer, named after the business activity (`FundsTransfer`, `PremiumCalculator`) and working on domain objects.
+
+Tell it apart from an **application service**, which loads aggregates, calls the domain, saves, and publishes events, and contains no business rule. Try an entity or value object first: a domain layer made mostly of services is an anemic model.
 
 ## Putting It All Together
 

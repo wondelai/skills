@@ -48,9 +48,8 @@ Detailed analysis of how successful products implement the Hook Model, including
 
 ### Key Metrics
 
-- Average session: 6-8 opens per day
+- Opens: about 12 per day on Android (DataReportal, February 2026)
 - Time to first reward: <2 seconds (content appears immediately)
-- Habit formation: ~66% of users report habitual use
 
 ---
 
@@ -94,8 +93,8 @@ Slack creates urgency through:
 
 ### Key Metrics
 
-- Average user sends 200+ messages/week
-- 9 hours average time in app per workday (power users)
+- 200+ messages a week per employee at large firms (2019 estimate)
+- 9 hours connected and about 90 minutes of active use per workday (paid customers, Slack, 2019)
 - Habit formation: Very high for teams that adopt
 
 ---
@@ -141,7 +140,6 @@ Streaks work because:
 ### Key Metrics
 
 - 500+ day streaks common among power users
-- 34% of daily users attributed to streak notifications
 - Retention dramatically higher for users with 7+ day streaks
 
 ---
@@ -188,8 +186,7 @@ This creates repeat engagement without actual "completion."
 
 ### Key Metrics
 
-- 450+ million monthly active users
-- Average session: 14+ minutes
+- 553 million monthly active users (2024)
 - High retention among "planners"
 
 ---

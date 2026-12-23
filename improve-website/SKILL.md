@@ -1,10 +1,10 @@
 ---
 name: improve-website
-description: 'Guided journey from a live website that underperforms to a prioritized, evidence-backed backlog of conversion, usability, message, and speed fixes - each shipped as a testable experiment. Orchestrates eight skills phase by phase - cro-methodology, ux-heuristics, refactoring-ui, web-typography, storybrand-messaging, high-perf-browser, made-to-stick, design-everyday-things - asking the user questions at every decision point and recording results in the project docs/ folder (WEBSITE.md, DESIGN.md, IMPROVE-WEBSITE-PLAN.md) so the journey resumes across sessions. Use when the user wants to fix a landing page that isn''t converting, diagnose why visitors leave, audit for clarity and usability, or says ''the homepage feels off but a redesign didn''t help''. No site yet, create-website; converts but needs traffic, grow-website; if the friction is in a product app, not the marketing site, improve-app; if one specific flow leaks, conversion-optimization. For one framework in isolation, invoke that skill directly.'
+description: 'Find out why an existing website or landing page underperforms and fix it in the right order. Use for ''visitors leave'', ''nobody understands what we do'', ''the redesign didn''t help'', a slow page, or text that is hard to read. Page is clear but the offer or lead capture is weak: grow-website.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.0.2"
+  version: "1.1.0"
 ---
 
 # Improve a Website
@@ -45,7 +45,7 @@ constituent skills carry the method — invoke them rather than improvising thei
 5. **In-phase decisions.** Ask every question under "Decide with the user" — with concrete options and your recommendation. Record the choice in the tracker's Key Decisions. A decision made silently is a defect.
 6. **Phase exit.** Present the draft artifact content for sign-off before writing. On approval: write or extend the docs/ files, update the tracker (status, Key Decisions, Next Actions). Done when the files are written and the phase row shows `done`.
 7. **Artifact discipline.** Read before writing; create a file only if missing, otherwise extend — add or update your sections, preserve everyone else's. Files are UPPERCASE in `docs/`. Every recommendation lands as a checkbox or a table row with owner and priority. See [references/artifact-templates.md](references/artifact-templates.md) when creating a docs/ file for the first time — create it from the full skeleton (all section headings), then fill the sections your phase names.
-8. **Diagnose before redesigning.** No visual or copy change ships before the Phase 1 diagnosis produces evidence for it, and every change lands in EXPERIMENTS.md with a pre-committed metric. A fix with no Phase 1 finding behind it goes back to Phase 1; a bold change with no test attached stays in the backlog until it has one.
+8. **Diagnose before redesigning.** No visual or copy change ships before the Phase 1 diagnosis is done, and each one needs a finding behind it, from Phase 1 or from a later phase's own audit. Every change lands in EXPERIMENTS.md with a pre-committed metric. A fix with no finding behind it goes back to the audits; a bold change with no test attached stays in the backlog until it has one.
 
 ## Intake
 
@@ -60,7 +60,8 @@ Ask these before creating the tracker:
 4. **Roughly how much traffic per week?** (Decides whether A/B tests can reach significance; low
    traffic leans on the qualitative and heuristic phases.)
 5. **Which complaint do you hear most** — "looks unprofessional," "nobody understands what we do,"
-   "it's slow," "the text is hard to read"? (Routes which fix phase to front-load, per the guide FAQ.)
+   "it's slow," "the text is hard to read"? (Picks the fix phase to run first after Phase 1:
+   3, 5, 6, or 4 respectively.)
 6. **Do you have existing positioning or brand docs (POSITIONING.md)?** (Phase 5 and 7 build on them.)
 7. **Can you paste real assets** — URLs, live copy, CSS, analytics screenshots? (The skills are only
    as good as the evidence you feed them.)
@@ -77,7 +78,7 @@ Then create `docs/IMPROVE-WEBSITE-PLAN.md` from the template and confirm the pla
 ### Phase 1 — Diagnose why visitors don't convert (cro-methodology) — GATE
 
 **Purpose:** Find where and why the page loses visitors before any pixel changes. Phases 2-8 may only
-fix problems traceable to a Phase 1 finding.
+fix problems traceable to a finding from Phase 1 or from their own audits.
 
 **Brief (fallback):** Don't guess — discover. Map the funnel for blocked arteries (underperforming
 high-traffic stages) and missing links (stages that don't exist). Name the ONE action each page drives.
@@ -226,7 +227,7 @@ named, and the key statistic is human-scale.
 
 **Brief (fallback):** There is no human error, only bad design. Bridge two gulfs: Execution ("how do I
 do this?") with clear signifiers (pressable buttons, editable fields) and constraints (date picker over
-free text, Submit disabled until valid); Evaluation ("what happened?") with feedback within 0.1s. Fix
+free text; Submit stays enabled and names the fields to fix); Evaluation ("what happened?") with feedback within 0.1s. Fix
 slips with undo and separated destructive actions; error messages say what went wrong and how to fix, no blame.
 
 **Invoke:** Use the `design-everyday-things` skill with the conversion-critical flows (signup, checkout, account
@@ -256,7 +257,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 
 | Mistake | Fix |
 |---|---|
-| Redesigning before researching — a prettier page on the same unaddressed objections converts identically. | Run Phase 1 (cro-methodology) first; no visual or copy change ships without a Phase 1 finding behind it. |
+| Redesigning before researching — a prettier page on the same unaddressed objections converts identically. | Run Phase 1 (cro-methodology) first; no visual or copy change ships without a finding from this journey behind it. |
 | Testing meek tweaks (button colors, font nudges) too small to ever reach significance. | Use ICE scoring to pick bold changes; ask "could this 10x results?" before you test it (cro-methodology). |
 | Adding color before the grayscale layout works. | Grayscale first, color last; if the page fails desaturated, no palette saves it (refactoring-ui). |
 | Optimizing speed in a vacuum, ahead of the clarity work. | Sequence speed after clarity (Phase 6); exception — triage a fast LCP fix if the page barely renders (high-perf-browser). |
@@ -267,14 +268,14 @@ Optional phases follow the same operating rules — load and use each listed ski
 
 Exit checklist:
 
-- [ ] Every phase in `docs/IMPROVE-WEBSITE-PLAN.md` is `done` or `skipped: reason`.
+- [ ] Every phase in `docs/IMPROVE-WEBSITE-PLAN.md` is `done`, `skipped: reason`, or `deferred: reason`.
 - [ ] WEBSITE.md, DESIGN.md, POSITIONING.md, and METRICS.md carry every fix as a table row with owner and priority.
-- [ ] Each high-ICE change is a designed A/B test in EXPERIMENTS.md `## Experiment Cards` with a pre-committed metric.
+- [ ] Each high-ICE change is a card in EXPERIMENTS.md `## Experiment Cards` with a pre-committed metric — an A/B test, or a before/after comparison where traffic is too low for one.
 - [ ] The ONE action per key page is unambiguous and competing CTAs are removed.
 
 Close the loop by re-invoking `cro-methodology` to design the bold tests for the high-ICE backlog: size
 the sample up front, run one full business cycle, require 95% confidence, never peek early — then promote
 them from `## Experiment Backlog` to `## Experiment Cards`, and close the tracker with Next Actions carried into the artifacts.
 
-Forward routing: when the site converts and needs more qualified traffic, continue with the `grow-website` skill.
+Forward routing: when the page is clear, usable, and fast, and the next lever is lead capture, the offer, or referrals, continue with the `grow-website` skill.
 When the friction lives in the product, not the marketing site, continue with the `improve-app` skill.

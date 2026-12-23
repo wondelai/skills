@@ -22,7 +22,7 @@ Siri, Shortcuts, Handoff, drag and drop, and other system-level integrations.
 
 ### SiriKit Domains
 
-Your app can integrate with Siri through predefined domains:
+For new work use App Intents (below); Apple keeps SiriKit as legacy support. Its predefined domains still work in existing apps:
 
 | Domain | Example Intents |
 |--------|-----------------|
@@ -49,14 +49,23 @@ User: "Yes" / "Change amount" / "Cancel"
 - Provide visual feedback alongside voice
 - Handle ambiguity gracefully
 
-### Custom Intents
+### App Intents
 
-For actions not in predefined domains:
+Define each action once; Siri, Shortcuts, Spotlight, widgets, and the Action button can all run it:
 
 ```swift
-// Define in Intents.intentdefinition
-Intent: OrderCoffee
-Parameters: coffeeType, size, location
+import AppIntents
+
+struct OrderCoffeeIntent: AppIntent {
+    static let title: LocalizedStringResource = "Order Coffee"
+
+    @Parameter(title: "Drink", default: "Latte") var drink: String
+
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        // Place the order here
+        return .result(dialog: "Ordered your \(drink).")
+    }
+}
 ```
 
 **Best practices:**
@@ -221,10 +230,9 @@ activity.webpageURL = URL(string: "https://myapp.com/activity/\(id)")
 ```json
 {
   "applinks": {
-    "apps": [],
     "details": [{
-      "appID": "TEAMID.com.example.app",
-      "paths": ["/product/*", "/user/*"]
+      "appIDs": ["TEAMID.com.example.app"],
+      "components": [{ "/": "/product/*" }, { "/": "/user/*" }]
     }]
   }
 }
@@ -236,6 +244,8 @@ applinks:example.com
 ```
 
 ### Handling Links
+
+In SwiftUI, add `.onOpenURL { url in handleUniversalLink(url) }` to the root view. In UIKit without scenes:
 
 ```swift
 func application(_ application: UIApplication,
@@ -315,9 +325,13 @@ Results appear in Spotlight:
 Respect user's Focus mode:
 
 ```swift
-UNUserNotificationCenter.current().getNotificationSettings { settings in
-    if settings.notificationCenterSetting == .disabled {
-        // User has notifications silenced
+import Intents
+
+// Needs the Communication Notifications capability and NSFocusStatusUsageDescription
+INFocusStatusCenter.default.requestAuthorization { status in
+    guard status == .authorized else { return }
+    if INFocusStatusCenter.default.focusStatus.isFocused == true {
+        // The user has silenced notifications
     }
 }
 ```
@@ -343,14 +357,14 @@ content.interruptionLevel = .timeSensitive
 
 ### Adding Quick Note Capability
 
-Allow highlighting content for Quick Note:
+Quick Note offers a link to whatever the current user activity describes:
 
 ```swift
-Text(content)
-    .contextMenu {
-        Button("Add to Quick Note") {
-            // System handles this
-        }
+ArticleView(article: article)
+    .userActivity("com.example.app.view-article") { activity in
+        activity.title = article.title
+        activity.targetContentIdentifier = article.id  // stable, unique string
+        activity.webpageURL = article.url
     }
 ```
 
