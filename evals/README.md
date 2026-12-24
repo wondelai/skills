@@ -31,7 +31,7 @@ It needs the `claude`, `codex` and `agy` command-line tools, signed in. One skil
 How to read the scores:
 
 - Two answers to the same request differ by a few points on their own, so a lead under two points on one request is a tie. A first run with a big lead usually shrinks on the second.
-- The skills were revised against these requests in December 2026, so the published leads flatter them. To check a skill honestly, write four new requests in the same shape and pass their folder with `--tasks`.
+- The skills were revised against these requests in December 2026, so the published leads flatter them. `compare/unseen/` holds four requests for each of ten skills picked at random, written afterwards and never used for revising. On those (`--tasks evals/compare/unseen --runs 2`, 24 December 2026) the average lead was 1.7 points against 4.1 on the published requests of the same ten skills, and the skill side scored higher on 29 of 40. Keep it that way: don't revise a skill against them.
 - The run names the skill in the request, so it always loads. Whether it loads by itself is what `routing/` measures.
 
 ## Notes
