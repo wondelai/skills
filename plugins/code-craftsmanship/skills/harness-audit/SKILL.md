@@ -1,10 +1,10 @@
 ---
 name: harness-audit
-description: 'Set up or audit a repository for AI coding agents such as Claude Code or Codex. Use to write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, when agents hang, drift or break tests, or before they run unattended or merge. For the quality of the code itself, use improve-code-quality.'
+description: 'Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, audit a repo for AI coding agents or let them run unattended, even with all the facts given. Use for "my agent hangs or breaks tests" or "review our CLAUDE.md". Code quality itself: improve-code-quality.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Harness Audit
@@ -13,16 +13,38 @@ Audit, score, and harden the repository machinery around your coding agents — 
 
 ## Core Principle
 
-**Autonomy is earned by verification, never granted by prompt optimism.** A repository's maturity on the Autonomy Ladder (Level 0 to Level 5) is capped by its weakest safety gate: polished `AGENTS.md` files cannot compensate for missing CI, hardcoded secrets, broken MCP servers, or tests an agent can silently weaken to go green. Every audit starts with deterministic facts on disk — ideally by running `npx @wondelai/harness-audit` — pairs them with a qualitative inspection of instruction signal-to-noise and test strength, and closes every fix with a command-and-output verification ledger.
+**Autonomy is earned by verification, never granted by prompt optimism.** A repository's maturity on the Autonomy Ladder (Level 0 to Level 5) is capped by its weakest safety gate: polished `AGENTS.md` files cannot compensate for missing CI, hardcoded secrets, broken MCP servers, or tests an agent can silently weaken to go green. When you can open the repository and the user wants an audit, start with facts on disk, ideally by running `npx @wondelai/harness-audit`. Then read the instructions and tests yourself, and close every fix you made with the commands you ran and their output.
 
 Two framing rules govern every audit and remediation:
 
 - **One level per loop, capped by risk class.** Maturity belongs to a repeatable class of change (dependency bumps, bug fixes, feature work), while risk class (`low`, `medium`, `high`, `critical`) caps individual changes. Auth, payments, schema migrations, secrets, tests, and CI remain human-read even in a Level 4–5 repository.
 - **Verify every claim against the live repo.** Never invent build commands, flags, or MCP package names from memory. Run every verification command and check every config key before committing it to `AGENTS.md` or CI.
 
+## Working a Case
+
+Most requests are a live problem, not an order for an audit. Answer the questions asked, in their order and in the user's words. Unless the user asked for a full audit or asks how you worked, leave this skill, its scan, stations and levels out of the reply. If you only have pasted material, say once that you could not open the repository and that your files are untested.
+
+1. **Contain first.** If an agent can still do harm, open with cutting it off now: end running sessions, block the route at the network or account, save the logs, and copy the current state before anyone repairs it. Retire an exposed credential today, after moving any live service that needs it to a new one. Do not park this in a later checklist.
+2. **Trace each event.** Say what ran, which control should have caught it, and whether that control was absent, broken or bypassed. Recount the user's totals and dates from the raw material and correct them plainly.
+3. **Look sideways.** Name the earlier runs, open or merged changes and other machines that share the fault, and what ran straight after it. Say who rechecks them.
+4. **Place the boundary outside the prompt.** Use credentials, network rules, separate resources and server-side branch rules first, hooks second, instructions last. Say which one is the lock and which is only a backstop.
+5. **Fit the time and people available.** Prefer what is already installed. Any new role, account, app or token needs its setup commands, an owner and a day. If it cannot be ready in time, choose the simpler control.
+6. **Deliver each control as a file to paste,** with the command that activates it. A hook or test that is only described is unfinished. Keep scripts short enough to review.
+7. **Prove it by breaking it.** Give checks as commands with the expected result: an allowed action, a forbidden one and malformed input. Attempt the violation by hand too, because an agent that behaves never tests the lock. For unattended runs, force a failure halfway and show that nothing is published and the next run starts clean.
+8. **Decide the other branch.** Say what happens if a check fails or time runs out, who decides, and which early signal stops the agent before real damage.
+
+Before sending, check:
+
+- **Scripts:** walk each one by hand through a second run on the same input, a run with no changes, a failed step, a timeout and a leftover process. Setup steps need time limits too. Test the exact commit that ships. Make sure your own checks can run under the script's own preconditions.
+- **Guards:** unknown tools, missing fields and unreadable input are refused, and the daily work the user must keep still passes. A commit hook judges staged content, deletions included. A merge gate judges the exact commit and whole files, not only changed lines, and withdraws a merge queued for an earlier push. Try a word filter on ordinary spellings and say what it still misses.
+- **Numbers:** after zero failures in n cases the true rate can still be as high as about 3 in n (95% confidence, n of 30 or more), so say so when a decision rests on a small sample. Count a change as clean only after faults have had time to show. State savings net of the checks that remain.
+- **Length:** plan the reply, tables and drafts included, at about 85% of each limit, and choose what to leave out before writing. A 200-word note is planned at 170. Line limits on files count blank lines.
+- **Text to forward:** it states what is known, what is not yet known and what happens next. It promises nothing that nobody has agreed to.
+- **Consistency:** no setting is kept in one place and changed in another. Every person, date and constraint in the material is dealt with, and every verdict in a list has its reason, "keep" included.
+
 ## Scoring
 
-**Goal: 10/10.** `score = number of Quick Diagnostic rows passed` (10 rows, 1 point each).
+Score only when the user asks for a score or a full audit. **Goal: 10/10.** `score = number of Quick Diagnostic rows passed` (10 rows, 1 point each).
 
 - **9–10:** Production-grade harness (typically Autonomy Level 4–5, subject to zero blocking caps) — maintain through periodic audits and incident feedback loops.
 - **7–8:** Solid Level 3 foundation — focus on oracle protection (`CODEOWNERS`), evidence-oriented PR templates, and eliminating review bottlenecks.
@@ -104,14 +126,14 @@ See [references/stations-and-checks.md](references/stations-and-checks.md) when 
 
 **Protocol:**
 1. **Run the scan** (`npx @wondelai/harness-audit --format json` or manual 6-station inspection) plus a qualitative read of `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, and 2–3 real test files.
-2. **Present the scored audit** in the fixed format below, highlighting active level caps before individual warnings.
+2. **Present the findings.** For a full audit, use the format below and put active level caps before individual warnings.
 3. **Remediate safely** (only after user confirmation or when explicitly asked to fix):
    - Read every existing instruction/config file end to end and merge surgically — never blindly overwrite.
    - Never touch `~/.claude`, `~/.codex`, `~/.cursor`, `~/.gitconfig`, or live production resources.
    - Verify every new or modified command by executing it in the repo.
 4. **Close with the verification ledger:** Re-run `npx @wondelai/harness-audit` and the repo's own verify commands, then print a `Claim | Command | Exit Code & Output` table.
 
-ALWAYS output standalone audits in this format:
+Use this format only when the user asks for a full audit or a score of a repository you can open. For any other request, follow "Working a Case":
 
 ```markdown
 # Harness Audit: [repo-name]

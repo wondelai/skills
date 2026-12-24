@@ -1,10 +1,10 @@
 ---
 name: one-page-marketing
-description: 'Build a simple marketing plan for a small business, from picking a target customer to referrals. Use for "I don''t know where to start with marketing", "which channels should we use", "we need a marketing plan", or "leads go cold". To fix one page that doesn''t convert, use cro-methodology.'
+description: 'Load before you write or review a small business marketing plan, pick a target customer, choose channels or fix follow-up and referrals, even when given all the facts. Use for "we need a marketing plan" or "leads go cold". For one page that doesn''t convert: cro-methodology.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # The 1-Page Marketing Plan Framework
@@ -17,9 +17,32 @@ A complete marketing system captured on a single page: a 3x3 grid of nine square
 
 Most businesses treat marketing as disconnected tactics: an ad here, a social post there, a trade show when budget allows. The 1-Page Marketing Plan replaces that randomness with a sequential process across three phases of the customer journey -- **BEFORE** (identify exactly who the prospect is, craft a message that resonates, place it in the media they consume), **DURING** (capture leads, nurture the relationship, convert to paying customers), and **AFTER** (deliver a world-class experience, maximize lifetime value, turn customers into referral sources). When all nine squares work together, you have a marketing machine, not a collection of tactics.
 
+## Working a Case
+
+The nine squares are your private checklist, not the outline of the reply. Answer the questions asked, in their order and in the user's own words. Work like this:
+
+1. **Set the length first.** If there is a limit, plan the whole reply at about 85% of it, tables and messages included. Do the same for a message with its own limit. Give each question a share and decide what to leave out before you write.
+2. **Mark up the material.** Note every figure, date, person, quote, limit and belief. Each one changes the answer, gets a line, or is left out on purpose. Look twice at the odd remark and at the row you were about to set aside: it may hold the cause, or a cheap way to reach new customers.
+3. **Find the leak.** Count people from first contact to paying, staying and recommending. Say which stage loses the most that can be saved, and whether it is getting worse. More ads, a discount or a reward is right only if it treats that stage.
+4. **Find the scarce thing:** hours, places, stock or cash. Rank customers and channels by what is left per unit of it after direct costs and bad debts, never by turnover or cheap leads. If it comes in parts that can't replace each other, such as sizes or regions, plan each part separately and match channels to it.
+5. **Cost the user's own idea fairly.** Show its price at last period's volume, including what it pays for business that comes anyway, the volume needed to break even, and the net result if a customer leaves early, counting the margin already earned. Set your plan beside it on the same terms.
+6. **Forecast from their numbers.** Start with what happens if nothing changes. Add each gain once, only for the people it touches, and show how you got the size of that group. Prefer a measured rate to a guess, and label the guesses.
+7. **Carry one target through.** Value, workload, budget and the cost of any guarantee all use the target you recommend, not the maximum. Check it against capacity period by period, and give the lower target if extra capacity falls through.
+8. **Spend in order.** First what is free: current customers, past buyers, leads who went quiet. Then the service weakness that would break your promise. Then proven channels, up to the places they can fill. Then a small test. Keep cash apart from discounts given, cap any reward, and hold back the rest with a date and a number that release it.
+9. **Fit the routine to the people.** Put each step on a day the named person works, with the minutes it takes, what comes off their list to make room, and who covers when they are away. Don't let every reply wait for one person's approval.
+10. **Write messages that can go out as they are.** Open with the reader's worry as customers put it, then the strongest true proof, the price or terms that apply, and one easy next step. Say who gets it and who must not, such as people already contacted or unhappy. Where it doesn't fit some readers, write the changed line.
+
+Before sending, check:
+- **Sums.** Redo each one. A figure reads the same in every section, and a rate is used only on the group and period it was measured on. People who joined and people who left in one year are two groups. If two records disagree, give the range. An offer limited to one group can't bring in another.
+- **Causes.** Where two things only went together, say so in one clause, name the other likely explanation and suggest a cheap test. A trial can support an idea, not prove it.
+- **Beliefs.** Correct each wrong one once, kindly, with the figure. Say what the person got right.
+- **Promises.** Messages claim only what the hours, stock and record support. List what must be true before they go out, and who still has to agree.
+- **Warnings.** Give each part of the plan, the weakest above all, a count and a date that leave time and money to act. Allow for the normal delay between lead and sale. Say what to do if the number is missed or someone says no.
+- **Cuts.** Take out terms from this file, its general statistics, scores and sections nobody asked for, and anything said twice.
+
 ## Scoring
 
-**Goal: 10/10.** Score by counting how many of the nine squares are filled in *specifically and measurably* -- a square counts only when it would pass its row in the Quick Diagnostic (e.g. square 1 counts only if you can describe the ideal customer in one specific paragraph; square 2 only if you can complete "We are the only ___ that ___"). The diagnostic has one row per square, in order. Map the count to the band below. Always state the current score and the specific improvements needed to reach 10/10.
+**Goal: 10/10.** Score by counting how many of the nine squares are filled in *specifically and measurably* -- a square counts only when it would pass its row in the Quick Diagnostic (e.g. square 1 counts only if you can describe the ideal customer in one specific paragraph; square 2 only if you can complete "We are the only ___ that ___"). The diagnostic has one row per square, in order. Map the count to the band below.
 
 | Score | Squares passing the diagnostic | Meaning |
 |-------|-------------------------------|---------|
@@ -129,8 +152,8 @@ See [references/advertising-media.md](references/advertising-media.md) when choo
 
 **Key insights:**
 - The best lead magnets solve a specific, immediate problem for your target market
-- Speed-to-lead is critical: respond within 5 minutes and conversion skyrockets
-- Use a CRM from day one -- never memory, spreadsheets, or sticky notes
+- Speed-to-lead matters: answer as fast as the team can keep up every day, and promise only that
+- Keep every lead in one shared list with last contact and next step; move to a CRM when volume and budget justify it
 - Your opt-in page has one job: exchange contact info for the lead magnet
 - Score leads so you prioritize the hottest first
 
@@ -154,8 +177,6 @@ See [references/capture-leads.md](references/capture-leads.md) when designing th
 ### 5. Nurture Leads
 
 **Core concept:** Most leads are not ready to buy immediately -- nurturing builds the relationship through consistent value delivery, education, and trust until they are.
-
-**Why it works:** People buy from those they know, like, and trust. Nurturing positions you as a helpful authority and keeps you top-of-mind, so when the prospect is finally ready, you are the obvious choice.
 
 **Key insights:**
 - The welcome sequence matters most: it sets expectations and builds the initial relationship
@@ -216,8 +237,6 @@ See [references/sales-conversion.md](references/sales-conversion.md) when handli
 ### 7. World-Class Experience
 
 **Core concept:** The sale is the starting line, not the finish. A world-class experience -- systematized for consistency, with intentional "moments of truth" that surprise and delight -- turns customers into a tribe of loyal advocates.
-
-**Why it works:** Products can be copied and prices undercut, but a remarkable experience creates emotional loyalty competitors cannot replicate -- while reducing churn and increasing lifetime value.
 
 **Key insights:**
 - Map every touchpoint and identify the "moments of truth" that disproportionately shape perception
@@ -281,7 +300,7 @@ See [references/lifetime-value.md](references/lifetime-value.md) when building t
 - The #1 reason customers don't refer is that they are never asked
 - Ask at the moment of peak satisfaction -- right after a win, positive review, or compliment
 - Make referring easy: exact language, shareable links, simple mechanics
-- Reward both the referrer and the referred (two-sided incentives)
+- A reward for both sides can help, but cost it first against the margin a new customer brings and the referrals you already get without one
 - Joint ventures and partnerships let you borrow the trust of a complementary business
 
 **Product applications:**
@@ -322,7 +341,7 @@ The direct-response doctrine that underpins all nine squares -- every campaign s
 | Brand awareness ads with no tracking | No ROI accountability; money disappears | Apply the Direct Response Principles to every ad |
 | Sending traffic to the home page | 97% of visitors aren't ready to buy and leave forever | Use lead magnets and dedicated landing pages |
 | Ignoring existing customers | Misses the highest-ROI marketing (retention, upsells) | Build the AFTER phase: experience, LTV, referrals |
-| No follow-up system | Leads go cold; money left on the table | Automate nurture sequences in a CRM from day one |
+| No follow-up system | Leads go cold; money left on the table | Set a follow-up routine with named owners, and automate what you can |
 
 ## Quick Diagnostic
 

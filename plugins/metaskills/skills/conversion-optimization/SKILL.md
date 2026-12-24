@@ -1,10 +1,10 @@
 ---
 name: conversion-optimization
-description: 'Find and fix the step where people drop out of a landing page, signup, checkout, or onboarding flow, then test the fix. Use when "people start but never finish", carts are abandoned, signups fall, or a step converts badly. For growing a site that already has traffic, use grow-website.'
+description: 'Load before you find where people quit a signup, checkout, onboarding or landing page, fix that step, or plan or judge the test, even when the user supplies all the facts. Use for "people start but never finish" or "carts are abandoned". To grow a site with traffic: grow-website.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Conversion Optimization
@@ -17,12 +17,31 @@ flow and its ONE action, not the whole site.
 
 ## Core Principle
 
-**Find the leak with numbers, learn the reason from customers, fix message → offer → proof → friction
-in that order, and prove every fix with a pre-committed test.** The order is causal: a number tells
-you *where*, only research tells you *why*, motivation must be raised before friction-cutting pays,
-and an untested fix is a guess that compounds. This skill sequences the phases, asks the decision
-questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them
-rather than improvising their frameworks.
+**Find the leak with numbers, learn the reason from customers, fix that reason first, and judge every
+fix by a rule set in advance.** A number tells you *where*, only research tells you *why*. A step that
+is broken or misleading is repaired before anything else. When nothing is broken, work through
+message → offer → proof → friction in that order.
+
+## Working a Case
+
+When the user describes a situation and asks for answers, give the full answer in one reply. Skip the intake, tracker, phases and `docs/` files, and state an assumption where a fact is missing. The journey further down is for users who want to be led through it. Answer the questions asked, in their order, in the user's own words, with no framework names and no scores.
+
+1. **Clean the counts.** For each figure, ask what event it records, when it fires, who is in it and which dates it covers. When two sources disagree, try to make them add up before calling one wrong. Take out people who came by another route or were not assigned like the rest, then recompute every step.
+2. **Rebuild the funnel.** Compute each step from the step before, and the final action from everyone who entered. Split by device, source and week where you can, because an average hides a sudden break. Put the rates that prove the leak in the reply, with the number of people lost there and how many who passed it went on to the next step.
+3. **Test the causes.** Match the drop to what changed, when, for whom, and what the visitor saw on the screen. Rule out each rival explanation, the user's own included, with one fact. A trial by an insider proves little about newcomers. Write "most likely" unless the data isolates the cause, and say how much of the loss stays unexplained.
+4. **Price the loss** with the rate and order value of the group that is leaking, over one stated period. Build the headline forecast only on the part the data supports. List other gains as possible extras without guessed shares. If a past rate mixes in another kind of customer, say so and show the figure without them.
+5. **Choose the fix.** Remove work from the visitor. Do not move it to a later screen where it blocks them again. Separate what can change today from what needs a build, say what new visitors see until then, and check that the build fits the time and people available. An idea that does not touch the leak gets a plain no, or a "not yet" with the condition for looking again.
+6. **Write the whole path.** Give the exact words for each screen, button, error, confirmation, return visit and follow-up message. Say what happens by default if the customer never answers. Leave an easy way to ask a question in writing. Walk the slowest customer through it with real dates and lead times, and count the manual work at full volume.
+7. **Size the check.** Decide on the completed action per person who entered. Earlier steps are only early signals. Release the repair of a clear defect to everyone and compare with the period before. Use a random split for a real choice between versions. State the smallest gain the traffic can show and plan the run for a gain you can realistically expect, even if that takes longer. If a report is due earlier, say how many people per version will have finished by then, and what an early signal can and cannot prove.
+8. **Set the rules now.** Give today's baseline for each measure, a first look within days of release (to catch breakage, never to pick a winner), and a decision date that leaves time to act before the user's deadline. Name the result that means keep, repair or undo. If a cheaper change is already live, the bigger one must beat that, not the old broken state. Set "on track" at the level that reaches the goal at the rate already proven, not at a hoped-for rate. Say what to do if the number does not move, or if someone whose agreement you need says no.
+
+Before sending, check:
+
+- **Length.** Plan the reply at about 85% of the limit, tables and drafts included (limit 500, plan 425). Do the same for any part with its own limit. Decide what to leave out before writing, and cut explanation before evidence, exact wording or decision rules.
+- **Loose ends.** Every person, quote, date, limit and odd remark is used or answered. People who already bought are told if a claim they relied on was wrong. Figures that came by word of mouth are checked before anyone acts on them.
+- **Text for others.** It claims only what the facts support and promises only what someone has agreed to. If it corrects something said earlier, it states the correction plainly and without blame. Supply the sentence itself. Do not offer to draft it later.
+- **Code.** Give whole blocks to replace, follow each changed value through every later call, name any count whose meaning changes, and say what you have not run.
+- **Consistency.** No recommendation ignores a caveat in the same reply, and every total can be recomputed from the figures shown.
 
 ## Journey Map
 
@@ -38,6 +57,8 @@ rather than improvising their frameworks.
 
 ## Operating Rules
 
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
+
 1. **Resume first.** Before anything else, read `docs/CONVERSION-OPTIMIZATION-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/CONVERSION-OPTIMIZATION-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
 3. **Phase entry.** Announce: what the phase does, the decision it forces, the artifact it produces, rough effort. Offer proceed / skip / defer — phases marked GATE may be deferred, never skipped. Mark the phase `in-progress` on proceed. Done when the user chose.
@@ -45,7 +66,7 @@ rather than improvising their frameworks.
 5. **In-phase decisions.** Ask every question under "Decide with the user" — with concrete options and your recommendation. Record the choice in the tracker's Key Decisions. A decision made silently is a defect.
 6. **Phase exit.** Present the draft artifact content for sign-off before writing. On approval: write or extend the docs/ files, update the tracker (status, Key Decisions, Next Actions). Done when the files are written and the phase row shows `done`.
 7. **Artifact discipline.** Read before writing; create a file only if missing, otherwise extend — add or update your sections, preserve everyone else's. Files are UPPERCASE in `docs/`. Every recommendation lands as a checkbox or a table row with owner and priority. See [references/artifact-templates.md](references/artifact-templates.md) when creating a docs/ file for the first time — create it from the full skeleton (all section headings), then fill the sections your phase names.
-8. **Measure, research, then change — and every change is a test.** No fix ships without a Phase 1 leak and a Phase 2 researched reason behind it, and every shipped change lands in docs/EXPERIMENTS.md with a pre-committed primary metric and a guardrail. A fix with no research behind it goes back to Phase 2; a bold change with no test attached stays in the backlog until it has one.
+8. **Measure, research, then change — and every change is a test.** No fix ships without a Phase 1 leak and a Phase 2 researched reason behind it, and every shipped change lands in docs/EXPERIMENTS.md with a pre-committed primary metric and a guardrail. A fix with no research behind it goes back to Phase 2; a bold change with no test attached stays in the backlog until it has one. A clear defect is the exception: repair it for everyone at once and compare with the period before.
 
 ## Intake
 
@@ -234,10 +255,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 |---|---|
 | Redesigning the step before measuring where the leak is | Run Phase 1 first — the biggest drop is rarely where opinion points; optimize the money path, not the loudest complaint. |
 | Guessing objections instead of mining customer words | Exit surveys, tickets, and sales calls (cro-methodology) — teams are almost always wrong about why visitors leave. |
-| Polishing persuasion on top of an unclear message | Clarity before psychology: pass the 5-second test (storybrand-messaging) before adding proof and urgency. |
-| Treating the offer as fixed and testing only cosmetics | The offer is the biggest lever (hundred-million-offers); a stronger guarantee or bonus changes the decision itself, a button color does not. |
-| Faking scarcity or cherry-picking proof | Converts once, churns forever, caps trust permanently — real scarcity and verifiable proof only (influence-psychology). |
-| Adding form fields "while we're at it" | Every field costs conversions (Baymard); collect later what you don't need now (design-everyday-things). |
+| Changing the offer when the step itself is broken | Repair the step first. The offer matters only to people who can reach it and act on it. |
 | Peeking at test results and stopping early | Pre-commit sample size and duration, then report whatever comes back (cro-methodology, Kohavi). |
 
 ## Completing the Journey

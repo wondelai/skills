@@ -1,10 +1,10 @@
 ---
 name: drive-motivation
-description: 'Fix motivation in teams and products. Use when a team is disengaged, a bonus or commission plan backfires, points and badges stopped working, or someone asks how to motivate people without paying more. For product loops that build a daily habit, see hooked-ux.'
+description: 'Load before you design or judge a bonus, commission or reward plan, revive a disengaged team, or fix failing points and badges, even with all the facts given. Use for "the bonus backfired" or "motivate people without paying more". For daily-habit product loops, see hooked-ux.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Drive Motivation Framework
@@ -14,6 +14,26 @@ Design motivation systems for products, teams, and organizations using the scien
 ## Core Principle
 
 **The secret to high performance isn't rewards and punishment — it's the deeply human need to direct our own lives, learn and create new things, and do better for ourselves and our world.** Pink's claim is that for any task requiring even rudimentary cognitive effort, "if-then" rewards either don't work or do harm. A 40-year meta-analysis (Cerasoli, Nicklin & Ford, 2014) narrows it: incentives predict quantity better, intrinsic motivation predicts quality better, and the two can coexist. Intrinsic motivation — Autonomy, Mastery, Purpose (AMP) — drives lasting engagement.
+
+## Working a Case
+
+Work through this before you write. Keep these steps and the terms of this framework out of the reply. Use the user's own words for things.
+
+1. **Set the lengths first.** Plan the whole reply at about 85% of the user's limit, tables and drafts included, and each draft at 85% of its own limit. Subject line, heading, sign-off and any passage to be read aloud count too. A 100-word text is about six short sentences. Decide now what to leave out: side points and repeated figures go, sums and answers to what was asked stay.
+2. **Recount the result.** Separate what is counted (activity) from what is wanted (work that is right and useful). Take out failures and rework, then compare before and after over periods of equal length. Call the remainder only what the records show.
+3. **Split the people.** Look at output, quality, pay and departures by group and by person. An average hides the group that is leaving and the one that is still doing good work.
+4. **Look for plain causes first.** Unequal pay for the same work, waiting for approval, missing tools, no feedback, work too hard or too easy. Praise and prizes on top of an unfairness read as an insult. Include what the user or their boss does that causes the problem.
+5. **Test what the user believes.** Check each claim against their own figures, and read any rule or contract they quote word by word: it may ask for less, or for something else, than they think. Correct them near the top, with the evidence.
+6. **Keep cause and clue apart.** Name the other explanations: season, normal turnover, newer people having had less time to leave. A few comments are a clue, and a survey speaks only for those it asked. Say what to check first. Hold drafts to the same standard as the analysis.
+7. **Judge each reward by the work.** Where work is routine and errors are easy to see, a reward that is working can stay. Where it takes judgement or faults show late, take the reward off, and don't move it to another measure people can shape. Give each proposal on the table a clear yes or no with its reason.
+8. **Follow the money.** Cost the full period, with taxes and other pay-linked costs, and say if it recurs. Taking a reward away is a pay cut for whoever earned it: show who gains, who loses and how much, and who tells them privately and when. Say what the plan still leaves unfair.
+9. **Follow the hours.** Add up time before and after, and price every new task, including helping and checking. Ask who carries the extra load now, and what stops if they give up. Keep the most that could be saved apart from what your plan saves.
+10. **Fit the help to the person.** Someone bored, someone lost and someone blocked need different things. Leave alone whoever is fine. Ask a struggling person before you involve a colleague. Keep confidences out of every text others will see, and act before any date they make urgent.
+11. **Make the dates work.** Start free fixes now, unless something must come first. Respect notice periods. Changes take weeks to show, so work out the pace needed after that delay and say if the target may still be missed. Use a baseline that exists already or can be measured before the start.
+12. **Set levels that warn in time.** Two or three numbers, each with a level, a date and what happens if it is missed. Use rates, not counts, when the amount of work or checking changes. Add what to do if the decision maker says no.
+13. **Write drafts that stand alone.** To a decision maker: start from what they have said, then the strongest before-and-after figure, the cost of doing nothing, the price and one clear request. To staff or users: what changes, for whom, from when, with exact amounts. Own the mistake, blame the scheme and not the people, name nobody as good or bad, and promise only what is decided.
+
+**Before sending:** redo each sum. Explain every figure where it first appears. Check that each person, date, quote and condition in the material is dealt with or left out on purpose. Check that drafts, plan and tables agree. Then shorten any draft that looks close to its limit.
 
 ## Scoring
 
@@ -28,11 +48,7 @@ When the user asked for a score, a rating or an audit, state the current score, 
 
 ## Motivation 1.0, 2.0, and 3.0
 
-| Version | Core Assumption | Approach | Era |
-|---------|----------------|----------|-----|
-| **1.0** | Humans are biological | Survival drives | Pre-industrial |
-| **2.0** | Humans respond to rewards/punishments | Carrot and stick | Industrial age |
-| **3.0** | Humans seek autonomy, mastery, purpose | Intrinsic motivation | Knowledge economy |
+Pink's shorthand: 1.0 is survival, 2.0 is carrot and stick, 3.0 is autonomy, mastery and purpose.
 
 ### The Seven Deadly Flaws of Extrinsic Rewards
 
@@ -149,7 +165,7 @@ See [references/purpose.md](references/purpose.md) when wiring impact, community
 
 ### Compensation and Incentives
 
-Pay people enough to take money off the table — fair, ideally above-market — then focus on AMP; beyond "enough," more money doesn't increase motivation. Prefer "now-that" rewards (unexpected recognition after the fact: "You hit target! Here's a bonus.") over "if-then" rewards ("If you hit target, you get a bonus"), which create pressure and short-term thinking.
+Pay people enough to take money off the table, then focus on AMP. Enough means fair against the market and fair between colleagues who do the same work. Until both hold, fix pay before anything else. For work that takes judgement, prefer "now-that" rewards (unexpected recognition after the fact: "You hit target! Here's a bonus.") over "if-then" rewards ("If you hit target, you get a bonus"), which create pressure and short-term thinking. A "now-that" reward given on a schedule becomes expected and works like an "if-then" one.
 
 See [references/applications.md](references/applications.md) when applying AMP to a concrete gamification, team-management, or compensation design — worked examples and escalation tables.
 
@@ -174,7 +190,7 @@ See [references/type-i.md](references/type-i.md) when shifting a team or user ba
 | **Same challenge for everyone** | No flow — boredom or anxiety | Adaptive difficulty matching |
 | **No visible progress** | Mastery is invisible | Progress indicators, skill tracking |
 | **Missing "why"** | Actions feel meaningless | Connect every feature to purpose |
-| **If-then bonuses** | Short-term thinking, gaming | Pay fairly; use "now-that" rewards; focus on AMP |
+| **If-then bonuses on work that takes judgement** | Short-term thinking, gaming | Pay fairly; use "now-that" rewards; focus on AMP |
 
 ## Quick Diagnostic
 
@@ -187,7 +203,7 @@ Audit any motivation system:
 | Is challenge matched to skill? | Boredom or anxiety | Implement adaptive difficulty |
 | Is there immediate feedback? | Can't improve | Add real-time response to actions |
 | Does the user know WHY this matters? | No purpose | Connect to mission, show impact |
-| Is the system free of "if-then" rewards? | Extrinsic crowding-out | Switch to "now-that" or intrinsic design |
+| Is the system free of "if-then" rewards, except on routine work with visible errors? | Extrinsic crowding-out | Switch to "now-that" or intrinsic design |
 
 ## Further Reading
 

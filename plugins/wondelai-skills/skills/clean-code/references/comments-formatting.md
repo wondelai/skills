@@ -402,4 +402,4 @@ Despite the general advice to minimize comments, certain situations genuinely re
 | **Domain formula** | Mathematical formula from spec | "Amortization formula from the loan agreement, section 4.2" |
 | **Public API contract** | Users cannot read implementation | Javadoc for library interfaces |
 
-The key: comments should explain *why*, never *what*. If you find yourself explaining *what* the code does, the code needs to be clearer, not the comment.
+The key: comments should explain *why*, not *what*. The one exception is a short label per step in a function that stays whole. If you find yourself explaining *what* the code does, the code needs to be clearer, not the comment.

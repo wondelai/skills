@@ -1,10 +1,10 @@
 ---
 name: crossing-the-chasm
-description: 'Move a tech product from early fans to cautious mainstream buyers: pick one narrow first segment, complete the offer, line up references. Use for "growth stalled after early adopters", "which segment first", "go-to-market plan". For naming and framing the product, use obviously-awesome.'
+description: 'Load before you pick the first market for a tech product, plan its go-to-market, win mainstream buyers or line up references, even if the user gives all the facts. Use for "growth stalled after early adopters" or "which segment first". Naming or framing a product: obviously-awesome.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Crossing the Chasm Framework
@@ -16,6 +16,28 @@ Strategic framework for marketing and selling disruptive technology products, pa
 **There is a chasm between early adopters and the mainstream market.** Most tech companies fail not because they can't build great products, but because they can't cross from visionaries who love new technology to pragmatists who just want solutions that work. The two groups want fundamentally different things -- what wins over innovators actively repels the early majority -- so you must change your strategy, and your whole product, to cross.
 
 If the product is modern PLG/freemium B2B SaaS, read [references/b2b-saas.md](references/b2b-saas.md) first -- it remaps every step below (the chasm, beachhead, whole product, metrics) for self-serve trials, free tiers, and the false-signal trap where 1,000 free users looks like a crossing but isn't.
+
+## Working a Case
+
+Work in this order. Reply in the user's own words, without the framework's terms, and only in the parts they asked for.
+
+1. **Take the brief apart.** Note every length limit, for the whole and for each part. Note every person, date, absence, contract term and odd remark. Each one shapes the answer or is set aside on purpose.
+2. **Find the scarcest resource.** It is usually selling time, delivery days, engineers or cash. Take off fixed duties first, then compare segments and deals by value per unit of it, not by number of wins or size of one contract.
+3. **Put the work on a calendar.** Count back from the deadline through delivery, outside approvals and the time to sign, and name the last safe start date. A yearly total hides bunching, so check capacity again in the months when the work lands, including the upkeep that new customers add.
+4. **Separate today's pace from the plan's pace.** Show the result at the segment's own past rate, then at the rate the plan needs. Build the number you defend only from figures you were given. A guessed input may appear as possible extra, never inside that number. Say how few cases a rate rests on and what a slightly worse rate gives.
+5. **Find what really stops cautious buyers.** Trust their words over internal labels. List every gap per buyer. An option wins a buyer only if it closes all of that buyer's gaps, so count the buyers each option fully answers, including the option the user favors. Show the yearly revenue at stake beside the cost. Have the user ask those buyers, before building, whether they would then buy at the current price.
+6. **Treat proof as part of the offer.** Ask whom this buyer could call who has the same size, trade and in-house skills. If nobody, plan which early customer becomes that person. For each reference check consent, what exactly may be said, whether they paid, open problems, and who will still be there on the day. A famous but unlike customer is weak proof.
+7. **Judge a tempting deal outside the segment by what it takes from the segment.** Count the work delayed, by the deadline and at the end of the period. Go through its terms on rights, restrictions and payment one by one. A counter-offer has a concrete small scope, uses nobody the segment needs, and says which terms must change. So does any later return to the deal.
+8. **Decide.** Give one choice, what stops, and what happens to existing customers. Correct a wrong belief plainly, with the figure that disproves it, and grant what the other side has right.
+
+Check before sending:
+
+- **Length:** plan the whole reply, and each part with its own limit, at about 85% of that limit. Count subject lines, greetings, headings and tables. Decide first what to leave out. Write one version of a capped text, the final one with the names and facts buyers need. If it must wait for approval, give the interim wording in one sentence outside it.
+- **Sums:** each figure uses one period, one group and one unit, shows its working, and is the same everywhere. A saving counts only from the date the change is live.
+- **Text to send or publish:** every line is true on the day it goes out. Leave out any price, inclusion, date or capacity that a partner or customer has not confirmed; a warning beside the text is not enough. Use no figure that lets a reader work out a private one.
+- **Slack:** if the plan has none, say so, name what can be trimmed, and say what happens if an approval is late or refused.
+- **Tripwire:** give a date, a number and the action that follows. Set it at what the plan needs, early enough to act. Say what to do if buyers say no and what the shortfall means for cash.
+- **Loose ends:** a customer's open problem gets a dated fix and a word to that customer, not only an explanation. A colleague who disagrees is briefed this week, with the evidence.
 
 ## Scoring
 
@@ -103,8 +125,6 @@ Whole product layers: Generic (what you ship) → Expected (minimum viable) → 
 | **Augmented** | CRM integration, training, support, services, best-practice playbooks |
 | **Potential** | AI optimization, personalization, account-based marketing |
 
-**Critical:** The early majority buys the augmented product; ship only the generic and they won't buy.
-
 **Whole product checklist:**
 - [ ] Core technology (your product)
 - [ ] Complementary products/services (integrations, partner solutions)
@@ -152,9 +172,8 @@ See: [references/positioning.md](references/positioning.md) when filling in the 
 | Early Adopter Messaging | Early Majority Messaging |
 |-------------------------|--------------------------|
 | "Revolutionary new approach" | "Proven solution for [problem]" |
-| "Be the first" | "Join 500 companies like yours" |
-| "Change everything" | "Improve [specific metric] by X%" |
-| "Visionary" | "Pragmatic" |
+| "Be the first" | "[Peer who agreed to be named] uses it for this job" |
+| "Change everything" | "[Specific metric] improved by X%", only as measured at customers like the reader |
 
 See: [references/go-to-market.md](references/go-to-market.md) when building the launch plan -- it details channel selection by buyer type, the reference-and-case-study engine, and pricing/pilot tactics for pragmatists.
 
@@ -211,4 +230,4 @@ For the complete methodology:
 
 ## About the Author
 
-**Geoffrey A. Moore** is a consultant, venture partner, and author whose work at The Chasm Group and Chasm Institute has shaped go-to-market strategy for enterprise technology companies for over 30 years. *Crossing the Chasm* has sold over a million copies and is required reading at business schools and tech companies worldwide.
+**Geoffrey A. Moore** is a consultant, venture partner, and author whose work at The Chasm Group and Chasm Institute has shaped go-to-market strategy for enterprise technology companies for over 30 years.

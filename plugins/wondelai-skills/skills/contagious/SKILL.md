@@ -1,10 +1,10 @@
 ---
 name: contagious
-description: 'Make a product, feature, or campaign spread by word of mouth. Use for ''how do we go viral'', ''nobody is sharing it'', ''make this shareable'', referral or invite programs, and share cards. If people hear the message but forget it, use made-to-stick.'
+description: 'Load before you design a referral or invite program, get a product or campaign shared, build share cards, or judge a viral plan, even when the user supplies all the facts. Use for "how do we go viral" or "nobody is sharing it". Message heard but forgotten: made-to-stick.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Word-of-Mouth & Virality Framework
@@ -13,9 +13,31 @@ A framework for engineering word-of-mouth and making products, ideas, and conten
 
 ## Core Principle
 
-**Virality is not born — it is engineered.** Products spread because they were designed — consciously or not — to be shared. Most word-of-mouth is spoken, not posted: Keller Fay's US research from around 2010, which Berger cites, put only about 7% of it online. That predates messaging apps and short video, so don't quote it as today's split, but the lesson holds: virality is about the psychology of sharing, not social media mechanics. Those psychological patterns are predictable and can be engineered into anything using the STEPPS framework.
+**Virality is not born — it is engineered.** Products spread because they were designed — consciously or not — to be shared. Most word-of-mouth is spoken, not posted: Keller Fay's US research from around 2010, which Berger cites, put only about 7% of it online. That predates messaging apps and short video, so don't quote it as today's split, but the lesson holds: virality is about the psychology of sharing, not social media mechanics. Designing for that psychology with the STEPPS framework raises the odds of sharing. It guarantees nothing, and more talk is not the same as more sales.
 
 See: [references/word-of-mouth.md](references/word-of-mouth.md) when the brief over-indexes on social media — it makes the offline-vs-online case, lists conversation triggers, and gives a WOM measurement/audit method.
+
+## Working a Case
+
+Work in this order. Answer in the user's own terms and in the order they asked. Leave the framework's name and labels out of the reply.
+
+1. **Rebuild the numbers.** Keep people reached, people who passed it on, sign-ups and paying customers apart. Compare rates per person reached, not raw totals. If the groups differed in audience, length or terms, say so, and test whether that alone could explain the gap.
+2. **Correct wrong beliefs early**, each with the figure that disproves it. Before crediting a campaign with a rise, look for anything else that changed in the same weeks. Show traced sales and the total change side by side, and say what stays unproven.
+3. **Find what people already pass on.** Read every quote for what was said, to whom, where and why. Build on that before inventing anything. A few quotes are a lead, not proof.
+4. **Find where the chain breaks:** remembering, being willing, sending, the friend understanding, the friend buying. Put the worst step the user can fix first. Match the fix to the step: extra incentive or reach does nothing for a problem further down the chain.
+5. **Check what sharing costs the sharer:** privacy, awkwardness, looking boastful or paid. Ask what a friend could work out from it, not only what it states. Decide who should not be asked and what they get instead, including when data is missing.
+6. **Test the retelling.** Say it in one sentence, as a customer would. If the product can drop out, change the idea itself. Make sure the product's name is in what gets passed on.
+7. **Follow it to the friend.** What they land on must explain the exact thing they were sent, in steps they can use, before it asks for anything. Name, terms and wording must match everywhere, so look for older pages, emails and print that would contradict them.
+8. **Write the words** in the sender's voice, and say plainly if the sender gains. Add the short note that explains a message meant for forwarding. Get consent before using a real person's name or story, and have a version ready if they refuse.
+9. **Size the spend to the proof.** While extra sales are unproven, buy the smallest version that gives a fair test, starting where it can change most. Hold the rest and name the sales result that releases it. More talk alone does not release it. Unspent money is a fine outcome.
+
+Before sending, check:
+- **Length:** count every word, including tables and quoted copy, and finish clearly under the limit.
+- **Periods:** scale the old figure to the length of the new window. Divide costs by the customers expected in that same window, and include sending, printing and fees.
+- **Forecast:** show people reached times the measured rate, take out anyone excluded, and give a range and a ceiling. Don't shave it by feel. Cap the gain at what can be supplied.
+- **Stop rule:** it must fire while money can still be saved. Judge new customers against earlier ones at the same age, because buying is rarely evenly spread. If two changes start together, keep a group without one of them, or say their effects can't be separated.
+- **Dates:** allow slack for delivery and approval, and plan no spending after the budget ends.
+- **Claims:** never round a claim up, least of all in text the user will send or publish. Promise nothing nobody has agreed to. Deal with every person, limit and complaint in the material.
 
 ## Scoring
 
@@ -25,11 +47,11 @@ See: [references/word-of-mouth.md](references/word-of-mouth.md) when the brief o
 - **5-6** (raw 6-7) — drivers are mostly weak, or a few strong ones carry it alone; spread leans on paid reach or product quality.
 - **<=4** (raw 0-5) — sharing is incidental, not engineered.
 
-When the user asked for a score, a rating or an audit, report the raw count, the mapped score, and the specific driver(s) to raise next to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, report the raw count, the mapped score, and the specific driver(s) to raise next to reach 10/10, in plain words. For any other request, skip the score and follow Working a Case.
 
 ## STEPPS Overview
 
-**Not a checklist — a multiplier.** Each principle independently increases sharing; the most contagious ideas activate several at once, but even one or two done well dramatically increase word-of-mouth.
+**Not a checklist.** Pick the one or two drivers the evidence in the case points to and do them well. Add another only if it earns its cost.
 
 | Principle | Core Question | Sharing Driver |
 |-----------|--------------|----------------|
@@ -120,11 +142,6 @@ See: [references/triggers.md](references/triggers.md) when picking a cue to atta
 | Product demos | Amusement through unexpected use | Blendtec "Will It Blend?" |
 | Social campaigns | Righteous anger at an injustice | Dove "Real Beauty" challenging beauty standards |
 
-**Copy patterns:**
-- "I can't believe [surprising fact]..."
-- "Watch what happens when..."
-- "This will change how you think about..."
-
 **Ethical boundary:** Engineering outrage for clicks corrodes trust — use high-arousal negative emotion sparingly and only when the cause genuinely warrants it.
 
 See: [references/emotion.md](references/emotion.md) when content feels flat — it has the emotion-sharing matrix, awe-engineering techniques, and humor design rules.
@@ -180,7 +197,6 @@ See: [references/public-visibility.md](references/public-visibility.md) when usa
 **Copy patterns:**
 - "The [number]-step guide to..."
 - "Quick tip: [immediately useful advice]..."
-- "Share this with someone who needs to hear it"
 
 **Ethical boundary:** Value must be genuine — inflated "original" prices and clickbait life hacks destroy trust faster than they generate shares.
 
@@ -243,7 +259,7 @@ See: [references/viral-content-patterns.md](references/viral-content-patterns.md
 
 | Feature Goal | STEPPS to Apply | Implementation |
 |-------------|----------------|----------------|
-| Drive referrals | Social Currency + Public | Shareable achievement cards with branding |
+| Drive referrals | Social Currency + Public | Something the sender is glad to pass on, with the product's name in it |
 | Increase retention | Triggers + Practical Value | Daily-routine integrations with useful outputs |
 | Build community | Public + Social Currency | Visible membership tiers and contribution badges |
 | Launch virally | Emotion + Stories | Remarkable origin story + emotionally charged demo |
@@ -256,7 +272,7 @@ See: [references/viral-content-patterns.md](references/viral-content-patterns.md
 | Shareable but not brand-linked | People share the joke, forget who made it | Apply the Trojan Horse test |
 | Using low-arousal emotions | Sadness and contentment don't activate sharing | Reframe for awe, excitement, amusement, or anger |
 | Invisible product usage | No one imitates what they can't see | Add behavioral residue and observable signals |
-| Relying on product quality alone | Great products without STEPPS spread slowly | Deliberately engineer 2-3 STEPPS into the experience |
+| Relying on product quality alone | Great products without STEPPS spread slowly | Strengthen the one or two drivers customers already respond to |
 | Rare, powerful triggers | Infrequent cues generate less WOM than daily ones | Prioritize trigger frequency over strength |
 
 ## Quick Diagnostic

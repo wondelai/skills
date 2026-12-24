@@ -4,7 +4,7 @@ Feedback is how a microinteraction communicates its rules to the user. It answer
 
 ## The Feedback Hierarchy
 
-Not all feedback is equal. The type, intensity, and duration of feedback should match the significance of the event.
+Not all feedback is equal. The type, intensity, and duration of feedback should match the significance of the event. If the next step has to wait for the feedback to end, keep it short, however big the event is.
 
 | Event Significance | Feedback Level | Duration | Example |
 |-------------------|---------------|----------|---------|
@@ -22,7 +22,7 @@ Not all feedback is equal. The type, intensity, and duration of feedback should 
 
 ## Visual Feedback
 
-Visual feedback is the primary feedback channel for nearly every microinteraction. It is silent, non-intrusive, and universally accessible (when designed with sufficient contrast).
+Visual feedback is the primary feedback channel for nearly every microinteraction. It is silent and non-intrusive, but it only works when the person is looking. When their eyes are elsewhere, lead with sound or haptics and keep the visual state as backup.
 
 ### Color Changes
 

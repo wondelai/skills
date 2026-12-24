@@ -252,9 +252,8 @@ The brain monitors social status constantly:
 - Vary timing and content
 
 **Achievement systems:**
-- Unexpected bonuses
 - Varying difficulty
-- Mystery rewards
+- Random bonuses only if a test shows they improve the user's outcome
 
 ### Building Sustainable Habits
 

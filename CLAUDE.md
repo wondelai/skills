@@ -15,7 +15,7 @@ Each skill has a `SKILL.md` with this structure:
 ```markdown
 ---
 name: skill-name
-description: 'What the skill does, in the user''s words. Use for "phrase a user would type", "another phrase", or a concrete situation. For the neighbouring job, use sibling-skill.'
+description: 'Load before you <three to five concrete jobs>, even with all the facts given. Use for "phrase a user would type" or "another phrase". <The neighbouring job>: sibling-skill.'
 license: MIT
 metadata:
   author: wondelai
@@ -29,6 +29,14 @@ Intro paragraph about the framework.
 ## Core Principle
 
 **Bold opening statement.** Foundation paragraph.
+
+## Working a Case
+
+How to answer someone who brings a concrete situation: 7 to 12 numbered steps in working order, then a short "Before sending, check" list. This is the section that lifts answers most, so it is written for the reply, not for the framework:
+- answer the parts asked for, in their order, in the user's words, with the framework's vocabulary left out unless asked
+- rebuild the figures before advising, and correct wrong beliefs in the material early
+- plan the reply at about 85% of any length limit, since answers run over
+- general rules only: nothing that makes sense for one industry or one test request, and nothing that hides from the user what was not checked
 
 ## Scoring
 
@@ -63,15 +71,17 @@ Skills adapted from a non-book source (a public style guide or standard, e.g. `t
 
 ### Description length
 
-Keep every `description` at or under 290 characters, sibling route included. Claude Code gives the whole skill listing 1% of the context window; with all 67 skills installed on a 1M window it cuts each description at about 300 characters, so anything later (usually the "see sibling-skill" route) never reaches the model. Lead with what the user wants done, then two to four phrases they would type, then one route. Leave out book and author names, framework jargon and lists of contents.
+Keep every `description` at or under 290 characters, sibling route included. Claude Code gives the whole skill listing 1% of the context window; with all 67 skills installed on a 1M window it cuts each description at about 300 characters, so anything later (usually the "see sibling-skill" route) never reaches the model.
+
+Open with `Load before you` and the three to five jobs the skill is for, then `even with all the facts given`, then two or three phrases a user would type, then one route. The opening matters: on long requests that carried all their facts, descriptions of the "What it does. Use for…" kind loaded the skill in about 6 of 10 cases, because the model felt able to answer unaided. The same skills loaded every time once the description told it when to load. Leave out book and author names, framework jargon and lists of contents.
 
 ### Metaskill Format (the 14 guided journeys)
 
-The 14 metaskills (create/improve/grow × business/website/app, improve-code-quality, remove-technical-debt, design-code-architecture, conversion-optimization, architecture-optimization) are **orchestrators, not book skills** — do not force-fit the book template above (no Scoring, Further Reading, or About the Author). Their SKILL.md sections, in order: intro → `## Core Principle` (the journey's sequencing law) → `## Journey Map` (Phase | Skill | Question it answers | Artifact) → `## Operating Rules` (rules 1–7 word-identical across all 14; rule 8 is the journey-specific guardrail) → `## Intake` → `## Phases` (each phase has six fields: Purpose, Brief (fallback), Invoke, Decide with the user, Artifact, Done when) → `## Optional Phases` → `## Common Mistakes` → `## Completing the Journey`. Descriptions follow the length rule below; their last sentence routes to a sibling metaskill (a negative trigger) — keep the routing mutually consistent when editing. Metaskills write UPPERCASE artifacts into the *user's project* `docs/` folder; the canonical skeletons and section headings live in [docs/ARTIFACT-REGISTRY.md](docs/ARTIFACT-REGISTRY.md) — artifact headings quoted in phases must match it, and each metaskill's `references/artifact-templates.md` copies the skeletons it creates. The two optimization metaskills (conversion-optimization, architecture-optimization) additionally ship `references/methods.md` — the full per-phase method — so they run standalone when no constituent skill is installed.
+The 14 metaskills (create/improve/grow × business/website/app, improve-code-quality, remove-technical-debt, design-code-architecture, conversion-optimization, architecture-optimization) are **orchestrators, not book skills** — do not force-fit the book template above (no Scoring, Further Reading, or About the Author). Their SKILL.md sections, in order: intro → `## Core Principle` (the journey's sequencing law) → `## Working a Case` (how to answer a direct request without running the journey) → `## Journey Map` (Phase | Skill | Question it answers | Artifact) → `## Operating Rules` (one line saying they apply only to the full guided journey; rules 1–7 word-identical across all 14; rule 8 is the journey-specific guardrail) → `## Intake` → `## Phases` (each phase has six fields: Purpose, Brief (fallback), Invoke, Decide with the user, Artifact, Done when) → `## Optional Phases` → `## Common Mistakes` → `## Completing the Journey`. Descriptions follow the length rule below; their last sentence routes to a sibling metaskill (a negative trigger) — keep the routing mutually consistent when editing. Metaskills write UPPERCASE artifacts into the *user's project* `docs/` folder; the canonical skeletons and section headings live in [docs/ARTIFACT-REGISTRY.md](docs/ARTIFACT-REGISTRY.md) — artifact headings quoted in phases must match it, and each metaskill's `references/artifact-templates.md` copies the skeletons it creates. The two optimization metaskills (conversion-optimization, architecture-optimization) additionally ship `references/methods.md` — the full per-phase method — so they run standalone when no constituent skill is installed.
 
 ### Hillclimb Format (the quality loop)
 
-`hillclimb` is the 15th metaskill and the only one that is not a guided journey: it has no Journey Map, Operating Rules, tracker, or `docs/` artifacts, and the journey contract above does not bind it. Its SKILL.md sections, in order: intro → `## Core Principle` → `## Scoring` → `## Stakes` → `## The Loop` (eight steps, each ending in **Done when**) → `## Judging` → `## Common Mistakes` → `## Quick Diagnostic` (audits the run, not the artifact) → `## About the Source` → `## Further Reading`. Three things stay in sync when editing it: the tier table in SKILL.md is the single source for targets, lens counts, and round limits (references quote it and never state a different number); the five Purpose rows live in SKILL.md only; and `references/lenses.md` routes artifact types to this repo's skills by slug, so a new skill whose Quick Diagnostic can judge a document, artifact, or UI gets a row there.
+`hillclimb` is the 15th metaskill and the only one that is not a guided journey: it has no Journey Map, Operating Rules, tracker, or `docs/` artifacts, and the journey contract above does not bind it. Its SKILL.md sections, in order: intro → `## Core Principle` → `## Working a Case` → `## Terms` → `## Scoring` → `## Stakes` → `## The Loop` (eight steps, each ending in **Done when**) → `## Judging` → `## Common Mistakes` → `## Quick Diagnostic` (audits the run, not the artifact) → `## About the Source` → `## Further Reading`. Three things stay in sync when editing it: the tier table in SKILL.md is the single source for targets, lens counts, and round limits (references quote it and never state a different number); the five Purpose rows live in SKILL.md only; and `references/lenses.md` routes artifact types to this repo's skills by slug, so a new skill whose Quick Diagnostic can judge a document, artifact, or UI gets a row there.
 
 ## Adding New Skills
 
@@ -102,7 +112,9 @@ The versions in `.claude-plugin/marketplace.json` (top-level `metadata.version` 
 
 ## Testing
 
-**Evals.** `evals/` holds two `claude plugin eval` suites: `routing/` (does the right skill load) and `tasks/` (does the reply meet the requirements, with and without the skills). Run `routing/` after any change to a description. Commands and costs are in [evals/README.md](evals/README.md).
+**Evals.** `evals/` holds two `claude plugin eval` suites, `routing/` (does the right skill load) and `tasks/` (does the reply meet the requirements, with and without the skills), and one comparison, `compare/` (how much better are the answers to four long requests per skill, scored blind by three models). Run `routing/` after any change to a description, and `compare/` for a skill whose method you rewrite. Commands and costs are in [evals/README.md](evals/README.md).
+
+The scores on skills.wondel.ai come from `compare/`. After a rewrite that changes how a skill answers, run it again and update that skill's file in `skills-landing/src/content/examples/`.
 
 **Tautological tests considered harmful.** A test that restates the implementation instead of pinning behavior proves nothing: it passes for any code that compiles, fails only when the implementation is edited, and turns every refactor into a test rewrite. Typical shapes — asserting a mock returns what the test told it to return, re-deriving the expected value with the same expression the code under test uses, `expect(CONSTANT).toBe(CONSTANT)`, or snapshotting output nobody read before approving it.
 

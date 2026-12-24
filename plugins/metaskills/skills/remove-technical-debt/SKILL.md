@@ -1,19 +1,44 @@
 ---
 name: remove-technical-debt
-description: 'Pay down technical debt in an old, large codebase without a rewrite. Use when the team is afraid to touch the code, every change breaks something, there are no tests around legacy modules, or someone proposes rewriting from scratch. For a young AI-built prototype, use improve-code-quality.'
+description: 'Load before you pay down technical debt in a big old codebase, judge a rewrite, switch from an old system to new code, or test code the team fears, even with all the facts given. Use for "every change breaks something" or "should we rewrite it". Young AI prototype: improve-code-quality.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Remove Technical Debt
 
-Take a large, aged, tangled codebase that everyone is afraid to touch and pay its debt down in place — no big-bang rewrite, the old system always shipping. The instinct to rewrite is the one reliable way to turn a struggling-but-shipping product into a struggling-and-not-shipping one; this journey is the alternative. It is interactive and resumable across eight phases: the agent asks before every decision and records the outcome in your project's `docs/` folder, so you can stop after any phase and pick up later. The first phase builds a safety net at your change points; every phase after it is verifiable because that net exists.
+Take a large, aged, tangled codebase that everyone is afraid to touch and pay its debt down in place — no big-bang rewrite, the old system always shipping. For a one-off question or decision, follow Working a Case and answer directly. To work through a whole codebase, run the journey. It is interactive and resumable across eight phases: the agent asks before every decision and records the outcome in your project's `docs/` folder, so you can stop after any phase and pick up later. The first phase builds a safety net at your change points; every phase after it is verifiable because that net exists.
 
 ## Core Principle
 
-**Feedback over fear: cover and modify, never edit and pray — pay debt down in place on the paths you actually walk, and never stop shipping.** This skill sequences the phases, asks the decision questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks. You do not pay down a mountain of debt by rebuilding the mountain; you pay it down one safe, tested step at a time along the paths you already change. Skipping ahead — cleaning before the safety net, splitting services before the boundaries are real — is the exact failure mode this ordering exists to prevent.
+**Feedback over fear: cover and modify, never edit and pray — pay debt down in place on the paths you actually walk, and never stop shipping.** This skill sequences the phases, asks the decision questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks. Skipping ahead — cleaning before the safety net, splitting services before the boundaries are real — is the exact failure mode this ordering exists to prevent.
+
+## Working a Case
+
+When the user describes a situation and asks for an answer, give the finished answer now. The tracker, intake, phases and sign-offs below are only for a user who wants to run the whole journey in their repo. Leave the names of this skill and its phases out of the reply. Work in this order:
+
+1. **Set the length.** Plan the whole reply, tables and drafts included, at about 85% of the user's limit, and each draft at 85% of its own limit. Decide what to leave out before you write.
+2. **Put every date on one calendar.** Include releases, freezes, holidays, contract ends, last working days and each phase of every option, also the option you will reject. For each step, ask whether the people, systems and permissions it needs are still there that day. Name every clash.
+3. **Add up hours by person and period.** Subtract departures and the current rate of repair work before you call any time spare. Test the sum again after you assign the work.
+4. **Locate the trouble.** Compare failures with the number of changes made to each part. A quiet part that nobody changes is no evidence that old code can be changed safely.
+5. **Question each measure.** Say what it cannot see, which period it covers, what it filters out and whether opposite errors cancel in it. Give the exact count behind a percentage.
+6. **Judge behavior against the agreed rule.** The old code shows what happens today, not what is right. Pin it, report the gap and let the owner decide. If people are being harmed now, give the stopgap and the correction of past cases their own dates. Write "would have" for anything only a trial run showed.
+7. **Prove it on everything.** Samples suggest a cause; the plan must check every affected record. State the pass result before the test runs: which differences may remain, how many and why. A comparison script keeps the original data types and prints the record's ID.
+8. **Test the edges a change moves.** Cover values below, between and above the old and new limits, plus empty values and other types the field may hold. Never pick a silent default for missing data; ask the owner.
+9. **Release one reversible change at a time.** A step ships when its proof exists, not because a slot is free. Keep a spare slot before the deadline if you can. Avoid risky releases just before a freeze, and ship work that rests on a leaver's knowledge while they can still correct it. A production restart or reload is a change too.
+10. **Write the way back.** Cover a fault found before a step takes effect, a fault found after, and a step that slips. Say who can approve an emergency release. Keep the old path until the new one has come through more than one full cycle of real use.
+
+Before sending, check:
+
+- The reply opens with the answer and anything the user must stop today. A wrong belief is corrected with the user's own figures.
+- The headline number holds only what is confirmed or has a realistic, dated check. Anything that depends on something not yet built gets no date and stays out of the total. Management sees the worst case too.
+- Options are compared on the same cost base. A cost that depends on a later choice, such as keeping people on through a delay, has its own line.
+- The review has a date, a number that counts as failure and what happens then, with an earlier reading while there is time to act.
+- No two instructions conflict. If an urgent step and a later step concern the same thing, say what triggers each. Count the days: every waiting period must fit, also after a slip.
+- Every fault, person and odd remark in the material ends in an action with an owner and a date, or in a stated reason to leave it alone.
+- Drafts promise nothing undecided, keep estimates as estimates and ask for approvals by the date they are really needed.
 
 ## Journey Map
 
@@ -29,6 +54,8 @@ Take a large, aged, tangled codebase that everyone is afraid to touch and pay it
 | 8 | domain-driven-design | How do I carve the monolith into bounded contexts? | Extends docs/ARCHITECTURE.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/REMOVE-TECHNICAL-DEBT-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/REMOVE-TECHNICAL-DEBT-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
@@ -187,8 +214,6 @@ Optional phases follow the same operating rules — load and use each listed ski
 | Cleaning before writing a single test | Pin behavior with characterization tests in Phase 1 (working-with-legacy-code) first; coverage follows the paths you actually change. |
 | Trying to fix everything at once | Triage by the three-axis heuristic — invest where change is frequent and the Core Domain lives; a one-off spot gets a sprout, not a refactor. |
 | Letting the agent "modularize" into tiny classes | Hold it to software-design-philosophy's deep-module rule — merge shallow classes that travel together; that is classitis, not architecture. |
-| Calling external services with no timeout | In Phase 7 (release-it) add connect + read timeouts on every outbound call, plus a circuit breaker on critical dependencies. |
-| Mistaking microservices for architecture | Apply the Dependency Rule and find real bounded contexts inside the monolith first (clean-architecture, domain-driven-design); services sharing one database are a distributed monolith. |
 
 ## Completing the Journey
 

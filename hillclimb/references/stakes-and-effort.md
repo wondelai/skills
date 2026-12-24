@@ -60,7 +60,7 @@ Two patterns are worth noticing. A one-shot artifact reaches T2 even with a smal
 
 ## Announcing the tier, and when to ask
 
-Announce the tier in one line and keep working. The line carries the four ratings so the user can correct the one that is wrong:
+When the user asked for a run on a file or a page, announce the tier in one line and keep working. When they asked for a finished reply, keep it to yourself. The line carries the four ratings so the user can correct the one that is wrong:
 
 - `Stakes: T0 Disposable (0). One read-through, no loop.`
 - `Stakes: T1 Working (reach 1, consequence 1, permanence 1, lifespan 0 = 3). Target 7, up to 2 rounds. Tell me if it matters more or less.`

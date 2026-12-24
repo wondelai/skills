@@ -1,10 +1,10 @@
 ---
 name: 37signals-way
-description: 'Ship small, focused products on a fixed deadline, the Shape Up way. Use when projects keep overrunning, scope keeps growing, the backlog never ends, a small team wants to drop sprints, or someone asks what to cut or how to refuse a feature. To test demand for an idea, see lean-startup.'
+description: 'Load before you scope a project to a fixed deadline, cut or refuse a feature, replace sprints, or review a small team''s plan or backlog, even when the user supplies all the facts. Use for "projects keep overrunning" or "scope keeps growing". To test demand, see lean-startup.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # The 37signals Product Development Framework
@@ -14,6 +14,30 @@ A system for building profitable software without bloat, bureaucracy, or burnout
 ## Core Principle
 
 **Build less.** The best products do fewer things exceptionally well — simplicity is the destination, not the starting point. Traditional development adds; the 37signals way subtracts: build half a product (not a half-assed product), say no by default, fix the time and flex the scope. Constraints are what make great work possible — six weeks, three people, and a shaped pitch force you to find the essential version.
+
+## Working a Case
+
+For a real situation, work in this order. Answer in the user's words and in the shape they asked for. Leave the terms of the method (appetite, pitch, betting table, circuit breaker) out unless they use them.
+
+1. **Find the real trouble.** Compare what was asked for with what people do during the work. List each separate cause the evidence shows, with its size. If a changed rule, date or habit would remove one of them this week without software, say so first. If that change needs someone else's yes, keep it apart from the build, so the plan still works after a no.
+2. **Redo the user's numbers.** Count only the days on which work can still be added, then subtract absences, support, test days and side requests, each on its own line. Put a wrong figure next to the right one. Look for the date that really binds. It is often earlier than the one the user names. If the plan leans on something that exists already, have its builder confirm that it does the new job as it stands.
+3. **Cut features, never half the problem.** The small version covers every main cause from step 1, or the reply says who handles the rest and how. Walk through one normal day with it, in the place where it is used. If anyone waits longer or knows less at any step than today, change the design.
+4. **Give each item a verdict:** build, build smaller, do by hand, or leave out, with a reason taken from this case. For work done by hand, name who does it, the time it takes, and what the software must still be told afterwards. If something old is being replaced, say what must be carried over, up to its last day, and by whom.
+5. **Plan by person.** Start with the riskiest work and the work only one person can do. Every input that work needs has a person and a day, before the work starts. Each piece keeps one builder from start to finish, who works out the tasks inside it, with no half-built handover. Give interruptions to one named person for a long stretch, with a named backup, so the builders' weeks stay whole. Add up each person's days against their own calendar, with absences shown. Keep spare days empty, and check that they belong to people who can do the repairs.
+6. **Test early.** Try the riskiest piece in the real place, with real data, in the first third of the time. Everyone who will use the result goes through one full round of their routine with it before the builders move on.
+7. **Set the day you would know.** Must-haves are due at least a day before it. After it, the people who can repair them have at least one full working day, and enough time is left for a cut to help. Use a test that anyone can see pass or fail.
+8. **Order the cuts.** First spare days, then side work, then optional parts the user listed, then a simpler form of a must-have. Do not list extras nobody mentioned. Go on until the list answers "what if the core itself is late?"
+
+Checks before sending:
+
+- **Length:** plan the whole reply at 85% of the limit and give each part a share before writing. Decide what to leave out. A draft with its own limit gets its own plan, also at 85%, with subject line, greeting and sign-off counted. A limit in sentences is exact, so count them.
+- **Refusals:** the no is clear in the first two sentences, with no "not yet" and no closing invitation that reopens it. If the matter is truly undecided, or a colleague may ask again for the next round of work, say when that is decided and what evidence would count. Do not hint at the outcome.
+- **Drafts to send:** they promise only what is agreed, and guarantee nothing that the list of cuts would drop. If the builders have not confirmed a date, tell the user to get that first. An offer names every part of what the reader will get, by what it does for them. If the reader must approve or do something, ask for it, with a day. Whoever pays also sees the cost and the return. Give the user an answer for the likely objection.
+- **Tone:** to outsiders a wrong promise is "our mistake", with no colleague named. Thank the person whose offer you turn down. Anyone hit hard by a decision hears it in private before the group does, and the group message does not reproach them.
+- **Confidences:** anything told in confidence stays out of every text meant for others. A hint, or the same fact credited to another source, breaks it too. If a sentence would make the reader ask who said so, cut it.
+- **Fallbacks:** each one obeys every rule the reply sets. A backup that causes the harm the plan exists to prevent is not a backup. If it needs something built, count those days and build it early.
+- **Figures:** a share of items is not a share of money. Measure success by the size of the problem, not by the mix of its causes. Call an unexplained remainder an upper limit.
+- **Loose ends:** every person, absence, date and odd remark in the material is dealt with. If a fault may be doing harm now, have it fixed before any new work starts, and ask for a check of past cases.
 
 ## Scoring
 
@@ -44,8 +68,8 @@ When the user asked for a score, a rating or an audit, give the score and say in
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **Feature prioritization** | Default answer is no | Reporting dashboard requested → ship CSV export covering 90% of use cases |
-| **MVP scoping** | Cut until it hurts, then cut more | Drop passwords for v1; sign in with email magic links |
+| **Feature prioritization** | Default answer is no | Team chat requested → find out what it is for, then ship comments on each document |
+| **MVP scoping** | Cut features hard, but keep the core job whole | Drop passwords for v1; sign in with email magic links |
 | **Competitive strategy** | Underdo, don't outdo | Competitor has 50 integrations; ship 3 that work flawlessly |
 
 See [references/build-less.md](references/build-less.md) when deciding what to cut — curation tactics, the constraints-as-feature argument, and worked scope-cut examples.
@@ -134,7 +158,7 @@ See [references/small-teams-execution.md](references/small-teams-execution.md) w
 **Key insights:**
 - Pick the best default and ship it — revisit only if data shows it fails most users
 - Epicycles (features patching problems earlier features created) compound complexity
-- "Not now" is a valid, healthy answer to good feature requests
+- A plain no is a healthy answer to good feature requests; say "not now" only if you really will look at it again
 - Out-teach the competition; sell your by-products (books, posts, tools)
 - Interface copy is your best marketing — every label and error message builds or burns trust
 
@@ -142,7 +166,7 @@ See [references/small-teams-execution.md](references/small-teams-execution.md) w
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **Feature requests** | Default no, no false promises | "Thanks for the suggestion. We're not planning this right now." |
+| **Feature requests** | Default no, no false promises | "Thanks for the suggestion. We're not going to build this, and here is why." |
 | **UI copy** | Plain language | "Your file is saved" not "Your asset has been successfully persisted to the cloud" |
 | **Error messages** | Honest and helpful | "We couldn't send that email. Check the address and try again." |
 | **Preferences** | Eliminate; choose defaults | Detect timezone from the browser; ship one good theme |

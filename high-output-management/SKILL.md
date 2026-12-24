@@ -1,10 +1,10 @@
 ---
 name: high-output-management
-description: 'Run your team as its manager: one-on-ones, performance reviews, delegation, OKRs, team metrics. Use when someone just became a manager, is drowning in meetings, dreads a hard review, or can''t let go of work. To run a whole company, see traction-eos.'
+description: 'Load before you plan one-on-ones, write a performance review, delegate work or set team goals, OKRs and metrics, even with all the facts given. Use for "I just became a manager", "I''m drowning in meetings" or "I can''t let go of work". To run a whole company, see traction-eos.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # High Output Management
@@ -14,6 +14,30 @@ Manage teams the way Andy Grove ran Intel: a manager's output is not what the ma
 ## Core Principle
 
 **A manager's output = the output of their organization + the output of the neighboring organizations under their influence.** Nothing a manager does — emails, meetings, reviews, decisions — counts in itself; it counts only through how it raises that combined output. Since managerial time is the scarce input, the craft reduces to one question asked relentlessly: of everything I could do right now, what creates the most output per hour spent? Choose high-leverage activities; eliminate negative-leverage ones.
+
+## Working a Case
+
+**Set the size first.** If the user gives a word limit, plan the whole reply at about 85% of it, tables and drafts included. You can't count while you write, and you will land above your aim. Before writing, give each requested part a share and decide what to leave out. The steps below are for thinking: only what changes an action, a date or a number goes into the reply, in the user's order and in plain words, without naming this method or its terms.
+
+1. **List the facts.** Go through the material for every person, date, absence, limit, approval right, promise and odd remark. Each one that affects the outcome must change the plan or get a sentence. Keep the exact wording of a limit: "up to" is not "below".
+2. **Test what the user believes.** Recompute their figures over equal periods, the same group and the same base. If a belief is wrong, say so early and show the sum. Say what your own figures assume.
+3. **Find what limits the output.** Set each step's or person's capacity against the work arriving. Look for a natural comparison, such as the same work done another way. Say what it suggests, what it can't prove and how small it is.
+4. **Name the manager's share.** Look for an old instruction, a warning nobody acted on, a tool or approval only they control. An instruction excuses only what it covers, for as long as it applied. Have them fix it before any talk with the person and take back an outdated instruction in writing.
+5. **Treat one wrong record or input as a sample.** Check others of the same kind, including work already sent out. A claim about a person is something to verify, not a fact. If it proves true and is serious, it goes to HR as a separate matter. Possible harm to people comes first: act today and rank by real risk, not by a handy cut-off date.
+6. **Match work to experience and hours.** Give routine work to the newest people and unfamiliar work to the person closest to it, with help. Avoid two first-time stretches at once. The manager takes work back only if nobody able has room. Add up hours per person per week, with absences, and start now if the slack is thin. Check that every approver is available before the due date.
+7. **Place the checks well.** The most experienced person looks at whatever is new to the one doing it, on a day when both are there, even if that means finishing later within the deadline. Routine checks go to someone with spare hours that week, never to the person who is already the tightest. While the manager is present and has room, that is the manager.
+8. **Hand over completely.** Say what they decide alone, what they bring and to whom, the dates the manager looks at it, and when those checks get rarer and stop. Give the background they need, such as results of similar past work. Changes made after the last check need a second look. Decision rights during an absence must hold even if the person turns down one task.
+9. **Protect time with people.** If the plan leaves room, keep one-to-ones as frequent as they are. Never cut them for someone who has asked to talk, is overloaded, is hard to replace or may leave.
+10. **Test the plan for a slow start.** Handed-over work rarely drops to zero hours, so book leftovers, checks and training. Spare hours shrink when volume rises, so recompute them at the new pace. State the slack, and ask for a stand-in wherever one or two people hold up everything. Each goal is a result with a number and a date. Clearing a backlog gets its own date, apart from the running target.
+11. **Work warning values back from the target.** Find the value at which the target is only just reachable and step in before it. The weekly numbers must include the queue in front of the limiting step. Measure quality on one batch of finished work after a fixed waiting time, never as this week's faults over this week's output. Such a figure comes late, so add an early sign with its own value. Write each value as a plain number, not a formula, with who acts.
+12. **Plan for no.** Give one line each for the next move if the person declines, if the boss or HR refuses, and if the number doesn't move.
+
+Before you send, check:
+
+- **Length:** if the reply looks close to the limit, it is over. Cut second reasons, repeated sums, table columns nobody acts on and extra variants of a fallback. Keep actions, names and dates. Split any line that packs in three ideas.
+- **Sums:** every slot in the calendar is in the hours total, and every task in the total has a slot. Tables, text and drafts show the same figures.
+- **Text others will read:** it tells each reader what changes for them, says which work moves to whom and hides no loss. Have the user get a yes from the people named before sending, and mark a name still open as [name]. It promises nothing undecided and doesn't reveal a confidential source. Notes to the user stay outside it.
+- **Hard talks:** the script gives the result first, then the reason, the manager's share and what the person keeps, then an open question and silence. After owning a mistake, don't ask the other person to explain their part in it.
 
 ## Scoring
 
@@ -62,10 +86,9 @@ See: [references/indicators-and-production.md](references/indicators-and-product
 
 **Key insights:**
 - Lines of code, hours logged, and tickets touched are activity; features alive in production and problems solved are output
-- Pair quantity with quality: deploys/week with change-failure rate, ticket closes with reopens, velocity with incident count
+- Pair quantity with quality on the same batch of work: this week's deploys with the share of those deploys that failed, tickets closed in one week with the share of them reopened later
 - Leading indicators (review queue age, build flakiness, on-call page rate) warn before output drops; trend indicators compare output against your own history and forecast
 - A stagger chart re-forecasts the same horizon every period; reading down a column shows whether forecasting is honest, optimistic, or sandbagged
-- Administrative work measures like a factory: offers per recruiter-week, invoices processed per day — always with a quality pair
 
 **Applications:**
 
@@ -111,7 +134,7 @@ See: [references/leverage-and-calendar.md](references/leverage-and-calendar.md) 
 
 **Key insights:**
 - The 1:1 is the subordinate's meeting: they own the agenda and bring it; the supervisor's job is to listen and learn what is really going on
-- Set 1:1 frequency by task-relevant maturity, not seniority or affection: new-to-task weekly, veterans every few weeks — never less than monthly
+- Set 1:1 frequency by task-relevant maturity, not seniority or affection: new-to-task weekly, veterans at least monthly. That is a minimum, not a reason to cut. Go weekly with anyone who is taking on new work, overloaded, asking to talk or possibly leaving
 - Both sides keep a "hold" list of non-urgent items for the next 1:1 — it batches interruptions away
 - Both take notes: the subordinate writing down an agreed action is the commitment; the supervisor's copy drives follow-up next time
 - "One more thing": after the agenda is done, ask what else is on their mind — the real issue often surfaces in the last five minutes
@@ -199,7 +222,7 @@ See: [references/case-studies.md](references/case-studies.md) when preparing a r
 | Does every quantity metric have a quality pair? | The number is being gamed already | Pair it: throughput with escapes, closes with reopens |
 | Do you know your team's limiting step? | Flow is built around the wrong constraint | Find where work queues longest; schedule around it |
 | Did your reports set the agendas of their last 1:1s? | You ran status meetings instead | Hand the agenda to the subordinate; both take notes |
-| Is 1:1 frequency set by task-relevant maturity? | Someone is over- or under-managed | Weekly for new-to-task, monthly for veterans |
+| Is 1:1 frequency set by task-relevant maturity? | Someone is over- or under-managed | Weekly for new-to-task or anyone under strain; at least monthly for veterans |
 | Was your last big decision made at the lowest competent level? | Rank decided; knowledge watched | Name decider, consulted, and ratifier before the meeting |
 | Would your team set the same OKRs if pay weren't attached? | Objectives are sandbagged | Decouple OKRs from the compensation formula |
 | Have you personally taught your team anything this quarter? | Highest-leverage activity skipped | Schedule a manager-taught course now |

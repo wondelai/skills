@@ -1,10 +1,10 @@
 ---
 name: predictable-revenue
-description: 'Build an outbound B2B sales team and process: who prospects, who closes, what to send, how many reps to hire. Use for "fill my pipeline", "set up an SDR team", "cold email sequence", or "how many leads do we need to hit $2M". For persuasion principles, see influence-psychology.'
+description: 'Load before you build or review an outbound B2B sales team, split prospecting from closing, write cold emails, or work out how many reps and leads you need, even when given all the facts. Use for "fill my pipeline" or "set up an SDR team". For persuasion, see influence-psychology.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Predictable Revenue Framework
@@ -13,7 +13,27 @@ A systematic approach to building a scalable, predictable B2B sales machine — 
 
 ## Core Principle
 
-**Predictable lead generation drives predictable revenue.** The biggest mistake in sales is having the same people prospect AND close — specialization creates a repeatable, scalable machine. Traditional cold calling is dead; Cold Calling 2.0 (mass, personalized cold emails that generate referrals to the right person) is the new outbound.
+**Predictable lead generation drives predictable revenue.** The biggest mistake in sales is having the same people prospect AND close — specialization creates a repeatable, scalable machine. Cold Calling 2.0 (mass, personalized cold emails that generate referrals to the right person) replaces calling strangers unannounced. The phone still matters after the email, for replies, referrals and follow-up.
+
+## Working a Case
+
+Answer what was asked, in the user's order and in their own words for roles and stages. Don't name this method or add sections. Work through these steps before you write:
+
+1. **Dates.** Look for a deadline that falls earlier than the user thinks. Open with it, and leave time for the other side to confirm. When a prospect is tied to a supplier, their decision date is the contract end minus the notice period. Contact them well before that.
+2. **Clean counts.** Rebuild each stage from the records: booked, held, accepted by the closer, won, lost, still open. Take out what never happened, repeats, and anything outside the agreed definition. Credit a source only with opportunities it found itself and that fit the definition. Use the cleaned count in the headline, the comparison and the forecast. Never leave it in a side note under a verdict built on the raw count.
+3. **Same base.** Compare people, sources and emails on the same outcome, period and base (sent or delivered, not both). Correct a wrong rate in the unit the user used, then show the stage rates behind it. Judge emails by meetings held, not opens or raw replies.
+4. **The tightest limit.** Test the plan month by month against closers' time, budget, sending limits, names left on the list and the sales cycle. Say when each one runs out. A deal opened less than one sales cycle before the period ends mostly counts in the next.
+5. **Jobs.** Split each person's wins by lead source before deciding who finds and who closes. Protect finders' hours: don't fill them with accounts to manage. Move an account only when the move gains something. Give anyone who wants another role a dated, measurable step towards it.
+6. **Passing and pay.** A passed meeting needs someone who can decide, a real need and a realistic time to buy. The closer answers by a set deadline, with a reason for a no, and a named person settles disputes. Pay finders for their own accepted meetings and their own won deals, not a slice of all company sales. Work out each person's pay at last year's results and in a worse split. Keep every payment and guarantee inside the user's cap, with some margin.
+7. **The number.** Give the expected figure, a low case, and what happens if nothing changes. Show cost and result for one step more and one step less. State the gap and what could narrow it. Promise nothing from a channel with no data yet.
+8. **Early warning.** Track opportunities opened to date against a monthly plan, the age of open deals and names left. Set each trigger while there is still a full sales cycle to react, and say what to do when it fires.
+
+Check before sending:
+- **Length:** a reply lands longer than planned. With a word limit, plan for about 85% of it, tables and drafts included. Decide first what to leave out, and state each reason once.
+- **Drafts for others:** a statement asking for a decision gives the rounded number, the gap, the low case, the biggest risk and why each part of the request is needed. If someone's rate, accounts or role changes, their private talk says so plainly, before the team hears.
+- **Cold emails:** one easy question each, something new in every follow-up, and a way to opt out in all of them, including those to referred people. Use only customer facts cleared for use. Remove past refusals and bounces. Contact warm leads now, ahead of the campaign, and say if an address is missing.
+- **Workload:** calls, meetings and follow-ups fit the people available, and the start dates agree with the schedule.
+- **Loose ends:** every person, date, remark and limit in the material is dealt with. If several things changed at once, don't credit one. Say what to do if someone refuses, a start slips or the number doesn't move.
 
 ## Scoring
 
@@ -50,7 +70,7 @@ Generate qualified pipeline: research target accounts, send Cold Calling 2.0 ema
 
 ### AE (Account Executive)
 
-Close deals from qualified pipeline: run discovery, demo, negotiate, close, hand off to CSM. Not their job: prospecting (SDR), inbound qualification (MDR), or post-sale management (CSM). Measure revenue closed, win rate, average deal size, and sales cycle length.
+Close deals from qualified pipeline: run discovery, demo, negotiate, close, hand off to CSM. Not their job: prospecting (SDR), inbound qualification (MDR), or post-sale management (CSM). In a small team, a closer can keep a few accounts when the only alternative is loading them onto a finder. Measure revenue closed, win rate, average deal size, and sales cycle length.
 
 ### CSM (Customer Success Manager)
 
@@ -81,7 +101,7 @@ Define your Ideal Customer Profile (company size, industry, tech stack, geograph
 | Day | Action |
 |-----|--------|
 | 1 | Send referral email |
-| 3 | Follow up if no response |
+| 3 | Follow up with one new fact if no response |
 | 7 | Second follow-up (different angle) |
 | 14 | Break-up email ("Should I close your file?") |
 | 30 | Re-engage (new trigger event or content) |
@@ -151,7 +171,7 @@ Expect 3-4 months to full productivity.
 
 ### SDR Compensation
 
-Base + variable, typically 60/40 or 70/30. Pay variable per qualified opportunity generated, with bonuses for opportunities that close and for exceeding quota.
+Base + variable, typically 60/40 or 70/30. Pay variable per opportunity the AE has accepted, never per meeting booked, with bonuses for opportunities that close and for exceeding quota.
 
 See [references/team-building.md](references/team-building.md) when hiring or building the comp plan — it has interview scorecards, the onboarding curriculum, and detailed compensation structures.
 
@@ -177,10 +197,10 @@ See [references/metrics.md](references/metrics.md) when building the sales dashb
 
 | Mistake | Why It Fails | Fix |
 |---------|-------------|------|
-| **AEs prospecting** | Feast-or-famine pipeline | Hire dedicated SDRs |
+| **AEs prospecting** | Feast-or-famine pipeline | Give prospecting to dedicated people, hired or reassigned |
 | **Long, pitchy emails** | Low response rate | Short, referral-focused emails |
 | **No ICP definition** | Effort wasted on wrong accounts | Define ICP before hiring SDRs |
-| **Too few SDRs** | Not enough pipeline | Work backward from revenue goal |
+| **Too few SDRs** | Not enough pipeline | Work backward from revenue goal, then check that closers can handle the load |
 | **No hand-off process** | Leads fall through cracks | Standardize SDR→AE handoff |
 | **Measuring activity, not results** | Busy but not productive | Track qualified opportunities, not emails |
 

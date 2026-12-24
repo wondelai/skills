@@ -29,7 +29,7 @@ Most A/B tests fail because they're too small to detect. Button color changes, m
 
 ### The Bold-Change Screen
 
-Before any test, ask: "Could this plausibly double conversion?" If not, is it worth testing?
+Before any test, ask: "Is this big enough for our traffic to detect, and worth the build?" If not, is it worth testing?
 
 - **Worth testing:** Complete page redesign, new value proposition, fundamentally different offer
 - **Not worth testing:** Button color, font size, image swap
@@ -151,6 +151,15 @@ p = average of the two conversion rates, d = absolute difference between them
 
 **Key insight:** The smaller the effect you want to detect, the more traffic you need. This is why bold changes are better—they're detectable with less traffic.
 
+**Reading the result** (equal halves, planned sample reached):
+```
+Clear gap in sales ≈ 2 × √(sales in both versions together)
+Above a 10% buying rate, multiply by √(1 - p)
+Example: 270 against 315 is a gap of 45; 2 × √585 ≈ 48, so it is unclear
+```
+
+This line is lower than the gain the test was sized for. A test needs a true gain well above the line to have an 80% chance of crossing it.
+
 ### Test Duration
 
 **Minimum test duration:**
@@ -261,7 +270,7 @@ Every test should add to organizational knowledge:
 **1. No winner (inconclusive)**
 - Sample size too small
 - Effect size too small to detect
-- Test needed to run longer
+- Don't extend it to chase a winner. Record it as unproven and plan a larger test
 
 **2. Control wins**
 - New version is worse

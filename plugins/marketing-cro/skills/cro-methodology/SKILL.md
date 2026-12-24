@@ -1,10 +1,10 @@
 ---
 name: cro-methodology
-description: 'Find out why visitors don''t buy or sign up on a page or checkout, then plan changes and A/B tests that fix it. Use for "my landing page isn''t converting", "people add to cart but don''t buy", or "is this test result real?". For confusing interfaces, use ux-heuristics.'
+description: 'Load before you find why visitors don''t buy or sign up, plan changes to a page or checkout, design an A/B test or judge its result, even if the user gives all the facts. Use for "my landing page isn''t converting" or "is this test result real?". Confusing interface: ux-heuristics.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.7.0"
 ---
 
 # CRO Methodology
@@ -14,6 +14,28 @@ Scientific, customer-centric approach to conversion rate optimization based on t
 ## Core Principle
 
 **Don't guess -- discover.** Every visitor who doesn't convert has a reason. Discover those reasons through research, then systematically eliminate them with evidence and proof. This evidence-based approach consistently outperforms "best practices", intuition, competitor copying, and expert opinion.
+
+## Working a Case
+
+Use this order for a real request. Reply in the structure and words the user asked for, and keep the names of these methods out of it.
+
+1. **Plan the length first.** Under a word limit, plan for about 85% of it, tables and drafts included. Give each part a share and decide what to leave out before you write. Limits on a part count too, such as "two sentences". Spend the words on decisions, sums and text the user will paste, and say each point once. If the reply will be spoken, use short sentences and few tables.
+2. **List every fact that binds.** Dates, holidays, contracts, approvals, pages that can't be changed, staff time, side remarks, who agreed to be quoted. Each one changes the plan or gets a mention. Check public claims against the firm's own records and redo the sum behind each.
+3. **Find the loss.** Count people lost at each step, then compare the rates for every segment the material gives. If someone blames one segment, show the rate for the others beside it. Keep the biggest loss apart from the biggest loss you can explain and fix, and say where there is no evidence.
+4. **Correct wrong beliefs plainly,** with the number or comment that shows it. A few comments suggest a cause and don't prove it, so say how many people spoke.
+5. **Put a ceiling on every idea.** If it saved everyone lost at its step, how many more sales is that? For a price cut or free extra, work out what is kept per sale and how many more sales break even. Check small orders as well as the average. Ask if the business can serve more sales, and when: a gain in a period that is already full is worth little. If periods differ, have the test report sales by the period they fill. Work out the extra load on staff too, during the test as well as after it.
+6. **Choose.** Give the most important test all the time it needs, and don't shorten it to fit in a weaker one. Hold other changes on the same path until it ends. If something goes live without a test, say why, which number to watch, and what would make you undo it.
+7. **Size the test.** Visitors per version ≈ 16 × p × (1 - p) / d², where p is the average of the two rates and d the gap between them (80% power, 95% confidence). State the smallest gain the time allows, the chance of catching it, and what the user's preferred date could detect. If a test covers only some visitors, use their own rate. If it is unknown, call it an assumption and start counting now.
+8. **Write the test so a stranger could run it.** Who is counted, random split, same version on every visit, staff left out, start in the first week it can be ready, fixed end date, minimum visitors, who builds it, and which dates move if they are late. Give every visitor the same number of days to buy after the first visit, set the decision date after the last of those days, and say why. Check that sales still record after any system change. Decide on completed sales per visitor assigned, together with money kept per visitor after discounts, refunds and cost to serve. Never decide on clicks or on one step, and tell the user why: a later step can look better only because put-off visitors left earlier. If the old version says something untrue, warn that half the visitors keep seeing it, and give the safer route and what proof it loses.
+9. **Settle win, loss and unclear in advance, as a number.** "Clear win" is not a rule. With equal halves, a gap in sales is clear from about 2 × √(sales in both versions together); above a 10% buying rate, multiply that by √(1 - p). Example: 270 sales against 315 is a gap of 45, and 2 × √585 is 48, so it is unclear. Work it out for the sales you expect and write "ahead by N sales or more", "behind by N or more" and "anything between". A win also needs no drop in money kept per visitor. A loss shows that the version did worse, not why. Have a fallback ready, with its approval requested at the same time, and never fall back to a misleading page. For unclear, name the default and its reason, call it unproven, and name the next thing to try.
+10. **With too little traffic to test,** show the sum, then change the page for everyone. Set a target for each step from the page's main action to money paid, with its basis. Count only people who came through the new page, not those already in contact. Put the first check, with its number, early enough to change the page before the next date that matters. Say what each shortfall means. A before and after comparison can't prove the cause.
+11. **When judging a finished test,** compare only visitors who were split at random and had the same time to buy, pay and cancel. Say which figures are still open and which way they could move. Say which measure the tool's confidence refers to. If a fault hit one version, estimate its size under a stated assumption, check that against what the affected people did elsewhere in the data, and say whether it could flip the result. State the difference in sales and in money, not only both totals. Give its plausible range and the odds in plain words: if the versions were equal, a gap of 0.7 × √(sales in both together) would still turn up about half the time, and 1 × about one time in three.
+
+Before sending, check:
+
+- **Numbers:** same period, group and unit on both sides of every comparison. Sales made in a week are not the same as capacity used in that week. A rate from people who were already keen is no forecast for ordinary visitors. Say that right beside the rate, every time you use one as a reason or a target.
+- **Copy to paste:** every fact comes from the material, and every doubt customers raised is answered no later than the step where it stops them. Say where on the page it goes. When, where and the main button come near the top. Show what a typical order costs in total, not only the rate. Keep the true facts of the old page, corrected. Someone ready to buy now gets a separate choice with no added step. Explain in advance any unclear word on a later screen you can't change, and make the button fit every choice above it. List what the user must confirm first, and which false claims to correct today.
+- **Text for a boss, board or client:** decision, everything that will change, what is known, what is open, date of the answer. Name each measure so nobody can read clicks as sales. If a wrong figure has already been passed on, put the correction in a short separate note for whoever repeated it, with the right figure and the date of the answer.
 
 ## Scoring
 
@@ -42,10 +64,6 @@ Scientific, customer-centric approach to conversion rate optimization based on t
 | **Landing page audit** | Define goals, map funnel, research visitors | 70% bounce because value prop is unclear |
 | **Checkout optimization** | Map funnel for blocked arteries | Shipping cost shock causes 40% cart abandonment |
 | **Email sequence** | Scale wins | Winning objection-handling copy reused in drip emails |
-
-**Copy patterns:**
-- "What's preventing you from [action] today?" (exit survey to discover objections)
-- "Here's what [X] customers found..." (counter-objection with social proof)
 
 See [funnel-analysis.md](references/funnel-analysis.md) when mapping the funnel -- step-by-step mapping, blocked-artery/missing-link diagnosis, comparison with your own best rates, and impact-based prioritization.
 
@@ -150,12 +168,11 @@ See [OBJECTIONS.md](references/OBJECTIONS.md) when building the O/CO table -- pe
 - Format: "If we [change X], then [metric Y] will improve because [reason based on research]"
 - Define primary (decides winner), secondary (monitoring), and guardrail (must not decrease) metrics before testing
 - ICE, 1-10 each: Impact (could this double conversion?), Confidence (how strong is the research?), Ease (how easy to implement?); prioritize by the average
-- The bold-change screen: if a change couldn't plausibly double conversion, deprioritize it. Worth testing: complete redesign, new value proposition, fundamentally different offer, a headline rebuilt from customer language. Not worth testing: button color, font size, image swap
+- The bold-change screen: prefer changes big enough for your traffic to detect and worth the build. It ranks ideas and is not a forecast, so size the test on the smallest gain that would pay. Worth testing: complete redesign, new value proposition, fundamentally different offer, a headline rebuilt from customer language. Not worth testing: button color, font size, image swap
 
 **Worked example:** "Customer language from surveys will lift signups because visitors see their own words" scores I:8, C:9, E:10 = 9.0 -- a top-priority test. A button-color swap scores ~I:2, C:2, E:10 = 4.7 and gets skipped despite being trivial to build.
 
 **Copy patterns:**
-- "Based on our research, visitors' #1 objection is [X]. This test addresses it by [Y]."
 - Document before: hypothesis, primary metric, sample size, duration. Document after: raw numbers, confidence interval, learnings, next steps
 
 See [testing-methodology.md](references/testing-methodology.md) when prioritizing or scoring a backlog -- per-axis ICE scoring rubrics, a worked prioritization table, and the weighted-ICE variant.
@@ -168,7 +185,7 @@ See [testing-methodology.md](references/testing-methodology.md) when prioritizin
 
 **Key insights:**
 - Calculate required sample size BEFORE starting (baseline rate, minimum detectable effect, 80% power, 95% significance); from a 5% baseline, detecting 5% → 6% takes about 8,200 visitors per variant, 5% → 10% about 430
-- Run at least one full business cycle (1-2 weeks), covering weekdays AND weekends
+- Run whole weeks until the planned sample is reached, and never less than one full business cycle (1-2 weeks)
 - Never peek at results and stop early -- it dramatically inflates false positives
 - Practical significance matters: a statistically significant 0.1% lift isn't worth implementation complexity
 - Use multivariate only with 100k+ monthly visitors on a proven winning page
@@ -179,12 +196,12 @@ See [testing-methodology.md](references/testing-methodology.md) when prioritizin
 | Context | Test Type | Example |
 |---------|----------|---------|
 | **Concept validation** | A/B test (2-4 variants) | Two fundamentally different layouts based on different customer insights |
-| **Low traffic** | Bold A/B test | Dramatic changes reach significance on far smaller samples than timid ones |
+| **Low traffic** | Bold A/B test, only if the sample-size sum fits the time | If it doesn't fit, change the page for everyone and track targets |
 | **Post-test** | Scale wins | Apply winning insights to landing pages, ad copy, email sequences |
 
 **Copy patterns:**
-- "We increased [metric] by [X]% with [Y]% confidence over [Z] weeks"
-- "Test showed no significant difference, teaching us that [insight about customers]"
+- "Over [Z] weeks, [metric] was [Y]% on the new version and [X]% on the old one. The plausible range for the difference is [low] to [high]."
+- "The test showed no clear difference. It could have detected a change of [X]% or more, so a smaller one is still possible."
 - Document learnings: Test, Hypothesis, Result, Learning, Applicable to
 
 See [testing-methodology.md](references/testing-methodology.md) before launching or calling a test -- the sample-size formula, duration rules, and how to read a p-value.

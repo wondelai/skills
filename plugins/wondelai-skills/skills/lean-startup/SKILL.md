@@ -1,10 +1,10 @@
 ---
 name: lean-startup
-description: 'Decide the smallest version to build, how to test a business idea cheaply, and whether to pivot or persevere. Use for "what should the MVP include", "is this traction real or vanity metrics", or "should we change direction". For a 5-day prototype test, see design-sprint.'
+description: 'Load before you scope a first version, test a business idea cheaply, judge if early growth is real, or decide whether to change direction, even with all facts given. Use for "what should the MVP include", "is this traction real", "should we pivot". 5-day prototype test: design-sprint.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Lean Startup Methodology
@@ -15,6 +15,33 @@ A systematic approach to building startups and launching new products that short
 
 **Entrepreneurship is a form of management.** Success doesn't require a perfect plan or brilliant insight—it requires a systematic process for testing assumptions, learning from customers, and iterating rapidly. Most startups fail not because they couldn't build what they planned, but because they built the wrong thing: treat every plan as a set of hypotheses to falsify, and spend effort to eliminate waste and accelerate **validated learning**, not to execute a fixed roadmap.
 
+## Working a Case
+
+Work through these steps before you write. Keep the steps and this skill's vocabulary out of the reply.
+
+1. **Name the decision.** What gets signed, built, funded or stopped, by when, and what is lost if it is wrong. Count the whole commitment to the end of the term, not just the first payment.
+2. **Rebuild the user's numbers from the raw data.** Recompute each total, rate, capacity and runway they state. "Ever" is not "now". A loss rate divides by the people who could have left, usually last period's active customers. Say which figure was wrong and what that changes. Where two sources disagree, say which one you use and why. Name any obvious cost missing from their sum, without inventing an amount.
+3. **Split every rising total** by start date, by segment and by what people use the product for. If the rate per person is flat, the growth is more input, not a better product. Price the latest extra customers, not only the average one. If the growing group uses it for something else, that use may be the real product.
+4. **Rank evidence by what it cost the person:** paid, came back, tried to pay, said yes. A yes from someone who has stopped using it counts as a no. A payment proves demand only for what it bought. Act first on anyone already trying to buy.
+5. **Work out break-even in units per day, week or month,** after the cost of serving each unit, and round up. Where a cost or saving comes only in whole steps, count whole steps, separately for each place or contract that has them. Compare the result with the ceiling: full capacity, or the entire market. If the ceiling is close, say so and name the change needed in price, cost or market. Check too whether the present product would pay the bills if it did reach the user's own target.
+6. **Pick the smallest test that uses the real price and real buyers.** Do by hand whatever the expected volume allows. Take money only for what can be delivered during the test, unless buyers are told it is a pre-order and can get a refund. Check that it can reach the pass mark in the days left after setup. If you compare groups, say roughly how many people each needs and whether the time allows it. Cost the test at full take-up and keep some of the spending cap free for a surprise.
+7. **List what each group of customers will have shown by the deadline,** including the group that has already started. Existing customers often answer sooner than new ones, so use both where the question allows. Start early enough to catch one more repeat purchase. Measure the thing in doubt: first purchases do not show that people stay. State what cannot be known by then.
+8. **Set the pass mark before the start, and tie it to what the business needs.** Bare break-even is not a pass for a long commitment: add a margin that is still reachable. Try the mark on the best result so far, with normal losses. If it only works when nobody leaves or everything sells out, reset it. If it asks for more than the best result, say what has to improve. Multiply the pass rate by the reachable market and check that the result covers planned costs. Example: a snack box needs 90 subscribers and the area has 700 likely homes, so 9 sales per 100 homes points to 63 and is a fail. Use one pass mark per price, and never test two changes on the same group.
+9. **Test whether demand lasts.** Reduce promotion before the end, give the final days their own weight, and let repeat use affect the decision. Measure use at the rhythm the customer needs it, not weekly by habit. Count a new buyer only after they have paid and used it. If the customer was promised a saving, check that it really arrived before calling the result a pass.
+10. **Write down what happens on each result:** pass, fail and in between. The middle case gets a specific offer or a smaller step, with a figure. A pass at small scale releases the next stage, not the whole sum, because the next customers may cost more.
+11. **Set an early check with a number.** Put it where the target can still be reached at a believable pace. Work out the pace needed after a miss and which result it rules out. Say which step to fix for each likely cause.
+12. **Carry the cash to the decision date and beyond it,** with time left to act. If spending must fall, put the amount, date and owner in the main recommendation, and say what the team can still do on that budget. If the change will move a total people watch, forecast it: active customers now, minus losses at the rate for how long they have been customers, plus new ones expected. Tell those people before it moves.
+
+Before sending, check:
+
+- **Length:** plan the whole reply at no more than 85% of the user's limit. Give each part its share before writing, and count table cells, working and drafts. Do the same for any part with its own limit. Decide first what to leave out. Show the sum for each figure the user must defend, and cut commentary first.
+- **Focus:** lead with the two or three findings that change the decision. These steps are for your thinking, so most results stay out of the reply. Drop any threshold, date or table that changes no action. One reader should be able to repeat the rule from memory.
+- **Cause:** people who chose a feature may differ from those who did not. Until a controlled test shows a cause, call it a link. If the decision rests on it, name the other likely explanation and the cheapest fair test that could prove the claim wrong.
+- **Walkthrough:** follow the plan as each person named, against their hours, absences and refusals. Allow for delivery and setup days. At each step, ask what is most likely to fail and say who does what then, including how a mistake is put right. Estimate how much volume the tightest step loses, counting everything that comes too late for it.
+- **Dependencies:** anything the plan needs from an outsider is asked for in the message to them, with a reply date before the money or work is committed. Tell the user what to do if the answer is no. Do not reopen a term that is already settled.
+- **Drafts:** messages match the plan on price, dates, pass marks and bad news. They promise nothing that is not agreed and claim nothing untested. A figure in a message uses the same basis as the plan, whole steps included.
+- **Projections:** label any figure that goes beyond the period observed, and do not assume losses stop.
+
 ## Scoring
 
 **Goal: 10/10.** Score a plan, experiment, or metric set by the five Quick Diagnostic rows—**1 point each** when the answer is yes, **2 points** when it is also backed by evidence on the Validation Ladder (Level 3+):
@@ -24,7 +51,7 @@ A systematic approach to building startups and launching new products that short
 - **5-6:** a complete plan with no evidence yet, or a tested MVP whose metrics are vanity or pivot criteria undefined—decisions can't be made from the data.
 - **≤3:** waterfall thinking—building the full product first, asking customers what they want, or scaling before product/market fit.
 
-When the user asked for a score, a rating or an audit, state the current score and the lowest-scoring diagnostic row to fix next, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the current score and the lowest-scoring diagnostic row to fix next, in plain words. For any other request, skip the score and use the checks in **Working a Case**.
 
 ## The Build-Measure-Learn Loop
 
@@ -120,8 +147,6 @@ Vanity metrics make you feel good but don't change behavior; actionable metrics 
 
 **Three characteristics of actionable metrics:** actionable (clear cause-and-effect, reproducible), accessible (simple, understood by everyone), auditable (underlying data can be checked).
 
-**Example:** Vanity: "We have 100,000 users!" Actionable: "Channel X users retain 2x better than channel Y—double down on X."
-
 **Cohort analysis:** Group users by signup date and track behavior over time—the only way to see whether the product is actually improving.
 
 See [references/metrics.md](references/metrics.md) when building a cohort table or choosing what to track—a five-step cohort walkthrough and AARRR (Pirate Metrics) aligned with Lean Startup stages.
@@ -130,7 +155,7 @@ See [references/metrics.md](references/metrics.md) when building a cohort table 
 
 A pivot is a structured course correction designed to test a new hypothesis about the product, strategy, or engine of growth.
 
-**Pivot when:** experiments repeatedly fail to validate hypotheses, metrics stay flat despite iterations, customer feedback contradicts the vision, or progress is too slow for the runway. **Persevere when:** metrics are improving (even slowly), clear learning is happening, and adjustments move the right direction.
+**Pivot when:** experiments repeatedly fail to validate hypotheses, metrics stay flat despite iterations, customer feedback contradicts the vision, or progress is too slow for the runway. **Persevere when:** rates improve from one cohort to the next, and fast enough to reach the target before the cash runs out. Rising totals alone are not a reason to persevere.
 
 **Pivot Types:**
 
@@ -165,7 +190,7 @@ Customers bring customers: `viral coefficient = (% who invite) × (invites sent)
 
 ### 3. Paid Engine of Growth
 
-Spend to acquire: requires `LTV > CAC` (target LTV/CAC > 3x). Track CAC, LTV, and payback period. Fits e-commerce and traditional businesses. Strategy: optimize until each customer's profit funds acquiring more.
+Spend to acquire: requires `LTV > CAC` (target LTV/CAC > 3x). Track CAC, LTV, and payback period. With a short history, compare CAC with the margin customers have paid so far, not a projected lifetime. Fits e-commerce and traditional businesses. Strategy: optimize until each customer's profit funds acquiring more.
 
 See [references/growth-engines.md](references/growth-engines.md) when picking or tuning an engine—churn-reduction tactics, the K-factor and viral-loop design, LTV/CAC optimization, a channel-economics table, and the product-to-engine matching framework.
 
@@ -219,11 +244,8 @@ See [references/applications.md](references/applications.md) for context-specifi
 | Mistake | Why It Fails | Fix |
 |---------|-------------|------|
 | **Building too much** | Waste before validation | Test with smoke test or concierge first |
-| **Asking customers** | People don't know/mispredict | Observe behavior, not opinions |
-| **Vanity metrics** | Feel-good numbers, no decisions | Track cohorts, conversion, retention |
-| **No hypothesis** | Can't learn if you don't predict | Write hypothesis before each experiment |
+| **Asking customers what they would do** | People mispredict their own behavior | Ask what they did last time, and watch what they do now |
 | **Pivot too slow** | Waste runway | Set clear pivot criteria upfront |
-| **Skip innovation accounting** | Can't tell if you're improving | Establish baseline, measure tuning efforts |
 | **Premature scale optimization** | Polishing before product-market fit | Validate learning first; quality follows evidence |
 
 ## Quick Diagnostic

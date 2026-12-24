@@ -1,10 +1,10 @@
 ---
 name: working-with-legacy-code
-description: 'Change code that has no tests without breaking it: pin what it does now, isolate its dependencies, then edit. Use for "legacy code", "no tests", "afraid to touch this", or "how do I test this class". For restructuring code that already has tests, see refactoring-patterns.'
+description: 'Load before you change or fix code that has no tests, add tests to a tangled class, or review such a change, even when the user supplies all the facts. Use for "legacy code", "afraid to touch this" or "how do I test this class". Restructuring tested code: refactoring-patterns.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # Working Effectively with Legacy Code
@@ -15,9 +15,31 @@ A field manual for changing code that has no tests, distilled from Michael C. Fe
 
 **Legacy code is simply code without tests.** Not old code, not ugly code — untested code: without tests you cannot know whether a change preserves behavior, so every edit is a gamble. The craft is breaking dependencies just enough to get tests in place before changing anything — cover and modify, never edit and pray.
 
+## Working a Case
+
+Work through these steps before you write. Keep the steps and the names of techniques out of the reply unless the user uses them.
+
+1. **Trace the code as written.** Follow every case the user gives, then the edges: empty or missing fields, values exactly on a limit, the order of operations, two events in the same call, state kept between calls. Expected values come from the existing code, never from a comment, a manual, a newer version or someone's description.
+2. **List what the code does besides returning a value:** saves, messages, changes to its arguments, work done on import or in a constructor. Ask what a second run, a retry or a restart does to the same record. If something is unsafe to run today, say so early and give the safe way.
+3. **Test each belief in the request against the code, the log and the timestamps.** This includes causes the user considers settled and things already told to others. Correct a wrong one plainly, show the evidence, and separate what is proven from what is likely.
+4. **Write tests that pass before any behavior changes.** If the code can't run in a test as it stands, first make the smallest behavior-preserving edit that lets one in. Give a complete file with imports and the run command. Put stand-ins in place before anything live loads, fix the clock, clear shared state, and assert the side effects and their order as well as the result. Include the failure the change is most likely to cause, and one case that would fail if the edited line were wrong. A case that gives the same result either way guards nothing.
+5. **Make the smallest change that does what was asked.** Prefer new state beside the old over altering the old. Any other behavior that would move, however sensible, is a separate choice: offer it apart from the main change, with its code, your recommendation and who decides.
+6. **Rank the defects you found by harm.** One that is hurting people or losing money now gets an instruction staff can follow today, and its own fix, with code and a test, released before the new feature. A harmless quirk is pinned and waits for a decision.
+7. **Plan the release backward from the deadline,** around weekends and public holidays. Before merging, compare old and new record by record and rehearse the whole job on a copy, side effects included. Then start small, check the first live results by hand, and name the way back. Say what ships if a check fails or the cleanup slips.
+8. **Plan the length.** Aim for about 85% of any limit, with tables, headings and drafted messages counted, and give each part its share. Decide first what to leave out. Keep the figures, corrected beliefs, unsafe actions and decisions. Drop speculative findings and anything said twice.
+
+Before you send, check:
+
+- **Sweeping words.** For each "every", "all", "never" or "identical", look for the branch, limit or default that breaks it, and narrow the sentence. Trace each extra finding to its result in both versions, or leave it out.
+- **Figures.** Give the exact input at which behavior starts to differ, a reason for each changed result, and totals that compare the same set of records. Do not present a net difference as the size of the error.
+- **Deployment.** Name the checks this code needs: the real type and format of each field the new line reads, other uses or separate copies of what you changed, processes that keep the old code loaded, and what start-up sets off.
+- **Your own code.** For every fix you offer, optional ones too, say how to run the tests against it and which expected values change. Make sure it does not still allow what the reply warns about.
+- **Text to forward.** Keep it to its topic, to what is known and to what the reader should do now. Put side issues outside it. A request to a colleague credits what is right, lists each behavior to keep, including rules the code does not explain, and says what proof to send back.
+- **Honesty.** Say once what you traced by hand and have not run.
+
 ## Scoring
 
-**Goal: 10/10.** Score a change by how many of the eight [Quick Diagnostic](#quick-diagnostic) rows pass: `score = round(passed / 8 × 10)`. Report the score, the failed rows, and the specific steps needed to reach 10/10. Bands:
+**Goal: 10/10.** Score a change by how many of the eight [Quick Diagnostic](#quick-diagnostic) rows pass: `score = round(passed / 8 × 10)`. Bands:
 
 - **9-10:** Change points covered by characterization tests before any edit; behavior changes and refactoring shipped as separate verified steps; dependencies broken with the least invasive technique
 - **7-8:** Tests at most change points, but occasional mixed refactor-plus-behavior commits or heavier dependency surgery than needed
@@ -25,7 +47,7 @@ A field manual for changing code that has no tests, distilled from Michael C. Fe
 - **3-4:** Edit-and-pray with manual verification; tests written after the change, asserting whatever the new code happens to do
 - **0-2:** Untested edits straight into tangled code, refactoring and behavior change mixed in one commit, rewrite proposed instead of tests
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and name the steps that would fix it. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 
@@ -87,7 +109,7 @@ See [references/seams.md](references/seams.md) when hunting a seam in a specific
 - Sensing and separation are the two reasons to break dependencies: separation gets code into a harness, sensing lets assertions see what it computed
 - For complex output (reports, generated files, large JSON) use a golden master: capture the full output once, diff against it forever
 - Snapshot tests are golden masters — review the first snapshot like code and normalize volatile data, or you are pinning noise
-- Found a bug while characterizing? Pin it with a comment and a ticket — downstream code may depend on the wrong behavior; fix it later as a deliberate, separate change
+- Found a bug while characterizing? Pin it with a comment and a ticket — downstream code may depend on the wrong behavior. Fix it as a deliberate, separate change: before the feature if it is doing harm now, later if it is not
 - Characterize the branches your change will touch, not the whole system — coverage follows change
 
 **Applications:**

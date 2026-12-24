@@ -82,7 +82,7 @@ class WebSocketClient {
     this.ws.onopen = () => {
       console.log('Connected');
       this.reconnectDelay = 1000;  // Reset backoff
-      this.flushQueue();
+      this.flushQueue();  // for actions that must not run twice, check server state first
     };
 
     this.ws.onmessage = (event) => {
@@ -465,7 +465,7 @@ Without jitter, if a server restarts and 10,000 clients all reconnect simultaneo
 
 ### Message queuing during disconnection
 
-Queue outbound messages when disconnected and flush when reconnected:
+Queue outbound messages when disconnected. On reconnect, load the current state first and drop anything outdated or already received by the server, then flush the rest:
 
 ```javascript
 class ResilientConnection {

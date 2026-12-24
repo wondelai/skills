@@ -492,7 +492,7 @@ Before shipping:
 |------|---------|
 | rem | Font sizes (scales with root) |
 | em | Spacing relative to current font |
-| ch | Line length (character width) |
+| ch | Line length (1ch = width of the zero) |
 | vw | Fluid sizing in clamp() |
 | % | Relative to parent |
 

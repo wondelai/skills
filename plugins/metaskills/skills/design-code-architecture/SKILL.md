@@ -1,19 +1,44 @@
 ---
 name: design-code-architecture
-description: 'Decide the architecture of a new app before the code exists. Use when someone asks "how should I structure this app", wants module boundaries or a data model, or must choose monolith or microservices, SQL or NoSQL. For a codebase that already works but is messy, use improve-code-quality.'
+description: 'Load before you structure a new app, split it into modules, plan its data model or review its design before coding, even when the user supplies all the facts. Use for "how should I structure this app" or "monolith or microservices". Working but messy code: improve-code-quality.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Design Code Architecture
 
-Design the architecture for a new app: get the small number of expensive-to-reverse decisions right and stay aggressively simple everywhere else. This is an interactive, resumable journey of eight phases — the agent asks before every decision and records the outcome in your project's `docs/` folder, so you can stop after any phase and resume later. It runs from the most foundational and hardest-to-reverse (boundaries, domain) through the tunable (data, resilience) to the cross-cutting disciplines (complexity, reversibility, scope) you apply throughout. A weekend project uses four phases lightly; a funded team building toward launch wants the whole stack.
+Design the architecture for a new app: get the small number of expensive-to-reverse decisions right and stay aggressively simple everywhere else. For a concrete case with questions, go straight to Working a Case. For a whole design, this is an interactive, resumable journey of eight phases: the agent asks before every decision and records the outcome in your project's `docs/` folder, so you can stop after any phase and resume later. It runs from the most foundational and hardest-to-reverse (boundaries, domain) through the tunable (data, resilience) to the cross-cutting disciplines (complexity, reversibility, scope) you apply throughout. A weekend project uses four phases lightly; a funded team building toward launch wants the whole stack.
 
 ## Core Principle
 
-**Architecture is the set of decisions that are expensive to reverse: make exactly those deliberately, and defer everything cheap.** This skill sequences the phases, asks the decision questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks. The whole strategy is to convert expensive decisions into cheap ones by putting a boundary in front of them, so the irreducibly expensive set stays small enough to get right with care.
+**Architecture is the set of decisions that are expensive to reverse: make exactly those deliberately, and defer everything cheap.** The whole strategy is to convert expensive decisions into cheap ones by putting a boundary in front of them, so the irreducibly expensive set stays small enough to get right with care. In a guided journey, this skill sequences the phases, asks the decision questions, and records every choice in `docs/`; the constituent skills carry the method, so invoke them rather than improvising their frameworks.
+
+## Working a Case
+
+When the user brings a concrete situation with questions, answer it now, in full. Skip the journey, intake, tracker and `docs/` files below; they are for users who want to be led through a whole design. State your assumptions instead of asking first. Use the user's words and the order of their questions, and leave out the names of phases, skills and methods unless the user asks. Work through this before writing:
+
+1. **List the material.** Note every person, date, limit, contract sentence and odd remark, and deal with each or drop it on purpose. For every role that supplies a fact the design needs, check that it has a way to record it on day one.
+2. **Test every claim, the user's included.** Say plainly who is wrong and show the sum. Then lay the rules side by side and look for pairs that cannot both hold.
+3. **Try each formula and rule at its edges.** Check the first and last moment of a period, the time zone, zero, and a change halfway through. Where one period ends and the next begins, nothing may be lost or counted twice. Say which of these faults the user's own example cannot reveal.
+4. **Do the sums.** Compare people's real working time with the effort, and load, storage and cost with their limits, in one unit and one period. Use the busiest known period, not the yearly average. A rate averaged over that period is still not its peak, and a delay based on steady arrivals is not a worst case. Say so and test well above it.
+5. **Name what breaks first.** It is often an outside party's limit, a date or a single person, not the database. If demand exceeds a limit, hold new work back at the entrance, not only at the slow step.
+6. **Give each fact one owner and keep its history.** Store when it happened and when you learned of it, with an id made at the source so a repeat is recognised. Copy into a record the values it relied on that may change later, and any mark that they were provisional. A correction or reversal is a new dated record linked to the one it corrects, not a changed flag. Allow for opening entries and manual adjustments.
+7. **Follow one item from start to end, then break it.** Try each step twice, late, out of order, half done for a group, failed at the outside party, and never answered. After each step, every list, screen and query that shows the item must agree. While an answer is missing, the item keeps its own state: a lab sample is "awaiting result", never "clear". Say who chases, when, and how the wait ends. Show users which source is still silent, and say what people do by hand while the software cannot know. A late fact is applied to the full history, and any duty it triggers still stands.
+8. **Run the user's real example through the existing plan and through yours**, with the exact result of each. Rank certain harm by size first, then possible harm, labelled as such. Add the faults this example happens not to show. Where the user must pick one of two values, say what goes wrong with each.
+9. **Plan the changeover.** Work back from the day the first real data must be right. Cover loading and reconciling what already exists, stopping changes in the old system before the last copy, a small real trial, and a fallback. Set the decision date after the trials it depends on and while the fallback can still be used. If few people build it, say what comes first and what is done by hand.
+
+Check before sending:
+
+- **Length.** Plan the reply at about 85% of any limit, tables and drafts included, because you will overshoot. For 600 words, plan 510 and give each requested item its share before you write. Unasked dangers get at most a fifth, one line each, worst first. To save words, drop whole points, the weakest first. Do not squeeze sentences until only an expert can follow them.
+- **Decisions are visible.** If the design changes a rule the user set, or keeps one at a cost, put that choice in the text the decision maker reads, with your recommendation, its price and the alternative. The costliest risk belongs in that text too.
+- **Text to forward or publish is ready to send.** It has no blanks and no open questions. Propose a value, and say outside the text who must confirm it first. It carries the main limit, the reason for each request and every exception your rules make. If someone's rule is absolute, design to meet it, stored copies included, or ask that person openly for the exception. It promises only what hand-run steps and outside parties can keep.
+- **Tables are complete.** Every field that a rule, a test or a later proof needs is listed, with the link to the parent record and exact times. Rebuild your worked result from those fields alone, after any planned deletion.
+- **Rules are enforced.** Each rule in your prose is a constraint, a lock or a transaction in any code you give, not a comment. It holds for zero rows and for more than today's usual number, and uses the time of the event, not of processing. Include a query for each figure the user asked for, and keep the code small enough for the people who will maintain it.
+- **Your own tests and cutoffs are right.** Work out each expected result by hand from the starting state, including items that nothing has happened to yet. A cutoff must not trip on a normal case in the user's example, and needs a reason.
+- **Claims match what is known.** Recorded is not done, sent is not received. Mark which results depend on an assumption. Do not predict a speed nobody has measured; name the test. Names, states, figures and dates agree across all sections.
+- **There is an answer to no.** Say what happens if the decision maker or an outside party refuses or never replies, and if the trial fails.
 
 ## Journey Map
 
@@ -29,6 +54,8 @@ Design the architecture for a new app: get the small number of expensive-to-reve
 | 8 | 37signals-way | What is essential for v1, and what speculative abstraction do we cut? | Extends docs/ARCHITECTURE.md + docs/TECH-DEBT.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/DESIGN-CODE-ARCHITECTURE-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/DESIGN-CODE-ARCHITECTURE-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
@@ -58,8 +85,6 @@ Done when `docs/DESIGN-CODE-ARCHITECTURE-PLAN.md` exists with every phase status
 ## Phases
 
 Phases run in the listed order, from hardest-to-reverse to tunable to cross-cutting — each assumes the previous phase's artifact exists. Any phase can be entered, skipped, or deferred per the Operating Rules; Phases 1-2 are the additive work that makes everything after them cheap to change.
-
-The phases form a dependency chain that mirrors the system: Domain-Driven Design says *where* the boundaries belong (contexts and aggregate seams); Clean Architecture says *which way* dependencies cross them; Data-Intensive Apps decides what lives inside them at the persistence layer; System Design says how much infrastructure that actually requires — usually far less than feared. Software Design keeps the modules deep instead of multiplying into shallow ceremony, Release It! hardens the integration points, Pragmatic Programmer supplies the cross-cutting habits that hold the structure over time, and the 37signals Way governs the whole thing by fixing time and cutting scope.
 
 ### Phase 1 — Draw the boundaries (clean-architecture)
 
@@ -93,7 +118,7 @@ The phases form a dependency chain that mirrors the system: Domain-Driven Design
 
 **Purpose:** Prove with numbers how small the system can be, so you skip the machinery you cannot justify.
 
-**Brief (fallback):** Start with requirements, not solutions. Back-of-envelope: QPS = daily-active-users × actions/day ÷ 86,400, peak 2-5× average; storage = records/day × size × retention. For hundreds-to-thousands of users, a single indexed DB plus a read-path cache carries you a long time. Scale in order: vertical first, then cache-aside (TTL + explicit invalidation), then read replicas, and shard last, only with evidence. Reach for a message queue to decouple slow/spiky work, a CDN for global static assets. Premature sharding and premature service-splitting are named mistakes.
+**Brief (fallback):** Start with requirements, not solutions. Back-of-envelope: QPS = daily-active-users × actions/day ÷ 86,400, peak 2-5× average only when you know nothing better (measured or planned rushes can be far higher, so size for those); storage = records/day × size × retention. For hundreds-to-thousands of users, a single indexed DB plus a read-path cache carries you a long time. Scale in order: vertical first, then cache-aside (TTL + explicit invalidation), then read replicas, and shard last, only with evidence. Reach for a message queue to decouple slow/spiky work, a CDN for global static assets. Premature sharding and premature service-splitting are named mistakes.
 
 **Invoke:** Use the `system-design` skill with the load reality from intake. Ask for average and peak QPS, yearly storage, which component bottlenecks first, and a plain list of the techniques (sharding, replicas, CDN, queues, multi-region) you do NOT need yet.
 
@@ -135,7 +160,7 @@ The phases form a dependency chain that mirrors the system: Domain-Driven Design
 
 **Purpose:** Make the system degrade gracefully instead of collapsing when a dependency is slow or down — cheapest to design in now, not at 2 a.m.
 
-**Brief (fallback):** The software that passes QA is not what survives production. Integration points are the number-one killer and a slow response is worse than none — a hanging dependency exhausts threads and pools with nothing in the logs. Non-negotiable: connect + read timeouts on every outbound call; a circuit breaker on critical ones (trips open, fails fast, half-open recovery); bulkheads to isolate pools per dependency; retry with backoff + jitter. Paginate every list endpoint (unbounded result sets crash under real data); schedule steady-state cleanup. Decouple deploy from release with feature flags and backward-compatible expand-contract migrations.
+**Brief (fallback):** The software that passes QA is not what survives production. Integration points are the number-one killer and a slow response is worse than none — a hanging dependency exhausts threads and pools with nothing in the logs. Non-negotiable: connect + read timeouts on every outbound call; a circuit breaker on critical ones (trips open, fails fast, half-open recovery); bulkheads to isolate pools per dependency; retry with backoff + jitter, only where repeating is safe. A timeout means the outcome is unknown, not failed: give each request a unique key and ask for its result before acting on it. Paginate every list endpoint (unbounded result sets crash under real data); schedule steady-state cleanup. Decouple deploy from release with feature flags and backward-compatible expand-contract migrations.
 
 **Invoke:** Use the `release-it` skill with the outbound dependencies from intake. Ask for timeout values and breaker thresholds per dependency, bulkhead placement, a graceful-degradation path per integration, and the deep-health-check + RED-metrics + expand-contract-migration essentials.
 

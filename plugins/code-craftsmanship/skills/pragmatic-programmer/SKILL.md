@@ -1,10 +1,10 @@
 ---
 name: pragmatic-programmer
-description: 'Engineering judgment calls: estimating work with ranges, building a thin end-to-end slice first, keeping vendor and database choices reversible. Use for "how long will this take", "are we locked in", or "where do we start". For readability of existing code, see clean-code.'
+description: 'Load before you estimate a software project, choose what to build first, judge whether a vendor or database choice locks you in, or review a technical plan, even when given all the facts. Use for "how long will this take" or "are we locked in". For code readability, see clean-code.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # The Pragmatic Programmer Framework
@@ -15,6 +15,27 @@ A systems-level approach to software craftsmanship from Hunt & Thomas' "The Prag
 
 **Care about your craft.** Software development demands continuous learning, disciplined practice, and personal responsibility -- pragmatic programmers think beyond the immediate problem to context, trade-offs, and long-term consequences. Great software comes from great habits: avoid duplication ruthlessly, keep components orthogonal, and treat every line of code as a living asset that must earn its place. The goal is not perfection -- it is systems that are easy to change, easy to understand, and easy to trust.
 
+## Working a Case
+
+Think through the steps that fit before you write. Answer in the shape the user asked for, and keep these steps and the book's terms out of the reply.
+
+1. **Test what people already believe.** Redo their sums from the raw data: current counts, the same conditions as the real job, one unit, the right base. Ask what a past test really proved and what it left out. Where a belief is wrong, say so plainly, with the figure that shows it.
+2. **Estimate from what happened.** Split past actuals by type of work and use their lowest, middle and highest. Show a possible extra on its own line, not inside every case.
+3. **Turn effort into dates.** Use the time people really have, absences, blocked periods, work that can't be shared, and other parties' waiting time. Waits in a chain add up. Try more than one order of work: the early end of the range needs the best order, the late end the slowest figures.
+4. **Count back from every fixed date** to the last day each decision, request or delivery still works, and leave time to test and repair after it. If waiting gains nothing, send the request now.
+5. **Build the riskiest link first,** in one thin path through the real parts, with a pass test. Give every limit, timeout and threshold a number, marked as a proposal if someone must confirm it. A limit without a number can't be tested.
+6. **Check the way back for each step:** how, how long, what is lost, and until when. Rehearse it before you rely on it. Ask whether an expiry, a rule or a missing permission blocks it on the day it is needed. Destroy or cancel things last.
+7. **Check the end result people rely on,** not only the parts under it. If something went wrong before, include the check that would have caught it.
+8. **Commit to everything that holds at the slow end, and only that.** Treat items with the same dates alike, or give the reason. Tie promises and penalties to what the user controls. Price the committed part separately. Give the rest a target date and say how people manage until then.
+9. **When you rewrite code, fix the faults in the lines you rewrite.** Never hand back a fault you describe yourself. Follow every failure path to its end, and list each behaviour change with who must be told. Faults outside those lines get one line each. Keep data changes small: add a field with a safe default before you rename fields, pack meaning into ids or add a parallel store. Old records must keep working, and callers must not see a supplier's names, errors or status values.
+10. **Recommend one thing, with its risk.** When the user gives two options, check whether a third one is better. Say what to do, and on which date, if the other side refuses or stays silent. Set the first progress check early enough to change course.
+
+Before you send, check:
+- **Length:** plan for about 85% of the limit, with tables and drafts counted, and do the same for a draft with its own limit. Give each requested part a share and decide what to leave out before you write. Keep table cells to a few words.
+- **Loose ends:** every person, date, absence, contract term and odd remark in the material has changed the answer, has its own line, or was left out on purpose.
+- **Agreement:** the headline, tables, code notes and drafts give the same figures and dates, and the recommendation respects your own caveats. Your guesses are marked as guesses.
+- **Texts to forward:** they stand alone, carry every correction that reader needs, make one clear request with at most one "if", and promise nothing that isn't agreed or proven.
+
 ## Scoring
 
 **Goal: 10/10.** Score against the eight Quick Diagnostic rows: `score = round(yes / 8 × 10)`. Leave out rows the material can't show (estimates or learning habits when you only have code) and divide by the rows left. Then band the result:
@@ -23,7 +44,7 @@ A systems-level approach to software craftsmanship from Hunt & Thomas' "The Prag
 - **4-6**: several violations that cost real change-effort (e.g. business logic coupled to the DB, single-point estimates).
 - **<=3**: pervasive duplication, global state, or accumulated broken windows -- entropy is winning.
 
-When the user asked for a score, a rating or an audit, state the score, name the failing diagnostic rows, and give the specific fix from the Action column to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the score, name the failing diagnostic rows, and give the specific fix from the Action column to reach 10/10, in plain words. For any other request, skip the score and follow Working a Case.
 
 ## The Seven Meta-Principles
 
@@ -40,7 +61,6 @@ Seven principles for building software that lasts:
 - Four types of duplication: imposed (environment forces it), inadvertent (developers don't realize), impatient (too lazy to abstract), inter-developer (multiple people duplicate)
 - Comments that restate the code violate DRY -- explain *why*, not *what*
 - Database schemas, API specs, and documentation duplicate knowledge unless generated from a single source
-- The opposite of DRY is WET: "Write Everything Twice" or "We Enjoy Typing"
 
 **Code applications:**
 
@@ -130,10 +150,9 @@ See: [references/contracts-assertions.md](references/contracts-assertions.md) wh
 
 **Key insights:**
 - Don't leave broken windows (bad designs, wrong decisions, poor code) unrepaired
-- If you can't fix it now, board it up: a TODO with a ticket, a disabled feature, a stub
+- If the fault sits in code you are changing anyway, fix it there. Board up the rest: a TODO with a ticket, a disabled feature, a stub
 - Be a catalyst for change: show people a working glimpse of the future (stone soup)
 - Watch for slow degradation (boiled frog) -- monitor tech debt metrics over time
-- The first hack is the most expensive because it gives permission for all subsequent hacks
 
 **Code applications:**
 
@@ -176,7 +195,7 @@ See: [references/reversibility.md](references/reversibility.md) when committing 
 
 **Key insights:**
 - Ask "what is this estimate for?" -- context determines precision (budget planning vs. sprint planning)
-- Use PERT: (Optimistic + 4x Most Likely + Pessimistic) / 6
+- With past actuals for similar work, use their spread. Without them, use PERT: (Optimistic + 4x Most Likely + Pessimistic) / 6
 - Decompose into components and estimate each; the sum is more accurate than a single guess
 - Keep an estimation log: compare estimates to actuals and calibrate
 - Portfolio rules: invest regularly (learn weekly), diversify beyond your stack, mix safe and speculative bets, learn emerging tech early (buy low)

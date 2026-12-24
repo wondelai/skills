@@ -1,21 +1,44 @@
 ---
 name: grow-business
-description: 'Build repeatable sales and marketing for a business that already has customers. Use for ''revenue is lumpy'', ''we depend on referrals'', finding new customers every month, setting up outreach, or a referral program. Sales flat or falling and nobody knows why: improve-business.'
+description: 'Load before you plan steady sales and marketing for a business with customers, set up outreach, sharpen the offer or start a referral program, even with all the facts given. Use for "revenue is lumpy" or "we depend on referrals". Sales stalled, cause unknown: improve-business.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Grow a Business
 
-You already have the hard part: a product people pay for. Revenue is real but lumpy — a good month came from a conference you happened to attend or a referral that happened to land, and none of it repeats on demand. This journey turns that traction into a repeatable growth engine across nine phases: a marketing map, an irresistible offer, an outbound motion, engineered word-of-mouth, persuasion on every surface, a mainstream go-to-market, a compounding network, one honest metric, and the discipline to hold price. It is interactive — the agent asks before every decision — and resumable, because every decision and asset is recorded in `docs/`. Install the whole stack at once with `npx skills add wondelai/skills --all --global`, or let each phase pull its skill on demand.
+You already have the hard part: a product people pay for. Revenue is real but lumpy — a good month came from a conference you happened to attend or a referral that happened to land, and none of it repeats on demand. This journey turns that traction into a repeatable growth engine across nine phases: a marketing map, an irresistible offer, an outbound motion, engineered word-of-mouth, persuasion on every surface, a mainstream go-to-market, a compounding network, one honest metric, and the discipline to hold price. For a concrete request with its own figures, follow Working a Case below and answer directly. Run as a full journey, it is interactive (the agent asks before every decision) and resumable, because every decision and asset is recorded in `docs/`. Install the whole stack at once with `npx skills add wondelai/skills --all --global`, or let each phase pull its skill on demand.
 
 ## Core Principle
 
 **Build a repeatable growth engine: each phase produces an asset the next phase consumes — offer feeds pipeline, pipeline feeds word-of-mouth, metrics keep it honest.** The order is load-bearing; a skipped Phase 1 leaves the later phases with no shared target. This skill sequences the phases, asks the decision questions, and records the answers. The constituent skills carry the method — invoke them rather than improvising their frameworks.
 
 The offer comes before every channel on purpose: sending traffic to a weak offer is the most expensive mistake in growth, so Phase 2 is fixed before outbound, virality, or repositioning turn on.
+
+## Working a Case
+
+When the user brings real figures and asks for specific pieces, deliver those pieces in one reply, in their order. Skip the intake, tracker, phases, scores and framework names. Where a fact is missing, state your assumption and carry on.
+
+1. **Set the length first.** Under a word limit, give each requested piece a share, adding up to about 85% of the limit with tables, scripts and messages included (for 600 words, plan 510). Decide now what to leave out. Drop extras nobody asked for before you drop the reason behind a figure.
+2. **Repair the data.** Read the notes against the table: a sale may sit under the wrong source, and a total may mix unlike groups. When you move a sale, move its enquiry, quote and value with it.
+3. **Match each rate to its base.** Use the rate from the same source, deal size and deal age. A share of quotes won is not a share of money won. Few sales prove little, so also compare groups at an earlier step such as replies or meetings. Leave a one-off large sale out of the average you plan with.
+4. **Judge channels on margin kept** after cash and hours, not on enquiries or sales. In a break-even, each extra sale carries its own rewards and costs.
+5. **Find what made buyers act and what stopped them,** in their own words. Aim the list, the timing, the message and the budget at that. Spend first on the obstacle that has already lost business.
+6. **Build the volume back from the target, then test every limit:** each person's hours, delivery capacity, how many suitable prospects exist, how many past customers are due to buy. Count only sales that would not have come anyway. Leave slack in the busiest person's week. If it falls short, say by how much, and check that the source you name to fill the hole can supply that many.
+7. **Count dates back** from delivery through signing to first contact. Give the last possible date and an earlier working date, and label which is which. Start this week whatever needs no printing, purchase or approval.
+8. **Give a forecast as two figures:** the orders you expect at full value, and what the matching win rate makes of those same deals. Say why each one is counted, what it hangs on, and whether the target is likely without the biggest open deal. Put the lower figure and the doubt into any summary the user will pass on. A deal stays open until the person who approves the money has said yes.
+9. **Write messages from the reader's situation** and ask for one small step. In a sequence, each message brings a new reason, one of them the worry that made a past buyer act. Ask for any fact you still need. Answer a lukewarm reply with one useful question, and a firm no without a pitch.
+
+Before sending, check:
+
+- Each wrong belief in the request is corrected outright, with the figure that shows it. Each person, date, condition and odd remark in the material is dealt with.
+- A plan with a target date has an early warning. It counts quotes or meetings, allows for the time they take, and comes while there is still time to act. Its pass mark is the number that reaches the target at your own rates, after what other sources bring. Say what happens below it.
+- The reply gives the total if the main rate drops by a third or the key person says no, and the next move.
+- You follow your own rules: deals you count meet any qualification rule you propose, money is held back from what you call unproven, and a figure is the same everywhere.
+- Every line a customer will read is true, agreed, and still true when they read it. Use a customer's story only as far as they allowed, and blur exact counts and details that would identify them.
+- Small samples are called small. If two things differed between groups, name both and suggest how to tell them apart.
 
 ## Journey Map
 
@@ -31,11 +54,11 @@ The offer comes before every channel on purpose: sending traffic to a weak offer
 | 8 | lean-analytics | Which one number tells us it is working? | Extends docs/METRICS.md |
 | 9 | negotiation | How do we capture the value instead of discounting it? | Extends docs/OFFER.md |
 
-Four of the nine phases write to MARKETING.md — the flagship this journey creates. OFFER.md, STRATEGY.md, METRICS.md, and CUSTOMER.md are extended, so files a prior create-business journey already owns are reused and augmented, never overwritten.
-
-The tracker `docs/GROW-BUSINESS-PLAN.md` is private to this journey and never shared with another; it is the resume point that carries state across sessions.
+Four of the nine phases write to MARKETING.md — the flagship this journey creates. OFFER.md, STRATEGY.md, METRICS.md, and CUSTOMER.md are extended, so files a prior create-business journey already owns are reused and augmented, never overwritten. The tracker `docs/GROW-BUSINESS-PLAN.md` is private to this journey and never shared with another; it is the resume point that carries state across sessions.
 
 ## Operating Rules
+
+Rules 1 to 7, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case); rule 8 still applies.
 
 1. **Resume first.** Before anything else, read `docs/GROW-BUSINESS-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/GROW-BUSINESS-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
@@ -98,7 +121,7 @@ Run the phases in order unless intake reordered them. Each phase's Invoke reads 
 
 **Purpose:** Build a sales motion you can throttle — turn up to make deals, turn down to pause — instead of waiting for luck.
 
-**Brief (fallback):** Lead types: Seeds (referrals — highest conversion, slow to build), Nets (inbound — medium), Spears (outbound — predictable, you control volume). Most under-invest in Spears. Specialize roles: SDRs prospect, AEs close, CSMs retain — never the same person prospecting and closing. Cold Calling 2.0: email above the decision-maker for a referral in, no pitch; response runs 9-15% vs 1-3%. Qualify with ANUM (Authority, Need, Urgency, Money). Run pipeline math backward from the revenue goal.
+**Brief (fallback):** Lead types: Seeds (referrals — highest conversion, slow to build), Nets (inbound — medium), Spears (outbound — predictable, you control volume). Most under-invest in Spears. Specialize roles: SDRs prospect, AEs close, CSMs retain — never the same person prospecting and closing. Cold Calling 2.0: email above the decision-maker for a referral in, no pitch. Plan with the business's own reply and win rates. If it has none yet, use a published benchmark as a labelled guess and replace it after the first batch. Qualify with ANUM (Authority, Need, Urgency, Money). Run pipeline math backward from the revenue goal, then check it against the hours people really have.
 
 **Invoke:** Use the `predictable-revenue` skill with the revenue goal, average deal, and win rate from intake, plus the USP and niche from MARKETING.md. Ask for (a) backward pipeline math to emails and SDR count, (b) a four-touch Cold Calling 2.0 sequence, and (c) an ANUM SDR-to-AE handoff.
 
@@ -154,7 +177,7 @@ Run the phases in order unless intake reordered them. Each phase's Invoke reads 
 
 **Purpose:** Formalize the referral square and word-of-mouth into a self-reinforcing loop where the network does the acquiring.
 
-**Brief (fallback):** Network effects are a liability before an asset; they grow by saturating one tiny complete network at a time, not by launching broadly. Atomic network: the smallest self-sustaining unit (one firm, one city) — over-deliver until dense, then replicate with a playbook. The hard side: the minority who do the disproportionate work and are hardest to keep — build for them first. Tipping playbook: invite-only mechanics and two-sided referral incentives import each new user along an existing relationship.
+**Brief (fallback):** Network effects are a liability before an asset; they grow by saturating one tiny complete network at a time, not by launching broadly. Atomic network: the smallest self-sustaining unit (one firm, one city) — over-deliver until dense, then replicate with a playbook. The hard side: the minority who do the disproportionate work and are hardest to keep — build for them first. Tipping playbook: invite-only mechanics and two-sided referral incentives import each new user along an existing relationship. Learn first why customers do or do not recommend you, and offer money only if money is what is missing.
 
 **Invoke:** Use the `cold-start-problem` skill with the product's multiplayer or shared dimension and the referral square from MARKETING.md. Ask for a defined atomic network, the hard side and what retains them, and a two-sided referral/invite loop with real (never faked) incentives, scored out of 10.
 

@@ -396,7 +396,7 @@ After launching your Grand Slam Offer, track and optimize:
 | 4 | Create solutions | Problem-Solution-Vehicle mapping table |
 | 5 | Trim & Stack | Categorized solutions (Stack, Premium, Consider, Trim) |
 | 6 | Set pricing | Price with value calculation and payment plans |
-| 7 | Design bonuses | 3-5 named bonuses with dollar values |
+| 7 | Design bonuses | One named bonus per open objection, with a defensible dollar value |
 | 8 | Choose guarantee | Named guarantee with terms and financial model |
 | 9 | Add scarcity/urgency | One real scarcity element + one real urgency element |
 | 10 | Name the offer | MAGIC-formula name, tested with target audience |

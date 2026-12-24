@@ -1,10 +1,10 @@
 ---
 name: traction-eos
-description: 'Set up EOS, one operating system for running a whole company. Use for quarterly rocks, a weekly leadership meeting, an accountability chart or a company scorecard, or when the business feels chaotic and the same problems keep coming back. To manage one team, see high-output-management.'
+description: 'Load before you set quarterly company goals, run a weekly leadership meeting, decide who owns what or build a scorecard, even when the user supplies all the facts. Use for "our business is chaotic" or "the same problems keep coming back". To manage one team: high-output-management.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Entrepreneurial Operating System (EOS)
@@ -14,6 +14,30 @@ A complete system for running a business with six key components. Designed for e
 ## Core Principle
 
 **Most businesses suffer from the same core issues: people, vision, traction.** Great vision without traction is hallucination; traction without vision is aimless. EOS connects the two through a practical weekly operating rhythm that strengthens the Six Key Components of any organization.
+
+## Working a Case
+
+Do this work before you write. The steps are for you. The reply carries only what changes a decision, in the user's own words and in the order they asked. Leave out the names of these tools unless the user used them first.
+
+1. **Set the length.** If there is a limit, plan the whole reply at about 85% of it, tables and drafted messages included. You can't count while you write, and drafts run over. Give each question a share of the words, cap the rows of each table, and drop the weakest points now. Keep the sums the user asked to see. Say each fact once.
+2. **List every person, date, absence, promise, contract term and odd remark.** Use or answer each one. Ask what unfinished work from the last period still takes hours, and have it closed or counted.
+3. **Test the user's beliefs against their own figures.** Redo their totals. Say plainly what is wrong, including the user's own part in it. If the reply will be passed on as it is, write it for all its readers and refer to the user by name.
+4. **Follow the work from hand to hand and count at each step.** Find the step where it drops out and who owns that step. Reconcile any backlog: opening, plus in, minus out. Compare the failure rate with and without the suspected cause, using every case and not only the latest. Two things that changed together are a likely cause, not a proven one. Name the cases it doesn't explain, and the quick check that could prove you wrong.
+5. **Put one name on each job.** Every task the user listed needs a place, small ones too. People who depend on each other all day report to the same person. Name who settles daily disputes from day one, and a deputy for any step that stops when one person is away.
+6. **Check hours on both sides of a handover.** Show before and after for the person who gives work and the person who takes it. If the taker is already full, say what they drop and when the user will check. Leave slack below any personal limit. If a hire would leave a current leader with a half-empty week, question the hire. Cost any cover for absences before that money is spent elsewhere.
+7. **Set each finish date by what relies on it.** For every priority, ask what else starts, changes or falls due that needs it in place. It must finish before the earliest of those. If hours are short, free hours, start sooner or drop another priority. Don't let the date slide past the work that needs it. A workaround is the fallback, never the plan. Finished means in everyday use or delivered, not tested.
+8. **Then check the hours up to that date, not only for the quarter.** Take off leave and other work due in the same stretch. Keep the user's own hours in the main table, with the subtraction for time away. Put any help in one line below it, and only from someone who can really do the task. Hours that move leave one person and land on another, so the total stays the same. Give each item one date. Mention the last possible date once, where missing it does harm.
+9. **Work targets back from the goal** through lead times and closed weeks, and show the sum behind each rate. Show where the user should be today and where they are. Then test the average: if early weeks can't reach it, say what later weeks must do, and set targets that agree with that. A backlog target must cover the lead time. If a target is met only because a falling number hasn't fallen far enough yet, say so.
+10. **Keep money honest.** Separate what lands in this period from the full-year figure, and this year's cost from next year's. Mark every assumed figure as assumed. For any new spending, fallbacks included, show what it must bring in to pay back.
+11. **Make one call and write it as a rule people can follow.** Say who decides, the single route, who confirms it is done and to whom, and the last moment for it. The user follows it too. A rule to be read aloud gets about eight short sentences. Put cover, shortages and work already under way beside it or in the actions.
+12. **Plan for no.** Say what to do if someone refuses, a date slips or a number doesn't move. Give a figure, a date and the next step. The trigger must fire while the limit or goal can still be kept, not after repeated misses. Add people or capacity only when demand exceeds what the present team can do. Check that the fallback is allowed by contract and doesn't harm someone else.
+
+Before sending, check:
+- Each action has one name, a date inside the period asked for, and a "done when" that anyone can answer yes or no.
+- Each scorecard number belongs to the person who can move it, has a fixed closing time, and doesn't reward one person for another's bad week.
+- Each meeting plan adds up, fits the time the key people are present, and gives most minutes to the biggest problem.
+- Words the user will say or send cover the hardest point and what is not going to happen. They claim only what the facts show and promise only what is agreed. An answer is promised only for a date when the facts it needs will be known.
+- Scripts, tables, targets and triggers give the same dates, hours and sums. The recommendation respects your own caveats, and each figure and each "who said what" matches the source.
 
 ## Scoring
 
@@ -44,8 +68,6 @@ Vision → People → Data → Issues → Process → Traction
 
 **Process:** Leadership completes the V/TO together (2-day off-site), shares it with the entire organization, reviews quarterly, updates annually.
 
-**Key insight:** If the leadership team can't agree on the V/TO, you have a bigger problem — alignment comes first.
-
 See [references/vto.md](references/vto.md) when filling in the V/TO — the eight-question template and the off-site exercise sequence.
 
 ### 2. People Component
@@ -62,7 +84,7 @@ Visionary ←→ Integrator
 ```
 
 - **Visionary:** Big ideas, culture, key relationships, creative problem solving
-- **Integrator:** Runs the business day-to-day, manages the team, executes the vision
+- **Integrator:** Runs the business day-to-day, manages the team, executes the vision. This is a seat to fill, not automatically a new hire
 - **Rule:** One person per seat — shared accountability is no accountability
 
 **Tool: People Analyzer** — evaluate every person on two dimensions:
@@ -159,13 +181,13 @@ The 3-7 most important things to accomplish in the next 90 days. Ninety days is 
 **Rock-setting process:**
 1. Review the V/TO (vision, 3-year, 1-year)
 2. Brainstorm what must get done this quarter to stay on track
-3. Narrow to 3-7 company rocks, one owner each
-4. Each leadership member also sets 3-7 individual rocks
+3. Narrow to 3-7 company rocks, one owner each, and fewer if the owners' hours don't cover them
+4. Each leader adds individual rocks only from the hours left, with company rocks counted in their own 3-7
 5. Share with the organization and track weekly
 
-**SMART rocks:** Specific ("Launch new pricing page", not "improve pricing"), Measurable (clear completion criteria), Achievable in 90 days, Realistic given resources, Time-bound (due end of quarter).
+**SMART rocks:** Specific ("Launch new pricing page", not "improve pricing"), Measurable (clear completion criteria), Achievable in 90 days, Realistic given resources, Time-bound (due by the end of the quarter, and before anything that relies on it).
 
-**Rock scoring:** Done = checked off (no partial credit); not done = carried forward or dropped. Target 80%+ completion. Beware rocks that are just "business as usual" — they don't move the needle.
+**Rock scoring:** Done = in use or delivered (no partial credit); not done = carried forward or dropped. Target 80%+ completion. Beware rocks that are just "business as usual" — they don't move the needle.
 
 See [references/rocks.md](references/rocks.md) when setting quarterly rocks — the binary done-test, the nine-row mistakes table, and a mid-quarter check-in.
 

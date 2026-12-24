@@ -1,6 +1,6 @@
 # Skill evals
 
-Two suites for `claude plugin eval` (Claude Code 2.1.269 or later). They load the generated bundle in `plugins/wondelai-skills`, so run `scripts/sync-ide-skills.sh` first.
+Two suites and one comparison. The suites are for `claude plugin eval` (Claude Code 2.1.269 or later) and load the generated bundle in `plugins/wondelai-skills`, so run `scripts/sync-ide-skills.sh` first.
 
 | Suite | Cases | What it checks |
 |---|---|---|
@@ -14,6 +14,27 @@ claude plugin eval . --tag routing --ablation none -j 8 --trust-plugin --no-publ
 # one skill's task, with and without the skills
 claude plugin eval . --tag task --case '*negotiation*' --ablation with-without --trust-plugin --no-publish --model claude-opus-5-6 --judge-model claude-opus-5-6
 ```
+
+## Comparison: with the skill and without it
+
+`compare/` measures how much a skill improves long, difficult answers. Each skill has four requests in `compare/tasks/<slug>.json`: 530 to 780 words of raw material, traps included, with grader notes. `compare.py` has Claude answer each one three times with the skill and three times without it, then Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon score all six answers blind, from 0 to 100 on five criteria.
+
+```bash
+python3 evals/compare/compare.py negotiation
+
+# and write the result where the skill's page on skills.wondel.ai reads it
+python3 evals/compare/compare.py negotiation --export ../skills-landing/src/content/examples
+```
+
+It needs the `claude`, `codex` and `agy` command-line tools, signed in. One skill takes 10 to 15 minutes.
+
+How to read the scores:
+
+- Two answers to the same request differ by a few points on their own, so a lead under two points on one request is a tie. A first run with a big lead usually shrinks on the second.
+- The skills were revised against these requests in December 2026, so the published leads flatter them. To check a skill honestly, write four new requests in the same shape and pass their folder with `--tasks`.
+- The run names the skill in the request, so it always loads. Whether it loads by itself is what `routing/` measures.
+
+## Notes
 
 Always pass `--judge-model`: the default judge is Haiku. A full routing run costs about $16 at list price and a full task run with the built-in judge about $95.
 

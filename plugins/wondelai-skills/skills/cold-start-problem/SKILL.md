@@ -1,10 +1,10 @@
 ---
 name: cold-start-problem
-description: 'Launch and grow products that are useless until other people join: marketplaces, social and team apps. Use for "chicken and egg", "no buyers or sellers yet", "how do I get my first users", or "which city first". For getting people to share or talk about a product, see contagious.'
+description: 'Load before you launch or grow a marketplace, social or team app, find its first users or city, or judge its launch plan, even when the user supplies all the facts. Use for "chicken and egg" or "no buyers or sellers yet". To get people to share a product, see contagious.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # The Cold Start Problem
@@ -15,9 +15,32 @@ A framework for starting and scaling products that live or die by network effect
 
 **Network effects start as a liability, not an asset.** Value lives in connections between users, and on day one there are none — the same force that makes a dense network unstoppable makes an empty one useless. You don't escape by launching to a market; you escape by building one tiny, complete, self-sustaining network at a time, solving its hard side first, then tipping adjacent networks with a repeatable playbook until the market follows.
 
+## Working a Case
+
+Do this working silently. Reply in the user's own words and in the order they asked, with no framework terms and no sections they did not request. A step that changes nothing for this user leaves no trace in the reply.
+
+1. **Split every total by where and when people can really serve each other:** place, time of day, team, category. Show the rows unmerged and name the level where success jumps. Set the bar for a working network where most succeed, not where results only start to improve. If you accept a lower bar, state its success rate beside it.
+2. **Find what a completed exchange depends on.** Compare exchanges that had each ingredient with those that lacked it. If the material lets you compare people who got an early success with those who did not, put both return rates in the reply: that gap is the best argument against opening too thin. Keen people may do both things, so call it a pattern and say what would test it. If those who left share a bad experience, ask how many who stayed had it too. Two similar group averages show that a measure does not tell good networks from bad ones, not that it never matters. Name any row that does not fit your reading. Every ingredient that matters must come back in the plan and in the final test.
+3. **Turn signups into usable supply.** Take off those who never go live and those not available when demand comes. Show the remaining gap for every serious candidate, the runner-up included. Start setting up supply that has already said yes on day one. A long list from the easy side is demand, not readiness. In the first week, find out who on it belongs to the chosen network and who could also supply. Say what happens meanwhile to people waiting, and to existing users, everywhere else.
+4. **Check every plan, theirs and yours, against the people, money and time available.** Take the pace of recruiting and the output per person from what has already happened, not from what the goal needs. Someone who also runs a trial or an opening, or has just moved to a new place, recruits less: lower the count for those weeks. Propose only features, counts and messages they can build and keep up to date. If a plan does not fit, show the sum and say what has to give. For a plan you reject, also show how little it does at the exact point of shortage.
+5. **Open as many networks as you can support properly, and no more.** If they compete for the same scarce supply or staff, get one working first. Once it has its bar and a modest reserve, stop adding to it and start the next, preferably one the same staff can serve without moving. If they are small and separate, such as teams or clubs, run several side by side and keep time to revisit them. One or two picked ones prove little to someone who must judge the result on a set date. Release money for each network on its own results. Paid promotion to the easy side waits until everyone already on the list has been invited, in batches, and the open network has met its bar on real requests for about two normal weeks. A good trial is not enough to start it on opening day.
+6. **Size the hard side from demand:** first choose the share of requests you aim to serve, then divide those requests by what one person really handles. Count those already active, and allow for how often people really turn up. Use the same share in the size, the forecast and the cost. Do not add a paid spare by habit: it needs its own reason and its own price. Work out what they want (money, status or a useful tool) before you choose what to offer. If the other side's failures cost them money or time, end that from the first exchange: you carry the loss, and the other side commits something before its place is confirmed. In week one, call the few who already make exchanges happen, then win back lapsed ones, before looking for strangers.
+7. **Cost any subsidy as expected and as a bad case.** For a guaranteed minimum, the sum from averages is a floor, because good spells do not offset bad ones. Say so, and keep guesses about the extra out of the total. Say plainly if it does not pay back. Do not end it just before or during a rise in demand. Offer it only for the period already funded, and put any later weeks in the same total. Name the price or density that replaces it. A replacement price is the smallest rise that pays the hard side what it accepts and leaves the company's usual margin, after empty places and refusals. Test it on a small part once the service is reliable, with a pass mark at which the cost is really covered and a decision date. The test must not change an offer already promised or the numbers behind your forecast. Say what the company does if people refuse.
+8. **Set a test that a dying network would fail.** Count requests answered or exchanges completed, not joining or activity alone, and how many different people take part. Divide by everything people asked for, including what was turned away or capped, or the rate will look better than it is. Two or three conditions are enough. Avoid fixed volumes that a small but healthy network would miss. Take each bar from past records where they allow it, mark the rest as your own judgement, and do not move a bar once results are in. Before a public opening, run a quiet trial with invited people and real requests, early enough to fix what it shows. Rehearse a new way of starting at an ordinary place before the one that matters most.
+9. **Put the plan in a calendar and walk through it as each named person.** Beside each period show the expected live supply, so the reader sees it reach the bar. Allow for public holidays and absences, and bring in everyone an exchange needs from the first day, also those who work at other hours. Forecast how many networks will work only if past results support the figure. Two checks usually do. The first, on supply, comes early enough that missing supply can still be found and set up before the opening. The second, on results, comes after every network it judges has finished a normal period, with days left to act. Decide on any extension or larger round as far ahead as its supply takes to prepare. Each check has a number, a date and one fallback that truly differs from the main plan and leaves members no worse served than today. Opening anyway with supply below the bar is not a fallback.
+10. **Now assume the first check is missed and follow the plan to the end.** Put the delay or the cut you prescribed into the later weeks and redo the count: every later bar and the final target must still be reachable. If not, start earlier, start more, or write the later bar as a share instead of a fixed number.
+
+Before sending, check:
+
+- **Length:** before writing, give each part the user asked for a word budget. Together they come to about 85% of the limit, tables and drafts included. Each draft gets 85% of its own limit, with subject, greeting and sign-off counted. Table cells count as words. Decide what to leave out. Keep the deciding sums. Cut extra checks, branches and repetition first, and give each dated decision its own line, so a busy reader can follow the plan in one reading.
+- **Promises:** a text others will read offers only what is approved and paid for, with no open-ended offer to pay. If a date, price or changed deal needs someone's yes, tell the user to get it first, and leave it out of the text until then. If a partner or backer expects a wider launch, the user clears the smaller one with them now.
+- **Drafts:** a text meant to change a mind carries the deciding sum: how far each option falls short, and why the wider plan does not fit. It names any cost or wait the reader will meet. If the reader must explain a change to others, include one sentence they can pass on. A text to a customer or partner opens with what the change does for them and uses a comparison they can follow without your working. If a figure shows a poor overall record, point that out to the user and let them decide whether to share it. Never imply a better record than the real one. An offer states the hours, dates, conditions and how they are checked. No jokes about people in the material.
+- **Numbers:** the bar, dates and spending conditions are the same in the plan, the budget and every draft. Columns set side by side cover the same places, people and length of time: if one leaves out the unusual cases, so does the other. Multiply first and round last. When you correct a figure from the material, show the original, what you took off and the result. Every input comes from the material or is marked as a guess. If the value of a kept member is unknown, say so, or state how many must stay and for how long.
+- **Loose ends:** every quote, warning from staff, person, deadline and exception in the material has changed something in the answer or is dealt with in a line. No recommendation ignores your own caveat.
+
 ## Scoring
 
-**Goal: 10/10.** Score launch plans and growth strategies for networked products by the eight [Quick Diagnostic](#quick-diagnostic) rows: `score = round(rows passed / 8 × 10)`. Report the score, the rows that failed, and the changes needed to reach 10/10.
+**Goal: 10/10.** Score launch plans and growth strategies for networked products by the eight [Quick Diagnostic](#quick-diagnostic) rows: `score = round(rows passed / 8 × 10)`.
 
 - **9-10:** Named atomic network with an instrumented magic moment, hard side solved first, repeatable tipping playbook, density/liquidity metrics, explicit ceiling and moat plan
 - **7-8:** Clear atomic network and hard-side focus, but tipping tactics are ad hoc or metrics still track totals over density
@@ -87,8 +110,7 @@ See [references/atomic-networks.md](references/atomic-networks.md) when scoping 
 - Identify the hard side by work done, not money paid: a few percent of users create most of the value on Wikipedia, YouTube, and most marketplaces
 - Map motivations explicitly: money (drivers, sellers), status (creators, top reviewers), utility (organizers who need the tool anyway) — each demands different product investments
 - Build pro workflows and economics for the hard side first; the easy side mostly needs a clean consumer experience
-- Subsidize the scarce side early — guarantees, bonuses, zero fees — and publish the taper so trust survives the rollback
-- Early hard-siders professionalize fast: plan power tools, analytics, and payout improvements for month three, not year three
+- Subsidize the scarce side early, only where and when it is scarce, and tell people the end or review date once it is approved
 
 **Applications:**
 
@@ -110,7 +132,7 @@ See [references/hard-side.md](references/hard-side.md) when designing supply-sid
 
 **Key insights:**
 - Invite-only does three jobs at once: curates early culture, creates scarcity buzz, and imports each user's social graph
-- Subsidies are network CAC: spend to manufacture liquidity, measure cost per active network, taper on a published schedule
+- Subsidies are network CAC: spend to manufacture liquidity, measure cost per active network, and taper as liquidity holds, on a schedule published in advance
 - Big-bang launch is the canonical anti-pattern — fast fill, weak networks; press spikes land on emptiness and never return
 - After tipping, run the three forces as named workstreams: acquisition (viral loops, referrals), engagement (reinforcing loops, re-engagement), economic (conversion, subsidy rollback, pricing)
 - Each tipped network lowers the cost of the next: spillover awareness, a portable playbook, reusable supply relationships
@@ -135,7 +157,6 @@ See [references/tipping-playbooks.md](references/tipping-playbooks.md) when plan
 
 **Key insights:**
 - Plot growth as stacked S-curves; start the next curve (geography, segment, use case, product) before the current one flattens
-- CAC creep and viral fatigue are laws, not failures — plan the next channel while the current one still works
 - Watch for hard-side revolt signals: take-rate complaints, multi-homing, organized protest — the hard side leaves first and takes the network with it
 - Quality interventions — curation, ranking, verification, spam fighting, sub-grouping — are growth investments at scale, not cost centers
 - Defend against cherry-picking by over-serving your densest niches; that is precisely where a David will attack your Goliath
@@ -162,7 +183,7 @@ See [references/scale-ceiling-moat.md](references/scale-ceiling-moat.md) when gr
 | Treating both sides equally | The hard side is the bottleneck and the flight risk | Build product and economics for the hard side first |
 | Big-bang launch | Fast fill, weak networks; hype lands on emptiness | Tip network by network with a repeatable playbook |
 | Faking scarcity or activity | Users discover the deception; trust collapses | Flintstone with real work; keep invite scarcity real |
-| Cloning network #2 before #1 is stable | Replicating a broken loop multiplies failure | Gate expansion on magic-moment and retention bars |
+| Cloning network #2 before #1 is stable | Replicating a broken loop multiplies failure | Gate expansion on magic-moment and retention bars; a trial of several small, separate networks can run side by side |
 | Assuming network effects strengthen forever | Spam, overcrowding, and context collapse compound too | Fund quality, trust, and curation as growth work |
 | Ignoring cherry-picking rivals | Niche players peel off your densest segments | Over-serve dense niches; defend hard-side economics |
 

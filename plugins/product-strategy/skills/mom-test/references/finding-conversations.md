@@ -95,7 +95,7 @@ Best,
 **Key principles for cold outreach:**
 - Keep it under 5 sentences
 - Reference something specific about them (not a generic template)
-- Be transparent: you're learning, not selling
+- Be transparent: say "I'm not selling anything" only if it is true, and don't claim "just research" if a product is planned
 - Ask for 15 minutes, not 30 or 60
 - Provide a clear reason why you're reaching out to them specifically
 - Follow up once after 3-5 days, then stop
@@ -198,7 +198,7 @@ A five-part structure for getting meetings that produce honest conversations:
 "I'm exploring how small businesses handle their bookkeeping."
 
 **2. Framing (set expectations)**
-"I'm not selling anything. I'm just talking to people who deal with this to understand the space."
+"I'm not selling anything. I'm just talking to people who deal with this to understand the space." (only if true)
 
 **3. Weakness (show vulnerability)**
 "I'm an engineer, so I don't know much about the accounting side. I'm trying not to build something stupid."

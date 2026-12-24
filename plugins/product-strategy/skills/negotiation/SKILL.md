@@ -1,10 +1,10 @@
 ---
 name: negotiation
-description: 'Prepare and script a negotiation. Use for ''how do I ask for a raise'', a job offer, a vendor or contract price, ''they won''t budge'', a pricing dispute, or a difficult conversation. For persuasive marketing copy, use influence-psychology.'
+description: 'Load before you ask for a raise, answer a job offer, negotiate a vendor or contract price, settle a pricing dispute, or plan a difficult conversation, even with all the facts given. Use for "how do I ask for a raise", "they won''t budge". Persuasive copy: influence-psychology.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.7.0"
 ---
 
 # Negotiation
@@ -14,6 +14,28 @@ Tactical empathy-based negotiation framework from FBI hostage negotiator Chris V
 ## Core Principle
 
 **People want to be understood and feel safe.** The most effective path to "yes" runs through empathy, active listening, and emotional intelligence -- not logic, arguments, or compromise. Treat every negotiation as a discovery process: your assumptions are hypotheses to test, and the other side's needs (respect, security, autonomy) matter more than their stated positions. Never split the difference -- no deal is better than a bad deal.
+
+## Working a Case
+
+Do this thinking before you write. Answer the parts the user asked for, in their order. Don't name the method or its terms unless they ask about it.
+
+1. **Find the interest behind the words.** Look at what the other side repeated, said in passing, or was cut off saying. Build the plan around it, but call it a guess and give the user a question that tests it. Money may still matter too.
+2. **Rebuild every figure from the source.** Check the period, what is counted twice, and what each percentage applies to. Show the other side's claim as they state it, then like for like. Correct the user's own wrong figures and beliefs in the first lines, with the reason.
+3. **Line up dates and deciders.** For each date, note the day the clock starts and who can say yes. Check that waiting for one date does not let another lapse. If the user needs more time from someone, ask before the main talk, and ask for their latest possible date as a fallback. Aim for the next step today, not on the last allowed day.
+4. **Set the opening, the stop and the hard limit.** Leave real room between the opening and the stop, and a reserve between the stop and the limit. Make the version with the reserve the main plan. State the room left as a figure. If the plan breaks a rule or contract, give the exact gap and say whose consent it needs.
+5. **Give each concession a price.** A term the deal is unsafe without belongs in the opening offer. Hold back a different one to trade. Every step down must buy something new, not a thing already asked for. Give ground last on what they can't easily get elsewhere.
+6. **Rank the user's points by proof, not by size.** What the other side put in writing is strong. What rests only on the user's own records is weak, even when the contract wording helps. Say what proof would settle the weak point and attach it. Work out the result if each point is lost, alone and together. Move for evidence, and don't offer to halve a documented point.
+7. **Get the order of the talk right.** If the user did harm, name the exact wrong, offer what helps the other side with no strings, then ask and listen. Figures come after that, never in the opening speech. If the user is asking for something, open with the true, positive aim, make the request with its best reason, and stop.
+8. **Script the no.** The first reply to pushback asks or holds, it does not give. Then write the final refusal: the line, what the user does next, and by when. After naming the limit, don't invite another request, extend the deadline, or admit they would do better elsewhere.
+9. **Don't let silence hide the urgency.** If the user is holding back a fact that sets the real deadline, write an honest line that gets the deadline across before the talk ends, even if nobody asks.
+
+Before you send, check:
+
+- **Commitments:** if a message binds the user to a cost or risk, the warning stands before the message, not at the end of the reply.
+- **Messages:** each one carries the specific fact that earns a reply, with its date, and claims or promises nothing that isn't settled.
+- **Consistency:** the minimum, the dates and the "if they refuse" advice match in every section.
+- **Deals that run over time:** cover when rights change hands, what protects the unpaid part, what happens if someone is late, what changes in the other side's own finances, and which tax or legal points a professional must confirm.
+- **Length:** if there is a limit, plan for 85% of it, tables and drafts included. Choose what to leave out before you write. You can't count while writing, and you will run over.
 
 ## Scoring
 
@@ -47,7 +69,7 @@ Tactical empathy-based negotiation framework from FBI hostage negotiator Chris V
 - "It seems like this is creating pressure for your team..."
 - "Before we talk about next steps, I want to make sure I understand where you're coming from..."
 
-See [references/techniques.md](references/techniques.md) for the full technique reference -- each section below points to the part you need at the moment you need it. When asked to prepare a negotiation, deliver the one-page prep sheet in its section 22. Open section 5 for The Power of Apology and Pause, which has no section here.
+See [references/techniques.md](references/techniques.md) for the full technique reference -- each section below points to the part you need at the moment you need it. When the user asks for preparation and names no format of their own, use the one-page prep sheet in its section 22. If they list what they want, deliver that list and nothing more. Open section 5 for The Power of Apology and Pause, which has no section here.
 
 ### 2. Mirroring
 
@@ -82,7 +104,7 @@ See [references/techniques.md](references/techniques.md) for the full technique 
 
 **Key insights:**
 - Always use third-person phrasing ("It seems like..."), never "I think you..." or "I understand", which invites "no, you don't"
-- After labeling, be silent -- let them respond
+- After labeling, be silent -- let them respond. One label per conversation script is usually enough; more sounds rehearsed
 - A wrong label still pays: their correction is valuable information
 - Watch for emotional shifts that signal you've hit the mark
 
@@ -129,15 +151,15 @@ For No-oriented questions ("Would it be unreasonable to...?") and tactical misla
 
 ### 5. Accusation Audit
 
-**Core concept:** Before negotiating, list and preemptively verbalize every negative thing the counterpart might think or say about you.
+**Core concept:** Before negotiating, list every negative thing the counterpart might think or say about you, then voice the ones they really hold before they do.
 
 **Why it works:** Naming fears and criticisms before the other side does removes their power -- it often triggers reassurance ("Oh, I don't think that...") and at minimum neutralizes objections. Addressing the elephants first demonstrates self-awareness and builds trust.
 
 **Key insights:**
 - Brainstorm every negative they might think before the meeting
-- Deliver the audit early in the conversation, not after objections surface
-- Overshoot on purpose -- the list should sound slightly worse than what they actually think
-- Particularly powerful when you're the party with less leverage
+- Say aloud only the grievances they really hold, early, in one or two lines, worded slightly worse than they would put it themselves. Keep the rest of the list as preparation
+- Leave it out when they have no complaint, and in most emails (a cold approach is the exception, since the interruption is the complaint): guessing at bad thoughts there sounds odd and starts the talk on a negative
+- When the fault is real, admit the specific act plainly. "You probably think..." is weaker than "I did..."
 
 **Product applications:**
 
@@ -145,7 +167,7 @@ For No-oriented questions ("Would it be unreasonable to...?") and tactical misla
 |---------|-------------|---------|
 | **Price increase announcement** | Preempt anger before explaining | "You're probably thinking we don't value your loyalty..." |
 | **Sales cold outreach** | Acknowledge the intrusion | "You're probably busy, and the last thing you want is another sales pitch..." |
-| **Service failure recovery** | Own the failure fully | "You're probably furious, and you have every right to be..." |
+| **Service failure recovery** | Own the failure fully | "We missed your launch date, and you have every right to be furious..." |
 
 **Copy patterns:**
 - "You probably think..."
@@ -240,7 +262,6 @@ For applying the three leverage types, reading pronoun shifts that reveal who re
 - **They say "That's not fair":** Stop immediately: "I want to be fair. Have I done something unfair? Let's discuss it."
 - **They anchor with an extreme number:** Don't counter; ask "How did you arrive at that figure?"
 - **They stop responding:** Send "Have you given up on [the project]?" -- triggers a "No" response
-- **They seem irrational:** Diagnose with calibrated questions: ill-informed, constrained, or hiding something?
 
 ## Counterpart Styles
 
@@ -249,8 +270,6 @@ For applying the three leverage types, reading pronoun shifts that reveal who re
 | **Analyst** | Methodical, data-driven, hates surprises | Use facts, be patient, don't rush |
 | **Accommodator** | Friendly, relationship-focused, avoids conflict | Build rapport, but pin down specifics |
 | **Assertive** | Direct, time-conscious, wants to win | Be efficient, stand firm, acknowledge their points |
-
-**Insight:** Great negotiators borrow from all three styles as needed.
 
 ## Voice and Delivery
 
@@ -268,7 +287,7 @@ See techniques.md sections 4 and 19 when you need the full Late-Night DJ Voice m
 | **Splitting the difference** | Lukewarm outcomes nobody is happy with | Hold firm; no deal is better than a bad deal |
 | **Pushing for "yes"** | Makes people defensive; produces counterfeit agreement | Pursue "That's right"; let them say "No" first |
 | **Arguing your position** | Triggers resistance and shuts down listening | Use calibrated questions and labels to let them talk |
-| **Skipping the accusation audit** | Unaddressed objections fester and derail later | List every negative they might think; address early |
+| **Skipping the accusation audit** | Unaddressed objections fester and derail later | List every negative they might think; say only the real ones, early |
 | **Countering an extreme anchor immediately** | Validates their anchor as the starting point | Mirror, label, ask "How did you arrive at that?" |
 | **Using "Why?"** | Sounds accusatory and triggers defensiveness | Replace with "What" and "How" questions |
 | **Treating "You're right" as success** | It means they want you to go away | Keep working toward "That's right" |
@@ -277,7 +296,7 @@ See techniques.md sections 4 and 19 when you need the full Late-Night DJ Voice m
 
 | Question | If No | Action |
 |----------|-------|--------|
-| Have I prepared an accusation audit? | Objections will blindside you | List every negative they might think; address early |
+| Have I prepared an accusation audit? | Objections will blindside you | List every negative they might think; plan an answer, and voice only the real ones |
 | Do I have 3-5 calibrated questions ready? | You'll default to arguing | Draft "How" and "What" questions targeting their needs |
 | Do I know what I'll do without a deal (my BATNA) and my walk-away point? | You'll accept a bad deal under pressure | Write down the alternative first, then the terms at which it beats this deal |
 | Am I aiming for "That's right"? | You'll chase counterfeit "yes" | Summarize their position until they affirm genuinely |

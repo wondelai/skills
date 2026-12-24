@@ -119,7 +119,7 @@ Charging against the result delivered: per hire made, per claim recovered, perce
 Model migrations are open-heart surgery: every existing customer is repriced at once, and the loudest reactions come before the value story lands.
 
 1. **Model the winners and losers first.** Re-bill the last 12 months of every account under the proposed model. Know the distribution: who pays more, who pays less, by how much. If the top decile's bill triples, you have a churn plan to write before an email.
-2. **Lead with the value story, not the mechanics.** The announcement explains *why the new model matches value better* and what recipients gain (alignment, headroom, fairness) before any table of rates.
+2. **Lead with the value story, not the mechanics.** The announcement explains *why the new model matches value better* and what recipients gain (alignment, headroom, fairness) before any table of rates. Each recipient's own old price, new price and start date still stand at the top.
 3. **Grandfather generously.** 6-18 months of legacy terms for existing customers (or legacy-forever for a closed cohort) converts the angriest segment into a quiet one. The revenue cost is almost always smaller than the churn-and-reputation cost of forced migration.
 4. **Sequence: new customers first.** Run the new model for new signups for a quarter or two. It debugs packaging, fences, and billing edge cases on people with no expectations.
 5. **Bridge with choice where losers are concentrated.** Offer affected accounts a one-time option: keep legacy terms for N months or switch now with a credit. Choice defuses the fairness reaction even when most pick the default.

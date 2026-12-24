@@ -1,21 +1,41 @@
 ---
 name: create-app
-description: 'Take an app idea to a first release, step by step: test demand before coding, then plan the structure, scope and launch. Use for ''I have an app idea'', ''help me build my app the right way'', planning an MVP, or starting a new app from scratch. App already live but clumsy: improve-app.'
+description: 'Load before you start a new app, test demand for it, choose its first features and structure, or judge an MVP or launch plan, even when the user supplies all the facts. Use for "I have an app idea" or "help me build my app the right way". App already live but clumsy: improve-app.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Create an App
 
-Take a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence — without over-building for scale you have not earned, or writing a prototype that calcifies into a rewrite. This journey runs ten phases: it asks before every decision and records each choice in `docs/` so you can stop and resume across sessions. The early phases often produce no code at all; once an experiment greenlights building, the engineering phases build the real thing well.
+Take a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence — without over-building for scale you have not earned, or writing a prototype that calcifies into a rewrite. For a user who brings a concrete case, answer it directly (see Working a Case). For a user who wants to be led step by step, the journey runs ten phases: it asks before every decision and records each choice in `docs/` so you can stop and resume across sessions. The early phases often produce no code at all; once an experiment greenlights building, the engineering phases build the real thing well.
 
 ## Core Principle
 
 **Validate fast while keeping options open: make the expensive-to-reverse decisions early and defer everything cheap.** Spend scarce early effort on the few things that compound — the riskiest assumption, the dependency boundaries, the domain language — and aggressively avoid waste everywhere else.
 
-This skill sequences the phases, asks the questions, and records the decisions; the constituent skills carry the method. Invoke them rather than improvising their frameworks.
+## Working a Case
+
+Most users bring a situation and want a written answer: a verdict, a scope, a plan, a message to send. Give the whole answer now, in the parts and order they asked for. State an assumption in a clause instead of asking a round of questions. Leave out the intake, the tracker, the `docs/` files and the phases, and don't bring them or this skill up unless the user asks. Run the journey below only when the user wants to be led through it step by step. Work in this order. It guides your thinking and is not an outline for the reply; a step that does not fit the case gets no words:
+
+1. **Find what decides the case.** Go through every name, date, price, side remark and unanswered question in the material. Open with the verdict, then correct each wrong belief with the user's own figures. Deal with every detail that changes a decision.
+2. **Rebuild the numbers.** Count only independent people who match the buyer, and say what each rate is a share of. Set demand, including what already arrives in a normal week, against the capacity people have really delivered or confirmed. Show a good and a bad case, and how long any backlog lasts.
+3. **Rank evidence by what it cost the person.** Paying the real price again after real use beats a refundable deposit, which beats a sign-up, which beats praise. Money already spent on a workaround is strong evidence and also names the competitor. Someone who was never asked to pay has not refused.
+4. **Cut to the first real day.** Build only what that day needs, plus the necessary piece nobody listed, with its estimate marked as a guess for the builder to confirm. Give the most frequent task the shortest path. Keep the remaining time as slack. For each thing left out, say how it is handled until then.
+5. **Make the test hard to pass by luck.** If the app will be sold, charge the real price at the start, since a free trial does not test willingness to pay. Compare what the app or manual trial recorded with what really happened, using spot checks into the final week; counting active days is not enough. Use a few tests with one line each between go and stop, and no grey zone. Put an early stop before the main spending. Add a ceiling for the build price that leaves money to run the app. Say what a pass still does not prove, and which personal decisions it does not support.
+6. **Schedule what can fail late first.** Try the riskiest technical condition in the first work session, in the place of use. Send anything that needs outside approval early enough for one refusal and a second try. Finish every launch feature before the rehearsal, and rehearse before the go decision. The rehearsal uses the whole first group, a time target worked out from the real volume, and a hand count to compare with. Do not count entries twice when old and new run side by side.
+7. **Make the fallback real.** Set the switch date at the last day a fix could still be ready and approved in time. By then the fallback is built and tested, collects a way to contact people, has a named person with the hours to run it, and the old route that would bypass it is closed. Do not book building it and repairing a refusal on the same day.
+8. **Walk through the first live day.** For each step, say who does it and when, who is really at work that day, and who fixes faults once the build contract ends. Say how old and new channels become one result, and which stored data or published material goes out of date at the switch. A customer whose need shapes the plan belongs in the first group; say so.
+9. **Check the load on people.** Add up each person's hours per week, including calls, checks and support, and cut tasks until they fit. Show the sum in one line when time is tight. If the material leaves a question open, say who settles it and by when, and do not invent the missing facts.
+10. **Protect the records.** Keep each event as its own dated entry and never overwrite it. Real personal data goes in only after approval and a tested restore, never into a coding tool, and only the fields the first version needs. An instruction for a coding tool repeats every list and field of your design, dates included, asks for the first step only, uses invented data, and ends with a stop for testing.
+
+Before sending, check:
+
+- **Length.** Before writing, give each part a word budget and choose what to leave out. The budgets add up to about 85% of the limit, with tables, headings and drafts included. A draft with its own limit gets the same margin, greeting and sign-off included: a limit of 200 words means about 170. Do not state a word count.
+- **Text others will read.** It stays true if the fallback is used. It quotes people exactly, makes nothing stronger than they wrote, and promises only what is agreed. It is kind to the reader and ends with one clear next step.
+- **Agreement.** Totals, dates, weekdays, scope and thresholds match in every part, and the draft says the same as the verdict. Give the exact figure before rounding it.
+- **Own caveats.** No advice ignores a doubt the reply itself raises. The plan says what happens if someone refuses, a result misses, or too few people turn up.
 
 ## Journey Map
 
@@ -33,6 +53,8 @@ This skill sequences the phases, asks the questions, and records the decisions; 
 | 10 | software-design-philosophy | Where is complexity hiding? | Extends docs/TECH-DEBT.md + docs/ARCHITECTURE.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/CREATE-APP-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/CREATE-APP-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
@@ -65,7 +87,7 @@ Then create `docs/CREATE-APP-PLAN.md` from the template with every phase statuse
 
 **Purpose:** Prove the belief that would kill the app if false — before writing production code.
 
-**Brief (fallback):** Plan Build-Measure-Learn backward: what must you learn, how will you know, what is the smallest build that finds out. Rank leap-of-faith assumptions by what is fatal, not what is easy to test. An MVP is a learning vehicle, often crude (Dropbox validated with a video, not a sync engine). Climb the validation ladder — signups weak, paid deposit strong, active usage strongest; aim for a paid deposit or active usage, never "would you use this?" opinion.
+**Brief (fallback):** Plan Build-Measure-Learn backward: what must you learn, how will you know, what is the smallest build that finds out. Rank leap-of-faith assumptions by what is fatal, not what is easy to test. An MVP is a learning vehicle, often crude (Dropbox validated with a video, not a sync engine). Climb the validation ladder: signups are weak, a refundable deposit is better, and paying the real price while using it is strongest. Never rely on "would you use this?" opinion.
 
 **Invoke:** Use the `lean-startup` skill with the idea and, if CUSTOMER.md exists, the job statement. Ask for ranked leap-of-faith assumptions, the single smallest experiment that falsifies the riskiest, and a pre-committed behavioral success threshold.
 

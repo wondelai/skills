@@ -1,10 +1,10 @@
 ---
 name: grow-website
-description: 'Get more leads and sales from a website that already has visitors. Use for ''my site gets traffic but nobody buys'', ''people say it is too expensive'', collecting more leads, strengthening a weak offer, or adding referrals. Page is confusing, slow or hard to read: improve-website.'
+description: 'Load before you collect more leads, fix a weak offer, persuade buyers or add referrals on a site that has visitors, even with all the facts given. Use for "my site gets traffic but nobody buys" or "they say it''s too expensive". Page unclear, slow or hard to read: improve-website.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Grow a Website
@@ -13,7 +13,30 @@ Take a site that already has traffic and under-monetizes it, and turn it into a 
 
 ## Core Principle
 
-**Most traffic problems are conversion problems in costume: capture and convert the visitors you have before buying more.** This skill sequences the phases, asks the decision questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks. Research comes before optimization, and a weak offer is fixed before the page around it: when intake or Phase 1 shows price or value is the main objection, run Phase 6 straight after Phase 1.
+**Most traffic problems are conversion problems in costume: capture and convert the visitors you have before buying more.** Research comes before optimization, and a weak offer is fixed before the page around it. "Too expensive" is a label, so find out what people meant by it before touching the price. In a full journey, this skill sequences the phases, asks the decision questions, and records every choice in `docs/`; the constituent skills carry the method. When price or value proves to be the main objection, run Phase 6 straight after Phase 1.
+
+## Working a Case
+
+When the user brings a real situation with figures, quotes or text to write, answer it directly and in the order they asked. Skip the intake, phases, scores and `docs/` files unless they ask for them, and keep method names out of the reply. The steps and checks below are for your own thinking. Most of them should change a number or a draft, not add a paragraph. Work in this order:
+
+1. **Size the reply before writing.** Give each part a word budget, finished texts first. All budgets together come to about 85% of the user's limit, with headings, tables and notes included. Do the same for each piece with its own limit, counting its title, greeting and sign-off. Turn budgets into sentences, which you can count: at 12 words each, a 150-word note holds ten. Decide now what stays out. Of the extra warnings you could give, keep the two or three that could change the decision.
+2. **List what must be dealt with.** Every person, date, absence, contract term, tool limit and odd remark either changes the advice or a draft, or gets a sentence. A worry that someone voiced is answered in the text written to them.
+3. **Count money kept, not revenue.** Start from what one sale leaves after its own costs. Work out break-even from that, include what the change costs on existing customers and on people who would have bought anyway, and name costs that seem to be missing, such as commission, refunds or tax. Put any fallback you suggest through the same sums. Prefer the version with room to spare over one that only just passes.
+4. **Split every rise or fall** into number of visitors, rate per visitor and quality of the leads. Compare equal periods and finished cases only. If traffic, season or anything else changed too, say what the page can claim at most, and write "may have", not "caused". Ask whether an earlier attempt was a fair test before learning from it.
+5. **Read behind the logged reason.** Group lost buyers by what they said, count each group, and say which groups the proposed change would win. Say where you have no notes. Look for page text that causes the objection or contradicts what the business really does.
+6. **Find the step that is full or broken,** including those after the click: replies, staff hours, checkout, delivery. Fit the plan to a bad week, not an average one, and make sure nobody is left waiting at the back of the queue.
+7. **Compare each choice with the cheapest alternative still open on the day it is made,** doing nothing included. If you propose a decision rule, show the point where two choices cost the same, and try the rule on past cases using only what was known on the decision day. Say which good cases it would have dropped. Say what is lost if you are wrong and which choice is easier to undo.
+
+Before sending, check:
+
+- **One rule everywhere.** Page, emails, internal plan and advice carry the same conditions, dates and exclusions. No recommendation breaks the rule you propose. If an exception is wise, write it into the rule. State each condition once per piece.
+- **Promises hold.** The record supports each one and the person who must keep it can, even in a bad week. If one person carries the work, ask about their leave and who stands in. Name who confirms anything unproven before it is published. A firm promise states what happens when something outside the owner's control goes wrong. No message promises a service to people the rules turn away.
+- **Customer results stay that customer's.** Say whether a figure is income, savings or profit, and set it against all costs, one-off ones included, before saying that anything pays for itself.
+- **Copy can go out today, to a stranger.** It names the business, sounds like its sender, carries no trace of the internal argument and does not turn a whole group away on a few cases. Put the useful facts in the text itself, not behind a link to something nobody has written yet. Use a placeholder only for a detail the reader needs and you were not given, such as a phone number in an email that asks for a call. A page with a working button needs none.
+- **The path works.** Walk it as a visitor: each step has the information and tool it needs from the step before. Do not tell the user to contact people whose details were never collected. A form asks what is needed to sort people and to prepare the first talk, nothing else. Suggest a small live trial where failure would be costly, and say what the trial cannot show.
+- **Targets can fail.** Give one or two numbers, each with an expected result, half a line on where it comes from, and a stop point that is clearly no better than today. Use the number of cases likely to be decided by the review date, say how few would prove nothing, and leave late cases time to finish. Add one line on what to do for each likely cause of a miss.
+- **The person who disagrees can read it.** Say what they have right, correct the figure and not the person, and set no traps. If a number they watch will fall, tell them in the message meant for them. Keep one voice, "you" or "we", in all advice.
+- **It is short enough.** If a reply or a piece feels close to its limit, it is over. Cut repeated conditions, second explanations of a sum and spare thresholds, most often from the closing part. Never cut the sums or a finished text the user asked for.
 
 ## Journey Map
 
@@ -29,6 +52,8 @@ Take a site that already has traffic and under-monetizes it, and turn it into a 
 | 8. Connect the lifecycle | one-page-marketing | Do the wins link into one compounding engine? | Extends docs/MARKETING.md, docs/METRICS.md |
 
 ## Operating Rules
+
+Rules 1 to 7, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case); rule 8 still applies.
 
 1. **Resume first.** Before anything else, read `docs/GROW-WEBSITE-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/GROW-WEBSITE-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
@@ -221,7 +246,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 | Testing meek tweaks (button colors) | Queue bold changes — a new offer, value prop, or full-page rewrite — ICE-score them, and run each to significance over a full business cycle. |
 | Capturing email after the quiz | Fire the lead form before question one (scorecard-marketing) so an abandoned assessment still leaves you a lead to recover. |
 | Faking scarcity or proof | Use only true numbers, deadlines, and testimonials; one fake claim (influence-psychology / hundred-million-offers) poisons every honest one after it. |
-| Polishing the page while ignoring the offer | Rebuild the offer upstream with hundred-million-offers before more page tests; "too expensive" is usually a value-perception problem. |
+| Polishing the page while ignoring the offer | Rebuild the offer upstream with hundred-million-offers before more page tests; "too expensive" can mean the price, unclear value, effort or doubt, so check which. |
 | Ignoring the AFTER phase | Fill the empty Experience / Lifetime Value / Referrals squares with one-page-marketing — retention and referral are the cheapest growth there is. |
 
 ## Completing the Journey

@@ -1,10 +1,10 @@
 ---
 name: refactoring-patterns
-description: 'Restructure working code in small steps that keep its behavior, using named moves such as extract method. Use for "refactor this", "split this class", "remove this duplication", or "replace this switch". Needs tests; if the code has none, see working-with-legacy-code.'
+description: 'Load before you restructure, merge or split working code, or approve somebody''s cleanup, even when the user pastes all of it. Use for "refactor this", "remove this duplication" or "is this tidy-up safe to merge". Needs tests; if the code has none, see working-with-legacy-code.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Refactoring Patterns Framework
@@ -16,6 +16,30 @@ A disciplined approach to improving the internal structure of existing code with
 **Refactoring is not rewriting. It is a sequence of small, behavior-preserving transformations, each backed by tests.** You never change what the code does — only how it is organized. Big-bang rewrites fail because they combine structural change with behavioral change, making it impossible to know which broke things.
 
 **The foundation:** Bad code is a natural consequence of delivering under time pressure, not a character flaw. Code smells are objective signals of degraded structure; the smell catalog tells you *where* to look, and the refactoring catalog tells you *what to do*.
+
+## Working a Case
+
+Work in this order:
+
+1. **Set the length first.** Plan the whole reply at about 85% of the user's limit, tables and messages included. Decide what to leave out before writing. To shorten, drop a whole point.
+2. **Plan a message with its own cap in sentences.** Allow one sentence of at most 15 words for every 20 words of the cap, and count the greeting and each list item as a sentence. A 200 word cap gives ten. Put in the finding, its effect and what the reader must do. The rest stays in the reply.
+3. **Test what the user believes.** Check each claim about the code ("dead", "thread safe", "only used here") against the code itself. Correct a wrong one early, with the line that disproves it. Answer each doubt with a plain yes or no and the reason, and name the parts you checked and found sound.
+4. **Write down today's behavior, faults included.** Cover limits, defaults, errors raised, rounding, call order, stored state, and anything outside the callers that depends on names or shape. Work the user's examples through by hand, in the unit the code uses, and name that unit in the table.
+5. **Pin it with tests before moving code.** Give expected figures from the current code. Test both sides of every limit, including limits in code whose tests you were not shown. Let each case exercise one rule and keep the other inputs neutral, so that a failure points to one cause. Mark the cases that fail on a faulty version. If a test stand-in is simpler than the real part, add one test against the real part.
+6. **Choose where each rule lives.** Keep a rule, its limit and the value it checks in one piece. For each new piece, say what it needs from the others and how it gets it. Before rejecting a piece the user asked for, list everything that could belong in it.
+7. **Order the steps.** Each one ships alone, moves one rule or one group of callers, and changes structure or behavior, never both. Check dates against a calendar, say what moves if a step slips, and say what undoing a step leaves behind, such as rows already migrated.
+8. **Keep fixes provisional until someone approves them.** Write "if approved by" and the name beside the step in the plan, and make it conditional in any message too. Say what happens to that step or date if the answer is no or late. Show the fix in code and list the expected figures it changes.
+9. **Cover the time around a fix.** Find out which earlier results the code will compute again, including ones created after the work started, and say how to keep those already issued. Say what will still go wrong until the fix is live and what to check by hand. If a stored record needs repair, make sure the method used does not change other state.
+10. **Finish the job in code.** Show the version that ships now and, if temporary flags or old names remain, the complete end state without them. Name the step that moves the callers and the tests and deletes the old helpers. Include every accessor that other code needs.
+
+Check before sending:
+
+- **Code:** read it as a compiler would. Every call matches its signature and no leftover helper uses an old one. A call that writes, sends or locks runs as often as it did before, and any calculation that ran before it still does.
+- **Tests:** every rule the user stated has a case. For a rule that says something does not apply, pick an input where it would show if it did. New test helpers fit the existing tests, or you say what must change.
+- **Amounts:** each has its period, group and unit, and says what is not counted. Take a difference between two results from the rounded figures people see. A range comes with its reason, in the message itself: which other rule in the code could shrink or raise it, and which records would settle it. Suggest comparing a few real records with the code before an amount goes to anyone else.
+- **Decisions:** one line each, with its own date and your recommendation. Do not group them under a shared deadline. If someone is relying on a wrong result right now, that decision comes first and is due today, and so is the reply to whoever reported the problem.
+- **Text to be sent on:** test each "every", "always" and "never" against a case where two effects pull in opposite directions. Promise nothing that is not agreed. Do not say when a gap began or whose it is unless the material shows it. Use no code terms for a reader who does not code.
+- **Wording:** leave out names of smells and refactorings unless the user uses them or the name saves an explanation.
 
 ## Scoring
 
@@ -39,7 +63,6 @@ Six areas of focus for systematically improving code structure:
 
 **Key insights:**
 - Smells cluster into five families: Bloaters, Object-Orientation Abusers, Change Preventers, Dispensables, Couplers
-- Long Method is the most common smell; Duplicate Code is the most expensive
 - A method that needs a comment to explain *what* it does is a smell — extract and name the block instead
 - Shotgun Surgery (one change, many classes) and Divergent Change (one class, many reasons to change) are opposite signals of misplaced responsibilities
 - Primitive Obsession — raw strings/ints instead of small domain objects — spreads errors and duplication
@@ -62,7 +85,6 @@ See [references/smell-catalog.md](references/smell-catalog.md) when you need to 
 **Why it works:** Short methods with intention-revealing names eliminate comments, make bugs obvious at a glance, and enable reuse; a method call costs nothing to read when the name says everything.
 
 **Key insights:**
-- Extract Method is the single most important refactoring — master it first
 - Urge to write a comment? Extract the block and use the comment as the method name
 - Inline Method when the body is as clear as the name — indirection without value is noise
 - Replace Temp with Query for computed values used in multiple places; Split Temporary Variable when one temp serves two purposes
@@ -136,7 +158,7 @@ See [references/organizing-data.md](references/organizing-data.md) when replacin
 - Decompose Conditional: extract condition, then-branch, and else-branch into named methods
 - Consolidate Conditional Expression: merge conditions with the same result into one named check
 - Replace Nested Conditional with Guard Clauses: handle edge cases early and return, keeping the main path unindented
-- Replace Conditional with Polymorphism is the gold standard for type-based conditionals
+- Replace Conditional with Polymorphism when the same type check recurs and the branches hold real logic; leave a single simple switch alone
 - Introduce Special Case (Null Object) eliminates scattered `if (x == null)` checks; Introduce Assertion makes assumptions fail fast
 
 **Code applications:**
@@ -183,7 +205,6 @@ See [references/refactoring-workflow.md](references/refactoring-workflow.md) bef
 | Refactoring while adding features | Two hats at once — neither change verifiable | Refactor first (commit), then add feature (commit) |
 | Renaming without updating callers | Broken build or dead code | Use IDE rename; search all references |
 | Extracting too many tiny methods | Indirection without clarity when names are poor | Each name must remove the need to read the body |
-| Ignoring the smell catalog | Reinvents fixes instead of applying proven recipes | Learn named smells; each maps to refactorings |
 | Refactoring doomed code | Polish on condemned code is waste | Check the code's lifespan justifies the investment |
 | Optimizing while refactoring | Conflates clarity with performance | Clarity first, then profile, then optimize hot path |
 

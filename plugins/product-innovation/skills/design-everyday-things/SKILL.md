@@ -1,10 +1,10 @@
 ---
 name: design-everyday-things
-description: 'Explain why a control, form, or device confuses people and redesign it. Use when users keep making the same mistake, press the wrong button, miss a feature, cannot tell if an action worked, or say "this is unintuitive". For a scored audit of a whole interface, see ux-heuristics.'
+description: 'Load before you explain why a button confuses people, redesign a form or device, make a feature easy to find or review a control, even when the user supplies all the facts. Use for "this is unintuitive" or "they press the wrong button". Scoring a whole interface: ux-heuristics.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Design of Everyday Things Framework
@@ -14,6 +14,29 @@ Foundational design principles for creating products that are intuitive, discove
 ## Core Principle
 
 **Good design is actually a lot harder to notice than poor design, in part because good designs fit our needs so well that the design is invisible.** When something fails, users blame themselves — but the fault is almost always in the design. Great design bridges the gap between what people want to do and what the product allows: it is discoverable (you can figure out what to do) and understandable (you can figure out what happened).
+
+## Working a Case
+
+Work through this order before you write. The steps are for your thinking, not an outline for the reply. A step gets words only if it changes what the user decides, does or sends. Answer what was asked, in the user's own terms. Leave the names of principles, gulfs and error types out of the reply unless the user asks for them.
+
+1. **Set the length first.** The user's limit is a requirement, and drafts come out longer than planned. Plan the whole reply at 80% of the limit: for 600 words, 480. Headings, table cells, labels and drafts all count. Price the parts before you draft, at about 15 words for a sentence, 12 for a table row and 25 for a short message, and add them up. If the sum is over the plan, drop whole items now.
+2. **Decide what to leave out.** Drop background the user gave you and did not ask to have retold, third reasons, and ideas nobody asked for. Beyond the request, add at most three points of one line each, and choose the ones that prevent harm or a costly mistake. Never drop a requested item or a safety line to make room for an extra.
+3. **Sweep the material.** List every question, limit, date, quoted remark and side effect. Each one changes the answer or gets a line in it. An aside in someone's notes is often the most serious item.
+4. **Look for harm.** If someone could get hurt, or is losing money right now, say so in the opening lines. Give a stopgap that starts today with what is already there and can be undone later. Check that people can carry it out at the moment they need it, and that nothing else in the reply, tests included, breaks it.
+5. **Split the incidents by cause.** For each one ask what the person meant to do, what they did, and what the design had just told them. Different causes need separate counts and separate fixes.
+6. **Test the user's explanation.** Compare rates, not counts: incidents over uses, for every group, including groups with none. State the difference in words, so that nobody has to work it out. Do not add a single incident to a total from another period. If the figures contradict the user, say so plainly. If the number of uses is missing, name the count that would settle it.
+7. **Reconcile accounts that conflict.** Check whether both use the same words, reference point and period before you call either one wrong. Name the quick check that would confirm your reading.
+8. **Describe actions exactly.** Say what the person did, then what the design invited. Do not call a wrong entry right to be kind, or a right one wrong. Records show actions, not intentions. Where the intention is unknown, say so, and advise a review of those people's cases, not one remedy for all of them.
+9. **Remove false signals before adding true ones.** Replace, cover or reword anything that claims more than the system knows. A correction placed beside a false message leaves both in view. If new wording mentions another signal that is changing too, bring both in at the same moment.
+10. **Fix the cause before the person.** Remove the cause if you can. Otherwise make the choices differ in wording and in shape or position, never in color alone. Reminders and training come last. For each option you reject, show how it fails on this particular error.
+11. **Try the fix on real conditions.** Check a first-time user, an expert in a hurry, someone who cannot tell the colors apart, someone used to the old version on the day it changes, and anyone the fix does not reach. Check that added parts fit and block nothing.
+12. **Run the rules by hand.** Put every example the user gave through them in order, then an empty entry, a valid but unusual one and a missing record. No two rules may answer the same entry differently. If the likely right entry can be worked out, show it and ask for a yes instead of making the person start again. Never change the value of an entry silently; dropping spaces or dashes is fine. Give each automatic message its trigger and the condition that stops it. Treat "no answer from the system" as unknown, not as failed.
+13. **Write final wording.** Give each variant its own full text, and write a message that all variants share only once. Say what the state is now and what to do next, starting from where the reader is at that moment. The words must match the rule behind them: do not say "approved" when a person will still review it.
+14. **Make handouts stand alone.** Someone with only that sheet must be able to do the work, so put the full table in it and shorten your explanation elsewhere. Include a check before starting, a point at which to stop and ask, and a check at the end. Records left behind describe the state after the work. A notice goes up the day its instruction starts. Tell the user which later change makes it wrong and must replace it.
+15. **Keep public words to the record.** Admit what the records show, including that others were affected if they were. Tell a wronged person first what they get back, then plainly any charge that still stands. Write "we have" only for what is done. Promise a date or a remedy only once the person who decides has agreed, and tell the user which sentence to cut if they have not.
+16. **Test before anything that cannot be undone.** Use a mock-up, mixed starting states and tasks that do not repeat the label's words. Set the pass mark first. For each likely failure name the exact change, and leave time for a second round. If that fails too, do not commit: say what to use meanwhile. If the user did not ask for a test, give it one line.
+
+Before sending, add up the length again. If it is over the plan, take out a whole addition or reason instead of trimming words. Then check steps 4, 9 and 13, which are the easiest to miss.
 
 ## Scoring
 
@@ -103,7 +126,7 @@ See: [references/affordances.md](references/affordances.md) for affordance desig
 | **Icons + labels** | Function of the element | Magnifying glass = search; "Submit", "Cancel" |
 | **Color + position** | Status, category, hierarchy | Red = error, green = success; close button top-right |
 
-**Design rule:** When in doubt, add a signifier — better to over-communicate than leave users guessing.
+**Design rule:** Correct or remove misleading signifiers first, then add one where users still have to guess. Never let color carry the meaning alone.
 
 See: [references/signifiers.md](references/signifiers.md) when deciding which signifier to add to an unclear control.
 
@@ -147,7 +170,7 @@ See: [references/mappings.md](references/mappings.md) for mapping analysis exerc
 | **Disabled states** | Gray out unavailable options | Past dates grayed out in a date picker (keep a form's Submit enabled; on press, name what is missing) |
 | **Forced sequence + undo** | Steps in order; allow reversal | Wizard with locked steps; Gmail "Undo send" |
 
-**Design rule:** Every constraint you add is one less error the user can make — make wrong actions impossible rather than punishing them.
+**Design rule:** Make wrong actions impossible rather than punishing them, but first check that the constraint does not also block valid actions. Where it might, ask the user and give a way to go ahead.
 
 See: [references/constraints.md](references/constraints.md) for constraint design patterns.
 
@@ -166,9 +189,9 @@ See: [references/constraints.md](references/constraints.md) for constraint desig
 
 | Situation | Feedback Needed | Example |
 |-----------|----------------|---------|
-| **Form submission** | Success/error message | "Saved!" toast or inline error |
+| **Form submission** | Acknowledge at once; report success only when it is confirmed | "Saving…", then "Saved" or an inline error |
 | **Loading** | Progress indicator | Spinner, skeleton screen, percentage |
-| **Error** | What went wrong + how to fix | "Invalid email. Please check format." |
+| **Error** | What went wrong + how to fix | "This email address has no @. Type it like name@example.com." |
 
 **Response times:** 0.1s feels instantaneous; 1s is a noticeable delay (change cursor); 10s loses attention (show progress bar); over 10s users leave (show percentage, allow backgrounding).
 
@@ -196,7 +219,7 @@ See: [references/conceptual-models.md](references/conceptual-models.md) when the
 
 ## Human Error
 
-**Norman's key insight: there is no such thing as "human error" — only bad design.** When someone errs, look for the design flaw, not the person's flaw.
+**Norman's key insight: there is no such thing as "human error" — only bad design.** When someone errs, look for the design flaw, not the person's flaw. Still say plainly what the person did: the design being at fault does not make the action correct.
 
 ### Types of Errors
 
@@ -207,19 +230,19 @@ See: [references/conceptual-models.md](references/conceptual-models.md) when the
 | **Action slip** | Wrong action on right target | Click "Delete" instead of "Edit" | Separate destructive actions |
 | **Memory lapse** | Forget step in sequence | Forget attachment after writing "attached" | Gmail's attachment reminder |
 | **Mode error** | Right action, wrong mode | Type in caps lock | Show mode state clearly |
-| **Capture error** | Habit overrides intention | Drive to old office on autopilot | Interrupt at decision points |
+| **Capture error** | Habit overrides intention | Drive to old office on autopilot | Make the two situations clearly different before the action |
 
 **Mistakes** — wrong intention, executed correctly:
 
 | Mistake Type | Cause | Example | Design Fix |
 |-------------|-------|---------|------------|
-| **Rule-based** | Apply wrong rule | Use formula for wrong situation | Provide context, confirm |
+| **Rule-based** | Apply wrong rule | Use formula for wrong situation | Show which situation applies |
 | **Knowledge-based** | Incomplete/wrong mental model | Misunderstand how system works | Better conceptual model |
 | **Memory lapse** | Forget goal or plan | Forget why you opened the fridge | Reminders, history |
 
 ### Design for Error
 
-**Prevent:** constraints that make errors impossible, undo/redo everywhere, confirmation for destructive actions, sensible defaults, forgiving input.
+**Prevent:** constraints that make errors impossible, undo/redo everywhere, sensible defaults, forgiving input. Keep confirmations for rare, destructive actions that cannot be undone, and name the consequence in them. On routine actions people dismiss them by habit.
 **Recover:** clear error messages, never erase the user's work, partial saves, easy reset to a known good state.
 
 **Error message checklist:**
@@ -278,7 +301,7 @@ Audit any design:
 |----------|-------|--------|
 | Can users figure out what to do? | Poor discoverability | Add signifiers, improve affordances |
 | Do users understand what happened? | Gulf of evaluation too wide | Add feedback, show system state |
-| Can users recover from errors? | No error tolerance | Add undo, confirmation, clear messages |
+| Can users recover from errors? | No error tolerance | Add undo, clear messages, a way back |
 | Does the control layout match the output? | Poor mapping | Reorganize controls to match spatial layout |
 | Are impossible/irrelevant options hidden? | Missing constraints | Disable, hide, or remove invalid options |
 

@@ -42,7 +42,7 @@ Set frequency per person by their task-relevant maturity on their *current* work
 |-----------|-----------|--------|
 | New to role, project, or domain (any seniority) | Weekly | 60 min |
 | Ramping: competent with support, task still changing | Every two weeks | 45-60 min |
-| Veteran on stable scope, strong indicators | Every three to four weeks | 60 min |
+| Veteran on stable scope, strong indicators | At least every three to four weeks; weekly under strain or if they ask to talk | 60 min |
 | Anyone during a crisis, reorg, or major task change | Snap back to weekly | 60 min |
 
 Re-rate at every task change. The principal engineer who just became a manager is low-TRM again; the weekly cadence returns even though they are your most senior person. When in doubt, err frequent — over-meeting costs an hour; under-meeting costs a surprise in month three.

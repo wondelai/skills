@@ -150,7 +150,7 @@ Rocks are reviewed every week in the Level 10 meeting. The review takes 5 minute
 ### Rock Tracking Template
 
 | Rock | Owner | Status W1 | W2 | W3 | W4 | W5 | W6 | W7 | W8 | W9 | W10 | W11 | W12 | W13 | Done? |
-|------|-------|-----------|----|----|----|----|----|----|----|----|-----|-----|-----|-----|-----|-------|
+|------|-------|-----------|----|----|----|----|----|----|----|----|-----|-----|-----|-----|-------|
 | Launch partner channel | Sarah | On | On | On | Off | On | On | On | On | On | On | On | On | On | Yes |
 | Hire VP Sales | James | On | On | Off | Off | On | On | On | On | On | On | On | On | On | Yes |
 | Ship v2.0 | Priya | On | On | On | On | On | On | Off | Off | Off | On | On | On | On | No |
@@ -232,7 +232,7 @@ SMART Check:
   [ ] Measurable: How will completion be verified?
   [ ] Achievable: Can it be done in 90 days?
   [ ] Realistic: Given current resources?
-  [ ] Time-bound: Due by end of quarter?
+  [ ] Time-bound: Due by end of quarter, and before anything that relies on it?
 
 Binary Test: On April 1, can someone definitively say this is DONE or NOT DONE?
   [ ] Yes → Rock is ready

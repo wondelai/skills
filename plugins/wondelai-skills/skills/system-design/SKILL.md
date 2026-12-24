@@ -1,10 +1,10 @@
 ---
 name: system-design
-description: 'Plan the servers, databases, caches and queues an app needs for its real load. Use for ''will this scale'', ''how many servers do we need'', designing a feed, chat or link shortener, expected traffic growth, or a system design interview. Choosing a database or fixing data races: ddia-systems.'
+description: 'Load before you plan servers, databases, caches or queues, size them for growth, or review a system design, even when the user supplies all the facts. Use for "will this scale", "how many servers do we need" or "system design interview". Database choice or data races: ddia-systems.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # System Design Framework
@@ -15,9 +15,30 @@ A structured approach to designing large-scale distributed systems. Apply these 
 
 **Start with requirements, not solutions.** Jumping to architecture before understanding constraints produces over- or under-engineered systems. Scalable systems are assembled from well-understood building blocks (load balancers, caches, queues, databases, CDNs) — the skill lies in choosing the right blocks, sizing them with estimates, and owning the tradeoffs each choice introduces.
 
+## Working a Case
+
+Use this order for a real plan, review or incident. Answer in the shape the user asked for: no step names, no framework terms, no section they didn't request. A finding from these steps goes inside the part it affects, in a sentence.
+
+1. **Set the length first.** If the user gives a limit, plan the whole reply at about 85% of it and split that across the parts they asked for. Sums, table cells and drafts all count as words. Decide before writing what to leave out. Cut side remarks and repeated sums first, never a figure the decision rests on.
+2. **List what the material contains:** every limit, date, promise, rule, person and odd remark. Use, correct or flag each one. Quote dates and contract wording exactly, and say what a vague term in a promise must mean for it to be testable.
+3. **Trace one unit of work from start to end.** Count the reads, writes, copies and outgoing calls it causes. Multiply by the busiest measured interval, not the daily average. Work out the heaviest account or key separately, because an average hides it.
+4. **Put each load beside its limit,** in the same unit, today and after your change. Stages that run side by side take as long as the slowest; stages that wait for each other add up. Say which case you assume. A limit tested for one operation or data size may not hold for another: say so, and ask for a retest at the future size.
+5. **Fix the cause before buying capacity.** Show in one sum why more of the same is not enough, or is. Give urgent work its own lane so bulk work can't delay it. Prefer a rule that always applies to a switch someone must remember in an emergency.
+6. **Charge your own design too.** Count every lookup, refresh and job it adds against the tested limits and the budget. Leave out extras you haven't counted. If the material can't size a step, say so and make it a test.
+7. **Check access at read time** wherever data can be withdrawn or restricted. Clearing a cached copy is not enough, because another copy or a late refill can still show it.
+8. **Plan for failure of the plan:** a step runs late, a machine dies, the other side says no. Run the sums for the fallback as well. If it breaks a deadline or promise, say which one and who must agree.
+9. **Give one clear decision with its conditions.** Count back from the go-live date through delivery times, build, test and one retest. If nobody has confirmed that the build fits, name who must, and by when.
+10. **Write tests that can fail.** Replay what went wrong last time, at full peak on top of normal traffic, with one machine off. Set the pass mark tighter than the promise. Give the few most critical items their own pass mark, since a percentage over everything can pass while all of them fail.
+
+Before sending, check:
+- Each quantity has one value throughout, with its sum. Assumptions are labelled. The bare minimum and the setting you recommend are shown as two different things.
+- Each wrong claim is answered with a sum or a line from the material, and what the person got right is credited. Written rules are applied condition by condition, as worded.
+- Text the user will forward stands alone: the main figures, the reason for each, and the most serious finding if the reader needs it. It promises nothing that isn't agreed. Tell the user what it leaves out on purpose.
+- Any alarm fires while there is still time to act, and the reply says what to do when it does.
+
 ## Scoring
 
-**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 (7-8 rows) = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 7-8 (6 rows) = solid, with two gaps; 4-6 (3-5 rows) = the design works but skips estimation, redundancy, or operations; <=3 (0-2 rows) = architecture proposed before requirements or estimates exist. When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 (7-8 rows) = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 7-8 (6 rows) = solid, with two gaps; 4-6 (3-5 rows) = the design works but skips estimation, redundancy, or operations; <=3 (0-2 rows) = architecture proposed before requirements or estimates exist. When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply. Don't add monitoring, deployment or caching advice just to satisfy a row the user's question doesn't touch.
 
 ## The System Design Framework
 
@@ -42,7 +63,6 @@ Six areas for building reliable, scalable distributed systems:
 |---------|---------|---------|
 | **New service kickoff** | One-page design doc covering all four steps before coding | Requirements, API contract, data model, capacity estimate, then implementation |
 | **Architecture review** | Walk reviewers through the steps sequentially | Scope, diagram, deep-dive on riskiest component, open questions |
-| **Incident postmortem** | Trace the failure through the four-step lens | Which requirement was missed? Which block failed? What tradeoff bit us? |
 
 See [references/four-step-process.md](references/four-step-process.md) when running a design end-to-end — per-stage time allocation, example clarifying questions, and tips for each of the four steps.
 
@@ -56,9 +76,9 @@ See [references/four-step-process.md](references/four-step-process.md) when runn
 - Powers of two: 2^10 ≈ 1 thousand, 2^20 ≈ 1 million, 2^30 ≈ 1 billion, 2^40 ≈ 1 trillion
 - Latency: memory read ~100 ns, SSD read ~100 us, disk seek ~10 ms, same-datacenter round trip ~0.5 ms, cross-continent ~150 ms
 - Availability nines: 99.9% = 8.77 hours downtime/year; 99.99% = 52.6 minutes/year
-- QPS: DAU x actions-per-day / 86,400 seconds; peak is typically 2-5x average
+- QPS: DAU x actions-per-day / 86,400 seconds gives the average; use the measured peak if there is one, and 2-5x average only as a labelled guess when there isn't
 - Storage: records-per-day x record-size x retention
-- Round aggressively — the goal is order of magnitude, not precision
+- Round aggressively when the inputs are guesses; when the user supplies measured figures, calculate with them exactly and round only the result
 
 **Code applications:**
 
@@ -175,7 +195,7 @@ See [references/reliability-operations.md](references/reliability-operations.md)
 | **No estimation** | Provisioning off by orders of magnitude | Estimate QPS, storage, bandwidth before choosing components |
 | **Single point of failure** | One component takes down the system | Redundancy at every layer: multi-server, multi-AZ, multi-region |
 | **Premature sharding** | Huge operational complexity before it's needed | Vertical first, read replicas, cache aggressively, shard last |
-| **Caching without invalidation** | Stale data causes bugs and confusion | Define TTL; cache-aside with explicit invalidation on writes |
+| **Caching without invalidation** | Stale data causes bugs and confusion | Define TTL; cache-aside with explicit invalidation on writes; check access rights on every read, even when the content comes from the cache |
 | **Synchronous calls everywhere** | One slow service cascades latency to all callers | Queues for non-latency-critical paths; timeouts on sync calls |
 | **Ignoring hotspots** | One shard or key hammered, others idle | Detect hot keys; add secondary partitioning or local caches |
 | **No monitoring or alerting** | Users find failures before you do | Instrument metrics, logs, and traces from day one |

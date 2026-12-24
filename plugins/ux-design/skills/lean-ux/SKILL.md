@@ -1,10 +1,10 @@
 ---
 name: lean-ux
-description: 'Turn a design idea into a testable bet and the cheapest experiment to settle it. Use when a team argues about designs without evidence, writes specs nobody reads, wants to sketch together, or must fit user research into sprints. To test a business idea or scope an MVP, see lean-startup.'
+description: 'Load before you settle a design debate, turn a design idea into a quick test, run a group sketching session, or fit user research into sprints, even with all the facts given. Use for "we keep arguing about designs", "nobody reads our specs". Business idea or MVP: lean-startup.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Lean UX Framework
@@ -17,6 +17,32 @@ A practice-driven approach to UX that replaces heavy deliverables with rapid exp
 
 **The foundation:** Traditional UX waterfalls requirements into wireframes, mockups, specs, and code—losing context and hiding untested assumptions at every handoff. Lean UX compresses the distance between idea and evidence: declare assumptions, form hypotheses, run the smallest possible experiment, and let real user behavior settle the argument. Shared understanding replaces documentation; learning velocity replaces pixel perfection.
 
+## Working a Case
+
+Work in this order. The steps are for thinking: the reply holds what the user asked for and what changes their next move, not a trace of every step. Use the user's own words and keep terms like hypothesis, assumption, MVP and outcome out unless they use them.
+
+1. **Set the length before you write.** If there is a limit, give every requested part a word budget, with tables, drafted messages and side notes counted, and let the budgets add up to 85% of the limit. Do the same inside any part with its own limit. Then drop whole items, not single words: the fourth risk, the second fallback, the reason already given elsewhere. Keep the sums and the decision rule. If in doubt, leave it out: an answer over the limit has failed a plain request.
+2. **Recount before you believe the story.** Redo the figures by step and by group, and find where people stop or time goes. If that contradicts what the user or a sponsor says, open with the correction and its sum. Test every account of the cause against the individual records, including the account you prefer. Where none fits fully, name the record that breaks it and make it an open question.
+3. **Read each rule and limit word for word.** What a rule says is often narrower than what people say it says. Then list every date, absence, promise and odd remark. Each one changes the plan or gets a line. Take people's hours as given, at the strictest reading, and never build a plan on time nobody has agreed to give. Name only the people and roles the user named.
+4. **Weigh what people did above what they said.** Polite interest proves little. Ask whether the people who answered are the people the goal is about. If not, that is the biggest gap, and it weakens your own alternative too.
+5. **Size every option on one base:** same period, same group, same unit. Set the most a perfect version could bring against the goal. If even that falls short or only just gets there, say so wherever the goal appears, also in the message to the sponsor. One option need not reach the goal alone, so don't reject it for that.
+6. **Pick one bet and one number.** Use the end result people care about, not a step that improves automatically because of the change. Count only what would not have happened anyway. The number must be complete on the decision date; report effects that show up later separately.
+7. **Check that the test can answer.** Work out how many people each version gets in the time available. For a rate p with n people per version, luck alone moves the gap by about 2 × √(2p(1 − p)/n), and a gap is found reliably from about 4 × √(p(1 − p)/n). Run today's version alongside and use all the days you have. Judge side effects against that same version too, not against an earlier period. If you can't run both, compare the same place and the same weekdays, and collect more baseline now.
+8. **Fix the decision rule in advance.** If the test has a comparison, set it as a lead over that, not as a fixed level: just above what luck produces, and large enough to be worth having. A test with nothing to compare, such as a landing page, gets a fixed mark. Give the reason in a line. A mark so high that it throws away a gain worth having is as wrong as a loose one. Leave no gaps or overlaps between keep, adjust and stop. One rule per decision, short enough to say aloud. With small numbers, use counts and call the mark a judgement. A handful of interviews or cases can pause or reorder work, but not end an idea for good.
+9. **Check every link before building.** An idea works only if the information exists, is right, arrives in time, and someone is able to act on it. Look for the weakest link in records the team already holds, and count only cases that pass every link towards the mark for building. Records show where people stop, seldom why.
+10. **Make the plan runnable.** Give each task a person, a day and hours that person really has, and compare the daily number of cases with those hours. Get permission before anyone builds, and before a trial by hand records what staff or customers do. The list, script or form for a trial must exist before its first day, and someone runs it once from start to finish. Evidence that could cancel a task comes before that task starts. Put every later test you mention into the same calendar and budget.
+11. **Decide, don't defer.** Fill the team's time with a definite, ordered list that adds up. Label the bets, start the weakest last and say what evidence or delay drops it. If you admit an item barely serves the goal, don't give it the main slot.
+12. **Follow the test to its end.** Say who carries extra work or harm, how they are helped or paid, and how personal details are handled. Say what happens if permission is refused, if the number doesn't move, and when the helpers are gone.
+13. **For a group session, start from who is there when.** Find the stretch when the people who do the work, receive it and must run the idea are all present. Put drawing, explaining and choosing inside it. If it is short, trim each part; don't move one outside it. Use the time before for facts and limits, the time after for trying out and naming next jobs. Everyone but the host draws, alone and first. Multiply people by minutes and leave slack. Explain each drawing before anyone marks one. Say how many become few: which limits and stated worries rule an idea out, who marks, who picks. Those who must run it have a real say, and the most senior person speaks last.
+14. **For interviews,** invite the people the goal is about and confirm that each did the task themselves. Ask about the last real time, step by step. No question suggests a cause or asks whether they would like something. Leave time for no-shows.
+15. **For a message to a sponsor,** give the figure, credit something they got right, state what you can and can't show by their date, give them a real job in the plan, and ask for one thing. Rest any disagreement on the records, not on a named colleague's account, and tell the user privately where accounts clash. Promise nothing that still needs someone's consent.
+
+Before sending, check:
+- **Agreement.** Every total, head count and date matches across parts, down to the number of people in a session and what they produce. Recompute "earliest possible" dates from real availability and blocked periods.
+- **Your own caveats.** No recommendation, target or drafted message ignores a doubt you raised elsewhere.
+- **Claims.** An early result is worded as exactly what was counted. Nothing is called solved, saved or prevented before the time needed to know has passed.
+- **Length.** Go back to the budgets. If a part has grown past its share, cut an item from it.
+
 ## Scoring
 
 **Goal: 10/10.** Score a UX process, design plan, or team workflow by the eight-row Quick Diagnostic below: award 1.25 points per row answered "yes" (8 yeses = 10) and round to a whole number. Bands:
@@ -26,7 +52,7 @@ A practice-driven approach to UX that replaces heavy deliverables with rapid exp
 - **5-6** — hypotheses exist but criteria are vague or fidelity is over-invested; design and research still partly siloed.
 - **<=4** — heavy deliverables, untested assumptions, output-counting, no experiment log.
 
-When the user asked for a score, a rating or an audit, state the current score, the diagnostic rows that failed, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the current score, the diagnostic rows that failed, and the specific fix for each, in plain words. For any other request, leave the score out and use the checks in Working a Case.
 
 ## Framework
 
@@ -119,11 +145,11 @@ See [references/experiment-patterns.md](references/experiment-patterns.md) when 
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **Sprint kick-off** | Design Studio session (90 minutes) | Whole team sketches solutions to the sprint's hypothesis |
+| **Sprint kick-off** | Design Studio session (60-90 minutes, less if key people have less) | Whole team sketches solutions to the sprint's hypothesis |
 | **Feature exploration** | Collaborative sketching workshop | 6-up sketches: each person draws 6 ideas in 5 minutes |
 | **Remote teams** | Virtual whiteboard sessions | FigJam or Miro board with timed sketch rounds |
 
-**Ethical boundary:** Collaboration must not become design by committee—a designated designer synthesizes input; the team does not vote on pixels.
+**Ethical boundary:** Collaboration must not become design by committee—a designated designer synthesizes input and the team does not vote on pixels. Which idea gets tried is a different question: the people who must run it have a say.
 
 See [references/collaborative-design.md](references/collaborative-design.md) when facilitating a Design Studio — the step-by-step workshop protocol (timings, materials, remote variants) and how to keep style guides as living documents.
 
@@ -135,7 +161,7 @@ See [references/collaborative-design.md](references/collaborative-design.md) whe
 
 **Key insights:**
 - Research types: usability tests, customer interviews, A/B tests, analytics review, surveys, diary studies
-- Five users uncover approximately 85% of usability problems (Nielsen)
+- Five users uncover approximately 85% of usability problems (Nielsen). Five users can't show how many people want something or will do it
 - Continuous cadence: recruit weekly, test weekly, synthesize weekly
 - The whole team should observe at least some sessions to build empathy
 - Proto-personas are refined and eventually replaced by evidence-based personas
@@ -160,14 +186,14 @@ See [references/collaborative-design.md](references/collaborative-design.md) whe
 - Designers, engineers, and PM share both kinds of work. Design working a sprint ahead ("staggered sprints") is a transition step, or a fallback where you cannot release often; it turns into a mini-waterfall once the sides talk by handoff
 - User stories gain a hypothesis and success metric alongside acceptance criteria
 - "Definition of Done" for UX includes validated learning, not just shipped pixels
-- Backlog items from invalidated hypotheses are removed, not deferred
+- Backlog items are removed, not deferred, once a test that was able to answer has gone against them. A few interviews only pause an item
 
 **Product applications:**
 
 | Context | Application | Example |
 |---------|-------------|---------|
 | **Sprint planning** | Include hypothesis validation in sprint goals | "Sprint goal: validate that inline editing cuts task time 20%" |
-| **Backlog refinement** | Attach experiment results to stories | Story moves to delivery only after hypothesis is validated |
+| **Backlog refinement** | Attach experiment results to stories | Large stories wait for evidence; fixed deadlines, repairs and small reversible bets go ahead, labelled as such |
 | **Retrospectives** | Review learning velocity alongside delivery velocity | "We validated 4 hypotheses and invalidated 2 this sprint" |
 
 **Ethical boundary:** Never use Lean UX as an excuse to skip accessibility, security, or compliance—these are non-negotiable quality standards, not assumptions to test.
@@ -181,13 +207,8 @@ See [references/case-studies.md](references/case-studies.md) when you want a wor
 | Mistake | Why It Fails | Fix |
 |---------|-------------|------|
 | **Treating MVPs as launches** | Over-building by conflating MVP with first release | Reframe: MVP = learning tool, not product launch |
-| **Skipping assumption declaration** | Hidden assumptions become expensive surprises | Run a 30-minute assumption mapping session at kick-off |
-| **Hypothesis without success criteria** | Can't tell if the experiment passed | Pre-commit to metric, threshold, and sample size |
-| **Designer-only design** | Handoff waste, misalignment, slow iteration | Run Design Studio sessions with the full team |
-| **Research as a phase** | Feedback arrives too late to matter | Embed lightweight research in every sprint |
-| **Ignoring invalidated hypotheses** | Building features that failed testing | Remove invalidated items from the backlog; pivot or drop |
-| **Documenting instead of collaborating** | 40-page specs nobody reads | Replace specs with shared understanding from co-design |
-| **Measuring outputs not outcomes** | Shipping features that don't change behavior | Define success as behavior change, not delivery |
+| **Hypothesis without success criteria** | Can't tell if the experiment passed | Pre-commit to metric, lead over the comparison, and sample size |
+| **Ignoring invalidated hypotheses** | Building features that failed testing | If the test was able to answer, take the item off the backlog; change the idea or drop it |
 
 ## Quick Diagnostic
 

@@ -1,10 +1,10 @@
 ---
 name: ddia-systems
-description: 'Choose and check how an app stores and moves data. Use for ''which database should I use'', SQL or NoSQL, stale or inconsistent reads between replicas, double bookings and other races, splitting a huge table, or syncing data to another system. Sizing the whole architecture: system-design.'
+description: 'Load before you choose a database, split a huge table, sync data between systems, fix stale reads and double bookings or review a data design, even if the user gives all the facts. Use for "which database should I use" or "SQL or NoSQL". Sizing the whole architecture: system-design.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Designing Data-Intensive Applications Framework
@@ -14,6 +14,27 @@ A principled approach to building reliable, scalable, and maintainable data syst
 ## Core Principle
 
 **Data outlives code.** Applications are rewritten and frameworks come and go, but data persists for decades -- prioritize the long-term correctness, durability, and evolvability of the data layer. Most applications are data-intensive, not compute-intensive: the hard problems are data volume, complexity, and rate of change, and explicit consistency/availability/latency trade-offs separate robust systems from fragile ones.
+
+## Working a Case
+
+For a real situation, think in this order. Keep the user's own structure and words, and add no section just to show a check.
+
+1. **Set the length first.** Plan the reply at about 85% of the user's limit, with tables, headings and drafts included unless the user excludes them. A draft with its own limit includes its subject line and signature. Decide what to leave out before writing: cut explanations of mechanism, never an action, a date, an owner or a correction.
+2. **Recompute the user's figures from the raw material.** Test them against a second source, such as growth so far or a row count. Say openly which belief was wrong and what shows it. When two stores disagree, compare record by record: errors in opposite directions cancel in a total, so give the size of each and the sum without cancelling.
+3. **Replay every write path.** Walk each bad record through the code or timeline, including manual fixes, bulk loads, scheduled jobs and direct edits. Expect several causes. Call a cause proven only if the material proves it. Otherwise call it likely and name the check that would settle it.
+4. **Find who already relied on wrong data.** Name the people who saw a stale or false state, what they may dispute, and what to tell them. Name earlier periods and figures already sent out that share the fault.
+5. **Stop the harm today, with what exists today.** Give a stopgap for each fault that is still doing damage, and do not let it run until the new design ships. The stopgap must not depend on equipment, a supplier or an approval that has not arrived. Copy all evidence before anything is deleted, merged or rebuilt.
+6. **Choose the design by its deciding number.** Judge load at the busiest moment on the busiest node, not on the daily average. Put each guarantee where every writer must pass it, usually a constraint in the database. Reject an option with the one fact that rules it out.
+7. **Break your own design on paper.** Crash it between any two steps, repeat a request, deliver an old change after a newer one, wake a paused process. For each function, ask what it does to a record that is missing, cancelled, expired or already done, and what it leaves behind when an outside call fails. Recheck the condition in the final write itself. In a rebuild, note the log position before copying and give every copied row a version, so a late change cannot overwrite it.
+8. **Order the plan by dependency.** Rehearse on a copy before touching production. Prove peak load, failover and restore before the switch, not after. Get a supplier's written answer before paying for a feature the design needs, and finish the checks before sending a figure that rests on them. If something must be ordered before approval, say that it is a commitment and who can make it.
+
+Before sending, check:
+
+- Does each risky step have a go or no-go date and a fallback, and does the fallback avoid bringing the old fault back?
+- Does each alarm fire while there is still time to act? Compare how long the log or queue keeps changes with the longest stretch when nobody is watching. Monitoring must cover edits and deletions as well as new records, and must recheck recent changes later instead of skipping them.
+- Does the cost include running old and new side by side, and does the reply say how much growth the design can take? If a stopgap breaks the user's own safety margin, say so.
+- Does any draft claim something not yet done or proven, or leave out what the reader needs if they already acted on the mistake?
+- Does the plan run in date order, agree with every caveat in the reply, and use every date, person and odd remark that matters?
 
 ## Scoring
 
@@ -61,7 +82,6 @@ See [references/data-models.md](references/data-models.md) when picking relation
 - B-trees: in-place updates, predictable read latency, write amplification from page splits
 - Write amplification (one logical write causing multiple physical writes) matters for SSDs with limited write cycles
 - Column-oriented storage dramatically improves analytical queries through compression and vectorized processing
-- In-memory databases are fast because they avoid encoding overhead, not because they avoid disk
 
 **Code applications:**
 
@@ -84,7 +104,8 @@ See [references/storage-engines.md](references/storage-engines.md) when a worklo
 - Multi-leader: better write availability across data centers, but complex conflict resolution
 - Leaderless: highest availability via quorum reads/writes, but needs careful conflict handling
 - Replication lag causes read-your-writes, monotonic-read, and causality violations
-- Synchronous replication guarantees durability but adds latency; asynchronous risks data loss on failover
+- Synchronous replication protects confirmed writes but adds latency, and writes stop when a required replica is unreachable; asynchronous risks data loss on failover
+- After a failover, state which replica was most up to date and what the promoted one lacked; shut the old leader out before the new one accepts writes
 - CRDTs and last-writer-wins resolve conflicts with very different correctness guarantees
 
 **Code applications:**
@@ -127,7 +148,7 @@ See [references/partitioning.md](references/partitioning.md) when sharding or fi
 **Key insights:**
 - Isolation levels are a spectrum: read uncommitted, read committed, snapshot isolation, serializable
 - Most databases default to read committed or snapshot isolation -- NOT serializable -- so you must understand the anomalies this permits
-- Write skew: two transactions read the same data, decide, and write different records -- snapshot isolation does not detect it; lock the rows the decision reads (`FOR UPDATE`), or use serializable when the decision depends on rows that do not exist yet
+- Write skew: two transactions read the same data, decide, and write different records -- snapshot isolation does not detect it; lock the rows the decision reads (`FOR UPDATE`); when it depends on rows that do not exist yet, use a database constraint or serializable
 - Serializable snapshot isolation (SSI) gives full serializability optimistically: no blocking, but aborts on conflict; two-phase locking blocks and deadlocks under contention
 - Distributed transactions (two-phase commit) are expensive and fragile; design around single-partition operations instead
 
@@ -148,7 +169,6 @@ See [references/transactions.md](references/transactions.md) when setting isolat
 **Why it works:** Separating the system of record from derived data (caches, indexes, materialized views) lets each be optimized independently and rebuilt from source when requirements change.
 
 **Key insights:**
-- MapReduce is conceptually simple but operationally awkward; dataflow engines (Spark, Flink) generalize it with arbitrary DAGs
 - Change data capture (CDC) turns database writes into a stream downstream systems can consume
 - Stream-table duality: a stream is the changelog of a table; a table is the materialized state of a stream
 - Exactly-once semantics require idempotent operations or transactional output
@@ -175,7 +195,6 @@ See [references/batch-stream.md](references/batch-stream.md) when designing a pi
 - Human error is the leading cause of outages -- minimize opportunity for mistakes, maximize ability to recover
 - Timeouts are the fundamental fault detector, but tuning is hard: too short causes false positives, too long delays recovery
 - Safety properties (nothing bad happens) must always hold; liveness (something good eventually happens) may be temporarily violated
-- Byzantine fault tolerance is rarely needed outside blockchain; assume crash-stop or crash-recovery
 
 **Code applications:**
 
@@ -194,9 +213,8 @@ See [references/fault-tolerance.md](references/fault-tolerance.md) when tuning t
 | **Choosing a database by popularity** | Engines have fundamentally different trade-offs | Match storage engine to actual read/write patterns |
 | **Ignoring replication lag** | Stale reads, values that jump back in time, effects seen before causes | Implement read-your-writes and monotonic-read guarantees |
 | **Distributed transactions everywhere** | 2PC is slow, fragile; coordinator is a SPOF | Design single-partition operations; use sagas across services |
-| **Hash partitioning everything** | Destroys range query ability | Key-range partitioning for time-series; composite keys for locality |
+| **Hash partitioning everything** | Destroys range query ability | Composite keys: spread by entity, sort by time within it; ranges on time alone send every new write to one node |
 | **Assuming serializable isolation** | Defaults are weaker; write skew appears in production | Check the actual default; use explicit locking where needed |
-| **Conflating batch and stream** | Wrong tool adds latency or wasted complexity | Match processing model to data boundedness and latency needs |
 | **Treating all faults as recoverable** | Corruption and Byzantine faults need different handling | Classify faults; design a recovery strategy per class |
 
 ## Quick Diagnostic

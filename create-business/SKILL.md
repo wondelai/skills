@@ -1,19 +1,41 @@
 ---
 name: create-business
-description: 'Turn a business idea into a validated plan, step by step: who it is for, whether they will pay, the offer, the price and the first market. Use for ''I have an idea for a company'', validating a startup idea, or starting up with no customers yet. Already have paying customers: grow-business.'
+description: 'Load before you test a business idea, choose its first customers, shape the offer, set its first price or judge a startup plan, even if the user gives all the facts. Use for "I have an idea for a company" or "will anyone pay for this". Already have paying customers: grow-business.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Create a Business
 
-Take a raw idea to a business you can defend on every axis: who it is for, what job it does, why it is different, why it wins, what it costs, and why anyone would pay. This journey runs ten phases in sequence, looping back as evidence accumulates. It is interactive — the agent asks before every decision — and resumable: all state lives in `docs/` so you can stop and restart across sessions. The order is the point: demand before building, strategy before scale, price before product.
+Take a raw idea to a business you can defend on every axis: who it is for, what job it does, why it is different, why it wins, what it costs, and why anyone would pay. There are two ways to use this skill. If the user describes a situation and wants an answer, follow Working a Case and ignore the rest of the process. If the user wants to be led from idea to launch over several sessions, run the ten-phase journey, which asks before every decision and keeps its state in `docs/`.
 
 ## Core Principle
 
-**Earn your evidence before you spend your runway: demand before building, strategy before scale, price before product.** You can be wrong about your product in a week, or wrong about your business in a year — pick the week. This skill sequences the phases, asks the questions at every decision point, and records what you decide in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks.
+**Earn your evidence before you spend your runway: demand before building, strategy before scale, price before product.** You can be wrong about your product in a week, or wrong about your business in a year — pick the week.
+
+## Working a Case
+
+Answer in one reply: no intake, no phase or method names, no `docs/` files. Put the decision first, then answer the user's questions in their order. Do the thinking below before writing, and show only what changes the decision.
+
+1. **Grade the demand.** Full payment beats a small or refundable sum, which beats money already spent on a workaround, which beats a loss they can date, which beats praise. Recount the user's headline number without friends, people who backed out and people who were never asked. When someone's words and past behaviour clash, believe the behaviour.
+2. **Find the payer.** Separate who uses it, who carries the loss and who can say yes. Then count only buyers the product is shown to work for and the user can reach now. Test the user's favourite group as hard as the others.
+3. **Do the sums per customer.** Take sales tax, direct costs, delivery and the cost of winning the customer off the price. Set what is left against fixed costs plus the founder's pay. Check the customers needed against working hours and against the reachable market. Repeat for the costliest type of customer, because generous terms attract them. Rule out each rejected option with its own sum and its own timing.
+4. **Date the cash, month by month.** Count only money that has arrived. Find the month it runs out, then what must come in by the end of each later month. Give that bare minimum in steps, and a safer target separately. Never present the safer target as the minimum. Allow for the delay between a yes and the payment. Name the costs the user left out, such as tax, set-up and insurance, and do not call a balance safe while they are missing from it.
+5. **Offer what can be delivered now.** Use the smallest paid version that needs little or no building. State who qualifies, what is included and capped, the price, when each part is due, the minimum term, and what the customer must do by when. Say what happens if it works, if it fails and if the customer does nothing, and check that these terms do not contradict each other. Limit every promise to what still holds when someone is ill or two customers need it at once.
+6. **Put the large commitment last.** Cheap checks come first, then customers' money, then whatever is hard to undo. If the other side has set a deadline, say what to ask them for (smaller, later, in stages, with a way out) and what to do if they refuse.
+7. **Derive the pass mark.** Give one number and one date for each decision, with a line showing where the number comes from. Passing must be reachable in the time and budget, fit the hours available, and leave the cash plan working after tax and costs. If it does not, say how large the gap is and who has to fill it. Failing must leave enough money to act.
+8. **Plan the miss.** Say what a partial result means. First find out why people refused, then change the offer or price for the same buyers, and only then change market. Give the fallback offer a price, marked as a guess to test.
+9. **Look for what nobody raised.** Check harm to people, legal duties, existing contracts, insurance, and who covers when the founder is away. If one of these could end the business, put it beside the decision.
+10. **Write texts that can be sent as they are.** Use the user's voice, the two or three facts that settle the matter, the price if money is the point, and one request with a date. Say where the reader is right. In a call script, put the qualifying questions and the booking inside the script. Claim only what was shown, and ask permission before repeating a customer's story.
+
+Check before sending:
+
+- **Length.** If the user set a limit, plan the whole reply at about 85% of it, tables and drafts included. Choose what to leave out before writing. Cut repeated sums and minor tips first.
+- **Agreement.** The same number, date and condition appear in every section. Each forecast uses the reply's own selling cost, hours, start date and payment delay, and does not count the same customers twice.
+- **Coverage.** Every person, quote, date and odd remark in the material is used or was left out on purpose. Each wrong belief is corrected with the figure that disproves it, including the ones the user holds.
+- **Honesty.** Your own prices and cost estimates are marked as guesses. A small sample is called small, and a good few weeks is not treated as a yearly rate without saying so.
 
 ## Journey Map
 
@@ -31,6 +53,8 @@ Take a raw idea to a business you can defend on every axis: who it is for, what 
 | 10 | crossing-the-chasm | Which single segment do we dominate first? | Extends docs/STRATEGY.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/CREATE-BUSINESS-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/CREATE-BUSINESS-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
@@ -216,7 +240,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 |---|---|
 | Building before validating | Buy evidence with the smallest MVP — smoke test or concierge — before writing real code; run Phases 1-4 first (lean-startup). |
 | Pitching during discovery | Keep interviews about their life and past behavior; save the idea for the very end, if at all (mom-test). |
-| Mistaking compliments and signups for validation | Chase commitments — a deposit, pre-order, scheduled pilot — and record them in CUSTOMER.md Interview Evidence. |
+| Mistaking compliments and signups for validation | Chase commitments, and rank full payment above a deposit and a deposit above a scheduled pilot. Record them in CUSTOMER.md Interview Evidence. |
 | Confusing goals for strategy | Write the diagnosis of the one critical challenge first; audit against the four hallmarks (good-strategy-bad-strategy). |
 | Positioning for everyone | Tighten the best-fit definition until it is uncomfortably narrow, then go narrower (obviously-awesome). |
 | Pricing on cost or competitors | Price from validated willingness-to-pay ranges and choose the price metric before the level (monetizing-innovation). |

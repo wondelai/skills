@@ -1,10 +1,10 @@
 ---
 name: steve-jobs-design-review
-description: 'Give a blunt ship or not-done verdict on a product, design, or roadmap, with what to cut. Use when asked "is this good enough to ship?", "what would Steve Jobs do?", or for a design review, or when something has too many features. For a list of usability problems, see ux-heuristics.'
+description: 'Load before you judge whether a product, design or roadmap is good enough, give a blunt design review or choose which features to cut, even when given all the facts. Use for "is this good enough to ship?" or "what would Steve Jobs do?". To list usability problems: ux-heuristics.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # Steve Jobs Design Review
@@ -15,9 +15,29 @@ Run design and product reviews the way Steve Jobs ran them: start from the custo
 
 **"You've got to start with the customer experience and work backwards to the technology."** Review every product from what a customer sees, feels, and accomplishes — never from the feature list, the org chart, or the technology that happened to be available. And remember the standard: "Design is not just what it looks like and feels like. Design is how it works."
 
+## Working a Case
+
+Work through this before you write. It decides what the answer says, not how it is laid out: answer the user's questions in their order, and never show them these steps, their names or a section they did not ask for.
+
+1. **Set the length first.** Plan the whole reply, tables and drafts included, at about 85% of the user's limit. Plan every draft with its own limit at 85% of that too. Decide now what to leave out. Drop background and repeated reasons before you drop a decision, a date or a risk.
+2. **Name the promise.** Say in one sentence what the customer does first and what they get. Find the moment in the material where that breaks, and build the verdict on it.
+3. **Rebuild every figure you were handed.** Ask who was counted, who dropped out, which versions were pooled, and where the measuring starts and stops. Put the right figure next to the wrong one. If two things only happened together, do not call one the cause.
+4. **Account for every quote, date, contract term and passing remark.** Correct wrong beliefs with the evidence, the user's own included. If you saw only an extract of a contract, say what to look for in the rest.
+5. **Let the real limit draw the line.** Work out the time, people or money left after every deduction, then rank against that. Cut to three, as in the references, only when nobody knows the capacity. If something cheap that many customers want fits and still leaves a sound reserve, keep it in and name it as the first to give way. Do not spend the reserve on favours.
+6. **Make each no a real no.** Give every item one call and the fact that decides it. "Later" needs a place in the order and a start date. If the call is no, do not soften it with "we'll look again" or "no promises for now".
+7. **Ask who loses by each cut and what they get instead.** Look in the material for a cheap way to keep the useful part: an optional extra, a line of text, a step done by hand. A photo app that drops its print shop can still export a file ready to print. Tell the people affected what replaces each thing, or that nothing does.
+8. **Test your cut against the rivals.** Run the same sum, over the same period, for a smaller cut and for the user's fallback, both as they describe it and as it would really turn out. Freed time is not money until it is sold or pay falls. Name the closest call, what must be true for it to pay, and a quick check with a pass figure before the step that can't be undone.
+9. **Walk what is left, state by state.** Try the first-time user, each option, going back, failure, every language, and anything printed or sent. Wording, prices and dates must stay true after the customer picks something else. Offer a rare choice before the step it changes. Find what the removed part did quietly and who does it now. If something stays in the product but is turned off, have that tested and tell customers.
+10. **Stay inside what can be built in time.** Use only changes the makers have said they can make, and list as a question anything you assumed. A screen or step that takes over work from a removed one gets slower, so raise its estimate and call it an estimate.
+11. **Set one pass mark.** Test the final version with real first-time users, no help, on a bad day, with all waiting counted. Set the mark tighter than the bare limit. The pass mark, the public claim and the plan for a failed test must agree: never demand a figure in one line and accept less in another.
+12. **Date the plan backwards.** Test early enough to fix what the test finds before changes close. Hand things over before the deadline day. Give the biggest job slack of its own, and start nothing before the work it depends on. Name who decides, and what happens if the test fails or someone says no.
+13. **Read each draft as the person who gets it.** Open with what changes, then what it means for them and what to do by when. Promise only what is agreed or tested. Leave out digs at the rejected idea or at a colleague, most of all in lines meant for customers.
+
+Before sending, check three things: each table and sum agrees with the text around it, no advice ignores a doubt you raised yourself, and every draft can be sent as it stands.
+
 ## Scoring
 
-**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. A row you could not check from what you were given counts as failed and is listed as "not shown". Without a cold run (row 3) or a working demo (row 4) the verdict is NOT DONE whatever the count. There is no "pretty good". When the user asked for a review, audit or rating, state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. A row you could not check from what you were given counts as failed and is listed as "not shown". Without a cold run (row 3) or a working demo (row 4) the verdict is NOT DONE whatever the count. There is no "pretty good". When the user asked for a score, a rating or a full design review, state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10, in plain words. For any other request, including a ship or no-ship decision, use the score to check your own work and leave it out of the reply. If you have not used the product yourself, say so in one short line at most.
 
 ## Framework
 
@@ -68,7 +88,7 @@ See [references/simplicity-and-focus.md](references/simplicity-and-focus.md) whe
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| Roadmap review | Force-rank, then cut everything below #3 | Q3 plan: 3 bets, not 14 backlog items |
+| Roadmap review | Force-rank, then cut everything the real capacity can't carry with a reserve | A few finished bets, not a backlog of half-done ones |
 | Scope creep | Require a kill for every add | New dashboard widget = retire one |
 | Product line | Collapse overlapping SKUs/tiers | One plan per customer type |
 
@@ -210,7 +230,7 @@ See [references/case-studies.md](references/case-studies.md) for worked examples
 - End binary: ship-worthy or a ranked fix list; never "polish it a bit"
 - One decider owns the verdict; input is wide, decision is narrow
 
-ALWAYS output reviews in this format:
+Use this format only when the user asks for a full design review and gives no shape of their own. If they list what they need, answer that list and nothing else:
 
 ```
 # Design Review: [Product/Feature]

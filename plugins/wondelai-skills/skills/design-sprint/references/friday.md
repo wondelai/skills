@@ -238,9 +238,9 @@ Organize all observations into three columns on the whiteboard:
 
 | Friday Result | Recommended Next Step |
 |--------------|----------------------|
-| Core concept validated, minor issues | Build the product. Fix the specific issues identified |
+| Core concept held up, minor issues | Fix the specific issues identified, then take the next step the evidence supports, usually a small live trial. Commit to a full build only once what the prototype faked has been checked |
 | Core concept validated, major UX issues | Run a follow-up sprint focused on the problematic areas |
-| Two concepts tested (Rumble), one won | Build the winner. Document why the other lost |
+| Two concepts tested (Rumble), one won | Take the winner to the next step above. Document why the other lost |
 | Core concept failed, but insights gained | Pivot and run another sprint with a new approach |
 | Everything failed | Go back to Monday. Redefine the problem. The week saved you months |
 | Inconclusive results | Recruit 5 more users and test again, or rewrite the tasks |

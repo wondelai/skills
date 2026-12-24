@@ -29,7 +29,7 @@ The most important real estate. Visitors decide in 5 seconds if they'll stay.
 │  LOGO                          NAV LINKS    [CTA]  │
 ├─────────────────────────────────────────────────────┤
 │                                                     │
-│         [Headline - State the desire/outcome]      │
+│         [Headline - Name the offer + outcome]      │
 │                                                     │
 │    [Subhead - How you help them achieve it]        │
 │                                                     │
@@ -41,15 +41,15 @@ The most important real estate. Visitors decide in 5 seconds if they'll stay.
 ```
 
 ### Rules:
-- **Headline:** State what they want, not what you do
+- **Headline:** Name the offer in plain words, with the outcome they want if it fits
 - **Subhead:** Brief explanation of how
 - **CTA:** One clear action button (stands out)
 - **Image:** Show customer's aspirational identity
 
 ### Examples:
-- "Get Your Saturdays Back" (lawn care)
+- "Lawn Care That Gives You Your Saturdays Back" (lawn care)
 - "Meals Your Family Will Actually Eat" (meal delivery)
-- "Retire 5 Years Earlier" (financial advisor)
+- "Financial Advice to Help You Retire Earlier" (financial advisor)
 
 ---
 
@@ -277,7 +277,7 @@ Standard footer with extra nav and contact.
 
 Before launching, verify your homepage has:
 
-- [ ] Clear headline stating customer's desire
+- [ ] Clear headline naming the offer, with the outcome if it fits
 - [ ] One obvious CTA above the fold
 - [ ] Stakes/failure mentioned (briefly)
 - [ ] 3-4 benefits with outcome focus

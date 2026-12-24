@@ -1,27 +1,48 @@
 ---
 name: improve-code-quality
-description: 'Turn a working but untested, often AI-generated prototype into production-ready code. Use when someone built an app with AI, is scared to change it, wants tests before refactoring, or asks if it is safe to launch. For an old, large codebase nobody dares touch, use remove-technical-debt.'
+description: 'Load before you judge if an AI-built app is safe to launch, add tests before changing it, or make a prototype production-ready, even with all the facts given. Use for "I''m scared to change it" or "is it safe to launch". Old, large codebase nobody dares touch: remove-technical-debt.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Improve Code Quality
 
-Turn a working-but-untested vibe-coded prototype into a product you can ship and operate. This is an
-interactive, resumable journey of nine phases: the agent asks before every decision and records the
-outcome in your project's `docs/` folder, so you can stop after any phase and pick up later. A
-week-old prototype is already legacy code — so the first move is a safety net, and every phase after
-it is verifiable because of that net.
+Turn a working-but-untested vibe-coded prototype into a product you can ship and operate. There are
+two ways to use this skill. For a concrete request (a fix, a verdict, tests, a release plan), follow
+Working a Case and answer it in one reply. For a full clean-up inside a project, run the resumable
+journey of nine phases: the agent asks before every decision and records the outcome in `docs/`.
 
 ## Core Principle
 
 **A week-old untested prototype is already legacy code: flip tactical to strategic — safety net
-first, then readability, structure, and production hardening in order.** This skill sequences the
-phases, asks the decision questions, and records every choice in `docs/`. The constituent skills
-carry the method — invoke them rather than improvising their frameworks. Skipping ahead (refactoring
-before tests, scaling before sizing) is the exact failure mode this ordering exists to prevent.
+first, then readability, structure, and production hardening in order.** Skipping ahead (refactoring
+before tests, scaling before sizing) is the exact failure mode this ordering exists to prevent. In
+the full journey, the constituent skills carry the method, so invoke them for each phase.
+
+## Working a Case
+
+Answer what was asked, in the user's order. No tracker, intake questions or `docs/` files unless they want the full journey. Unless asked, don't mention this skill, its phases, or what you used or skipped. Open with the decision or the main finding. State once, briefly, what you could not run.
+
+1. **Trace first.** Walk the user's real examples through the code in order, carrying over any state that survives between calls. List every fault, including those nobody asked about. For each key figure, give what the code produced and what the rule requires.
+2. **Check what the user believes.** Passing tests and quiet users don't prove the code is right. Correct a wrong belief early, with the line or record that disproves it. An outside rule or contract outranks what the code, its tests or its docs say.
+3. **Stop the harm today.** Say what to do before the fix is live, without waiting for a developer. Hold the stopgap against every fault on your list and say what it leaves open. If people's data or money stays exposed, switch that part off until the checks pass, not just until the code is in.
+4. **Find everyone affected,** not only the person who complained. State plainly what each is owed or must be told, and which amounts depend on a decision still open. Say how to find the other past cases.
+5. **Make the smallest fix.** Give complete code to paste in. Name each change beyond the request and why it is needed. Keep any rewrite separate and later, and say if it is not worth doing.
+6. **Trace your own fix too.** Try normal, boundary, repeated and recovered cases, and data saved before the change. Look for other rules that now flip because a value changed, and for repeats that never stop. Fix a side effect if it is small. Otherwise describe it exactly and recommend what to do.
+7. **Make outside effects safe to repeat.** For anything that sends, charges or writes elsewhere: record the intent first, keep one key per intended action through every retry, reject a reused key with changed details, and let only one recovery run take an item. Anyone told to wait must hear the result, good or bad.
+8. **Write tests that isolate.** Replay the real failure first, covering every serious fault in it. Then test one fault at a time, with inputs that reach the faulty line. Give no more tests than the user asked for. Say which tests must fail on the old code and which must pass on both. Compare old and new code over a wide range of inputs. For access rules, include a wrong caller who is close to the rightful one. A test of the fix must not demand behavior you call a flaw. A characterization test may pin a known flaw, so that any change shows, but label it as a flaw.
+9. **Order the release.** Rehearse on a copy before the release window. Test any data conversion script, have it report duplicates and unmatched rows, and reconcile its counts. Then stop, back up, switch, and check known cases. A rollback keeps data written since the switch and brings the stopgap back.
+10. **Set stop rules.** Add up the hours people really have. For each check, say what happens if it fails, who decides and by when, early enough to act. Know who can switch the system off when the developer is away.
+
+Before sending, check:
+
+- **Length.** Decide what to leave out before writing. Plan for about 85% of any limit, tables and drafts included. Cut general advice first.
+- **Fallbacks.** No "go ahead anyway" may break something the user said must stay true, or rely on the very thing that failed its check.
+- **Figures.** Recalculate each amount and recount the tests you say will pass or fail. Never call untested code proven.
+- **Loose ends.** Every person, date, absence, rule and odd remark in the material is used or answered. Open decisions stay with their owner.
+- **Text to send.** It admits a known fault that affects the reader, claims only what is confirmed, and promises only what is agreed.
 
 ## Journey Map
 
@@ -38,6 +59,8 @@ before tests, scaling before sizing) is the exact failure mode this ordering exi
 | 9 | ddia-systems | Is the data layer correct and durable under concurrency? | Extends docs/ARCHITECTURE.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/IMPROVE-CODE-QUALITY-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/IMPROVE-CODE-QUALITY-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.

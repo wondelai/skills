@@ -1,10 +1,10 @@
 ---
 name: jobs-to-be-done
-description: 'Find out why customers really buy, switch or leave, and what they use instead of you. Use for "why do people churn", "why did they pick a competitor", "what need does this solve", or features nobody uses. For how to word interview questions, see mom-test.'
+description: 'Load before you explain why customers buy, switch or leave, work out what they use instead, or decide which need a product or feature serves, even with all the facts given. Use for "why do people churn" or "why did they pick a competitor". Wording interview questions: mom-test.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.7.0"
 ---
 
 # Jobs to Be Done Framework
@@ -17,8 +17,30 @@ Framework for discovering innovation based on a fundamental truth: customers don
 
 Key elements of the definition:
 - **Progress** (not goal, not solution) -- the customer wants to move from the current state to a better one
-- **Circumstances** -- context determines the job, not customer attributes (demographics are useless)
+- **Circumstances** -- context determines the job; demographics alone rarely explain it
 - **Hiring/Firing** -- the customer actively chooses a product for the "job"
+
+## Working a Case
+
+This is the order to think in, not the layout of the reply. Reply in the order the user asked, open with the verdict in one sentence, and use the user's own words. Keep the framework out of sight: no "hire", "forces", "push" or "pull", and no "When I..., I want to..." sentence, unless the user asked for one.
+
+1. **Treat the stated reason as a claim.** Forms, sales notes, surveys and opinions inside the company record what people say. Set each one beside what they did: what they use now, what they paid in full, what they stopped using. Where the two disagree, say so with the figures, and say which part of the stated reason still holds.
+2. **Rebuild the sequence.** Start at the event that made the old way unacceptable, not at the first contact with the seller. Mark each later moment that raised the stakes, created a favourite or showed a worry. Say what the seller could have done at each one, including the time before first contact. If a date is unknown, say so.
+3. **Split by circumstance before comparing.** An average across different kinds of customer mostly shows the mix. Compare within each kind and print both figures. To test a suspected cause, compare the rate among all customers it happened to with the rate among all the others, not only among those who left.
+4. **Count the real alternatives.** Account for every customer: rivals, their own workaround, leaving things as they are. Compare full costs from the customer's side, with time, disruption and running costs included. Say who the records leave out, such as people who looked and never bought.
+5. **Find the worry and the other people.** Ask who will use it, who can block it, who disagrees and what nearly stopped them. An odd remark in an interview often holds the answer. Use it in the diagnosis, then answer it in the plan or offer.
+6. **Grade each claim: shown, likely or unproven.** For a link, name the other explanation and work out how much miscounting would make it vanish. One interview illustrates and does not prove, so write "if this customer is typical". A lesson carried from one customer to the next is a guess: give the question that tests it.
+7. **Judge the proposed fix by itself.** Work out its cost across everyone who would get it, including those who would have bought or stayed anyway, the total it leads to, and what it leaves unsolved. Then say yes or no. That verdict must not depend on your own plan working: if your plan fails, the rejected fix has not become right.
+8. **Build the plan from the cause.** If a customer got through the same moment well, copy what helped them. Cover the cases already known and the new ones that will come. Fit the hours, dates and capacity given, with slack. Prefer one thing finished and tried under real conditions to two half done. Say what is cut first, what happens if something needed is late or someone refuses, and what else the change disturbs.
+9. **Set a test that can fail.** Use one number, as a rate and not a raw count, measured the same way throughout, against a similar group left as it was where that is possible. Count everyone assigned, even those never reached. Check that your own work does not change who gets counted, and that enough cases will occur to show a difference. Fix the pass mark, the reason for it, the result that means you were wrong, and the next step for each outcome.
+
+Before sending, check:
+
+- **Length.** Plan the whole reply at about 85% of the limit, tables and drafts included, and decide what to leave out before writing. Do the same for each piece with its own limit. Cut background first, never a caveat or a figure the verdict rests on.
+- **Figures.** Each one has a single period, group and unit, and the right base. Recheck the weekday of every date. Mark your own estimates as estimates and say what they rest on, budget amounts included.
+- **Loose ends.** Every person, date, limit and odd remark in the material is used or knowingly left out. Anything promised in one part also appears in the schedule, cost and test. No part grants a point another part disproved.
+- **Text for customers.** Open with the reader's situation and why it matters now. Use only the facts given: a feature is not proof of a benefit nobody confirmed. State conditions and extra costs plainly, leave out internal reasoning, and end with one easy next step. List what must be confirmed first outside the text.
+- **Text for colleagues.** Credit what is right, then state the decision without softening it. If it touches someone's mistake, tell the user to speak to that person privately first.
 
 ## Scoring
 
@@ -26,7 +48,7 @@ Key elements of the definition:
 
 ## Three Dimensions of Every Job
 
-Every job has three inseparable dimensions -- omitting any means failure:
+Look for all three in every case. Report only those the customer's words or actions show, and do not fill a gap with a guess:
 
 | Dimension | Question | Example (the afternoon milkshake, bought for a child) |
 |-----------|----------|---------------------|
@@ -43,7 +65,7 @@ Every job has three inseparable dimensions -- omitting any means failure:
 **Why it works:** Because jobs are stable while solutions churn, anchoring on the job protects a roadmap from chasing features that the next technology shift makes irrelevant.
 
 **Key insights:**
-- Format: "When [circumstances], I want to [progress], so I can [outcome]"
+- Format: "When [circumstances], I want to [progress], so I can [outcome]". This is a working note for you. In the reply, say the same thing in an ordinary sentence
 - Circumstances matter more than demographics -- the same person has different jobs in different situations
 - A well-written job statement never mentions your product or any specific solution
 - Jobs are stable over time; solutions change but the underlying job persists
@@ -57,7 +79,6 @@ Every job has three inseparable dimensions -- omitting any means failure:
 | Positioning & messaging | Use job statement language in copy | Lead with circumstance and progress, not product specs |
 
 **Copy patterns:**
-- "When you're [circumstance], you need [progress] -- that's exactly what [product] does"
 - Lead with the situation the customer recognizes, not the product category
 - Mirror the emotional and social dimensions alongside the functional one
 
@@ -83,9 +104,9 @@ See [references/innovation-process.md](references/innovation-process.md) when ru
 | Content marketing | Awaken push in passive seekers by naming the frustration | "5 signs your current tool is costing you hours every week" |
 
 **Copy patterns:**
-- Address anxiety directly: "No lock-in, cancel anytime, your data is always yours"
-- Name the push: "Tired of [frustration]? There's a better way"
-- Reduce habit friction: "Switch in 5 minutes -- we import everything automatically"
+- Answer the anxiety with a term the business really offers, such as a trial or a notice period, never with an invented promise
+- Name the push as a situation the customer would recognize, in their own words
+- Reduce habit friction by describing the first step and how small it is, if that is true
 
 See [references/competitive-strategy.md](references/competitive-strategy.md) when mapping competitors or writing positioning -- forces analysis, the non-obvious-competition tables, and the jobs-based positioning formula with worked examples.
 
@@ -98,7 +119,7 @@ See [references/competitive-strategy.md](references/competitive-strategy.md) whe
 **Key insights:**
 - Big Hire is driven by marketing, onboarding, and first impressions; Little Hire by product quality, UX, and ongoing value
 - Big Hire anxiety is purchase risk; Little Hire anxiety is effort and learning curves
-- Retention problems are almost always Little Hire failures -- purchased but never used
+- Retention problems are often Little Hire failures (bought, then not used), but not always. Check usage and what leavers use now before saying so
 
 **Product applications:**
 
@@ -109,8 +130,7 @@ See [references/competitive-strategy.md](references/competitive-strategy.md) whe
 | Customer success | Monitor Little Hire signals to predict churn | Declining usage frequency signals upcoming churn |
 
 **Copy patterns:**
-- Big Hire copy sells the promise: "Transform how you [job]"
-- Little Hire copy sells ease: "One click and you're done"
+- Big Hire copy names the change the customer is after; Little Hire copy shows how easy the next use is
 - Re-engagement copy addresses the failure: "We've made [specific friction] easier"
 
 See [references/case-studies.md](references/case-studies.md) when you need a worked precedent to reason from -- job statements, dimensions, and non-obvious competition for the milkshake, SNHU, American Girl, QuickBooks, and Airbnb.
@@ -132,12 +152,10 @@ See [references/case-studies.md](references/case-studies.md) when you need a wor
 | Context | Application | Example |
 |---------|-------------|---------|
 | Competitive analysis | Map all hires for the same job across categories | A PM tool competes with spreadsheets, sticky notes, email, and memory |
-| Positioning strategy | Position against the real alternative | Position against "doing it manually", not a named competitor |
+| Positioning strategy | Position against the real alternative | Position against what most customers would really do otherwise: a rival, a workaround or nothing |
 | Pricing strategy | Price against the job's value | If the job saves 10 hours/week, price against that time, not similar SaaS |
 
 **Copy patterns:**
-- "Stop using [workaround] for [job] -- there's a purpose-built solution"
-- "You wouldn't hire a [bad fit] to [job] -- so why are you using [current hack]?"
 - Position around the job outcome, not feature comparison charts
 
 ### 5. Customer Discovery Interviews
@@ -189,8 +207,6 @@ See the Job Discovery Interview Guide at the end of [references/innovation-proce
 | Organizational alignment | Structure teams around jobs | A "morning commute job" team owns content, packaging, and distribution |
 
 **Copy patterns:**
-- "Built for [the job], not for [the category]"
-- "Everything you need to [job] -- nothing you don't"
 - Emphasize outcome and progress, not features and specifications
 
 See [references/organizational-change.md](references/organizational-change.md) when adoption is the bottleneck rather than the analysis -- escaping the feature-factory trap, winning executive buy-in, and managing the change.
@@ -200,7 +216,7 @@ See [references/organizational-change.md](references/organizational-change.md) w
 | Mistake | Why It Fails | Fix |
 |---------|-------------|-----|
 | Defining jobs narrowly around your product | Misses the real competitive landscape | Define the job from the customer's perspective, never mentioning your product |
-| Ignoring emotional and social dimensions | Functional-only jobs miss why customers choose and stay | Always complete all three dimensions |
+| Ignoring emotional and social dimensions | Functional-only jobs miss why customers choose and stay | Look for evidence of all three, and ask where it is missing |
 | Confusing jobs with goals or tasks | Goals too abstract ("be healthy"), tasks too specific ("click button") | Jobs = progress in specific circumstances |
 | Only increasing Pull | Great products fail when switching costs and fear stay high | Map all four forces; design interventions for Anxiety and Habit |
 | Winning the Big Hire, ignoring the Little Hire | High acquisition, high churn -- purchased but never used | Track and optimize repeated usage separately from purchase |

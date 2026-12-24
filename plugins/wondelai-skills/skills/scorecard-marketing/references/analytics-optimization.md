@@ -106,6 +106,8 @@ Metrics, A/B testing elements, funnel analysis, and CRM integration for scorecar
 
 ### The Scorecard Funnel
 
+This funnel has the contact form first. If the form comes after the result, move Email Capture there and measure Landing → Start and Start → Complete instead.
+
 ```
 Traffic → Landing Page → Email Capture → Questions Completed → Results View → CTA Click → Sale
 ```

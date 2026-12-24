@@ -1,10 +1,10 @@
 ---
 name: design-sprint
-description: 'Plan and run a one-week sprint that turns a big, disputed product decision into a prototype tested with five customers. Use for "we keep debating", "test this before we build it", "should we build this", or an agenda for each day. For testing a live first version, see lean-startup.'
+description: 'Load before you plan or review a one-week sprint, settle a disputed product decision, prototype an idea or test it with five customers, even if the user gives all the facts. Use for "we keep debating" or "test this before we build it". Testing a live first version: lean-startup.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Design Sprint Framework
@@ -15,9 +15,32 @@ A five-day process for answering critical business questions through design, pro
 
 **Compress months of debate, design, and testing into one week — and test with real users before writing any production code.** The sprint replaces endless discussion with a fixed Monday-to-Friday spine, hard time-boxes, and a single Decider, so a high-stakes product question gets a real answer in five days instead of five months.
 
+## Working a Case
+
+Take the steps that fit the request, in this order. Keep the terms of this method out of the reply unless the user uses them, and add no section they didn't ask for.
+
+1. **Start from the decision.** Find who decides, by when, and what a wrong choice costs. Open with your recommendation, then correct each belief the material contradicts and show the evidence.
+2. **Choosing the problem.** Cost every candidate for the same period and on the same basis, with all its parts, even for the ones you reject. Show the sum behind each figure or drop the figure. Separate what the team can change from what it can't. If your choice rests on an assumed share, name the check to make before the week and the result that would change your mind.
+3. **Choosing the moment.** Pick one customer and one moment, and say why that pair matters most to the decision. Write the sprint questions so that one of them could prove the favorite idea wrong.
+4. **The Decider's hours.** Plan from the calendar, not from a general assurance, and say so if the two disagree. Put the choice of what to test inside hours they are present, with slack. Agree before the week how they will see the results and when they will make the final call. Get their yes before you confirm or turn away customers.
+5. **The room.** Choose people for the knowledge the sprint questions need, and give the reason for each. Keep the strongest objector in. Anyone absent gives their input before the session that needs it. Start the write-up before test day, with gaps for the results.
+6. **The customers.** Check each one against every screening rule and their free times, and give the reason for each person left out. Allow time to reset between sessions. Give the cost with and without a paid, screened standby, and say what you do if someone drops out.
+7. **The build day.** Add up the task hours again. Compare them with the hours each person really has, by skill, after breaks and absences. Add the work nobody listed: wording, joining screens, handover, checks. Fake whatever isn't itself the question, make each faked result believable for the person who will see it, and say what the fake leaves untested.
+8. **The script.** Begin with the last time it really happened. Give each sprint question a choice the customer makes in the mock-up, with what they have today as one option. Note the choice before asking why, offer it again at the end, and report both. After a no, ask what they would choose if that one obstacle were gone. Name a note-taker who isn't the interviewer.
+9. **Reading the results.** Decide question by question whose evidence counts. The same person can be a good witness on one question and a poor one on another. Say who you left out of a count and why. A yes means unaided, unconditional and with the full price in view. Show helped, conditional and unclear answers separately, and give the numbers before and after any hint. What people did outweighs what they said on leaving.
+10. **The next test.** To learn whether people will rely on something, watch several real uses and record what they actually did. Ask for a commitment after that use. Test separately whatever the mock-up faked. Set marks for yes, unclear and no before the test, and require a yes from each customer type that hesitated. Say what happens after a miss.
+11. **The limits.** Five people show where and why an idea fails, not a percentage or a saving. Name the live trial that would show it, its measure, today's figure for that measure, and the harm to watch for.
+
+Before sending, check:
+
+- **Length.** Plan the whole reply at about 85% of the user's limit, tables and drafts included. Plan any message with its own limit at 85% of that. Decide what to leave out before you write. Cut side remarks and repeats first, never a sum or a requested item.
+- **Schedule.** Nobody is in two places at once, works outside their known hours or starts before the piece they need is ready. Preparation and a trial run have their own time.
+- **Material.** Every person, date, absence, limit, mismatch and odd remark is used or answered.
+- **Messages.** Each works if read alone, credits what people got right and doesn't correct a colleague in public. It claims only what the data shows. It asks for a clear yes by a date and says what happens on a no: for a Decider, a named person whose choice they will stand by. Never threaten a fallback that is worse than the plan.
+
 ## Scoring
 
-**Goal: 10/10.** Score a sprint plan or execution by awarding 1 point for each item present and correct (10 total). Report the score and the missing items needed to reach 10/10.
+**Goal: 10/10.** Score a sprint plan or execution by awarding 1 point for each item present and correct (10 total).
 
 1. Decider in the room for every decision point (Monday target, Wednesday Supervote, Friday debrief), with an empowered delegate for any time they are away; one Sprint Master facilitating.
 2. Monday produces a target customer and moment (not a vague "test the product").
@@ -179,15 +202,15 @@ Capture observations in a grid, one column per customer:
 |------------|------------|------------|------------|------------|
 | notes | notes | notes | notes | notes |
 
-Mark each observation **✓** (positive, success), **✗** (negative, failure), or **~** (neutral/mixed). After all five interviews, count marks per row and look for patterns — did all 5 struggle with the same thing?
+Mark each observation **✓** (positive, success), **✗** (negative, failure), or **~** (neutral/mixed). Success after a hint, or a yes with a condition, is **~**, never **✓**. After all five interviews, count marks per row and look for patterns. The marks are for the whiteboard: in a written reply, say in words what each person did.
 
 ### End-of-Sprint Debrief
 
 Organize findings: **✓ what worked** (flows everyone understood, messaging that resonated), **✗ what failed** (confusing terminology, missing steps, wrong assumptions), **~ mixed** (some got it, some didn't). Then decide next steps:
 
-- **Core concept validated:** build it, or run the next sprint on details
-- **Major issues:** pivot, or sprint again on the problems
-- **Total failure:** back to the drawing board — you just saved months
+- **Core concept held up:** take the next step the evidence supports, usually a small live trial or a sprint on details. Commit to a full build only once what the prototype faked has been checked
+- **Major issues:** change the idea, or sprint again on the problems
+- **Total failure:** drop this solution and go back to the problem
 
 **Friday output:** interview recordings, pattern notes, a clear list of what works and what doesn't, decision on next steps.
 

@@ -1,10 +1,10 @@
 ---
 name: domain-driven-design
-description: 'Make code match how the business works. Use for ''the same word means different things to different teams'', one huge Customer or Order class, splitting a big system into parts, which rules must always hold, or naming code. Layers and framework independence: clean-architecture.'
+description: 'Load before you model a business in code, split a big system into parts, name classes or review rules that must always hold, even if the user gives all the facts. Use for "the same word means different things" or "one huge Customer class". Layers and frameworks: clean-architecture.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Domain-Driven Design Framework
@@ -15,9 +15,34 @@ Framework for tackling software complexity by modeling code around the business 
 
 **The model is the code; the code is the model.** Software should embody a deep, shared understanding of the business domain. When domain experts and developers speak the same language and that language is directly expressed in the codebase, complexity becomes manageable and the system evolves gracefully as the business changes.
 
+## Working a Case
+
+Think in this order. The reply follows the user's own questions, not these steps.
+
+1. **Collect the facts.** List every person, date, amount, clause and side remark. Use each one or drop it on purpose. When people quote competing figures, say for each what it really measures. Before you say a total or list leaves something out, add it up item by item. Never invent a surname, role or figure.
+2. **Rank the sources.** Signed or published terms beat habit, and habit beats what the code happens to do. Read each qualifying word in the terms: who is covered, from when to when, per what. Where two people disagree, say who the terms support. A flat claim by one person that a result depends on is unproven: say which record would confirm it and what changes if it is wrong.
+3. **Split the overloaded word.** For each team, write down what one item is, when it starts and ends, and who may change it. A "patient" is a bed to the ward, a payer to billing and a case to research. Give each a plain name and its count. If the material can't give a count, say just that, not that nobody records it. Test each link in both directions for none, one and many, using the exceptions people mention. If the user wants one definition or one central record, say what it would break for each team.
+4. **Sort the rules by timing.** For each rule, say whether it holds at every moment or may lag, until when, and who notices a breach. Show the two kinds in separate lists. A rule that always holds is checked and saved in one step, and the check counts everything that uses up the same limit, including amounts kept in another system. Every way in passes the same check: new records, later changes and entries made by hand. The only extra in that step is a short note of work still owed. The work itself, and any wait for an outside service, comes afterwards and must be safe to repeat. A later clean-up does not enforce such a rule. Before blaming a check for being slow, add up what each kind of change costs.
+5. **Follow one item through its whole life:** created, changed, stopped, corrected, closed. Parts that end at different times need their own dates and status. Keep the earlier version whenever something changes. Every block needs a named person and an action that lifts it. Look for steps that can run twice.
+6. **Draw borders where changes stop travelling together,** not around nouns. Back each grouping with how often its parts changed together and how often alone, if the material shows it. For each border, name every field the receiver needs, where the giver gets it, the event that triggers the handover, and who may change it afterwards. Check that this event really happens in every channel, including a new one. A settled fact is a fixed copy, corrected only by a new dated entry. For a cancellation, ask the business when it takes effect, how late each part may learn of it, and what may still happen in between.
+7. **Plan the switch from today's system.** First stop the harm and start recording the missing data for new cases, so the backlog stops growing. Correct live records the fault has already left wrong, checked against reality and not the screen. Then fill in old cases from source documents, hold back what can't be verified, and switch after a trial against known results. Delete nothing that may be needed as proof. Name any temporary manual rule needed until then. Work around every freeze or contract the user names, and say how.
+
+Before sending, check:
+
+- **Earlier cases.** If the fault is old, past records probably have it too. Raise this unasked, without claiming how large it is.
+- **Numbers.** Recompute each one, with one period, group and unit per ratio. When you split a gap into causes, label each item by kind (wrong amount, wrong period, misplaced, missing) and check that the items add up to the whole gap. Matching totals don't prove that every record matches.
+- **Plan.** Extra work you propose (links, data loads, new triggers) needs an estimate and comes out of the spare capacity. A fixed date needs a fallback, and a checkpoint early enough to still use it. If your plan bends a rule the user stated, say which one and let them decide.
+- **Fallback.** It must obey every rule you called strict. A manual version names who counts what, and when they refuse. It must fit the time and people left at the checkpoint in the worst case, its own testing included. If it doesn't, choose another one.
+- **Other people's ideas.** Restate a proposal exactly as it was made before you reject it. Test it, the user's own fix included, against every limit in the material and name the one it hits. State the refusal and the deciding reason plainly. Credit what is right in it, but only the part you will keep, so that praise can't be read as a yes.
+- **Text to forward.** It must work alone: the main decision itself and not only its details, the exact limits or figures, the reason, what waiting costs those who wait, and the next step. Give the reason for anything you ask the reader to send. Promise only what is agreed or marked as a proposal.
+- **Code.** Cover the whole path the old code handled, from creating the record to the job that uses the result. Put each guard in one function that every way in calls. Where the user's words leave a case open, code the stricter reading and ask. Let the job skip unverified records and list them with the reason. Trace the old code before you say what it loses. Call the check, and let it test one blocked case and a repeat run. Say whether you ran it.
+- **Line limit.** Imports, blank lines and the check count towards it, even in a block of its own. If the code runs over, cut convenience methods and comments, never a guard. Don't claim a line count.
+- **Length.** You can't count while writing. Plan for 85% of a word limit, tables and drafts included. Decide first what to leave out. Add at most three points nobody asked for, the ones that change a decision, in a sentence or two each.
+- **Words.** Don't name this method or use its terms (aggregate, bounded context, domain event) unless the user did. Say "saved together", "own records", "what gets handed over".
+
 ## Scoring
 
-**Goal: 10/10.** Score a domain model by awarding **1 point per satisfied row of the Quick Diagnostic** (7 rows) plus up to 3 points for depth: +1 if the Core Domain has a genuinely rich model (not just CRUD), +1 if invariants live inside aggregates rather than in services, +1 if the ubiquitous language is consistent across conversation, code, and tests. Bands: **9-10** = expert-readable names, explicit context boundaries with ACLs, small aggregates, behavior-rich entities, events for cross-aggregate flow, an identified Core Domain; **7-8** = the boundaries and Core Domain are sound, with two or three points missing, e.g. one oversized aggregate or one integration that leaks a foreign model; **4-6** = some domain language but leaky boundaries or anemic objects; **<=3** = technical naming, one model for everything, logic scattered in services. When the user asked for a score, a rating or an audit, report the score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score a domain model by awarding **1 point per satisfied row of the Quick Diagnostic** (7 rows) plus up to 3 points for depth: +1 if the Core Domain has a genuinely rich model (not just CRUD), +1 if invariants live inside aggregates rather than in services, +1 if the ubiquitous language is consistent across conversation, code, and tests. Bands: **9-10** = expert-readable names, explicit context boundaries with ACLs, small aggregates, behavior-rich entities, events for cross-aggregate flow, an identified Core Domain; **7-8** = the boundaries and Core Domain are sound, with two or three points missing, e.g. one oversized aggregate or one integration that leaks a foreign model; **4-6** = some domain language but leaky boundaries or anemic objects; **<=3** = technical naming, one model for everything, logic scattered in services. When the user asked for a score, a rating or an audit, report the score and the specific diagnostic rows failing, in plain words. For any other request, leave the score out and use the checks in "Working a Case".
 
 ## Framework
 
@@ -52,7 +77,6 @@ See: [references/ubiquitous-language.md](references/ubiquitous-language.md) when
 **Key insights:**
 - A bounded context is not a microservice -- it is a linguistic and model boundary that may contain multiple services
 - Context boundaries often align with team boundaries (Conway's Law)
-- The nine context mapping patterns describe political and technical relationships between teams
 - Anti-Corruption Layer is the most important defensive pattern -- never let a foreign model leak into your core domain
 - Shared Kernel couples two teams; keep it small and explicitly governed
 - Start by mapping what exists (Big Ball of Mud), then define target boundaries
@@ -77,8 +101,8 @@ See: [references/bounded-contexts.md](references/bounded-contexts.md) for the ni
 - Entity test: "Am I the same thing even if all my attributes change?" (a person changes name and address -- still the same person)
 - Value Object test: "Am I defined only by my attributes?" (any $10 bill is interchangeable with another)
 - Most things should be Value Objects, not Entities -- prefer immutability
-- Keep aggregates small (one root plus a minimal cluster); reference other aggregates by ID, not object reference
-- Immediate consistency only within an aggregate; design for eventual consistency between aggregates
+- Keep aggregates small, but never smaller than the rule they protect: everything that counts towards one hard limit is checked together; reference other aggregates by ID
+- Immediate consistency only within an aggregate; let the rest lag only as long as the business accepts, with someone who notices
 
 **Code applications:**
 
@@ -123,7 +147,6 @@ See: [references/domain-events.md](references/domain-events.md) for event naming
 **Key insights:**
 - The Repository interface belongs in the domain layer; its implementation belongs in infrastructure
 - Repository methods speak the ubiquitous language: `findPendingOrders()`, not `getByStatusCode(3)`
-- Collection-oriented repositories mimic `add`/`remove`; persistence-oriented ones use `save`
 - Factories are warranted for complex rules or multi-part assembly; a two-field Value Object just needs a constructor
 - The Specification pattern encapsulates query criteria as domain objects: `OverdueInvoiceSpecification`
 

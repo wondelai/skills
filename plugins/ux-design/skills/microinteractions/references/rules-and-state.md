@@ -119,7 +119,7 @@ Constraints are rules that prevent errors by limiting what users can do. Well-de
 | Punishing (bad) | Preventing (good) |
 |----------------|-------------------|
 | "Invalid date format" error after typing | Date picker control that only allows valid dates |
-| "That username is taken" after submitting form | Real-time availability check as user types |
+| "That username is taken" after submitting form | Availability check when the user leaves the field |
 | "File too large" error after waiting for upload | Show size limit upfront; disable upload for oversized files |
 | "Cannot select past dates" error message | Gray out and disable past dates in calendar |
 
@@ -127,7 +127,7 @@ Constraints are rules that prevent errors by limiting what users can do. Well-de
 
 | Method | When to Use | Example |
 |--------|-------------|---------|
-| **Disabled state** | Action not available yet | Submit button grayed until form is valid |
+| **Disabled state** | Action not available yet | "Download" grayed until the export is ready, with the reason beside it. Keep Submit on and explain what is missing |
 | **Counter** | Approaching a limit | "23/280 characters" or "3 of 5 files uploaded" |
 | **Visual boundary** | Range limits | Slider track shows min/max; cursor stops at edges |
 | **Inline hint** | Format requirements | "Must be 8+ characters with one number" below password field |
@@ -155,13 +155,13 @@ Error states are what happens when rules are violated or when the system fails. 
 
 | Error Type | Cause | Detection Timing | Display Strategy |
 |-----------|-------|-------------------|------------------|
-| **Format error** | Wrong input pattern (email, phone) | On blur or real-time | Inline message below field |
+| **Format error** | Wrong input pattern (email, phone) | On blur or on submit | Inline message below field |
 | **Missing required** | Required field left empty | On submit | Highlight field, inline message |
-| **Range error** | Value outside allowed range | Real-time or on blur | Inline message with valid range |
+| **Range error** | Value outside allowed range | On blur or on submit | Inline message with valid range; ask instead of refusing if the value could be true |
 | **Conflict error** | Input conflicts with existing data | On submit (requires server check) | Inline with suggestion |
 | **System error** | Server failure, network issue | On submit | Banner or modal with retry option |
 | **Permission error** | User lacks authorization | On trigger | Disable trigger or show explanation |
-| **Timeout error** | Operation took too long | After threshold | Message with retry; preserve input |
+| **Timeout error** | Operation took too long | After threshold | Say the outcome is unknown; retry with the same id; preserve input |
 
 ### Error Recovery Patterns
 
@@ -187,7 +187,7 @@ Edge cases are the boundary conditions where microinteractions often break. Desi
 | **Empty state** | What if there is no data? | Show helpful empty state with CTA |
 | **Zero value** | What if the count is zero? | "No notifications" not "Notifications (0)" |
 | **Maximum value** | What if the limit is reached? | Disable further input; show "Maximum reached" |
-| **Rapid repeated trigger** | What if user clicks 10 times fast? | Debounce; disable trigger during processing |
+| **Rapid repeated trigger** | What if user clicks 10 times fast? | Act on the first press, ignore repeats while it runs, and show that it is running |
 | **Interruption** | What if user navigates away mid-action? | Save progress or warn before leaving |
 | **Slow connection** | What if the request takes 30 seconds? | Show progress; allow cancel |
 | **No connection** | What if the user is offline? | Queue action; show "Will send when online" |
@@ -216,7 +216,7 @@ Deciding what NOT to allow is as important as deciding what to allow. Good rules
 
 | Action to Prevent | Why | How to Prevent |
 |-------------------|-----|----------------|
-| **Double submission** | Duplicates orders, messages, payments | Disable trigger on first click; debounce |
+| **Double submission** | Duplicates orders, messages, payments | Send on the first click, ignore repeats, and reuse one id for every retry so the server can drop copies |
 | **Deleting without confirmation** | Irreversible data loss | Confirmation dialog for destructive actions |
 | **Submitting invalid data** | Creates bad records, user confusion | Client-side validation before submission |
 | **Exceeding rate limits** | Overloads system, degrades experience | Throttle triggers; show "Try again in X seconds" |

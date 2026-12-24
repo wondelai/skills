@@ -140,7 +140,7 @@ Test in this order:
 
 | Principle | What It Means | Anti-Pattern |
 |-----------|---------------|-------------|
-| **Fast** | Complete in days, not weeks | 3-month A/B test for a single assumption |
+| **Fast** | Complete in days, not weeks, unless the test has to wait for the behavior itself | 3-month A/B test for a single assumption |
 | **Cheap** | Minimal resource investment | Building the full feature to "test" it |
 | **Specific** | Tests one assumption at a time | Test that conflates desirability with usability |
 | **Falsifiable** | Could produce a negative result | Test designed to only confirm what you hope |

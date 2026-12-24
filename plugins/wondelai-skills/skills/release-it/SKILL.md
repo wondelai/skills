@@ -1,10 +1,10 @@
 ---
 name: release-it
-description: 'Keep a live service running when something it depends on is slow or down. Use for ''one slow API took down our whole app'', outages, crashes under load, timeouts and retries, health checks, zero-downtime deploys and migrations, or alerts. Planning capacity for a new system: system-design.'
+description: 'Load before you set timeouts, retries, health checks or alerts, plan a deploy or migration without downtime, restart a crashed system, or prevent or review outages, even with all facts given. Use for "one slow API took down our app" or "it crashes under load". Sizing: system-design.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Release It! Framework
@@ -14,6 +14,27 @@ Framework for designing, deploying, and operating production-ready software. The
 ## Core Principle
 
 **Every system will eventually be pushed beyond its design limits.** The question is not whether failures happen, but whether your system degrades gracefully or collapses catastrophically. Production-ready software is not just correct — it is resilient, observable, and operates through partial failures without human intervention.
+
+## Working a Case
+
+For an outage, a recovery, a risky change or an alert review, work through the steps that apply, in this order. Keep the steps and their names out of the reply. A point gets one line there, or none.
+
+1. **Test the user's story against their own data.** Rebuild the timeline and redo the sums. Take start and end from what users experienced, not from the first report. Say near the top which beliefs are wrong and which figure shows it. Name the baseline of any loss figure. Where the data only shows two things together, write "probably" and name the check that would settle it.
+2. **Find what ran out first.** For each shared resource, multiply arrivals per second by seconds held. Seconds held means every attempt plus every pause, not one timeout. Take the rate from the counter that hits the limit, not from a similar one. Use the capacity that works today, minus what other clients hold, and add known growth from the day it starts.
+3. **Follow the spread.** Ask what else shares that resource, what the routing health check does during the fault, and whether retries keep the overload going after the trigger has gone.
+4. **Give every outside write three outcomes: done, refused, unknown.** Claim the work and save a unique key before the first side effect. Repeat only what the receiver can recognise as a repeat. Hold no lock or connection during the call. Code the awkward paths too: a zero amount, a crash between two steps, two requests at once, and undoing an earlier step when a later one fails.
+5. **Make each step of a change reversible.** List every reader, index, view, link, export and partner that depends on what changes. Write the back-out as fully as the step, check that it needs no long lock or full scan, and name the last moment it works. Code kept for the way back must not break the new path. Give each long job its own window with room for a failed run, and make the dates follow the step order. Count old and new instances together during the rollout.
+6. **Bring load back in steps.** Stop the inflow, remove broken instances, clear the backlog, then admit. Check that each step finishes inside the client's timeout on the capacity working now, and again with one more instance lost. Capacity figures may be old or measured under other conditions, so keep a margin and let observed values decide each go or no-go, even when the sum passes. Start small and enlarge the steps only as the evidence builds. Hold every step, including the later ones, for longer than the last collapse took to show.
+7. **Give each gate a go, a stop and a next move.** Cover a failed first step, a failed middle step (with new targets for the rest) and a failed retry. Stay inside what has been approved. Anything beyond it goes back to the person who decides. Confirm success with a real user action, not a status page.
+8. **Alert on the result users need.** Set the level between the worst normal value and the values during the fault, then replay the incident to show when it fires. Cover quiet hours with a synthetic transaction that checks the final result, and alert if that check stops reporting. When you remove a noisy alert, say what catches its serious form, such as too few healthy instances left. Say who is called if the first person misses it. Treat a missed alert as a fault of the alerting, not of the person.
+9. **Prove the fix with the same kind of fault.** Slow, silent, refusing and failing dependencies are different tests. After smaller trials, and with approval, drive test load at full expected peak through the whole fleet in a quiet period, with the real shared limits, because one instance cannot prove that a shared limit holds. Set pass marks for user results and for records that must match afterwards.
+
+Before sending, check:
+
+- **Length:** plan the whole reply at about 85% of the limit, tables and drafts included. Do the same for each message with its own limit, greeting and sign-off included. Decide what to leave out before you write. People acting during an outage need few checks, with one number each.
+- **Loose ends:** every person, date, limit, approval and odd remark in the material is used or answered.
+- **Consistency:** dates, totals and thresholds agree everywhere, and no recommendation ignores your own caveat.
+- **Text to be sent:** it claims no more than the facts show, promises no time or action nobody has agreed, matches your advice, and is signed only with a name the user gave.
 
 ## Scoring
 
@@ -56,10 +77,10 @@ See [references/anti-patterns.md](references/anti-patterns.md) when triaging an 
 **Key insights:**
 - Circuit Breaker: three states (closed, open, half-open) — trips after threshold failures, periodically tests recovery
 - Timeouts: every outbound call needs connect AND read timeouts, propagated up the call chain
-- Retry with exponential backoff + jitter prevents thundering herd on recovery
+- Retry with exponential backoff + jitter prevents thundering herd on recovery. Retry only when a repeat is harmless, and count all attempts and pauses in the caller's total wait
 - Fail Fast: reject requests you know will fail instead of wasting resources; Handshaking lets the server decline work before it's sent
 - Steady State: systems accumulate cruft (logs, sessions, temp files) — design automatic cleanup
-- Let It Crash: a clean restart often beats limping along in an unknown state
+- Let It Crash: a clean restart of one instance often beats limping along in an unknown state. Restarting a whole overloaded fleet fails again unless the inflow is limited first
 
 **Code applications:**
 
@@ -68,7 +89,7 @@ See [references/anti-patterns.md](references/anti-patterns.md) when triaging an 
 | Service calls | Circuit Breaker | Open when at least 50% of 20 or more calls in 60s fail; half-open after 30s |
 | Resource isolation | Bulkhead | Dedicated connection pools for critical vs. non-critical |
 | Network calls | Timeout with propagation | Connect 1s, read 5s; propagate deadline downstream |
-| Retries | Backoff + jitter + budget | Base 100ms, max 3 retries, 20% fleet retry budget |
+| Retries of repeatable calls | Backoff + jitter + budget | Base 100ms, max 3 retries within the caller's deadline, 20% fleet retry budget |
 | Data cleanup | Steady State | Purge sessions >24h; rotate logs at 500MB |
 
 See [references/stability-patterns.md](references/stability-patterns.md) when implementing a breaker or tuning thresholds — state-machine diagram, parameter ranges, what-counts-as-failure tables, and how to combine patterns.
@@ -90,7 +111,7 @@ See [references/stability-patterns.md](references/stability-patterns.md) when im
 | Context | Pattern | Example |
 |---------|---------|---------|
 | Load testing | Ramp to peak, then 2x, observe degradation | Increase RPS until latency exceeds SLO |
-| Connection pools | Size from measured concurrency | Set pool to P99 active connections + 20% headroom |
+| Connection pools | Size from measured concurrency | Set pool to P99 active connections + 20% headroom; keep the fleet total under the database limit |
 | Soak testing | 80% capacity for 24-72 hours | Catch memory/connection/file-handle leaks |
 | Capacity model | Document bottleneck per service | "Service X is memory-bound at 2000 RPS; 4GB per instance" |
 
@@ -116,7 +137,7 @@ See [references/capacity-planning.md](references/capacity-planning.md) when plan
 | Deploys | Blue-green with health check gate | Deploy to green; smoke test; swap router |
 | Progressive rollout | Canary with automated rollback | 5% traffic to canary; auto-rollback if error rate >1% |
 | Feature launch | Flags with emergency off switch | Ship behind flag; enable for 10%; monitor; ramp |
-| Schema changes | Expand-contract migration | Add column; write both; backfill; drop old |
+| Schema changes | Expand-contract migration | Add column; write both; backfill; verify; switch reads; drop old once the way back is no longer needed |
 
 See [references/deployment-strategies.md](references/deployment-strategies.md) when planning a release or a schema change — blue-green/canary/rolling mechanics, expand-contract migration steps, and infrastructure-as-code.
 
@@ -131,7 +152,7 @@ See [references/deployment-strategies.md](references/deployment-strategies.md) w
 - Three pillars: structured logs (what happened), metrics (how much), distributed traces (where and how long)
 - RED method for services: Rate, Errors, Duration; USE method for resources: Utilization, Saturation, Errors
 - Define SLIs (measure user experience) → SLOs (targets) → SLAs (contracts), in that order
-- Alert on symptoms users feel (error rate, latency), not causes (CPU); dashboards should answer "is the system healthy?" within 5 seconds
+- Alert on symptoms users feel (error rate, latency), not causes (CPU), but keep an alert for spare capacity nearly gone; dashboards should answer "is the system healthy?" within 5 seconds
 
 **Code applications:**
 
@@ -158,7 +179,6 @@ See [references/observability.md](references/observability.md) when instrumentin
 - Start small in non-production (kill one process, add latency to one call), then escalate gradually with approvals
 - Minimize blast radius: canary populations, feature flags, emergency stop; production experiments require explicit authorization and instant rollback
 - Automate recurring experiments; GameDay exercises test both the system and the team
-- Build a culture where finding weaknesses is celebrated, not punished
 
 **Code applications:**
 

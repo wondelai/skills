@@ -23,7 +23,7 @@ DISCOVERY WORK (same team)          DELIVERY WORK (same team)
   → Invalidated design ──→ (discard or re-hypothesize)
 ```
 
-**Key rule:** Only validated designs become delivery stories. Invalidated designs are discarded, pivoted, or re-tested. The team does not commit to full delivery of something it has not tested.
+**Key rule:** Large designs become delivery stories only once validated. Invalidated designs are discarded, pivoted, or re-tested. Fixed deadlines, repairs and small reversible bets can go ahead without a test, as long as the bets are labelled as such.
 
 ### Discovery Track Activities
 

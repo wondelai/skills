@@ -120,7 +120,7 @@ An invariant is a rule that must always be true. Example: "An order's total must
 |--------------------------|---------|
 | A single entity | That entity is its own aggregate |
 | An entity and its closely related objects | They form one aggregate |
-| Two independently identifiable things | They are separate aggregates; enforce the rule via eventual consistency or a domain event |
+| Two independently identifiable things | If the rule may lag, separate aggregates with eventual consistency or a domain event; if it must hold at every moment, one aggregate owns the shared limit (see `RoomCalendar` below) |
 
 #### Rule 2: Small Aggregates
 

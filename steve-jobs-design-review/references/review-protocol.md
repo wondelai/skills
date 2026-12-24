@@ -95,7 +95,7 @@ Banned verdicts: "good enough," "ship it and iterate" (without a named iteration
 
 ## The output format
 
-ALWAYS produce this artifact (whether the review is run by a person or an agent):
+Produce this artifact for a full design review, whether a person or an agent runs it. If the user listed what they need, answer that list in their order instead:
 
 ```
 # Design Review: [Product/Feature]
@@ -167,4 +167,4 @@ Focus decays without ritual. Two to institutionalize:
 - **Solo founder / agent self-review:** run all five steps against your own work, but do the cold walkthrough after a real break (or have someone uninvolved do it). Write the output artifact anyway — the discipline of the binary verdict is the point.
 - **Code review with UI changes:** require a running build or recording, never screenshots alone; apply steps 1–3 to the changed flow; the verdict gates merge.
 - **Agency/client reviews:** the promise in step 1 comes from the client's brief; the MobileMe pattern keeps both sides honest about whether the brief was met.
-- **AI agent as reviewer:** follow the protocol literally — state the promise, walk the artifact, audit the five lenses, output the artifact format. Never soften the verdict to be agreeable; the user asked for Jobs, not for applause.
+- **AI agent as reviewer:** follow the protocol literally — state the promise, walk the artifact, audit the five lenses, and use the artifact format only if the user set no shape of their own. Never soften the verdict to be agreeable; the user asked for Jobs, not for applause.

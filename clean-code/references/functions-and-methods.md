@@ -203,7 +203,7 @@ A side effect is when a function promises to do one thing but also does other hi
 
 ## Extract Till You Drop
 
-If you can extract a named function from a block of code, you should. The extracted function's name adds documentation value, even if the function is only called from one place.
+If you can extract a named function whose interface is simpler than its body, you should, even if it is only called from one place. A straight run of steps that fits on one screen stays one function.
 
 ### When to Extract
 

@@ -27,7 +27,7 @@ A referral program transforms informal word-of-mouth into a predictable, measura
 
 ### Two-Sided Incentive Structure
 
-The most effective referral programs reward both the referrer and the referred. This removes the "am I being pushy?" hesitation from the referrer and gives the referred person a reason to act.
+Where the margin on a new customer covers it, reward both the referrer and the referred. This removes the "am I being pushy?" hesitation from the referrer and gives the referred person a reason to act.
 
 | Incentive Model | Referrer Gets | Referred Gets | Best For |
 |----------------|---------------|---------------|----------|

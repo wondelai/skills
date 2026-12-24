@@ -69,7 +69,7 @@ Answer these three questions:
 
 ## CRM Setup Basics
 
-A Customer Relationship Management (CRM) system is the central nervous system of your lead capture and nurture process. Every lead should go into your CRM from day one.
+A Customer Relationship Management (CRM) system is the central nervous system of your lead capture and nurture process. Every lead should go into one shared list from day one, and into a CRM when volume and budget justify it.
 
 ### CRM Selection by Business Type
 

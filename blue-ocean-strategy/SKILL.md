@@ -1,10 +1,10 @@
 ---
 name: blue-ocean-strategy
-description: 'Find new market space instead of fighting rivals on price: decide what to cut, add and charge, and win people who buy from nobody today. Use for "our market is too crowded", "everyone offers the same thing", "stuck in a price war". To position an existing product, use obviously-awesome.'
+description: 'Load before you escape a price war, find untapped buyers, cut or add parts of an offer, or judge a new-market plan, even when the user supplies all the facts. Use for "our market is too crowded" or "everyone offers the same thing". To position an existing product: obviously-awesome.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Blue Ocean Strategy Framework
@@ -14,6 +14,28 @@ Strategic framework for creating uncontested market space that makes the competi
 ## Core Principle
 
 **Don't compete in bloody red oceans. Create blue oceans of uncontested market space.** Most companies fight for share in existing industries; winners create new market space where competition is irrelevant by delivering a leap in value for both buyers and themselves. Competition-based strategy is zero-sum — value innovation creates new demand and breaks the value-cost trade-off.
+
+## Working a Case
+
+Think in this order, then write only what the user asked for, in their order and their words. Leave out this method, its terms and any score unless the user brings them up.
+
+1. **Plan the length.** Plan the whole reply, tables and drafts included, at about 85% of the user's limit. A part with its own limit gets its own 85%. Decide now what to leave out.
+2. **Rebuild today's figures.** Count every cost, including unbilled work and the full cost of winning a customer. If the user's margin or belief is wrong, say so early and show the sum or the evidence.
+3. **Find out why people stay away.** Rank their reasons by count. What they already pay for elsewhere says more than what they say about price. A small sample is a clue, not proof.
+4. **Look for the nearest non-customers.** Separate those who buy little, those who looked and refused, and those nobody in the industry has considered. For each group, name what stops them and what they do instead. Check that what they see first does not say "this is for someone else".
+5. **Choose and cut.** Reject an idea first because nothing buyers say, do or use instead shows the problem it solves, and only then because of its cost. Tie everything you drop, reduce, improve or add to a stated reason. Before dropping something, check who uses it, what they bring in and what they were promised, and say what happens to current customers.
+6. **Price from the buyer's total spend.** Subtract what they must pay others to use the offer. The most people say they would pay is a ceiling: leave room below it, unless the user set another rule. Do not go above the evidence on a guess.
+7. **Work out the result** at full sales, at break-even and one sale below. Put every cost you add yourself into every result you quote. Compare options on the same people and hours. Name the costs that are missing and how far they move break-even, and what changes if customers join gradually.
+8. **Release money in steps.** Paid orders open each step, not survey answers. Before a payment that cannot be recovered, require enough orders to break even, or state the loss the user accepts. Track the lowest cash point by date, not only the profit.
+9. **Set the stop figure in advance.** Set it above break-even and read it while most of the money is unspent. Count repeat purchases if the offer depends on them. Give each group or format its own capacity, break-even and stop figure. Say what to do when the result lands between stop and go: compare the loss from stopping with the loss from going on.
+
+Before sending, check:
+
+- Every person, date, limit, contract term and odd remark in the material is dealt with or left out on purpose. The plan fits each limit at full numbers, with your own staff and spares counted.
+- The offer gives the buyer no new chore or wait that you have not named. Consents, licences, insurance and liability that the old offer did not need are on the list.
+- Text the user will send or publish claims only what is known. "Most of those we asked" does not become "most of the market". It promises nothing that is untested, depends on someone's consent or contradicts the price terms.
+- Whoever disagrees with the user hears first where they are right, then the one figure that decides it, and when their view would win.
+- Your conditions, dates and thresholds agree with each other, and the advice follows the caveats you give.
 
 ## Scoring
 
@@ -64,7 +86,7 @@ See [references/value-innovation.md](references/value-innovation.md) when testin
 
 **How to use:**
 1. List the industry's competing factors (wine: price, prestige, aging quality, vineyard legacy, complexity, range, marketing)
-2. Plot your curve and competitors' — expect near-identical curves in a red ocean
+2. Plot your curve and competitors', and expect near-identical curves in a red ocean. Put "?" where you do not know a rival's score, never a guess. Add a new factor when there is evidence that buyers would value it: what they say, what they do, what they use instead, or where their whole experience goes wrong. They need not have asked for it
 3. Ask: which factors do buyers not actually care about? What could be eliminated, reduced, raised, or created? Where does the buyer experience hurt?
 
 **Example — Yellow Tail wine:**
@@ -169,4 +191,4 @@ Based on Blue Ocean Strategy by W. Chan Kim and Renée Mauborgne:
 
 ## About the Authors
 
-**W. Chan Kim** and **Renée Mauborgne** are professors of strategy at INSEAD and co-directors of the INSEAD Blue Ocean Strategy Institute. *Blue Ocean Strategy* has sold over 4 million copies in 46 languages, making it one of the best-selling business books of all time.
+**W. Chan Kim** and **Renée Mauborgne** are professors of strategy at INSEAD and co-directors of the INSEAD Blue Ocean Strategy Institute.

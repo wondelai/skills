@@ -1,10 +1,10 @@
 ---
 name: hillclimb
-description: 'Score a document, page, screen, deck, or email 0-10 and improve it round by round until it is good enough for its stakes. Use whenever you create one, or when asked "is this good enough?", "polish this", "get it to 8/10". For one live signup or checkout flow, use conversion-optimization.'
+description: 'Load before you score a document, page, screen, deck or email, polish one to a quality bar, or decide if it is good enough to send or publish. Use for "is this good enough?", "make this excellent" or "get it to 8/10". Live signup or checkout flow: conversion-optimization.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Hillclimb
@@ -21,7 +21,31 @@ Run it on every request to create one of these: make the first version at full e
 - **Stakes set the budget.** A scratch note gets one read-through. A launch page gets every lens, an independent judge and a restart when it plateaus. Critical effort on a working draft wastes as much as working effort on a critical page.
 - **A fresh reader has the last word.** Rows catch defects. They cannot see what is missing, so a bare page that breaks no rule scores 10. At T2 and T3 an independent judge's overall read caps the score and names what the best version would still add.
 
-Five words carry the method:
+## Working a Case
+
+Most requests come with a draft, some source material and a list of things to send back. Work in this order, and keep the loop itself out of the reply. Most steps are thinking: only what changes a decision, a figure or the finished text gets words.
+
+1. **List what must be answered:** every numbered ask, limit, date, person, objection and odd remark in the material. Each one changes the answer or gets a line in it.
+2. **Judge the draft by what its real reader must do with it**, not by its finish. Treat any earlier mark as a claim: ask who gave it, for what, and what happened when the draft was used. Set every version's mark beside the result it was meant to improve. Where the reader has published rules, minimums or limits, apply those before any average.
+3. **Rebuild the facts before the wording.** Prefer the person closest to the work over an approved draft: an approval covers only the facts its approver saw. For each sum, state the period, the group and the base. Where two groups move at different speeds, give a figure for each and for the total. Look up holidays and closures inside every date range, and name the country you assumed.
+4. **Ask what each supplied figure covers.** For every price, limit, rate or written promise the result rests on, check whether the material says if it includes tax, all the labour and the whole scope. Where it does not say, do not assume: list it as an open question with who can answer, starting with the one that could overturn the result.
+5. **Find the breaking point:** how much can go wrong before the plan fails. Give that number in the reply, and in the artifact too when its reader has to weigh the risk. Test the milder, likelier form of the main risk as well as the total loss. Work out each scenario you add from its own start date, through any buffer, to the end of the period, and drop one whose sum you cannot show. Name the assumption behind an estimate, and never call it a best or worst case unless it is one.
+6. **Name each untrue belief one by one**, the user's own included: the claim, the true figure, the source. Say what causes the problem, and drop a remedy that the evidence shows is not working. Do not predict what someone else will decide beyond the rules they have stated.
+7. **Set the bar by the cost of a mistake.** Where an error could do someone serious harm, tell the user it needs 9 and no known error in a fact or an instruction, whatever the tier's target. If waiting also does harm, name the smaller step that can be taken now.
+8. **Write the artifact to stand alone.** The first line carries the decision or the action, and the best reason for it comes next. A bad fact the reader would find anyway is stated early and by name, and a risk is introduced before it is tested. Show the exact details the reader needs to catch a mistake themselves. Send them to one contact whose details you can print. Give people the normal route does not serve a definite next step, not a vague offer of help. If it promises a date, state the planned finish and the reserve behind it as two facts, and promise only the later one. Use the reader's words, not your working units.
+9. **Keep unagreed promises out of the finished text.** Write it so that it is true today. Put a new condition, cost or commitment in the list of decisions, with your recommendation, the person who must agree and the exact line to add if they do. Use a bracket only for a fact nobody has supplied, and avoid one in words to be spoken.
+10. **Answer a hard question in three parts:** the plain fact, the figure, and what the owner will do about it. Admitting a risk is only half an answer. If the plan is the owner's to choose, propose one outside the script and ask them to confirm it.
+11. **Mark your own version, then act on the mark.** One number per mark, with its reason in the same line. Fix now whatever the supplied facts can fix; do not hand over a part you rate at the bare minimum with advice to improve it. Then say whether to stop, which missing fact would lift it, and who has it.
+12. **Plan for "no" and for "it did not work".** Say what goes out if an approval or a fact is late: one fallback, in a line or two, built only from parts known to work. For a test, set the pass mark beforehand, on what people do and well above today's result. Run the task that decides first, because every earlier task teaches people what to look for. Cover each kind of use the material mentions, and check that the test still fits the fallback.
+
+Before sending, check the reply:
+
+- **Length:** plan it at about 85% of the user's limit, and give each ask its share before writing: the finished text first, the explanation from what is left. Tables, notes, drafts and alternative wordings all count, and the last two are what usually push a reply over. One line per finding. You cannot count reliably, so before sending take out the least useful paragraph. Limits on a single part get the same margin.
+- **No trace of the run:** no stakes line, tier, rounds, lens, judge, "independent reader" score or list of late edits. The user cannot check them, and they weaken a text that gets forwarded. The mark is your own and is called that. If asked how you checked, say so truthfully.
+- **Agreement:** no advice contradicts a caveat, a mark or a bar stated elsewhere in the reply, and every figure matches across the sums, the artifact and any covering note. Redo any figure the user did not ask for, or cut it.
+- **Ready to use:** the user's list is the structure, and anything to be pasted, said or forwarded works as it stands. A note that closes a decision ends on the decision, not on open questions.
+
+## Terms
 
 | Word | Meaning |
 |---|---|
@@ -41,9 +65,9 @@ Five words carry the method:
 - At T2 and T3 the score that counts is the lower of that row score and the independent judge's *read*, an overall 0-10 for the job (see [Judging](#judging)).
 - The target is met when the score is at or above the tier's target, no lens sits more than 2 below it (rows marked *owner needed* aside), and no blocker is open.
 
-Bands: **9-10** = a fresh reader can name little to change, rare and required at no tier; **8** = ready for a critical delivery, the open rows are taste; **7** = does its job, the open rows are finish; **5-6** = works in places, one lens is failing or the structure has a gap; **≤4** = not yet a draft of the right thing, so rebuild it from the frame instead of patching it.
+Bands: **9-10** = a fresh reader can name little to change, rare, and required only where a mistake could do someone serious harm; **8** = ready for a critical delivery, the open rows are taste; **7** = does its job, the open rows are finish; **5-6** = works in places, one lens is failing or the structure has a gap; **≤4** = not yet a draft of the right thing, so rebuild it from the frame instead of patching it.
 
-The [Quick Diagnostic](#quick-diagnostic) audits the run, not the artifact. A run that fails any of its rows reports its score as **provisional** and names the row.
+The [Quick Diagnostic](#quick-diagnostic) audits the run, not the artifact. In a run report, the score of a run that fails any of its rows is marked **provisional**, and the row is named.
 
 ## Stakes
 
@@ -63,11 +87,11 @@ Rate four signals from 0 to 2, each relative to the owner (a freelancer's propos
 | **T2 Important** | 4-5 | 8 | Purpose + 2-3 | 4 | Independent, before stopping | One structural move |
 | **T3 Critical** | 6-8 | 8 | Purpose + every relevant lens, up to 7 | 7 | Independent: confirms before stopping, ranks a restart | Restart from 2-3 structural variants |
 
-- **T2 and T3 share a target.** T3 buys breadth and certainty (every relevant lens, more rounds, a restart), not a higher number: a fresh judge rarely gives a 9, and no tier waits for one.
+- **T2 and T3 share a target.** T3 buys breadth and certainty (every relevant lens, more rounds, a restart), not a higher number: a fresh judge rarely gives a 9, and no tier waits for one. The exception is an artifact whose mistakes could do someone serious harm: its bar is 9 with every fact and instruction right.
 - **Consequence gates the top.** Consequence 2 guarantees T2 or higher, and T3 requires it: a sum of 6 or more with consequence below 2 is T2.
 - **The user's words win.** "Quick draft" caps the run at T1; "this is for the board" means T3; an explicit target or round count replaces the tier's. A direct request to hillclimb something means T1 or higher.
 - **Author-only stays at the bottom.** An artifact only its author will use is T0 unless consequence is 2 or they ask for more. Rate what rides on the artifact being good, not on its subject: notes about a tax deadline are still notes.
-- **T0:** make it, read it once against its source, fix what is plainly wrong, and report in one line: the stakes line plus what was fixed, or that nothing needed fixing. The frame can stay in your head, and steps 3 to 8 do not apply.
+- **T0:** make it, read it once against its source, fix what is plainly wrong, and say in one line what was fixed, or that nothing needed fixing. The frame can stay in your head, and steps 3 to 8 do not apply.
 
 See [references/stakes-and-effort.md](references/stakes-and-effort.md) when a signal is hard to rate, the user gave a deadline, or you need the tier's verification depth for a medium — twenty scored examples, what "operate it" means per tier for documents, decks, UIs, emails and data, and how to re-tier mid-run.
 
@@ -80,7 +104,7 @@ Write four lines before touching anything:
 - **Artifact:** the file, URL or screen, and its medium.
 - **Job:** the one thing it must make its reader do, know or decide.
 - **Reader:** who they are, on what device, with how much time and context.
-- **Settled:** what no lens may change: facts, claims, decisions, voice, brand, design system, length limits.
+- **Settled:** what no lens may change: confirmed facts, decisions, voice, brand, design system, length limits. A claim the material contradicts is not settled: correct it and say so.
 
 On a request to create something, write the frame and set the stakes, then make the first version before any scorecard exists: one version, at full effort, as you would with no loop to follow, using the skills that fit as methods. A version built to pass rows comes out thinner than one built for its reader, and no round gets that back. Then continue at step 3. One artifact per run; of several, climb the one with the highest stakes first.
 
@@ -88,13 +112,13 @@ On a request to create something, write the frame and set the stakes, then make 
 
 ### 2. Set the stakes
 
-Rate the four signals, find the tier, and announce it in one line, then continue without waiting:
+Rate the four signals and find the tier. When the user asked for a run on a file or a page, announce it in one line and continue without waiting. When they asked for a finished reply, keep it to yourself:
 
 `Stakes: T2 Important (reach 2, consequence 1, permanence 1, lifespan 1 = 5). Target 8, up to 4 rounds. Tell me if it matters more or less.`
 
 Ask one question first only when a missing fact could move the result by two tiers or more, such as not knowing whether a page is an internal mock or the launch page.
 
-**Done when** the stakes line is in the conversation.
+**Done when** the tier is fixed, and announced if the user asked for a run.
 
 ### 3. Build and freeze the scorecard
 
@@ -145,7 +169,7 @@ Each round:
 Three rules hold in every round:
 
 - **Rows are passed with what is true.** A missing fact, number, quote, testimonial or logo stays missing: the row stays failed, becomes a question for the owner, and takes no further rounds.
-- **Settled stays settled.** No lens outranks the owner's claims, decisions, voice or design system.
+- **Settled stays settled.** No lens outranks the owner's confirmed facts, decisions, voice or design system.
 - **Add only what earns its place.** Every lens asks for more, so a scored loop bloats. The opposite failure is as real: a page stripped until no row fails shows its reader nothing. Add what a failing row or a judge's gap calls for, then re-check P5 on the whole artifact.
 
 **Done when** the round is logged and the artifact equals the last kept snapshot.
@@ -175,6 +199,8 @@ Stopping below target is legitimate. Stopping silently is not: the report says h
 
 ### 8. Report
 
+When the user said what they want back, deliver that and nothing from this step: open points go in their list, in plain words, with what was not tested. If the artifact is still below the bar, say so and why. The formats below are for a user who asked for a run or a score history.
+
 At T1, two lines: the score before and after with the stop reason, then what is still open, questions for the owner included. At T2 and T3, use this format:
 
 ```markdown
@@ -195,7 +221,7 @@ At T1, two lines: the score before and after with the stop reason, then what is 
 - [row]: [the evidence it would need]
 ```
 
-**Done when** every open row appears under "Still open" with what it needs.
+**Done when** the user can see every open point and what it needs.
 
 ## Judging
 
@@ -208,7 +234,7 @@ A builder scores their own work high because they read their intent into it, and
 - **From the second pass on, the read compares.** A fresh judge gets the current version and the last judged one, unlabelled and in random order, scores each and says which serves the reader better; its score for the current version is the read. Another judge takes the rows. If the current version is not preferred, restore the other: the rounds in between went sideways.
 - **T3** also uses that ranking pass to choose among the variants of a restart.
 - **A read is a band, not a measurement.** Two fresh judges differ by about a point on the same artifact, so never spend passes chasing a one-point gap.
-- **Cold read** (no way to start another agent): reopen the artifact from its file or render, never from memory; at T2 and T3 write your read first; take the rows in order with the evidence before the verdict; report `Judge: self, cold read`.
+- **Cold read** (no way to start another agent): reopen the artifact from its file or render, never from memory; at T2 and T3 write your read first; take the rows in order with the evidence before the verdict; in a run report, write `Judge: self, cold read`.
 
 See [references/loop-and-judging.md](references/loop-and-judging.md) when briefing a judge, undoing a move, or planning a structural move or restart — ready-to-send briefs for the full pass and the ranking pass, snapshot methods per medium, the keep-or-revert table, and a worked four-round run.
 
@@ -217,16 +243,10 @@ See [references/loop-and-judging.md](references/loop-and-judging.md) when briefi
 | Mistake | Why It Fails | Fix |
 |---|---|---|
 | The same effort for every output | Working drafts eat the budget; critical pages ship after one pass | Rate the four signals first and let the tier set target, lenses and rounds |
-| Scoring before the scorecard is frozen | Rows drift toward what already passes | Write out every row, then score |
 | Passing a row on impression | "Feels clear" inflates every round | Cite a quote, a location, a screenshot or a number, or fail the row |
-| Telling the judge what changed or what score to expect | It checks your story instead of reading the artifact | Send the artifact, the scorecard, the reader and the job, and nothing else |
-| Ten edits in one round | The score moves and nobody knows which edit helped | One root cause per move; a structural move travels alone |
-| Keeping a move that did not score higher | Unproven changes pile up and drift from the snapshot | Restore the snapshot and list the move as tried |
 | Inventing proof to pass a row | A made-up testimonial or statistic costs more than a failed row | Leave the row failed and ask the owner |
-| Every round adds something | Each lens wants more content; the artifact bloats and Purpose row P5 fails | Add only what a failing row or a judge's gap calls for, then re-check P5 |
 | Writing the first version to the scorecard | A version built to pass rows comes out thinner than one built for its reader, and patching does not get that back | Make it first at full effort, then build the scorecard |
 | Stripping the artifact until no row fails | Rows reward the absence of defects, so a bare page scores 10 and loses to one that shows the product | Take the judge's read and build what the best version would show |
-| Rewording sentences on a plateau | The structure is wrong and wording cannot reach it | Make a structural move or restart, as the tier allows |
 | Judging a UI from its source code | Layout, contrast and interaction cannot be read from markup | Render it and operate it |
 
 ## Quick Diagnostic
@@ -235,7 +255,7 @@ Audit the run before reporting. Any "No" makes the score provisional until the a
 
 | Question | If No | Action |
 |---|---|---|
-| Were the four signals rated and the tier announced before any scoring? | Effort was arbitrary | Rate, announce, and adjust the remaining budget |
+| Were the four signals rated before any scoring? | Effort was arbitrary | Rate, and adjust the remaining budget |
 | Are the job, the reader and the settled ground written down? | The lenses judged against nothing | Write the frame, then re-check Purpose rows P1-P3 |
 | Was the scorecard written out and frozen before the baseline? | Scores from different rounds cannot be compared | Freeze it now and re-score the baseline |
 | Does it hold the Purpose lens plus the tier's number of lenses? | The loop optimised a rubric, or covered too little | Add the missing lenses and re-score the baseline |
@@ -243,8 +263,8 @@ Audit the run before reporting. Any "No" makes the score provisional until the a
 | Was a snapshot taken at the baseline and after each kept round? | A regression cannot be undone | Snapshot now; treat earlier rounds as one move |
 | Was each round one traceable move, re-scored on targeted and touched rows? | Gains and losses cannot be attributed | Split the next round into single moves |
 | Was every move that did not raise the score reverted? | The artifact drifted without evidence | Restore the last kept snapshot |
-| Is the final score the lower of the row score and an independent judge's read (T2-T3), or a declared cold read (T1)? | The builder graded their own work | Run the judge pass and report both numbers |
-| Does the report name the stop reason and list every open row with what it needs? | The gap to target is hidden | Complete "Still open" |
+| Is the final score the lower of the row score and an independent judge's read (T2-T3), or a declared cold read (T1)? | The builder graded their own work | Run the judge pass; give both numbers only in a run report |
+| Does the user learn every open point and what it needs? | The gap to target is hidden | Add it to their list, or to "Still open" in a run report |
 
 ## About the Source
 

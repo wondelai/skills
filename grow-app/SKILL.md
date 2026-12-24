@@ -1,19 +1,41 @@
 ---
 name: grow-app
-description: 'Get app users to come back, step by step: fix activation, build habits and track retention. Use for ''users sign up then disappear'', low day-7 or day-30 retention, flat daily use, or people not returning after onboarding. App feels clumsy or confusing to use: improve-app.'
+description: 'Load before you work out why app users do not return, judge if a change hurt retention, fix their first days or build habits, even with all the facts given. Use for "users sign up then disappear", "low day-30 retention" or "daily use is flat". App feels clumsy or confusing: improve-app.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Grow an App
 
-Your app has users who sign up and then quietly disappear — cohorts decay, daily actives are flat, the activation funnel leaks where it always has, and nothing looks obviously broken. This journey seals the bucket: it turns first-time users into activated, then habitual, then would-miss-it users across eight interactive phases. The agent asks before every decision and records the outcome in `docs/`, so the work resumes across sessions instead of restarting. Growth here is an engineering and design problem, not a bigger ad budget.
+Your app has users who sign up and then quietly disappear — cohorts decay, daily actives are flat, the activation funnel leaks where it always has, and nothing looks obviously broken. This skill works in two ways. A user who brings a concrete situation and wants answers gets them directly, as described in Working a Case. A user who wants to be guided over several sessions gets the journey: eight interactive phases, with each decision recorded in `docs/`.
 
 ## Core Principle
 
-**Fix the leaky bucket before pouring in acquisition: habit, activation, and retention come before any growth spend.** This skill sequences the eight phases, asks every decision question, and records each choice in `docs/`. The constituent skills carry the method — invoke them rather than improvising their frameworks.
+**Fix the leaky bucket before pouring in acquisition: habit, activation, and retention come before any growth spend.** In the journey, the constituent skills carry the method, so invoke them rather than improvising their frameworks.
+
+## Working a Case
+
+Use this whenever the user describes a situation and asks for a verdict, a plan, a number or a text. Skip the intake, phases, tracker and `docs/` files. Answer what was asked, in the user's order. Unless asked, leave this skill, its phases and its vocabulary out of the reply. Work in this order:
+
+1. **Settle the counts.** For every figure, note the period, the group and the base. Count as active only what the person did. Count a cohort only when its full window has passed, above and below the line. Recompute every rate somebody quotes from the raw counts. If it fits a different base than the one they name, say which.
+2. **Split before you average.** Compare by source, segment and whether people reached the key step. Set apart those who could never take that step, and say what they get instead. Recompute the starting rate for the rest, and use that same group in the diagnosis, the forecast and the later report. Show the total beside it.
+3. **Locate the leak.** Give the loss at each step as a count and as a rate, because the biggest count is often not the weakest step. Set arrivals against leavers for the same period. With a steady loss rate, extra users level off at extra arrivals per period divided by that rate.
+4. **Test the favourite explanation.** Compare people with and without it inside the same group. Those who chose a feature may have been keener from the start. Changes released together can't be told apart. If you find no effect, say how large an effect could still be hidden. Trust what people do over what they say, and call a single anecdote an anecdote.
+5. **Pick the change that closes the leak,** built from what exists and is allowed. Check it against every agreement, absence, season and dependency in the material, including the weeks before launch. An opt-out usually lasts, so add up opt-outs over the whole period against the people still reachable. Don't spend a message on someone who has already done what it asks.
+6. **Show the forecast as a chain:** starting number, extra people who reach the step, difference it makes, result. Mark each link as data or judgement, and derive any rule of thumb from the user's own table in one line. Show what the user's target would require and what fixing the whole leak would give. If keen users inflate the effect, cut it and defend the lower figure. If the result hangs on one uncertain group, add a figure without it.
+7. **Fund only what the evidence carries.** Account for the whole budget, and name the condition that releases what you hold back. Try unproven spending on a small random group beside one that gets nothing, with the pass mark set in advance. Say what income the payback sum leaves out.
+8. **Set checks that can still change the result.** Give each a date, a number and a consequence. Ask first whether the change was delivered and used, then whether behaviour moved. Put the alarm close to the planned path, not close to today's level. Keep one definition before and after. If the release records the step differently, say the two aren't comparable or measure both the old way. Work out the first day a full window can exist for enough people, and judge a target only after several normal cycles.
+9. **Write texts ready to send,** in the sender's voice. Fit them to what the reader was told before. If a number was wrong, say in plain words what was miscounted. Write "goes with", not "causes", until it has been tested. Mark plans nobody has approved as proposals. Grant what is right in the reader's idea, then make the request outright.
+
+Before sending, check:
+
+- **Length.** Plan the reply at about 85% of the limit, tables and drafts included. Do the same for each text with its own limit, where greeting and sign-off count too. Decide before writing what to leave out: repeated points, second explanations and side advice go first, never a sum or a correction.
+- **Corrections.** Each wrong belief in the material is corrected plainly with its figure, the most important one at the top.
+- **Loose ends.** Every person, date, quote and odd remark is used or left out on purpose. The one assumption that could overturn the answer is named, with who can check it and by when.
+- **Consistency.** Totals add up, the same thing has the same figure everywhere, and no recommendation ignores a caveat you made. "Impossible" is only for what the sum rules out.
+- **The bad case.** The reply says what happens if the number doesn't move or the answer is no.
 
 ## Journey Map
 
@@ -32,6 +54,8 @@ Phases 1-2 seal the loop and the funnel; 3-5 steer with evidence; 6 is the instr
 
 ## Operating Rules
 
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
+
 1. **Resume first.** Before anything else, read `docs/GROW-APP-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/GROW-APP-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
 3. **Phase entry.** Announce: what the phase does, the decision it forces, the artifact it produces, rough effort. Offer proceed / skip / defer — phases marked GATE may be deferred, never skipped. Mark the phase `in-progress` on proceed. Done when the user chose.
@@ -43,7 +67,7 @@ Phases 1-2 seal the loop and the funnel; 3-5 steer with evidence; 6 is the instr
 
 ## Intake
 
-Run only on first start (no tracker). Ask:
+Run only when the user starts the guided journey and no tracker exists. Ask:
 
 1. What does the app do, and what core action does a retained user repeat? (defines the Hook loop and the OMTM)
 2. What are the current retention numbers — day-1/7/30 or week-4 cohorts? (the baseline from which Phase 6 sets the Rule 8 acquisition bar)
@@ -212,9 +236,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 
 | Mistake | Fix |
 |---|---|
-| Buying growth before fixing retention | Pass the Stickiness gate (a flattening cohort curve) before any acquisition spend; keep acquisition phases locked per Rule 8. |
 | Relying on external triggers forever | Migrate to an internal trigger via hooked-ux; treat notifications as scaffolding, not the load-bearing wall. |
-| Optimizing the wrong Ability-Chain link | Rate all six factors in improve-retention and fix the scarcest resource, not the most obvious one. |
 | Jumping from outcome straight to solution | Build the Opportunity Solution Tree in continuous-discovery first; the obvious feature is often the worst of five. |
 | Measuring outputs, not outcomes | Instrument every release; in lean-ux and inspired-product, success is a change in user behavior, not stories shipped. |
 | Gamifying with points for everything | Reserve rewards for meaningful milestones and run the drive-motivation AMP audit; "if-then" rewards crowd out your power users. |

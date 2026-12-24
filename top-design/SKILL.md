@@ -1,10 +1,10 @@
 ---
 name: top-design
-description: 'Design and build award-level websites: bold type, scroll animation, page transitions, WebGL. Use for "make it look like an Awwwards site", an agency portfolio, an immersive landing page, or a site that feels generic and needs a wow factor. For everyday product UI, use refactoring-ui.'
+description: 'Load before you design, fix or review a showpiece website or portfolio, add or speed up scroll animation or 3D, or judge if a striking site works, even with all the facts given. Use for "make it look like an Awwwards site" or "it needs a wow factor". Everyday product UI: refactoring-ui.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.1"
+  version: "1.8.0"
 ---
 
 # Top-Design: Award-Winning Digital Experiences
@@ -15,7 +15,31 @@ Create websites and applications at the level of world-class digital agencies. T
 
 **Every pixel is intentional -- nothing default, nothing accidental.** The agencies you are emulating -- Locomotive, Studio Freight, AREA 17, Active Theory, Hello Monday -- share a common DNA: typography IS the design, motion creates emotion, white space is a weapon, and performance is non-negotiable (60fps or nothing).
 
-**The foundation:** The gap between 8/10 and 10/10 is not skill -- it is intention. An 8/10 has good typography and smooth animations; a 10/10 has typography that makes you gasp and animations that tell stories. Every decision must answer: "Does this serve the experience, or is it just filling space?"
+**The foundation:** Every decision must answer: "Does this serve the visitor and the one idea of the site, or is it just filling space?"
+
+## Working a Case
+
+Most requests come with a history: figures, deadlines, people, a site that already exists. Work in this order. The steps and checks are for finding the answer, not a list of things to print.
+
+1. **Set the length first.** If the user gives a limit, plan the whole reply at 85% of it, tables, lists and drafts included. Do the same for any message inside it that has its own limit. Then turn the plan into lines, because lines can be counted while writing: a sentence or bullet is about 15 words, a table row about 12. A 600-word limit means 510 words, or about 34 lines. Share them out between the parts asked for, and stop when a part has used its share.
+2. **Ration the extras.** Under a word limit, add at most four single lines nobody asked for, and only ones that change what the user does next: a test with its pass mark, what to cut if time runs short, a question that could overturn the plan. Put each inside the part it belongs to. Decide what to leave out before writing.
+3. **List the material.** Note every figure, date, name, wish and odd remark, and use each one or drop it on purpose. Where two figures or rules disagree, say which one counts and why: the later agreement, or the value measured on the visitor's own device. A designed value is not a measurement, and one device's timing does not stand for another's.
+4. **Test the user's explanation against their own data** before building on it. If it fails, say so early, with the figure. Say "probably" where the data only shows two things together. When you turn down a wish, give every hard reason the material holds, in one sentence.
+5. **Rank problems by what fixing them would bring.** An early step often loses the most people only because everyone passes through it. Compare each step's rate with a better group or an earlier version, then work out what repairing that step alone would add. Name the worst step on that basis and give the runner-up one sentence. Carry the gain through to the last step, to show which later step still holds it back. The better group may be losing people too, so matching it is a first target.
+6. **Walk the page as the least patient visitor:** ordinary phone, slow connection, first visit. Say plainly where the page depends on something that device cannot do, such as hover on a touch screen. Add every wait on that path (load, intro, transitions) into one figure and give it before and after. The main action (book, buy, sign up) must be reachable from the first screen. If it was buried, say that you moved it and why.
+7. **Protect the one thing people will remember.** Remove what stands in its way before adding anything. Keep the page quieter before it, so its effect is not spent early. Put the most human detail in the material on the page at that moment, not only in your explanation. Decide what people get if they scroll past it, if it fails to load or if they have motion off.
+8. **Fit headlines per screen.** Work out the limit by width and by height, and give the true maximum rounded down to a whole pixel. Before accepting a small size on phones, try shorter words and another line break there. Read the words aloud: they must sound natural in every language of the site and mean what the idea says.
+9. **Keep the budget whole.** An optional extra that breaks an agreed limit still breaks it: leave it out and say what takes its place. Do not cut what already fits, and do not guess the size of one file from an average. Add up every combination again, row by row, and keep room for markup, styles and text nobody listed. Say what happens to the loading order if a visitor starts an optional download early.
+10. **Plan the build so it can slip.** Essentials first, real devices early, more than a single closing day for testing and fixes, text and translation checks before the last days, then a cut order. If motion-off or keyboard support has to wait, name the stopgap.
+11. **When you write code,** use one simple mechanism per problem, so that one person can check it. Give everything that starts a matching stop. Do heavy setup at first load, never during a transition. Decode media before showing it. Load only light files ahead of a click, never large media, and cancel what is no longer needed. Give every load a time limit and a failure path, including no WebGL. After a page swap, update the title, move focus to the new content, honour section links and `prefers-reduced-motion`. Then trace first load, two fast clicks and Back in mid-transition by hand.
+
+Before sending, check:
+- Times worked out from file sizes cover the download only. End a timeline on one figure, call it an estimate, name the test that will confirm it, and promise clients an aim, not a result. If the slowest ordinary case misses the target, say so.
+- Tables, prose and drafts give the same figure for the same thing, in the "before" column too.
+- A test covers the hardest ordinary case (first visit, nothing loaded ahead) and has a pass mark that warns before the limit is reached. If it fails or the number does not move, the next step is to find out why, then change the design.
+- A message to a client or colleague names what they lose as well as what they gain, including any change to a detail they defended. It credits their idea, gives them a real part in what comes next, and claims nothing that is unconfirmed. If the loss is large, advise a talk first and word the message to match: it either asks for that talk or follows it.
+- Facts the user has not supplied (prices, image rights, sign-off, device support) are asked for, not assumed.
+- The reply is still inside the line count from step 1. If in doubt, cut extras, repeated points and praise, never a figure or a decision that was asked for.
 
 ## Scoring
 
@@ -73,11 +97,6 @@ Create websites and applications at the level of world-class digital agencies. T
 | 4-6 | Basic hover states, some custom elements |
 | 7-8 | Magnetic buttons, branded selection colors, custom cursor (if user-approved) |
 | 9-10 | Every micro-detail considered -- focus states, loading, empty states, scroll indicators |
-
-### Quick Score Formula
-```
-Total = (Typography x 0.25) + (Composition x 0.25) + (Motion x 0.20) + (Color x 0.15) + (Details x 0.15)
-```
 
 ## The Seven Pillars of 10/10 Design
 
@@ -203,7 +222,7 @@ See [references/technical-stack.md](references/technical-stack.md) when choosing
 **Key insights:**
 - Custom cursor reflects brand personality, with variants on interactive elements (subject to the opt-in rule above)
 - Branded `::selection` color that works on all backgrounds
-- Every link and card has a considered hover state -- scale, overlay, or meaningful transform
+- Every link and card has a considered hover state -- scale, overlay, or meaningful transform; whatever hover reveals must also be there for touch and keyboard
 - Focus states are visible AND beautiful -- on-brand indicators that keyboard users can clearly see
 - Loading, empty, 404, and error states are designed, helpful moments
 - Micro-typography is correct -- smart quotes, en/em dashes, no orphans on headlines, `text-wrap: balance` on key text
@@ -216,7 +235,7 @@ See [references/animation-patterns.md](references/animation-patterns.md) for cop
 
 Work in this order -- the sequence is the discipline:
 
-1. **Concept before code.** Define four things first:
+1. **Concept before code.** Define four things first, for yourself. Give the user the resulting idea in plain words, not this list:
 ```
 BRAND ESSENCE: What single word captures the soul?
 VISUAL TENSION: What opposing forces create interest?
@@ -246,7 +265,7 @@ Each fix points to the pillar that defines the rule -- do not re-derive values h
 | Center-aligning everything | Safe but boring -- no tension or energy | Asymmetry, grid offsets, bleeding elements (Pillar 2) |
 | Equal spacing everywhere | Monotony -- the eye has nowhere to rest | Vary density: dense sections, then breathing room (Pillar 2) |
 | Pure #000000 / #ffffff | Lifeless and harsh | Warm variants (Pillar 4) |
-| Default browser scroll | Mechanical, treats all content equally | Smooth-scroll library (Pillar 5) |
+| Default browser scroll on a showpiece page | Mechanical, treats all content equally | Smooth-scroll library, unless visitors use old or slow devices (Pillar 5) |
 | Purple-to-blue gradient hero | The "AI gradient" -- generic trend-following | Signature color approach specific to the project (Pillar 4) |
 | Cream background, serif headline with one italic word, orange or terracotta accent, 01/02/03 labels, monospace labels, pill buttons -- chosen by default | The current AI house style; as recognizable as the gradient | Use one of these only when the brand essence calls for it; otherwise derive palette and type from the subject (Pillars 1, 4) |
 | No signature moment | Competent but forgettable | Design the screenshot-worthy moment FIRST (Process step 2) |
@@ -269,7 +288,7 @@ Score 1 point per row answered "yes", then map the count to the Scoring Rubric b
 | Is there asymmetric tension in the composition? | Layout feels safe | Pillar 2 -- offset, bleed, vary density |
 | Do the colors feel invented for THIS project? | Generic palette | Pillar 4 -- monochromatic tension, signature, or contextual |
 | Is the page load choreographed? | Elements pop in at once | Pillar 3 -- staggered reveal sequence |
-| Does scroll feel custom and weighted? | Default browser scroll | Pillar 5 -- smooth-scroll library |
+| Does scroll feel designed, and stay smooth on a slow device? | Default browser scroll, or a library that stutters | Pillar 5 -- smooth-scroll library on showpiece pages, native scroll for old devices |
 | Are micro-details considered (selection, focus, cursor)? | Default browser behaviors remain | Pillar 7 -- branded selection, designed focus (cursors opt-in) |
 | Is CLS near zero and LCP under 2.5s? | Performance undermines quality | Pillar 6 -- subset fonts, WebP/AVIF, transform/opacity only |
 | Does every animation answer "why does this move?" | Decorative motion | Pillar 3 -- cut motion with no narrative or guidance |

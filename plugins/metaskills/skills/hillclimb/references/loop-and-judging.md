@@ -189,7 +189,7 @@ When no second agent can be started, the builder has to read as a stranger:
 3. **Take the rows in order,** every one, in writing.
 4. **Evidence before verdict.** A pass with nothing to quote is a fail.
 5. **Argue the other side** for the three rows you most expect to pass. If "fail" is easy to argue, fail them.
-6. **Report it** as `Judge: self, cold read`.
+6. **In a run report, state it** as `Judge: self, cold read`.
 ## Keeping a long run on track
 
 For a run of more than three rounds, keep the frame, the frozen scorecard, the round log and the tried list in a working file, and re-read it at the start of each round: a scorecard reconstructed from memory is no longer frozen.

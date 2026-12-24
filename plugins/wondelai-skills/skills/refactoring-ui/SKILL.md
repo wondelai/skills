@@ -1,10 +1,10 @@
 ---
 name: refactoring-ui
-description: 'Fix web UIs that look off, amateur or cluttered: visual hierarchy, spacing, color, shadows. Use for "make this look better", "my UI looks off", Tailwind styling, building a color palette or spacing scale, dark mode, or tidying a dashboard. If people get lost or stuck, use ux-heuristics.'
+description: 'Load before you restyle, build or review a web screen, fix its layout, spacing, contrast or clutter, choose or repair its colors, or add dark mode, even with all the facts given. Use for "make this look better", "my UI looks off" or "tidy this dashboard". People get lost: ux-heuristics.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.7.0"
 ---
 
 # Refactoring UI Design System
@@ -16,6 +16,27 @@ A practical, opinionated approach to UI design. Apply these principles when gene
 **Design in grayscale first. Add color last.** This forces proper hierarchy through spacing, contrast, and typography before relying on color as a crutch.
 
 **The foundation:** Great UI isn't about talent — it's about systems. Constrained scales for spacing, type, color, and shadows produce consistently professional results. Start with too much white space and remove; leave details (icons, shadows, micro-interactions) until layout and hierarchy work.
+
+## Working a Case
+
+Work through this order on any real request. Keep the steps, this framework and its terms out of the reply.
+
+1. **Check what you were told.** Redo the user's sums, counts, sample data and contrast figures before designing on them. Read quoted rules and approvals word by word. If one covers less than someone claims, tell the user so directly, not only inside a draft. If a source got one thing wrong, say the rest of it needs a recheck.
+2. **List the fixed points.** Every limit, date, person, frozen part and odd remark must change the design or get a sentence. Note who looks at the screen, on what device, in what light and from how far.
+3. **Find what competes.** Count how many elements are bold, filled, boxed or colored before you add emphasis. Quiet the rest first, through size, weight, position and softer text that still passes contrast. On a poor screen, leave text color alone.
+4. **Make the layout match the order.** Name what is seen first, second and third, then read your own layout top to bottom. Nothing minor may sit between first and second, and third must not be buried or larger than second.
+5. **Give each color one job.** The action color does not also mark a status. Every state, the calm ones included, needs a word, symbol or shape besides its hue. That cue can come from markup, an icon or CSS generated content.
+6. **Measure every pairing.** Check text on each surface it can land on, including links and small text inside colored panels. Check fills and state colors against what surrounds them: the most urgent state should stand out most, the calm one should still be recognizable. Show those figures too. Leave some margin above the minimum, give two decimals near a limit, and never round up to a pass.
+7. **Build it to hold.** Derive counts, labels, totals and sort order from one set of data, and handle the boundary cases (cutoff times, month ends, zero, one). Give restyled controls hover and focus states. Decide what long text does and how people reach the full version. Put overrides after the rules they override.
+8. **Make handed-over parts stand alone.** Include the formula or limit used, the exceptions, and every change your table contains. In a bulk cleanup, give each old value one new value or a written rule for choosing, name the properties and areas to leave alone, and capture the screens before the first edit.
+9. **Plan for no.** Give the next best option that still meets the rules, with its cost, in case someone refuses or time runs out. Say what gets dropped first.
+10. **Test the costliest complaint.** The check goes to the problem that did most harm, on the worst screen in use, with a clear pass mark and a way to set the situation up if it doesn't occur by itself. Try it before release while a fix is still possible.
+
+Before sending:
+- **Length:** plan the whole reply at about 85% of the user's limit, tables and drafts included, and each draft at 85% of its own limit. Choose what to leave out before writing. Cut background first, never a requested part or a correction.
+- **Opening:** start with the answer or the correction, not a caveat. Say once, in one line, what you have not run or seen rendered.
+- **Drafts to send:** name the item in each sentence instead of "it". Mention every change the reader must accept, keep what a rule requires apart from what you chose, and end with one clear request.
+- **Own faults:** check that no ring, border, hover state or label brings back a problem you just diagnosed, and that no advice ignores your own caveat.
 
 ## Scoring
 
@@ -119,7 +140,7 @@ See [references/advanced-patterns.md](references/advanced-patterns.md) when desi
 | Context | Color Strategy | Example |
 |---------|---------------|---------|
 | **Primary palette** | 9 shades (50-900) of brand color | Blue-600 buttons (white text passes 4.5:1), Blue-100 backgrounds |
-| **Semantic colors** | Success/warning/error with shade ranges | Green-500 success, Red-500 errors |
+| **Semantic colors** | Success/warning/error with shade ranges, always with a word or icon | Green-700 text on Green-50, Red-700 text on Red-50 |
 | **Text colors** | Three levels: dark, medium, light | `text-gray-900`, `text-gray-600`, `text-gray-500` |
 
 **CSS patterns:**
@@ -230,7 +251,7 @@ Audit any UI design:
 |----------|-------|--------|
 | Does hierarchy read when squinting (blur test)? | Elements competing | Increase primary/secondary contrast |
 | Does it work in grayscale? | Color is a crutch | Strengthen size/weight/spacing hierarchy |
-| Is there enough white space? | Probably not — most designs are too dense | Increase spacing, especially between groups |
+| Is there enough white space? | Groups run together | Increase spacing between groups; on dense work screens, tighten inside groups instead |
 | Are labels de-emphasized vs. values? | Labels competing with data | Smaller, lighter, or uppercase-small labels |
 | Does spacing follow a consistent scale? | Arbitrary spacing = visual noise | Use 4/8/16/24/32/48/64 only |
 | Is text width constrained? | Long lines fatigue readers | Apply `max-w-prose` (~65ch) |

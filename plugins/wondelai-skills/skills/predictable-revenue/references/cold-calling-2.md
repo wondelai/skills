@@ -73,7 +73,7 @@ The subject line determines whether your email gets opened. Keep it simple and c
 | Trying to connect | 40-50% | Honest, low pressure |
 | [Mutual connection] suggested I reach out | 55-65% | Social proof, warm feel |
 
-Treat open rates as rough: Apple Mail Privacy Protection records opens for unread mail. Pick subject lines on reply rate.
+Treat open rates as rough: Apple Mail Privacy Protection records opens for unread mail. Pick subject lines on meetings held, or on interested replies while meetings are too few to compare.
 
 ### Subject Lines to Avoid
 
@@ -102,7 +102,7 @@ Send the referral email template above. This is your primary outreach.
 
 > Hi [First Name],
 >
-> I wanted to follow up on my note from earlier this week. I'm trying to connect with the person at [Company] who handles [specific area].
+> I wanted to follow up on my note from earlier this week. [One new fact, such as a result for a similar company.] I'm trying to connect with the person at [Company] who handles [specific area].
 >
 > Would you be the right person, or could you point me in the right direction?
 >

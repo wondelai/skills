@@ -207,7 +207,7 @@ Before finalizing your bonus stack, run through this checklist:
 - [ ] Does the total bonus value exceed the price of the offer?
 - [ ] Is the value-to-price ratio one you can defend line by line? (About 10x is the aim, counting the outcome; never inflate a value to reach it)
 - [ ] Is each bonus named distinctively?
-- [ ] Are there 3-7 bonuses (not too few, not overwhelming)?
+- [ ] Is there one bonus per open objection, and no extra that nobody asked for (seven at most)?
 - [ ] Do the bonuses cover different objection categories (time, skill, support, proof)?
 - [ ] Is there at least one partner bonus if possible?
 - [ ] Would you personally find these bonuses valuable if you were the customer?

@@ -140,7 +140,7 @@ The protocol:
    ```
 
 2. File the ticket with the failing scenario attached — the probe is a ready-made reproduction.
-3. Fix it later as a deliberate behavior change: flip the assertion and the code in the same commit, so the diff documents exactly which behavior moved and why.
+3. Fix it as a deliberate, separate behavior change, before the feature if it is doing harm now and later if it is not: flip the assertion and the code in the same commit, so the diff documents exactly which behavior moved and why.
 
 ## Worked Example: Covering a Function Before Refactoring
 

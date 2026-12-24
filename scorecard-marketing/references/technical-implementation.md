@@ -409,7 +409,7 @@ If building is too complex:
 ### Webhook Integration
 
 ```javascript
-// On quiz completion
+// When the visitor leaves contact details
 async function handleQuizComplete(data) {
   const { answers, contact } = data;
   const scores = scoreAnswers(answers, questions); // Never trust scores from the browser
@@ -511,8 +511,8 @@ function loadProgress() {
 ### Abandonment Recovery
 
 ```javascript
-// Scheduled server job, for example hourly. The lead form comes before question 1,
-// so an abandoned lead is one that started but never completed.
+// Scheduled server job, for example hourly. Use it only when the contact form comes before
+// question 1: then an abandoned lead is one that started but never completed.
 async function remindAbandonedLeads() {
   const leads = await db.leads.find({
     startedBefore: new Date(Date.now() - 4 * 60 * 60 * 1000),
@@ -569,8 +569,8 @@ app.post('/api/submit-quiz', rateLimiter, handleSubmit);
 function validateSubmission(data, questions) {
   const errors = [];
 
-  // Required fields
-  if (!data.email || !isValidEmail(data.email)) {
+  // Contact details are optional: check the address only when one was given
+  if (data.email && !isValidEmail(data.email)) {
     errors.push('Valid email required');
   }
 

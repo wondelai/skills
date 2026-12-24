@@ -29,8 +29,8 @@ A form submission microinteraction covers the moment from when the user taps "Su
 3. If validation passes, disable submit button and show loading state
 4. Send data to server
 5. On server success (200), show success feedback and redirect or reset form
-6. On server error (4xx/5xx), show error message and preserve all input
-7. On network timeout (>15 seconds), show retry option with preserved input
+6. On refusal (4xx), say what was refused and preserve all input
+7. On a 5xx or network timeout (>15 seconds), treat the outcome as unknown: preserve input and retry with the same request id
 
 **Feedback:**
 
@@ -41,7 +41,7 @@ A form submission microinteraction covers the moment from when the user taps "Su
 | **Validation error** | Red border on invalid fields, scroll to first error | "Please enter a valid email" inline | Until corrected |
 | **Submitting** | Button shows spinner, text changes | "Submitting..." | Server response time |
 | **Success** | Green checkmark replaces spinner | "Done! Redirecting..." | 1-2 seconds |
-| **Server error** | Red banner at top, button re-enabled | "Something went wrong. Please try again." | Until dismissed |
+| **Server error** | Red banner at top, button re-enabled | "We can't tell if that went through. Try again, it won't be sent twice." (only if retries reuse the same id) | Until dismissed |
 | **Network error** | Yellow banner, retry button | "Connection lost. Your data is saved locally." | Until retry succeeds |
 
 **Loops & Modes:**
@@ -53,7 +53,7 @@ A form submission microinteraction covers the moment from when the user taps "Su
 
 | Edge Case | Handling |
 |-----------|---------|
-| User double-clicks submit | Disable button on first click; debounce server request |
+| User double-clicks submit | Send on the first click and ignore repeats while it runs; don't delay the first request with a debounce |
 | User navigates away mid-submission | Show "Unsaved changes" dialog; save draft to local storage |
 | Session expires during submission | Queue submission; re-authenticate and retry |
 | Very long form (20+ fields) | Show progress indicator; validate sections independently |
@@ -88,7 +88,7 @@ A toggle is a binary microinteraction: on or off. Despite its apparent simplicit
 3. Toggling on may trigger additional UI (reveal settings, enable features)
 4. Toggling off may trigger confirmation dialog for destructive changes
 5. If server rejects the change, revert toggle to previous state with error message
-6. Rapid toggling (clicking multiple times fast) should debounce: only the final state is sent
+6. On rapid toggling (clicking multiple times fast), send the first change at once, then only the final state if it differs
 
 **Feedback:**
 
@@ -134,7 +134,7 @@ A toggle is a binary microinteraction: on or off. Despite its apparent simplicit
 | Toggle + settings reveal | Settings panel slides open below toggle; accordion animation 200ms |
 | Toggle with destructive off | Confirmation dialog: "Disabling will delete all data. Are you sure?" |
 | Toggle server failure | Revert toggle; show inline error for 3 seconds |
-| Rapid toggling | Debounce 500ms; only send final state to server |
+| Rapid toggling | Send the first change at once; when it returns, send the final state if it differs |
 | Toggle with dependent toggles | Child toggles disable when parent turns off |
 
 ---
@@ -363,7 +363,7 @@ Notifications are transient microinteractions that communicate system events wit
 
 | Pattern | Application | Example |
 |---------|-------------|---------|
-| **Debouncing** | Prevent rapid duplicate triggers | Double-click submit, rapid toggle, pull-to-refresh spam |
+| **First press wins** | Act at once, then ignore repeats while it runs | Double-click submit, rapid toggle, pull-to-refresh spam |
 | **Optimistic UI** | Show result before server confirms | Toggle, like, delete with undo |
 | **Progressive disclosure** | Show simple first, details on demand | Error summary first, full details expandable |
 | **Graceful degradation** | Work without JavaScript, animation, or haptics | Form submits via native HTML; toggle works without animation |

@@ -1,19 +1,44 @@
 ---
 name: improve-business
-description: 'Find out why an established business has stalled and fix it, step by step: strategy, execution, team, metrics, pricing. Use for ''revenue is flat and I don''t know why'', a plateau, a team that has checked out, or underpricing. Basics work and you want more customers: grow-business.'
+description: 'Load before you find out why a business has stalled, plan a turnaround, or fix its strategy, team, metrics or prices, even with all the facts given. Use for "revenue is flat and I don''t know why" or "my team has checked out". Basics work, you want more customers: grow-business.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Improve a Business
 
-An interactive, resumable journey for a business that already runs but has stopped moving — real revenue, real customers, a flat line. Across eight phases it works the layers in order (strategy, execution, management, structure, motivation, metrics, margin, pricing), diagnosing before treating rather than chasing one tactic at a time. The agent asks before every decision and records each choice in `docs/` so the turnaround survives across sessions.
+For a business that already runs but has stopped moving: real revenue, real customers, a flat line. Use it in one of two ways. If the user brings a case and wants an answer, follow Working a Case and answer in one reply. If the user wants to be guided through the turnaround over time, run the journey: eight phases, a question before every decision, and each choice recorded in `docs/` so the work survives across sessions.
 
 ## Core Principle
 
-**A plateau is a diagnosis failure: diagnose before treating, and work the layers in order — strategy, execution, management, structure, motivation, metrics, margin, pricing.** Poking one tactic at a time never breaks a plateau because the constraints compound. This skill sequences the phases, asks the decision questions, and records what was decided; the constituent skills carry the actual method — invoke them rather than improvising their frameworks.
+**Diagnose before treating.** Find the one thing that holds the business back, prove it with the user's own figures, and fix that first. Effort spent anywhere else is mostly wasted until it moves. In the journey, work the layers in order (strategy, execution, management, structure, motivation, metrics, margin, pricing) and let the constituent skills carry the method.
+
+## Working a Case
+
+Give the finished answer in one reply: no intake, phases, scores, `docs/` files or names of methods. The Operating Rules and Phases below are for the journey only. Open with the verdict in one or two sentences and the one fact from the material that shows it best. Then answer the user's questions in their order. The steps are how you think, not sections to show: most leave one sentence in the reply, some leave none.
+
+1. **List what must be answered.** Every question, limit, budget, fixed term, date and named person, and every remark made in passing. Each one changes the answer or gets a few words.
+2. **Set the length before writing.** Plan the whole reply at about 85% of the user's limit, tables and drafts included, because replies land above their aim. Divide that by 15 to get the number of sentences and table rows you can afford: a limit of 600 words gives about 34. A table row that holds a full sentence counts as two. Share them out between the questions and any draft. Then choose what goes in: the sums, one check, one worse case with the checkpoint that catches it, and at most two side points that change what the user does. Leave out background, repeated figures and extra scenarios, and merge jobs that share a name and a week. To shorten, drop a whole side point instead of squeezing every sentence, but keep the sums, the fallback and any serious warning.
+3. **Prove the cause.** Work from what was recorded, not what was planned. Compare before with after, and the groups that have the problem with those that don't. Confirm the result with a second, independent sum. Show the sums for every period the user gave, in steps they can redo. Where the user believes something the figures disprove, or is part of the cause, say so plainly and show the figure. Be fair to the people named.
+4. **Say how sure you are.** Separate what is shown from what only fits. Name what the figures can't explain, and the one cheap check that could overturn your reading: who does it, by when, and what you would then change. Give it to someone with nothing to gain from the result. One crude count neither proves nor clears a cause, so say which steps go ahead whatever it shows. A duty already owed never waits for it. If part of the fix is free and easy to undo, start it before the user's deadline and name the figure that should have moved by then. Whatever a payment, a promise or an announcement rests on is confirmed before it, never in the week after.
+5. **Put money on it.** Give the cost of the problem, and a sum for anything the business already owes or is owed. Keep one-off cash apart from yearly income, and sales apart from profit. Don't say how much of the extra sales becomes profit unless the costs are in the material. Say when the gain arrives and whether the spending pays back in the period, judged on profit after running costs, not on sales. If you plan on a cautious part of the gain, show the full gain too and why you chose less. If the plan has a cushion, put a figure on each risk to it, rising costs included, and add them up. If they come to more than the cushion, say so and name the backstop.
+6. **Decide each proposal.** Yes, no or later, with the strongest evidence right beside it. "Later" needs conditions with a number and a length of time. Work out the limit as it will be after the cheap improvements in your own plan, not today's. Show that limit beside the condition. Set the condition below it only by the growth you expect while the change is on its way, and say so. For a large purchase, add the yearly profit it must bring, and check how much of what it adds the rest of the business could use.
+7. **Plan with what can really change.** Leave out whatever is already agreed or spoken for. Rank jobs by value against the effort still left, and list first the one that wins a clash. Every improvement you count on, or set a target for, is a job in the plan with a date and a name. Keep all dated jobs in one list in date order, precautions and warnings to customers included. Add up each person's load across everything you give them. Before you send work or customers to a person or group, stand-ins included, show the hours needed against the hours they have, or make finding out the first job. Put no more people on one job than can work on it side by side. Spread outside help that is limited over the whole period. If you protect someone's time, say who takes over what it pushes out. Count back from fixed dates and start on the earliest day, not the last possible one.
+8. **Make rules that hold.** Skip this when the case needs no rule. If the user's own habit feeds the problem, a rule they can lift alone changes nothing. Name one other person whose yes is needed, not a chain of approvals, and say why it is that person. Make the rule short enough to repeat after one hearing. Keep the exceptions few and exact, and say that silence is not a yes. The rule must cover the whole period the user asked about, including the weeks after the first goal is met. Nobody trims what is delivered without checking what customers were promised.
+9. **Test the plan.** Show the result if the main assumption comes in clearly worse. Redo the plan's own sum line by line for this, changing only that assumption and keeping every other deduction. Say what happens on a refusal or a failed approval. Work out any recovery date from what will be outstanding by then and the spare capacity per week, never by feel. Work out an overrun on the whole job, not only on the part still to do. Set a checkpoint with a date, a figure and an action. Say in a few words where the figure comes from, and make sure the action doesn't bring the first problem back. Look past the end of the plan: costs that recur, help that runs out, the next limit. For a price or volume change, give the last safe number and the first unsafe one, measured against today's result and against the target, with freed capacity left idle and then refilled. Write out the sum for one case.
+
+Before sending, check:
+
+- **It reads easily once.** One idea per sentence, and at most two or three figures in a sentence outside tables and sums. If it looks close to the limit, take out the weakest side point.
+- **The reply agrees with itself.** Dates, caps, targets and rates match in every section and draft. What a draft promises is no firmer than the plan behind it. No cap you set allows the failure you are fixing. No charge you suggest is below the cost you worked out. Findings are due before the target that needs them.
+- **Each figure is read as what it is.** An average is not a head count, a share has the right base, and no sum mixes periods or groups. A comparison with a rival covers the same things on both sides, extras included. An assumption is called one, including costs you hold flat and other people's estimates. A striking figure has its sum beside it, or it goes.
+- **Each measure is one number** with today's value and a target. Fill the list with measures whose value today is in the material or can be worked out from it. No row says "unknown" or "to be counted". If a better measure still needs a count, such as broken promises that an average hides, make the count a dated job and say which row it will replace. Together the measures watch the whole business, including any part whose trouble you couldn't explain. A warning trips while the target can still be saved.
+- **Each job has one name on it,** including who settles a clash and who tells affected customers, by when. Say what to agree with those people first.
+- **Text to send is safe and complete.** It says what changes, from which date, and the reason in one sentence. It says what stays the same only where readers would wonder. It has one start date, and what applies between sending and that date is the same in the text and in your advice, without turning away good business. What is conditional in your plan is conditional in the text. Any exception you gave the user is in the text too. An open-ended promise stays out until someone has counted what it covers. Leave out internal workings, dates that rest on unconfirmed estimates, promises nobody has agreed to and dropped ideas the reader never heard of. Read it once as the person receiving it, and reword any line that would alarm them needlessly, sound abrupt or defend the sender. Keep every fact they need to act on. Add what to settle before sending and how to answer pushback.
+- **A fault is owned by name.** One plain apology that says exactly what was done. To the user's own staff, name each act they saw, because a vague apology sounds like a dodge. What is on record is owned whatever a later check shows. To people who could claim money, name the failure and leave the total out of the text, but give the user that total and the risk of claims.
+- **Confidences hold.** Nothing told in private shows in the text, or in a step or role that hints at the source. If it signals a risk, always tell the user so plainly, and offer one move that rests on open facts and would look normal to everyone.
 
 ## Journey Map
 
@@ -29,6 +54,8 @@ An interactive, resumable journey for a business that already runs but has stopp
 | 8 | monetizing-innovation | Are we charging for the value we deliver? | Extends docs/OFFER.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/IMPROVE-BUSINESS-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/IMPROVE-BUSINESS-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.
@@ -71,7 +98,7 @@ objective close enough that the team can see how to hit it, and force a no-list.
 it to (a) audit the plan as strategy and score it 0-10, (b) write a proper kernel, (c) name the
 binding chain-link constraint and one proximate objective for the quarter.
 
-**Decide with the user:** Does the diagnosis name the real obstacle, not a symptom? Which single link (lead-gen / activation / retention / expansion) is the binding constraint, and what is the proximate objective? What goes on the no-list — what will you deliberately stop doing?
+**Decide with the user:** Does the diagnosis name the real obstacle, not a symptom? Which single link (lead-gen / activation / delivery / retention / expansion) is the binding constraint, and what is the proximate objective? What goes on the no-list — what will you deliberately stop doing?
 
 **Artifact:** Create docs/STRATEGY.md with `## Diagnosis` (critical challenge + binding constraint), `## Guiding Policy` (including the proximate objective), `## Coherent Actions` (Action | Owner | Due | Status), and `## No-List`. Update the tracker.
 
@@ -141,7 +168,7 @@ modes.
 
 **Purpose:** Rebuild intrinsic motivation instead of throwing money at disengagement.
 
-**Brief (fallback):** For any task needing cognitive effort, if-then rewards degrade performance —
+**Brief (fallback):** For tasks needing cognitive effort, if-then rewards can degrade performance:
 they crowd out intrinsic motivation, narrow focus, foster short-term thinking. What sustains it is
 Autonomy (task, time, technique, team), Mastery (visible progress at a challenge between boredom and
 anxiety), and Purpose (serving something larger than the quarter). Pay enough to take money off the

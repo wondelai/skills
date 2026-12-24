@@ -1,10 +1,10 @@
 ---
 name: ux-heuristics
-description: 'Find and rank usability problems in an interface. Use when users are confused, get lost in navigation, abandon or misfill forms, or when asked for a usability audit, "is this easy to use?", or whether a flow tricks people. For why one control confuses people, see design-everyday-things.'
+description: 'Load before you audit an interface for usability, rank its problems, fix confusing navigation or forms, or check if a flow tricks people, even when the user supplies all the facts. Use for "is this easy to use?" or "users get lost". One confusing control: design-everyday-things.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.1"
+  version: "1.8.0"
 ---
 
 # UX Heuristics Framework
@@ -15,9 +15,33 @@ Practical usability principles for evaluating and improving user interfaces. Use
 
 **"Don't Make Me Think"** — every page should be self-evident. If something requires thinking, it's a usability problem. Users have limited patience and cognitive bandwidth, so design for the scanning, satisficing, and muddling-through behavior described above.
 
+## Working a Case
+
+Work in this order. Keep the method to yourself: no heuristic names, severity numbers or scores unless the user asks for them or for an audit. These steps sharpen the parts the user asked for. What a step adds goes in as one sentence inside such a part, and only if it changes what the user does.
+
+1. **Set the length first.** Plan the reply at about 85% of any limit, with headings, tables, screen copy and drafts included. Size the copy and drafts first, because they must be complete. As a rough guide, a table row takes 15 words and a full screen 60. The analysis gets what is left: one line per reason, and a table or a list for a point, never both. Decide what to leave out before writing: repeats, background and second options, never a requested part.
+2. **List what must be dealt with:** every question, person, date, fixed rule, objection and odd remark in the material. Each one changes something in the reply or gets a short answer.
+3. **Count success as the right outcome, not a finished flow.** Separate people who got it right at once, got there by detour or guess, finished with the wrong result, and gave up. Those who are wrong but sure give good ratings and don't complain, so completion rates, ratings and support contacts all miss them.
+4. **Count each person once.** Follow every group to where it ended up and check that the groups add up. Rows for errors or reasons can overlap, so don't sum them. Say what each total includes. Say which kinds of user the data misses, and account for any sizeable group that did something unexpected.
+5. **Separate seen from inferred.** Report what a person did or said as fact. Mark what you conclude from it ("appears to") and say how to check it. An error followed by leaving is a link, not yet a cause. A test of one design doesn't show how an untested idea would do, so argue from what people did.
+6. **Rank by harm and show why:** how many people meet the problem, how often it goes wrong, what it costs them. A mistake people don't notice normally ranks above one of similar size that they can see, because nobody gets the chance to correct it. Where figures exist, show the sum and keep your order in line with it. If the count you weigh by only stands in for how many people try the task, say so. If two are close, name the fact that would change the order, without working out a threshold. Describe each trap with its exact terms: the amount, the time limit, what happens when it runs out.
+7. **Fit the fixes to the limits.** Add up the effort, including the user's own plan, and leave time to test before the deadline. Say what goes first if time runs short. Check the screens, emails and help pages before and after each fix, because fixing one screen can just move the surprise to another. If people are being harmed now, say what to switch off or correct today, and what happens to those already affected, including anyone since the data ends.
+8. **Write copy that can be built as it stands:** every label, button, help line, error and end state. Stay within what the user can change. If you aren't sure a text can vary by situation, add one fixed version that is true for everyone.
+   - Beside each choice, say what follows from it and what goes wrong if it is the wrong one.
+   - An error sits by its field, says what is wrong with this entry and shows how to fix it. Run every real entry you were given through your own rules, since a rule that mends one can break another.
+   - A menu has a home for every page and no catch-all group. Leave what people already find where it is, or link to it from there. For a page you remove, say what happens to its address, links and search results.
+   - Use blanks only for values the system fills in, such as a name or a date. If a fact is missing, word the line so it is true without it, and list the fact and who confirms it outside the copy. If no true line is possible, keep the present text and say who supplies the new one. Never invent terms.
+9. **Plan the proof.** Give each measure its value now and its target, in the same unit and on the same base, with the goal scaled to the period being watched. Round rates normally and put the number of people beside them. Include harm that shows up late, with an early sign of it. Match test users to the real mix, with extra from groups the last test missed. A few people find problems; a launch decision needs more, around 20. Set the pass mark beforehand: how many must get it right, how many may give up, and a stop if even two are wrong but sure. If a poor result could still pass, tighten it. Say what to do if it fails.
+
+Before sending, check:
+- Any refund, waiver, dropped safeguard or new promise has its total cost and the person who must approve it, stated outside the text to be sent. A message to customers is true at the moment it arrives, so say what must be done first.
+- A part that will be read alone or pasted names every serious problem, its cost to users, the deadline and the decision, explains its own terms, and has no side notes to the user inside it. A part to be spoken has short sentences and few figures.
+- Wrong beliefs are corrected plainly with the figure, and the strongest objection has a one-sentence answer. If the objector would do the sum another way, say whether the result still holds.
+- The reply is inside the limit. Drafts run longer than they feel, so unless it is clearly short, remove the weakest row, bullet or side note from each long part.
+
 ## Scoring
 
-**Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost 2, minor/cosmetic 1), never below 0. Then apply the caps: any severity-4 issue caps the score at 5, and if users cannot finish the main task it is at most 2. Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. When the user asked for a score, a rating or an audit, state the current score, the highest-severity issues, and the specific fixes needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+Use this section only when the user asks for a score, a rating or an audit. **Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost 2, minor/cosmetic 1), never below 0. Then apply the caps: any severity-4 issue caps the score at 5, and if users cannot finish the main task it is at most 2. Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. State the current score, the highest-severity issues, and the specific fixes needed to reach 10/10, in plain words. For any other request, leave the score out of the reply.
 
 ## Krug's Usability Principles
 
@@ -26,8 +50,6 @@ Laws 1-3 are Krug's Three Laws of Usability; #4, the Trunk Test, is his navigati
 ### 1. Don't Make Me Think
 
 **Core concept:** Every question mark that pops into a user's head adds cognitive load and distracts from the task.
-
-**Why it works:** Users are on a mission — they don't want to puzzle over labels or decode clever marketing language. The less thinking required, the more likely they complete the task.
 
 **Key insights:**
 - Clever names lose to clear names every time
@@ -55,8 +77,6 @@ See: [references/krug-principles.md](references/krug-principles.md) when you nee
 ### 2. It Doesn't Matter How Many Clicks
 
 **Core concept:** The myth says "users leave after 3 clicks." In reality users don't mind clicks if each one is painless, obvious, and confidence-building.
-
-**Why it works:** Cognitive effort per click matters more than click count. Users abandon when they lose confidence, not when they run out of patience for clicking.
 
 **Key insights:**
 - Each click should be painless, obvious, and confidence-building
@@ -98,15 +118,13 @@ See: [references/krug-principles.md](references/krug-principles.md) when you nee
 
 **Copy patterns:**
 - Before: "Please kindly note that you will need to enter your password in order to proceed to the next step." → After: "Enter your password to continue."
-- Before: "We've received your message and will get back to you as soon as possible." → After: "Message sent. We'll reply within 24 hours."
+- Before: "We've received your message and will get back to you as soon as possible." → After: "Message sent. We'll reply by email." Add a reply time only if the team has agreed to one.
 
-**Ethical boundary:** Brevity must not omit critical information — concise disclosures for pricing, terms, and data usage are a user right.
+**Ethical boundary:** Brevity must not omit critical information. Keep prices, terms, data usage, what a choice leads to and what is not included, even when the screen gets longer.
 
 ### 4. The Trunk Test
 
 **Core concept:** Drop a user on any random page (like being released from a car trunk at a random spot) — they should instantly answer six orientation questions: What site is this? What page? What are the major sections? What are my options here? Where am I in the hierarchy? Where's search?
-
-**Why it works:** Good navigation gives constant orientation. Users who can't tell where they are feel lost and leave.
 
 Apply it as the navigation check: page titles must match the link the user clicked, a "you are here" indicator (highlighted nav item, bold breadcrumb) must be present, and section headings must orient ("Your Account > Billing" not just "Settings").
 
@@ -213,7 +231,7 @@ See: [references/heuristic-conflicts.md](references/heuristic-conflicts.md) when
 
 ## Dark Patterns Recognition
 
-Dark patterns violate heuristics deliberately to manipulate users: forced continuity (a trial silently becomes a paid plan), roach motel (easy in, hard to cancel), confirmshaming (guilt-based options), hidden costs (surprise fees at checkout).
+Dark patterns violate heuristics deliberately to manipulate users: forced continuity (a trial silently becomes a paid plan), roach motel (easy in, hard to cancel), confirmshaming (guilt-based options), hidden costs (surprise fees at checkout). To be fair, ask whether people leave the screen with a false belief about what happened or what they will pay. If so, it deceives. If not, say whether it blocks people, pressures them or only irritates.
 
 See: [references/dark-patterns.md](references/dark-patterns.md) when you suspect a design manipulates rather than serves users — the complete taxonomy, ethical alternatives, and relevant regulations.
 

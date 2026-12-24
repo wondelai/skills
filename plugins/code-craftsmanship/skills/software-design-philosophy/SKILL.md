@@ -1,10 +1,10 @@
 ---
 name: software-design-philosophy
-description: 'Judge whether a module, class or API is well designed: simple interface, hidden details, no needless layers. Use for "this API is too complex", "is this abstraction worth it", "over-engineered", or "too many small classes". For line-level readability, see clean-code.'
+description: 'Load before you design or review a module, class or API, split or merge classes, or judge if an abstraction or layer is worth it, even when given all the facts. Use for "this API is too complex", "over-engineered" or "too many small classes". Line-level readability: clean-code.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # A Philosophy of Software Design Framework
@@ -14,6 +14,26 @@ A practical framework for managing the fundamental challenge of software enginee
 ## Core Principle
 
 **The greatest limitation in writing software is our ability to understand the systems we are creating.** Complexity is the enemy: it makes systems hard to understand, hard to modify, and a source of bugs. Evaluate every design decision by asking "Does this increase or decrease the overall complexity of the system?" — the goal is not zero complexity, but minimizing unnecessary complexity and concentrating the necessary kind where it can be managed.
+
+## Working a Case
+
+Work in this order. Write the reply in the user's own words, without naming this framework or its terms.
+
+1. **Test every claim against the code.** Take each statement in the request, the user's own included, and look for the line, count or remark that confirms or breaks it. Correct a wrong one openly and quote the evidence. Passing tests prove only what they run.
+2. **Trace one real input through the assembled code.** Use the real values, units and starting state, then repeat at the limits. Follow every early exit and note what it leaves open, half done or unreported.
+3. **Derive each figure twice.** Work from the innermost block outwards, minding what the first and last pass of a loop do differently. Then check the result by a second route and use the same number everywhere in the reply.
+4. **Name the design cause.** Say what a reader or caller must know that the interface does not tell them, and tie it to the failure you traced. Never argue from taste or the number of classes. Say what the smallest patch would fix and what it would leave, because the author will propose it.
+5. **Design from the caller's side.** Sketch two interfaces and keep the one where callers state what they want in their own terms. If each caller would still build the same value or apply the same rule before calling, move that inside. Find everything that already depends on the old parts and say how it keeps working.
+6. **Walk the new interface through its life.** Try the first call, a call during start-up, a second call while busy, a call after a failure and one after recovery. Each outcome that needs a different reaction needs its own name, and an old result must not pass for a new one. Put these answers in the interface comments.
+7. **Check the promise against what lies beneath.** If a dependency cannot directly do what the interface promises, propose how the implementation will deliver it and mark that as unproven until tested. Add up the slowest case of every step in a call, compare it with the limit, and leave a clear margin.
+8. **Plan the change.** Compare old and new results in a test over ordinary and extreme inputs, and list every intended difference, including input that used to be accepted. Give unproven points an owner and a date that falls before the commitment. Say what happens if the work is late or a check fails, and make sure any stopgap is free of the fault it covers for.
+
+Before sending, check:
+
+- **Length.** Plan the reply at about 85% of the user's limit, tables and drafts included, and choose what to leave out before writing. Each draft with its own limit gets the same margin, greeting included: for 100 words, plan five or six short sentences. "Two sentences" means two.
+- **Drafts.** Read each message as its recipient would. Every sentence must be whole, claim no more than the facts show, promise nothing that is not agreed, and include any action you need from that person.
+- **Code.** It has its imports and declarations, keeps working behaviour and specific error types, and handles every result the new interface can return. If a function now returns something different, rename it or list the callers to change. Say whether you ran it.
+- **Loose ends.** Every numbered item, person, date and odd remark in the request is dealt with, and the advice respects your own caveats.
 
 ## Scoring
 
@@ -103,11 +123,10 @@ See [references/information-hiding.md](references/information-hiding.md) when a 
 **Why it works:** Counterintuitively, the general interface is usually the *simpler* one — special-case methods multiply as requirements grow, while one general method absorbs them. The trap is the other direction: generality the current needs don't demand is speculative complexity, paid now for a use case that may never arrive.
 
 **Key insights:**
-- "Somewhat general-purpose" is the sweet spot between too specific and too generic
+- General does not mean generic: when all callers share one domain, use its concepts in the interface. A neutral interface that leaves the same domain rule to every caller sits too low
 - Push complexity downward: lower-level modules should handle hard cases so upper levels stay simple
-- Configuration parameters often represent a failure to decide — each parameter is complexity pushed onto the caller
-- When in doubt, implement the simpler, more general-purpose approach first
-- Define errors out of existence: choose semantics that make the special case normal (deleting a missing key succeeds; a range past the end returns the overlap) instead of throwing an exception every caller must handle
+- Configuration parameters often represent a failure to decide — each parameter is complexity pushed onto the caller. A fact only the caller can know stays a parameter
+- Define errors out of existence: choose semantics that make the special case normal (deleting a missing key succeeds; a range past the end returns the overlap) instead of throwing an exception every caller must handle. A failure someone must act on is not such a case: report it, with its reason
 
 **Code applications:**
 
@@ -115,7 +134,7 @@ See [references/information-hiding.md](references/information-hiding.md) when a 
 |---------|---------|---------|
 | API generality | Design for the concept, not one use case | `text.insert(position, string)` instead of `text.addBulletPoint()` |
 | Reduce configuration | Determine behavior automatically | Auto-detect file encoding instead of an `encoding` parameter |
-| Avoid over-specialization | One general method over many specific ones | `store(key, value, options)` instead of `storeUser()`, `storeProduct()`, `storeOrder()` |
+| Avoid over-specialization | One method where only the data differs | `sendEmail(to, subject, body)` instead of `sendWelcomeEmail()`, `sendResetEmail()`, `sendInviteEmail()` |
 
 See [references/general-vs-special.md](references/general-vs-special.md) when choosing how general an interface should be — the "simplest interface for all current needs" test, the configuration-parameter antipattern, and push-complexity-downward worked through.
 
@@ -151,7 +170,6 @@ See [references/comments-as-design.md](references/comments-as-design.md) when wr
 
 **Key insights:**
 - Tactical tornado: a developer who ships fast but leaves wreckage — celebrated short-term, destructive long-term
-- Your primary job is a great design that happens to work, not working code that happens to have a design
 - Startups need strategic programming most — early shortcuts compound into crippling debt as the team grows
 - Every change is an investment opportunity: leave the code a little better; refactoring is part of every feature, not a special event
 
@@ -176,7 +194,6 @@ See [references/strategic-programming.md](references/strategic-programming.md) w
 | **Configuration parameters for everything** | A parameter offloaded to the caller is a decision you declined to make (see §4) | Determine behavior automatically; provide sensible defaults |
 | **Quick-and-dirty tactical fixes** | Shortcuts compound until the system is unworkable | Invest 10-20% extra; treat every change as a design opportunity |
 | **Pass-through methods** | A method that only forwards its arguments to another adds an interface but no functionality | Merge the pass-through into the caller or the callee |
-| **Designing for specific use cases** | Special-purpose interfaces accumulate special cases | Ask: simplest interface covering all current needs? |
 
 ## Quick Diagnostic
 

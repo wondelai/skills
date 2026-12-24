@@ -54,7 +54,7 @@ A frequently performed action "captures" and overrides the intended less-frequen
 
 | Subtype | Mechanism | Example | Design Prevention |
 |---------|-----------|---------|-------------------|
-| **Habit capture** | Habitual sequence overrides intended deviation | Driving to old workplace instead of new one on autopilot | Insert interruptions at decision points in habitual sequences |
+| **Habit capture** | Habitual sequence overrides intended deviation | Driving to old workplace instead of new one on autopilot | Make the two sequences clearly different from the first step |
 | **Routine capture** | A daily routine overrides a one-time variation | Opening email client instead of the report you intended to work on | Use reminders, task lists, and calendar blocks to interrupt routines |
 
 ---

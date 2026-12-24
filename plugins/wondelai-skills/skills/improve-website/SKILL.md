@@ -1,10 +1,10 @@
 ---
 name: improve-website
-description: 'Find out why an existing website or landing page underperforms and fix it in the right order. Use for ''visitors leave'', ''nobody understands what we do'', ''the redesign didn''t help'', a slow page, or text that is hard to read. Page is clear but the offer or lead capture is weak: grow-website.'
+description: 'Load before you find out why a live website underperforms or loads slowly, fix its message, layout, text or speed, or rank the fixes, even with all the facts given. Use for "visitors leave" or "nobody understands what we do". Clear page but weak offer or lead capture: grow-website.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Improve a Website
@@ -20,8 +20,34 @@ recording results in `docs/`. Each change is tied to a reason; the big ones ship
 testable hypothesis.** Order is deliberate — research first, then usability, look, message, speed,
 memory, and error-tolerance, because each phase's output feeds the next.
 
-This skill sequences the phases, asks the decision questions, and records what you decide. The
-constituent skills carry the method — invoke them rather than improvising their frameworks.
+In a full journey, the constituent skills carry the method. Invoke them rather than improvising.
+
+## Working a Case
+
+Use this section when the user describes a situation and wants an answer or finished work. The journey, intake, tracker and `docs/` files apply only if they ask for a full audit or already have a tracker. Open with the answer. Leave this skill and its phases out of the reply unless the user asks, but do say what you could not check. Deliver the parts they asked for, in their order, and add no others except the urgent corrections in step 7. Give one version unless they asked for options.
+
+1. **Plan the length.** Give each part a word budget. Together they add up to about 85% of any limit, tables and drafts included. The checks below suggest more points than fit, so let each one you use replace a weaker point. Drop whole minor points, not the reasons behind major ones. Under a limit, finish by deleting the weakest line of every part. If a part has its own cap, plan to stay under that too, and decide beforehand which fact each sentence carries.
+2. **List the loose ends.** Note every person, date, quote, limit and odd remark in the material. Each one changes the answer, gets a line, or is left out on purpose. When you compare a page with its source, list what the page leaves out as well as what it gets wrong.
+3. **Compare like with like.** Split results by traffic source, device and period before blaming or praising a design. Put each rate on its own base, show the sum, and round only the final figure. To explain a change, show the old figure, the new one and the gap, and make the parts add up to that gap. Say which groups are too small to judge. Next to every sum, name what it leaves out because nobody measured it, and which way that could move the result. Before advising more spending on leads, ask how many became paying customers.
+4. **Find the exact spot.** Name the step, sentence or file where people stop, who they are, and what it costs in the user's own unit. Separate what the numbers show from what you infer, and show in a few words how you got there.
+5. **Trust the live page over descriptions of it.** Look at it if you can, on a phone as well as a desktop. If you can't, say which findings rest on what the user told you.
+6. **Correct wrong beliefs plainly.** Include the user's own, with the evidence, and say what is true instead. When you advise against a plan, state the most it could gain, what would tackle the real problem instead, and what would make the plan right later.
+7. **Look for harm now and people missing from the figures.** If the live page or form is wrong, two things come first, each as its own item: correct it today, with whatever that depends on, and put things right for the people it already failed. Look for those people in three more places: after the period you were shown, among visitors blocked before anything was counted, and among those who got through with a wrong result. Say who checks. Don't fill in counts nobody gave you.
+8. **Walk through the visitor's whole task.** Do it once for an easy case and once for the tightest case the conditions still allow. Where one condition eats into another, do the sum for visitors and print the result. A 20 kg parcel limit with a 2 kg box means "pack up to 18 kg". Error messages, emails and staff must say the same as the page. List terms nobody has defined, and who must define them.
+9. **Spend on the proven loss first.** Add up the effort, include testing on real devices, and give a specific reason for each item left out. Call an unproven item a bet, and say what would stop it and where its time goes then. Give each action one owner taken from the material, and place it after the actions it depends on.
+10. **For page copy,** say what it is, who it is for and the reason buyers themselves give. If it fits, the headline carries both the plain offer and that reason, and sounds natural read aloud. The text below it first explains in one plain sentence what happens, then gives the conditions that rule people out. Move weaker reasons down to one line you can back instead of deleting them. Make no claim the material can't back.
+11. **For speed and code,** read the load recording before proposing a fix. Credit each change only with the time it saves after the ones before it. Give the time the recording predicts first, then a range where downloads compete, and why. If the target names several elements, give each its own time at every step. Remove code that has no use now. Publish a changed shared file under a new name, so other pages and cached copies keep working. New styles must not override the site's own. Catch errors from third-party scripts and show visitors a message. Check content that now arrives in view, and any timeout against the recorded load times.
+12. **For a test with people,** use strangers from the target group and open questions that don't hint at the answer. Ask what it is, who it is for and what they would do next. Give the whole page a task too. Set a pass mark for every question, and leave time for a second round. Also set now the lowest result at which the new page may still replace the old one after a second fail. Below that, correct only what is false on the old page and keep working.
+13. **For a measure,** pick the rate at the step you are changing, so that traffic and other steps can't distort it. Give today's value, the target, the date, and a failure level with a one-line sum based on the same loss estimate as the rest of the reply. Say what to do if it lands below, or in between.
+
+Before sending, reread the draft for these:
+
+- "At least", "all", "proves" or a percentage of certainty that the evidence doesn't support. Give a range and the reason for your confidence.
+- Text to publish or send that promises something nobody agreed to, or a placeholder or guessed value the user isn't told to replace.
+- Advice that ignores your own caveat, or a later step that would bring the original problem back.
+- A summary or message that will be used on its own but lacks the decision, the main cause of the result people worry about, or the case against the alternative. One that runs over its own cap fails too.
+- Figures, rules or lines of code that contradict each other, and instructions for a field or feature nobody has confirmed.
+- An instruction to visitors that gives only part of a condition, or a check that doesn't say what to do if it fails.
 
 ## Journey Map
 
@@ -37,6 +63,8 @@ constituent skills carry the method — invoke them rather than improvising thei
 | 8 | design-everyday-things | Do the visitors who act ever get stuck? | Extends docs/DESIGN.md, docs/EXPERIMENTS.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/IMPROVE-WEBSITE-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/IMPROVE-WEBSITE-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.

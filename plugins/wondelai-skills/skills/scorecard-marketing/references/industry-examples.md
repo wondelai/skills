@@ -186,7 +186,7 @@ At this level, the focus shifts to:
 - Working with specialists who understand advanced challenges
 
 Your recommended next step:
-[Premium offer - direct consultation, advanced program]
+[Next step that fits their answers; offer a consultation only if they qualify for one]
 
 Our team works with a select number of high-performers like yourself.
 ```

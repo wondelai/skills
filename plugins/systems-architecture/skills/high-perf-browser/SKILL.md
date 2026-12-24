@@ -1,10 +1,10 @@
 ---
 name: high-perf-browser
-description: 'Find out why a web page loads or responds slowly and fix it. Use for ''my site is slow'', a bad PageSpeed or Core Web Vitals score, slow first load, laggy clicks, layout jumps, browser or CDN caching, or picking WebSockets vs server-sent events. Backend or database overload: system-design.'
+description: 'Load before you speed up a slow web page, fix a PageSpeed or Core Web Vitals score, set up browser or CDN caching or pick WebSockets or server-sent events, even with all the facts given. Use for "my site is slow" or "clicks feel laggy". Backend or database overload: system-design.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # High Performance Browser Networking Framework
@@ -16,6 +16,26 @@ A systematic approach to web performance grounded in how browsers, protocols, an
 **Latency, not bandwidth, is the bottleneck.** Most web performance problems stem from too many round trips, not too little throughput. A 5x bandwidth increase yields diminishing returns; a 5x latency reduction transforms the user experience.
 
 **The foundation:** Every request passes through DNS resolution, TCP handshake, TLS negotiation, and HTTP exchange before a single byte of content arrives — each step adding round-trip latency. High-performance applications minimize round trips, parallelize requests, and eliminate unnecessary network hops. Understanding the protocol stack is the prerequisite for meaningful optimization.
+
+## Working a Case
+
+Work in this order on a real page, trace, log or decision. Give the user the results, not these steps or their names.
+
+1. **Set the size first.** Plan the reply at about 85% of the user's limit, tables included, and decide what to leave out. Give every note or email inside the reply its own budget, with the same margin, counting subject, greeting and sign-off.
+2. **Rebuild the timeline.** Add up the steps until they match the measured total, and say what waits for what. When a handler starts late, find out which task held the main thread, and do not count that time twice. Count work that runs when a response arrives as well.
+3. **Follow the longest chain.** Savings overlap, so remove one blocker, recompute, and name the blocker that shows up next. A smaller file shortens its download, and often its parsing or decoding, but not the wait before its request starts. A faster server saves only its own thinking time, never the round trip.
+4. **Order the fixes by certainty.** Put safe fixes within the team's control first. A fix that rests on something unconfirmed (who runs a host, what a vendor or proxy supports) comes later, with a check for day one and a fallback. Give the forecast with and without it, and do not build the headline or a draft on it.
+5. **Forecast per group of visitors.** Show the sum for each path into the page. Never call a figure the worst case if the reply holds a worse one. Field pass or fail is judged at the 75th percentile, so a slow group above a quarter of visits can fail the page alone. Chrome's public field data covers a rolling 28 days and reports each origin separately: work out how many of those days follow the release, and say if a fix moves visits to another hostname.
+6. **For slow interactions, delete work before delaying it.** Update only what changed. Drop scripts that redo what browser layout already does, and stop recomputing or serializing a whole list for one edit. Give deferred work a maximum wait, not only a pause. Never let an old response overwrite newer input. Keep the user's target as stated, and name every background task that could make one interaction slower.
+7. **For cache changes, plan every copy.** A CDN purge does not reach browsers. Upload hashed files before the HTML that names them, then purge the HTML, and keep old files. Set and test the rule for error responses before allowing long storage. Browsers subtract the time a copy spent at the CDN (the `Age` header) from its lifetime. The two lifetimes add up only if the CDN resets or drops `Age`, or sets its own browser lifetime, so check the headers before stating a maximum age. Expect a cold cache after a purge or launch, and ask the CDN to merge identical requests. Say what to do if the first release under the new scheme fails.
+8. **For live data, connected does not mean current.** Late heartbeats still arrive regularly, so compare message timestamps with server time and fall back mid-session, not only at connect. Over HTTP/2, streams to one origin normally share one connection, so they stall and drop together. The server must refuse an action based on an outdated state and answer a repeated ID with the first result.
+9. **Make it buildable.** Spread the work over the days available, and write out the code or header for the trickiest step, not only a description.
+10. **Test each risk you named.** Give each one, and each group that had trouble before, a pass mark and a way to force the fault, with timing that really triggers it. Warnings must fire before the harm is done. Say what happens if a test fails.
+
+Before sending, check:
+- Every person, date, constraint and odd remark in the request is dealt with, and a wrong belief is corrected with the evidence.
+- A suspected cause is called likely, with the test that would settle it. Unmeasured savings are called estimates.
+- Drafts the user will send use the same figures as the reply, promise only what is agreed, and offer a measured follow-up instead of a guarantee.
 
 ## Scoring
 
@@ -130,7 +150,7 @@ See [references/caching-strategies.md](references/caching-strategies.md) when de
 - LCP — optimize the largest visible element (hero image, heading block, video poster)
 - INP — keep the main thread free; break long tasks so every interaction (not only the first) stays responsive
 - CLS — reserve space for dynamic content before it loads
-- TTFB and FCP (< 1.8s) are upstream gates: they bound every downstream milestone, so fix them first
+- Split LCP into TTFB, delay before the request, download and render delay, and fix the largest part first. After speeding up one element, check that a late overlay does not become the LCP element
 - Measure with Real User Monitoring (RUM) in production — lab/synthetic tests miss real-device and network variance
 
 **Code applications:**
@@ -151,11 +171,12 @@ See [references/core-web-vitals.md](references/core-web-vitals.md) when a metric
 **Why it works:** HTTP's request-response model adds overhead to every real-time update. WebSocket offers full-duplex with ~2-byte framing; SSE offers simpler server-to-client push over plain HTTP. Match the transport to the data flow direction and frequency instead of defaulting to the most powerful option.
 
 **Key insights:**
-- WebSocket: bidirectional (chat, gaming, collaborative editing); SSE: server-to-client only, auto-reconnects, proxy-friendly, simpler
+- WebSocket: bidirectional (chat, gaming, collaborative editing); SSE: server-to-client only, auto-reconnects, simpler; client actions go as ordinary requests beside it
+- SSE needs response buffering off at every proxy you control, and HTTP/2 to the browser: HTTP/1.1 allows about 6 connections per host across all tabs, shared with ordinary requests
 - Long polling is a fallback only — high overhead from repeated HTTP requests
 - Each WebSocket is a separate TCP connection unless the server supports WebSocket over HTTP/2 (RFC 8441)
-- Send heartbeat/ping frames — mobile networks silently drop idle connections
-- Reconnect with exponential backoff and queue messages while disconnected
+- Send heartbeats, because mobile networks silently drop idle connections. Over SSE use a named event: page code cannot see comment lines
+- Reconnect with exponential backoff and random jitter. Do not resend queued actions blindly: first load the current state and check what the server already received
 
 **Code applications:**
 
@@ -163,7 +184,7 @@ See [references/core-web-vitals.md](references/core-web-vitals.md) when a metric
 |---------|---------|---------|
 | **Chat / collaboration** | WebSocket + heartbeat + reconnection | `new WebSocket('wss://...')` with ping every 30s |
 | **Live feeds / notifications** | SSE for server-to-client streaming | `new EventSource('/api/updates')` |
-| **Connection resilience** | Exponential backoff on reconnect | 1s, 2s, 4s, 8s... capped at 30s |
+| **Connection resilience** | Exponential backoff on reconnect | Random wait up to 1s, 2s, 4s, 8s... capped at 30s; shorter when seconds matter |
 | **Scaling** | Pub/sub broker behind WebSocket servers | Redis Pub/Sub or NATS |
 
 See [references/real-time-communication.md](references/real-time-communication.md) when building a live feature — the WebSocket connect/heartbeat/reconnect lifecycle, the SSE `EventSource` pattern, and how to scale fan-out behind a pub/sub broker.

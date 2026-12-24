@@ -1,29 +1,47 @@
 ---
 name: architecture-optimization
-description: 'Make a working app faster and untangle its structure, with measurements before and after each change. Use when an API or its queries are slow, the site falls over at peak load, or pages time out as data grows. For code people are afraid to change at all, use remove-technical-debt.'
+description: 'Load before you speed up a slow API or query, untangle a working app''s code, or review a fix for heavy load, even when the user supplies all the facts. Use for "the site falls over at peak load" or "pages time out as data grows". Code nobody dares change: remove-technical-debt.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.1"
+  version: "1.2.0"
 ---
 
 # Architecture Optimization
 
 Optimize a working codebase on three axes at once — architecture, code quality, and performance —
-without breaking what works. This is an interactive, resumable journey of eight phases: the agent asks
-before every decision and records the outcome in your project's `docs/` folder, so you can stop after
-any phase and pick up later. It is for a system that ships and earns but has grown slow and tangled;
-the structure phases make the code safe and cheap to change, the performance phases make it measurably
-fast, and the closing phases keep it that way.
+without breaking what works. There are two ways to use it. For a specific question, plan, report or
+piece of code, follow "Working a Case" and answer directly. When the user wants the whole codebase
+worked through, run the interactive, resumable journey of eight phases: ask before every decision and
+record the outcome in the project's `docs/` folder, so they can stop after any phase and pick up later.
 
 ## Core Principle
 
 **Measure before optimizing, pin before restructuring — the profiler and the safety net decide, not
-intuition.** Premature optimization is the root of much evil not because optimization is bad, but
-because unmeasured optimization targets the wrong 97% of the code; and a restructure without pinned
-behavior is a gamble, not an improvement. This skill sequences the phases, asks the decision
-questions, and records every choice in `docs/`. The constituent skills carry the method — invoke them
-rather than improvising their frameworks.
+intuition.** Unmeasured optimization usually targets the wrong code, and a restructure without pinned
+behavior is a gamble. On a full journey, the constituent skills carry the method: invoke them rather
+than improvising their frameworks.
+
+## Working a Case
+
+Most requests are one situation with a few questions, not a journey through a codebase. Answer those in one reply, in the order the user asked. Leave out phases, trackers, intake questions, `docs/` files and the names of methods. If a fact is missing, state your assumption in one line and go on. The steps below are for your own work. Only findings that change a decision go into the reply. A reply that lists every check you made buries the ones that matter.
+
+1. **Plan the length and the reader first.** If there is a limit, plan the whole reply at about 85% of it, with tables, notes and drafts counted unless the user excludes them. A draft with its own limit gets its own 85%. Decide before writing what to leave out. Write for the least technical person who will read each part. Open each part with its answer, and put one point in a sentence or table cell. For each change, give the three or four conditions that could stop it, not all you can think of. Show each sum once. Drop background and repeated reasons before a number or a risk.
+2. **List the loose ends.** Go through every person, date, absence, contract term, log line and passing remark. Use it, answer it or say why it does not matter. Compare what people claim with the logs, the code and the figures, and point out each contradiction. If a reading seems to contradict your own finding, explain it. Treat stated deadlines, time windows, capacities and contract terms as fixed: a way out that moves one is a question for its owner, not part of the plan.
+3. **Rebuild the figures yourself.** Keep one period, one group and one unit per sum. Work in progress is arrival rate times the time each item is held, waiting included. Show the same sum for normal, worst and test conditions side by side, since the contrast shows the cause. Count failed and timed-out requests as misses in every success rate and percentile, and say what averages of completed requests leave out. If the data allow only a range, give both ends and say whether the decision holds at each. If the mix of work changed between two periods, compare each kind of work separately, then at a fixed mix.
+4. **Test how each part grows.** Compare its time at two or more sizes before scaling it up. A part that grows faster than its input breaks a forecast that scales the total.
+5. **Name the cause and correct wrong beliefs plainly.** Use readings taken between changes to see which change moved which number. Before you call a better average a gain, check whether the slow cases dropped out of it. Where only the timing fits, say "probably" and name the check that would settle it. Credit what the person got right.
+6. **Check every limit, before and after the fix.** Removing one bottleneck exposes the next. Set need against capacity for connections, workers, CPU, time window, recovery time and outside services, also while old and new versions run side by side in a rollout. If today's setup already breaks a limit, say so near the top, and put the change that cures it live as soon as it passes its checks, without waiting for the rest.
+7. **Put every ceiling back into the rules.** Before you write that a part may grow to some value, recompute the whole case at that value. Another part, or that part itself, may have become the one that decides. For a part whose speed is unproven, say how slow it may turn out before the plan fails. For a fallback, work out the largest safe size, recommend one clearly below it, and show the result at that size, a failure included.
+8. **Look for side effects.** Code that looks harmless may write data, call other steps or feed a later job. Keep that behavior, and say where each shared write happens once the work is split or batched. Include it in the comparison of old and new, and offer any change of policy as a separate decision. Cover missing values, ties in the sort order, out-of-range input and every kind of user.
+9. **Budget the new version.** Add up its expected time from measured parts and mark what is still a guess. A total with guesses in it is an estimate, so don't call it cautious or safe. A trial of a shortcut, or on easier data, does not prove the version that ships, so have it timed again. Name the index for each repeated lookup and for the main filter, so that it stays fast as data grows.
+10. **Give each new failure an ending.** For every step that can stop halfway and every dependency that can hang, state its own time limit, what detects the problem, what completes the work, what reverses it if it can't be completed, what the user sees meanwhile, and who handles the rest. Say what happens to work above a cap: refuse it before anything irreversible, or queue it up to a stated size. Automatic retries add load, so give them a growing delay and a maximum. Repeating a step is safe only where doing it twice changes nothing more, or where the receiving side is confirmed to recognize duplicates.
+11. **Write tests that can fail.** Where a failure is being fixed, the old version must reproduce it first. Test above the forecast load and with a slow dependency. Give every run numeric pass limits on peaks, not averages. Set each one between the forecast and the point where the plan breaks, and say in a few words where it comes from. Always include the lowest share of requests that must succeed, and zero lost, duplicated or wrong results. Anything else is a fail.
+12. **Release with days to spare.** Require correct results and the target speed on a realistic copy before going live. Put the hardest case live well before the deadline, not on it. State the order of the steps where a wrong order would break a limit. Before removing capacity, check it against peak load. At the first small release, check every other program that reads the output and the next run of any later job. Give the trigger for switching back, what switching back does not undo, and what you do, and by when, if results are right but the target is missed.
+13. **Plan for late, no and no effect.** In the plan itself, not only in a summary, say for each piece of work what is still safe if it slips, whose agreement the fallback needs, by when to ask, and what you do if they refuse. That last answer must also respect every hard limit. If nothing does, the answer is to postpone or do less, never to accept the breach.
+14. **Keep outgoing text inside the facts.** In a letter, note or statement, use the reader's words and no internal terms. Call planned work planned and tests not yet run. Promise nothing others have not agreed to. Ask about a discrepancy, don't allege a motive, but don't turn a settled point into a question. Every figure must match the reply and be traceable by the person who receives it.
+
+Before sending, redo each sum from the figures as printed. If rounding makes one come out differently, print more digits. Check that plan, tables and drafts say the same about each change, and that no recommendation ignores your own caveats. Then cut until the reply is clearly under the limit and its main points can be found at a glance.
 
 ## Journey Map
 
@@ -39,6 +57,8 @@ rather than improvising their frameworks.
 | 8 | pragmatic-programmer | What budgets and habits keep it fast and clean after we stop? | Extends docs/PERFORMANCE.md + docs/TECH-DEBT.md + docs/TESTING.md |
 
 ## Operating Rules
+
+These rules, the intake and the phases apply only to the full guided journey. For a direct request, follow [Working a Case](#working-a-case).
 
 1. **Resume first.** Before anything else, read `docs/ARCHITECTURE-OPTIMIZATION-PLAN.md` and every artifact in the Journey Map. If the tracker exists, summarize the journey state in 3-5 lines and ask which phase to enter. Done when the user has confirmed an entry point. A journey with a tracker is resumed, never restarted.
 2. **Intake on first run only.** No tracker: run the Intake below, then create `docs/ARCHITECTURE-OPTIMIZATION-PLAN.md` with every phase statused `pending | in-progress | awaiting-evidence | done | deferred: reason | skipped: reason`. Done when the tracker exists and the user has confirmed the phase plan.

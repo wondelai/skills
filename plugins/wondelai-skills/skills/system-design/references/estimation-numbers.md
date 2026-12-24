@@ -244,7 +244,7 @@ Add redundancy factor (typically 2-3x for fault tolerance)
 
 | Mistake | Why It Matters | Fix |
 |---------|---------------|-----|
-| Forgetting peak vs average | Average is fine, but peak causes outages | Always multiply by 2-5x for peak |
+| Forgetting peak vs average | Average is fine, but peak causes outages | Use the measured peak; multiply the average by 2-5x only when there is none |
 | Ignoring media storage | Text is tiny; images and video dominate | Account for media separately |
 | Precise calculation | 3,472 QPS is false precision | Round to 3,500 or "about 3K-4K" |
 | Forgetting replication | Storage and bandwidth multiply with replicas | Multiply by replication factor (typically 3x) |

@@ -1,10 +1,10 @@
 ---
 name: good-strategy-bad-strategy
-description: 'Turn a list of goals into a real strategy, or check whether a plan is one: name the obstacle, choose an approach, list what to stop. Use for "our strategy is just goals", "review our strategy doc", "annual plan", "too many priorities". To find new market space, use blue-ocean-strategy.'
+description: 'Load before you write or review a strategy or annual plan, turn a list of goals into one, or decide what to stop, even with all the facts given. Use for "our strategy is just goals", "review our strategy doc" or "too many priorities". For new market space: blue-ocean-strategy.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # Good Strategy Bad Strategy
@@ -15,9 +15,32 @@ A framework for creating and auditing strategy, distilled from Richard Rumelt's 
 
 **Strategy is coherent action backed by an honest diagnosis — not goals, vision, or wishful thinking.** A goal ("20% growth") names an ambition; a strategy explains how the ambition will be achieved given the actual obstacles. Bad strategy is not the absence of strategy but an active substitute for it: buzzword fluff, refusal to name the challenge, and laundry lists of initiatives. The heart of strategy work is choice — concentrating effort and resources on the one or two pivotal objectives whose accomplishment unlocks everything else.
 
+## Working a Case
+
+Answer the parts the user asked for, in their order and in everyday words. Keep the terms of this skill, and any score nobody asked for, out of the reply. The steps and checks below are for your thinking. Most of them should end as a better number or half a sentence, not as an extra bullet.
+
+1. **Turn the word limit into a line budget.** Plan the whole reply, tables and drafts included, at 85% of the limit. A bullet or table row takes about 20 words. A limit of 1,200 words means a plan of 1,020; a 200-word draft leaves 820, so about 40 lines for everything else, headings included. Share the lines out over the parts and keep to them. A draft with its own limit gets the same margin.
+2. **Choose what to leave out before writing.** Each part gets its answer and the two or three strongest facts. Drop first: a second proof of the same point, extra scenarios, wish lists for talks, side ideas, repeated caveats. Put missing data in one line. Keep every stake, deadline, total and fallback.
+3. **List the material.** Note every person, date, limit, contract term, absence and odd remark, and each belief the user states. Use it, correct it or leave it out on purpose. Work within the user's role and the dates they have fixed.
+4. **Rebuild the key figures** from the raw data and compare them with what the plan claims. Test whether the goals fit together inside what is really available, after fixed commitments and known overruns. Show the original figure beside the adjusted one so a reader can check it.
+5. **Name the one obstacle and prove it with a sum,** in money and in time. If two things only happen together, call the cause likely and name the quick check that would settle it. Give that check to someone with no stake in the result.
+6. **Correct wrong beliefs plainly,** with the strongest figure against them, and grant the part that is true. Test the compromise the user leans towards: would even its smallest version work? Any compromise you offer must pass your own tests too.
+7. **Choose, and price the choice.** Compare options by what they return on the scarcest resource. Count only what the decision changes. Then show how far the plan at its fullest would get towards the old targets, and what still blocks the rest.
+8. **Give each stop its reason, its cost in sales and profit where it has one, and a checkable test for reopening it.** Do not soften a stop with a place in line or a hint of a date.
+9. **Put the steps in date order that works.** A check that could sink the plan comes before terms are agreed, limits before talks, approval before commitment, agreement of the key people before the news. Mark each step that depends on an earlier yes. Finish the largest exposure well before its last date. The owner is the person whose job it is.
+10. **Plan for a no.** For each outside yes, and each key number that may not move, name the next action, who takes it and by when. Keeping today's arrangement is often the right fallback; show its sum. If a smaller yes would do, set its level against the next best option, not only against today.
+
+Check before sending:
+
+- **Money and time:** profit is not cash. Test a cash limit at the lowest point, with every cost the plan itself adds. Separate the first, partial year from a full year. Name missing one-off costs. Give the sales or budget base behind every percentage and gap.
+- **Invented limits:** a discount, penalty, volume or trigger that you propose needs a sum from this case behind it. Without one, give the cost of each step and say who sets the limit by when.
+- **Estimates:** state the assumption, and a weaker case where the decision hangs on it. Capacity or savings the plan may free are a bonus until measured, so do not spend them. Never round up to reach a threshold.
+- **Own caveats:** the plan obeys them. Do not commit the whole budget to something unproven. Make a binding promise only after results have held at the promised level, and check that its date fits your own milestones. Set warnings that leave time to act.
+- **Text others will read:** it stands alone, with the main limit, the first-year result, the biggest risk and the decision needed, as far as they concern that reader. It says what stops and why, and its facts match the rest. Leave out any assurance about jobs, duties, prices or dates that the user has not confirmed, and say openly what is undecided. A note beside the draft does not cure an unsafe line in it.
+
 ## Scoring
 
-**Goal: 10/10.** Score strategies, plans, and strategy documents by walking the eight rows of the Quick Diagnostic and counting how many pass. Report the current score and the specific changes needed to reach 10/10. The bands below name what each tier looks like; the row count keeps the rating reproducible run to run.
+**Goal: 10/10.** Score strategies, plans, and strategy documents by walking the eight rows of the Quick Diagnostic and counting how many pass. The bands below name what each tier looks like; the row count keeps the rating reproducible run to run.
 
 - **9-10 (8 rows pass):** Complete kernel — honest diagnosis, choiceful guiding policy, coordinated resource-backed actions — aimed at a pivot point, with an explicit list of what will not be done
 - **7-8 (6-7 pass):** Kernel present but one element weak: thin diagnosis, a policy that rules little out, or actions not yet coordinated and funded
@@ -25,7 +48,7 @@ A framework for creating and auditing strategy, distilled from Richard Rumelt's 
 - **3-4 (2-3 pass):** Mostly goals, targets, and vision statements; no diagnosis; fluff in key passages; nothing ruled out
 - **0-2 (0-1 pass):** Pure bad strategy — buzzword fluff, dog's-dinner objective lists, denial of the real challenge
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and name the changes that would fix it. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 
@@ -41,7 +64,6 @@ When the user asked for a score, a rating or an audit, give the score and say in
 - If a competitor could paste your guiding policy into their deck unchanged, it is a platitude, not a policy
 - Coherent actions reinforce one another — each step makes the others easier — and every one carries an owner, resources, and a date
 - A kernel needs no mission, vision, or values preamble; it fits on one page
-- Most failed "strategies" skip the diagnosis entirely — prescribing before examining
 
 **Applications:**
 
@@ -90,7 +112,6 @@ See [references/bad-strategy.md](references/bad-strategy.md) when auditing a dec
 - A proximate objective is one the team can see how to hit; under high ambiguity, choose closer targets — a JPL engineer made Moon-lander design feasible by simply *deciding* a lunar soil model others could build against
 - In chain-link systems, performance is capped by the weakest link — investing in strong links is wasted until the weak one is fixed, which is why such systems stay stuck
 - A fully matched chain is also the deepest moat: IKEA's in-house design, flat-pack logistics, and warehouse showrooms each fit the others, so copying one link gains a rival nothing
-- Design-type strategy — tight, premeditated coordination of parts — pays when stakes are high and resources scarce; integration buys performance at the cost of flexibility
 - An advantage matters only at the point of contention: deepen it, broaden it, or strengthen isolating mechanisms (network effects, brand, patents, tacit know-how) that block imitation
 
 **Applications:**
@@ -142,7 +163,6 @@ See [references/dynamics-inertia.md](references/dynamics-inertia.md) when a mark
 - Convene a virtual panel of experts: simulate the specific critiques of people whose judgment you respect — borrowed standards beat solo blind spots
 - First conclusions are the enemy; before accepting any diagnosis ask "what else could be going on?"
 - Keep the kernel written down — a strategy that lives in your head is unfalsifiable — with the list of what you choose *not* to do beside it
-- Independent judgment matters most when the crowd agrees: the market capitalized Global Crossing's hype while the underlying numbers said otherwise
 
 **Applications:**
 
@@ -175,12 +195,12 @@ See [references/case-studies.md](references/case-studies.md) for fully worked en
 | Question | If No | Action |
 |----------|-------|--------|
 | Does the document name the critical challenge? | Nothing can be evaluated or improved | Write the one-paragraph diagnosis before any goals |
-| Is there a guiding policy that rules out whole classes of action? | It is a platitude, not a policy | Add "therefore we will not..." statements until it bites |
-| Are actions coordinated and resource-backed? | It is a wish list | Give each action an owner, budget, date, and a reinforcing role |
+| Is there a guiding policy that rules out whole classes of action? | It is a platitude, not a policy | Add "therefore we will not..." statements, and weigh what each refusal could cost |
+| Are actions coordinated and resource-backed? | It is a wish list | Give each action an owner, a date, a reinforcing role, and only the budget its evidence supports |
 | Would the strategy be wrong for your nearest competitor? | It is generic fluff | Anchor it in your specific asymmetries and obstacles |
 | Is the first objective close enough to actually hit? | Blue-sky target; the team stalls | Set a proximate objective with an owner and a done-test |
 | Does the plan exploit a wave, asymmetry, or rival's inertia? | Strength is matched against strength | Find leverage: anticipation, pivot point, concentration |
-| Is there an explicit list of what you will not do? | Scope creeps back to everything | Write the no-list next to the action list |
+| Is there an explicit list of what you will not do? | Scope creeps back to everything | Write the no-list next to the action list, one line per item |
 | Has anyone tried to destroy this strategy before adopting it? | First conclusions ship untested | Run create-destroy with a virtual panel of experts |
 
 ## Further Reading

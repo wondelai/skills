@@ -138,7 +138,7 @@ Line length must also adapt. 65 characters is ideal, but the method matters.
 
 ```css
 .prose {
-  max-width: 65ch;  /* Approximately 65 characters */
+  max-width: 65ch;  /* starting point; count real characters per line */
 }
 ```
 

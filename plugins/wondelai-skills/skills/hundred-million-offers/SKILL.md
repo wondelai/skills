@@ -1,10 +1,10 @@
 ---
 name: hundred-million-offers
-description: 'Build an offer people want to say yes to. Use for ''it''s too expensive'', bonuses, money-back guarantees, package names, deadlines, or when a good product isn''t selling. To decide what price to charge, use monetizing-innovation.'
+description: 'Load before you build or review an offer, add bonuses or a guarantee, name a package, set a deadline, or work out why a good product is not selling, even with all the facts given. Use for "it''s too expensive" or "nobody is buying". What price to charge: monetizing-innovation.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Grand Slam Offer Creation Framework
@@ -15,9 +15,31 @@ Framework for creating offers so good people feel stupid saying no. What you sel
 
 **Once the market is right, the offer is the biggest lever: a Grand Slam Offer sells despite mediocre marketing, while the best marketing in the world cannot save a bad offer.** Before optimizing funnels, running more ads, or hiring salespeople, check that the crowd is starving, then fix the offer. A Grand Slam Offer maximizes Dream Outcome and Perceived Likelihood of Achievement while minimizing Time Delay and Effort & Sacrifice — becoming a category of one with no comparable alternative.
 
+## Working a Case
+
+Use the rest of this file as a private toolbox. Answer the questions asked, in their order and in the user's own words, without framework terms or extra sections. Work in this order:
+
+1. **Set the length.** If the user gave a limit, plan the whole reply at 85% of it, tables, drafts and notes included, and each part with its own limit the same way. Decide what to leave out before writing. If a part is limited to a few sentences or lines, aim for the lowest number allowed.
+2. **Find the real obstacle.** Read what each buyer said after "too expensive" and what they bought instead: timing, cash flow, fear of failing, distrust, paying for parts they don't want. Say what is your inference and how few buyers it rests on.
+3. **Test every claim from the user and their colleagues against the record.** If one is wrong, say so and point to the line that shows it. When one thing merely followed another, say what the numbers can't settle.
+4. **Do the buyer's sum.** Compare what they pay today with the new price, for the same period and the same units, and don't count as a saving anything they get free anyway. Separate the saving that is certain from the part that depends on the offer working, and give the break-even. If it pays for only some of the buyer's sites, seats or orders, propose only those. An average is not true of each one, and a price the buyer pays elsewhere is not the seller's cost.
+5. **Build from the obstacles.** Pick the cheapest fix for each, cost it at expected use and at one user more, and drop extras nobody asked for. Walk each fix through with the person it is for: can they use it when it runs, what if they miss the start, is there a place left? If the part people want is scarce, don't discount it without a reason.
+6. **Count the places.** Take real capacity between the dates, less absences, closures and work already promised. Sell below the ceiling and say what the reserve absorbs. Then recount from the last day buyers may hand over what the work needs: if they all wait until then, does the time left still cover everyone? If not, move that day earlier or sell fewer.
+7. **Promise what the seller controls, and cost it.** A translator controls the delivery date, not whether the book sells. Run the promise over past cases one by one, then price one failure beyond the reserve, and the worst case with every buyer claiming. Set those against the margin and choose a payout the seller can afford. Where a promise was broken before, name who does the work now and what a miss pays.
+8. **Write terms that hold.** State the trigger as a fact both sides can check, what the buyer must do and by when, what isn't covered (knock-on losses too), the cap, the proof, the claim deadline and the payment date. Say when cover starts and what must be put right first, whether a payout is per unit or for the whole order, and who answers for a delay in the seller's own work. For a contract, suggest a legal and insurer check in one line.
+9. **Look for who loses.** Recent buyers who paid more, customers already let down, people who come after the close: give each an answer, with its cost in money and in capacity.
+
+Before sending, check:
+
+- Text for customers matches your terms: same price, dates and limit, the main exclusions, what happens if they miss their date, and what latecomers get. It gives the true reason for any limit, and the name says what they get.
+- Every promise made to all buyers is true for the most awkward one. Nothing is promised on a script or page that depends on a place being free, unless someone checks first.
+- All figures use the final price, number of places and reserve.
+- Every person, date, absence and odd remark in the material is dealt with, or left out on purpose.
+- The reply says what to do if they say no or the number doesn't move, and lists in one line who must still agree to what.
+
 ## Scoring
 
-**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, named dollar-valued bonuses, a category-of-one bundle, a MAGIC name); **7-8** (5 rows) = strong, with two gaps to close; **4-6** (3-4 rows) = value and market are right but risk, bonuses, or scarcity are missing; **<=3** (0-2 rows) = a commodity priced on cost with no guarantee or reason to act now. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, bonuses that each remove an objection, a category-of-one bundle, a MAGIC name); **7-8** (5 rows) = strong, with two gaps to close; **4-6** (3-4 rows) = value and market are right but risk, bonuses, or scarcity are missing; **<=3** (0-2 rows) = a commodity priced on cost with no guarantee or reason to act now. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Grand Slam Offer Framework
 
@@ -117,10 +139,9 @@ See [references/starving-crowd.md](references/starving-crowd.md) when choosing o
 
 **Key insights:**
 - Price is a function of perceived value, not cost
-- Raising prices often increases conversions — price signals quality and seriousness
-- Anchor against the cost of not solving the problem, not against alternatives
-- Payment plans remove price as an objection without reducing revenue
-- Price communicates positioning: commodity, premium, or luxury
+- Price signals quality, so a higher one can sell better; test it, don't assume it
+- Anchor against the cost of not solving the problem, using the buyer's own figures
+- Payment plans fix a cash-flow objection, not doubt about the value
 
 **Product applications:**
 
@@ -174,8 +195,8 @@ See [references/bonuses-stacking.md](references/bonuses-stacking.md) when design
 - Hormozi's four types: unconditional, conditional, anti-guarantee, implied (you are paid on performance); the reference adds a fifth, trust-based, for offers with no formal guarantee
 - Unconditional (full refund, no questions) is simplest and strongest for low-ticket
 - Conditional ("do X steps, or we refund") attracts better clients; anti-guarantees ("all sales final") work when demand exceeds supply
-- Performance-based ("we hit [metric] or you don't pay") is the ultimate risk reversal
-- Name your guarantee, and stack multiple guarantees to reverse multiple risk types
+- Performance-based ("we hit [metric] or you don't pay") reverses the most risk; use it only for results you control and can afford to miss
+- Add a second guarantee only for a different fear; a name helps if it says what is promised
 
 **Product applications:**
 
@@ -188,9 +209,8 @@ See [references/bonuses-stacking.md](references/bonuses-stacking.md) when design
 **Copy patterns:**
 - "Our [Named] Guarantee: [specific promise] or [consequence]"
 - "Try it for [time period]. If you're not [specific outcome], we'll [reversal]."
-- "You literally cannot lose."
 
-**Ethical boundary:** Make the guarantee frictionless to claim — no fine-print traps or hoops; a guarantee that's hard to invoke destroys trust permanently.
+**Ethical boundary:** Make the guarantee easy to claim, with no traps or hoops. Easy doesn't mean vague: a few plain lines on conditions, exclusions, proof and deadlines protect both sides.
 
 See [references/guarantees.md](references/guarantees.md) when choosing or wording a guarantee: the five types compared, naming strategies, and how to stack them.
 
@@ -265,7 +285,7 @@ To build a Grand Slam Offer from scratch, run the eight sections above in this o
 5. **Apply Trim & Stack** (§2) — cut low-value/high-cost solutions; keep high-value/low-cost ones.
 6. **Set value-based pricing** (§4) — price at 10-20% of the Dream Outcome's value (10:1 to 5:1).
 7. **Design your bonuses** (§5) — one per remaining objection, each named with a defensible dollar value.
-8. **Choose your guarantee** (§6) — pick the type that fits your model and risk tolerance; name it; make it bold.
+8. **Choose your guarantee** (§6) — pick the type that fits your model; cost it on past results and the worst case, then make it as bold as you can afford.
 9. **Add ethical scarcity and urgency** (§7) — real limits (seats, cohorts) and real deadlines.
 10. **Name the offer using MAGIC** (§8) — combine avatar, goal, timeframe, container; test 3-5 variations.
 
@@ -292,7 +312,7 @@ Use this table to audit any existing offer:
 | Does the buyer get about 10x the price in value you can defend? | Feels overpriced | Raise the outcome, speed, or ease; never inflate bonus values |
 | Is the market a starving crowd (pain + money + targetable + growing)? | Hard to sell regardless | Switch markets or narrow further |
 | Does the guarantee reverse the prospect's risk? | Fear blocks the sale | Add a guarantee that makes yes feel safe |
-| Are there at least 3 named bonuses with dollar values? | Offer feels thin | Create objection-killing bonuses |
+| Does every bonus remove a real objection, at a value you can defend? | Offer feels thin or padded | Cut extras nobody asked for; add one per open objection |
 | Is there a real reason to act now? | "I'll think about it" | Add ethical scarcity/urgency with a real deadline |
 | Is it hard for a competitor to match this like for like? | Commodity; price war | Bundle elements that defy comparison |
 | Does the name say who it's for and what they get? | No self-selection | Rename using MAGIC |

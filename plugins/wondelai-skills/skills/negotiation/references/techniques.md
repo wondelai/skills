@@ -120,13 +120,13 @@ Complete breakdown of tactical negotiation techniques from Chris Voss's "Never S
 
 ## 6. Accusation Audit
 
-**What it is:** Before negotiating, list and preemptively verbalize every negative thing they might think or say about you.
+**What it is:** Before negotiating, list every negative thing they might think or say about you, then voice the ones they really hold before they do.
 
 **Psychological trigger:** Naming fears and criticisms before they do removes their power. Often triggers reassurance ("Oh, I don't think that...") or at least neutralizes objections.
 
 **How to use:**
 1. Before the meeting, brainstorm: What negatives might they think about me/my position?
-2. Early in the conversation, acknowledge these directly
+2. Early in the conversation, acknowledge directly the ones they really hold, in one or two lines. Keep the others as preparation, and leave the audit out when they have no complaint
 3. Watch them relax as you've addressed the elephant in the room
 
 **Example:**
@@ -447,7 +447,7 @@ Leverage is power in negotiation—often perception, not reality.
 
 ## 22. One-Page Prep Sheet
 
-Deliver this when someone asks you to prepare a negotiation. Fill every line with their real facts and words they can say out loud; mark anything you had to guess as a question to ask. One page, no theory.
+Deliver this when someone asks you to prepare a negotiation and names no format of their own. If they list the parts they want, give them those instead. Fill every line with their real facts and words they can say out loud; mark anything you had to guess as a question to ask. One page, no theory.
 
 1. **Target:** one specific, optimistic number or outcome. For a price, add the opening number and each step (section 15).
 2. **No deal:** what happens if they walk away (the BATNA), and the exact terms at which that is better than signing.

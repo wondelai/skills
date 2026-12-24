@@ -1,10 +1,10 @@
 ---
 name: web-typography
-description: 'Choose, pair and load fonts for websites, and make text easy to read. Use for "which font should I use", font pairing, line height and line length, text too small on mobile, slow or flashing web fonts, or variable fonts. For the look of the whole UI, use refactoring-ui.'
+description: 'Load before you choose or pair website fonts, set text size and line height, fix slow or flashing fonts, or judge if text is readable, even when the user supplies all the facts. Use for "which font should I use" or "text is too small on mobile". Look of the whole UI: refactoring-ui.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.7.0"
 ---
 
 # Web Typography
@@ -14,6 +14,26 @@ A practical guide to choosing, pairing, and implementing typefaces for the web. 
 ## Core Principle
 
 **Typography is the voice of your content.** The typeface you choose sets tone before a single word is read — a legal site shouldn't feel playful; a children's app shouldn't feel corporate. Follow the "clear goblet" principle: typography should be like a crystal-clear wine glass, keeping focus on the wine (content), not the glass (type).
+
+## Working a Case
+
+Work in this order. Keep the steps and their names out of the reply.
+
+1. **Plan the length.** Aim at about 85% of every limit the user set, for the whole reply and for each draft or note inside it. You can't count while writing and will land above your aim. Tables and drafts count unless the user excludes them. Decide what to leave out before you start.
+2. **List the facts.** Go through every person, date, price, licence term, device, language and odd remark in the material. Each one shapes the answer, gets a line, or is left out on purpose.
+3. **Give each symptom its own cause.** Look at size, line length, contrast, font file, `@font-face` rule, loading and fallback separately. Point to the line of code or the figure that proves it, and say so when it is only likely. Correct a wrong belief the same way.
+4. **Work with rendered sizes.** Include browser defaults such as body margins and `em` headings, the padding at each width, and the root size each system really uses. To match two fonts, compare size × x-height share and show the sum.
+5. **Count fonts per page.** Use what each page type and language downloads on a first visit, not what sits in the folder. Preload only the files that page needs, with a separate condition for each language. Call the saving font data, not page weight, and give it per group of readers as well as on average.
+6. **Commit to one choice and cost it fully.** Multiply styles by price under the licence as written, then add tax, setup work and any use the licence leaves out. Give the total of the closest rejected option in one line. Say what happens if the real bill goes over budget.
+7. **Test the fallback plan against the same needs.** A plan B must still have the italics, weights, characters and numerals the house style requires.
+8. **Make the code match the advice.** Every setting you recommend appears in the CSS: alignment, numerals, weights and phone layout too. Cover the text around the part you fix, and check headings when the base size changes. Name a system fallback. Give changed files new names or versions, the stylesheet included. Avoid tricks that break in other markup, such as a zero line height.
+9. **Leave headroom.** If text must fit a space, allow for whole-word wrapping and the largest default root size. When a size only just fits, take the next one down. Say what happens when readers enlarge their text.
+10. **Set tests that can fail.** Use real content, every language and weight, old and new devices, an empty cache, a slow connection, and the action users get wrong. Check that the web files contain the characters and numeral styles you rely on. Give a pass mark and a next step for each test, and a stop limit for each page type that trips before things are worse than today. Release one page type at a time if possible, and leave time for repairs before the deadline.
+
+Before sending, check three things:
+- **Figures.** Recalculate each number in the drafts from the source table. Counts and ranges such as "between x and y" slip most often. Round to the nearest value, not always down.
+- **Drafts for other people.** Promise only what is tested or agreed, and credit findings only to people who made them. Give the reader one figure they care about, and an answer to their likely objection.
+- **Extras.** Cut sections nobody asked for, and any advice that ignores a caveat you made yourself.
 
 ## Scoring
 
@@ -57,7 +77,7 @@ All typography falls into two categories:
 .prose {
   font-size: 1.125rem;     /* 18px */
   line-height: 1.6;
-  max-width: 65ch;          /* ~45-75 characters */
+  max-width: 65ch;          /* starting point; count real characters per line */
 }
 ```
 
@@ -163,7 +183,7 @@ See: [references/pairing-strategies.md](references/pairing-strategies.md) when p
 
 **Key insights:**
 - **Body size** — 16px minimum; err larger (18px) for reading-heavy sites; mobile users hold phones farther than designers assume
-- **Line length (measure)** — 45-75 characters ideal, 66 optimal; enforce with `ch` units or `max-width`
+- **Line length (measure)** — 45-75 characters ideal, 66 optimal; enforce with `max-width`. `ch` is the width of the zero, not a character count, so check it against real text
 - **Line height** — 1.4-1.8 for body; longer lines need more; headlines need tighter (1.1-1.25)
 - **Heading scale** — consistent ratio (1.2-1.5) between levels creates hierarchy without extremes
 

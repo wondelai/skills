@@ -1,10 +1,10 @@
 ---
 name: continuous-discovery
-description: 'Set up weekly customer research that decides what gets built. Use for "we keep building things nobody uses", "how do we talk to customers regularly", linking research to the roadmap, choosing which problem to tackle, or testing a risky assumption. For interview wording, see mom-test.'
+description: 'Load before you set up regular customer research, choose which problem to tackle, test a risky assumption, or judge a research plan, even with all the facts given. Use for "we keep building things nobody uses" or "how do we talk to customers weekly". Interview wording: mom-test.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # Continuous Discovery Habits Framework
@@ -14,6 +14,28 @@ Framework for building a sustainable weekly practice of customer discovery that 
 ## Core Principle
 
 **Good product discovery requires a continuous cadence, not a one-time event.** Teams that talk to customers every week, map opportunities visually, and test assumptions before building consistently outperform teams that rely on intuition, stakeholder opinions, or quarterly research cycles. The benchmark: at least one customer touchpoint per week, every week, by the product trio (product manager, designer, engineer).
+
+## Working a Case
+
+Work through these steps before writing. They guide your thinking: most deserve one line in the reply, some none. Answer in the user's words and in the order they asked. Leave out method names, scores and any step that found nothing.
+
+1. **Redo the numbers.** Recompute every total, rate and threshold from the raw rows. Name the base of each rate, and keep periods, groups and units apart. Find where the most people are lost and compare it with where the user thinks they are lost. Name any cost the user's case leaves out.
+2. **Ask what each count misses.** People may do the thing outside the tool, or never be logged. A rate from a handful of people is a guess: say how many it rests on and when you will check it again. If records the user already holds could confirm or kill the suspected cause, make reading them the first task, before any trial.
+3. **Recount the interviews.** Check any "most people want this" against the notes. Separate what people did from what they said about a demo. Note who has left, who stayed, and who is outside the group the goal counts. If the result hangs on someone nobody has interviewed, plan to talk to them.
+4. **Test the goal and the favorite idea at their best case.** If everyone the idea could reach behaved like the best group, would the goal be met? Give the gain in the goal's own units, even when it is small, and state the assumption behind it. The best group may be different people, so the gap between two groups is not the effect of a fix. Write "at most" or "at least" only after checking which way each assumption pushes the result; if you can't tell, call it a rough estimate. Then compare dates: does the work being planned reach people before the goal is measured? If the goal is out of reach or the work lands too late, say so near the top, name who has to decide, and say what can still count in time.
+5. **Choose one problem.** Name a cause, not the number it drags down. Split problems that look alike but have different causes. Prefer the one at the biggest loss, told as a real event, that someone already works around. Give one line on why it beats each rival, the boss's favorite included.
+6. **Test what people do, not which fix they prefer.** Picking an option shows appetite, not effect. To test a change in behavior, do the fix by hand for half the people, leave the rest alone, and compare what happens next. Split them at random, or take every second one as they arrive, and count people if the goal counts people. Only when people are too few and each meets the problem often, alternate within each person: a language school could remind each learner before every second lesson and compare attendance. Change one thing only. Count the result in both halves by whatever route it happens, logged or not, and over the same number of days as the figure you compare it with. Interview people in the trial only after their result is in. Say how many cases to expect and call a small result a hint. Name who does the manual work, and multiply cases by minutes to check that they can.
+7. **Sample the group the decision is about,** not the people who already said yes. When you ask for a commitment, count people you can't reach as a no and don't replace them. In a trial, keep them in their half and count what they really did. A promise counts only if it is specific, in writing and made after hearing every term that could put the person off, fees included. Cap what one participant can add. For past demand, count what people paid for, not what they got free. Give a rejected idea a fair hearing: talk to people stuck at the point where it would help.
+8. **Fit the pass mark to what the trial counts.** If it counts the same thing as the goal, derive the mark from the goal, show each step so a stranger can redo it, and end on a count someone can tally. If it counts something else (events when the goal counts people, taps when the goal counts purchases), don't convert one into the other. Set the mark by judgment, say so, and give what the goal needs as a separate line. Don't ask one idea to deliver the whole goal when others will follow; ask for a gain worth its cost. Leave a margin for people who agree and then don't act, use the same margin for every condition in the decision, and have the person who decides accept it before the start. If two or three cases would flip the verdict, say that only a large effect will show. Give pass, fail and in between a different next step each; for in between, say what smaller commitment that result could carry. A pass on one condition is not a yes while another is untested. Cheap checks can compare several fixes, but commit no build time to a second one before the first has a result.
+9. **Put it on the calendar.** Subtract leave and other duties from capacity. Check every task, setup jobs included, against the days its owner said they are away or busy. Get permissions, and answers to what participants will ask, before the first contact. Each result must arrive before the commitment it could change, with time to act on it. Leave time for the last cases to play out, and check that the work still fits if an in-between result adds a round. Give unassigned time a decision date, and check that the weeks left after that date can hold it. If the team needs a number to answer for, give it a provisional target now, not after the trial.
+10. **For a weekly routine, work back from talks held to people invited.** Do it for each source, using only the group the goal counts. Check the budget, one shared log of who was invited, and that each contact list lasts to the final week. Name a backup source, its size and the shortfall that triggers it; calling more people from a short list is not a backup. Say who does what on day one, which question opens each talk, and what happens when nobody comes. Extra bookings already cover a no-show, so don't call in a stand-in whose talk would run into the next slot. Give the weekly review a short timed agenda: add what was heard, keep or change the one problem, read the last test, choose the next test with an owner and a pass mark. Name who decides if they disagree. Key dates come on top of this review and don't replace it. Show the rule for building by running one past failure through it, using only what could be known before it was built: where it would have stopped, and which cheap test would have caught it. Its later results are hindsight. Keep any trial to a few lines.
+
+Before sending, check:
+
+- **Length:** plan the whole reply, tables and drafts included, at about 85% of the limit. Plan in items, because you can count those: a bullet or table row takes about 15 words, a short paragraph about 35. A 600-word limit holds about 25 rows and bullets plus four short paragraphs. Share the items out over the questions asked, then drop whatever doesn't fit before writing. Do the same for each draft with its own limit; greeting and signature count. So do lines you add after a draft.
+- **Easy to follow:** the answer comes first in each section. No figure appears without its sum or source, but one short sum per claim is enough. Write pass marks so that someone outside the trade can apply them. Each caveat appears once, where it changes a decision. At most one table per section, with short cells and one set of thresholds per test.
+- **Loose ends:** every person, date, rule and passing remark in the material is used or answered. No recommendation ignores a caveat you made.
+- **Messages to others:** one vivid fact, two or three numbers, each with its own base, and a clear request with a date. Never quote a rate without the rate it is compared with. Keep out estimates that rest on your own assumptions, or call them rough. Report what one person told you as one person's account, not as "some customers". Say when a link is not proof, say what happens to anything already announced, and promise nothing that nobody agreed to. Tell the user what to do if the answer is no.
 
 ## Scoring
 
@@ -103,10 +125,10 @@ See [references/interview-snapshots.md](references/interview-snapshots.md) when 
 **Key insights:**
 - Five assumption types: desirability (do they want it?), viability (can we sustain it?), feasibility (can we build it?), usability (can they use it?), ethical (could it harm anyone?)
 - Map on a 2x2: importance vs. evidence; high-importance, low-evidence = leap-of-faith assumptions to test first
-- Design the smallest test that generates evidence: one-question surveys, painted-door tests, prototypes, data mining
-- Match the sample to the claim. Ten to thirty people can show whether anyone does this at all; they can't compare versions or show a lift (4 of 20 against 7 of 20 is noise). To claim a change moves a metric, randomize against a no-change control and size the groups first: seeing 20% rise to 30% takes about 290 people per group
-- Set success criteria before running the test: "validated if..."
-- One assumption test should take days, not weeks
+- Design the smallest test that generates evidence: data you already hold, a fix done by hand, a painted-door test, a prototype. A survey shows opinion and a tap shows interest; neither shows use
+- Match the claim to the sample. Ten to thirty people can show whether anyone does this at all. A small comparison group is still better than none, but it gives a hint, not proof (4 of 20 against 7 of 20 is noise). To claim a change moves a metric, randomize against a no-change control and size the groups first: seeing 20% rise to 30% takes about 290 people per group
+- Set the pass mark before running the test, for sketches and prototypes too
+- A test of interest or ease of use should take days, not weeks. A trial of behavior runs until the behavior has had time to happen
 
 **Product applications:**
 
@@ -138,7 +160,7 @@ See [references/assumption-mapping.md](references/assumption-mapping.md) when de
 | Context | Application | Example |
 |---------|-------------|---------|
 | Quarterly planning | Rank the top 5-7 OST opportunities | "Can't find content" vs. "no real-time collaboration" via structured criteria |
-| Sprint planning | Pick the opportunity with the strongest current evidence | Choose where you have the most interview data and a testable solution |
+| Sprint planning | Pick the opportunity with the strongest current evidence | Choose where past behavior and usage data agree, not where you have the most notes |
 | Several trios, one product | Give each trio its own target opportunity | Trio A takes "can't find content"; trio B takes "confusing onboarding" |
 
 See [references/prioritization-methods.md](references/prioritization-methods.md) when ranking your top opportunities — adds the opportunity-sizing method, the compare-and-contrast technique, how to weigh data, and how to avoid analysis paralysis.
@@ -151,7 +173,7 @@ See [references/prioritization-methods.md](references/prioritization-methods.md)
 
 **Key insights:**
 - The whole trio participates — not just the PM
-- Automate recruitment: in-app intercepts, advisory panels, scheduling tools that fill slots
+- Automate recruitment: in-app intercepts, advisory panels, scheduling tools that fill slots. Judge each source by how many talks it yields with the people the goal counts, not by its total
 - Block recurring calendar time — discovery that depends on "finding time" never happens
 - Fill in the snapshot immediately after the interview, not days later
 - Start with one interview per week; connect insights to the OST and from there into sprint planning
@@ -176,8 +198,6 @@ See [references/case-studies.md](references/case-studies.md) when adapting the h
 | Only the PM talks to customers | Designer and engineer lose context in translation | The full trio interviews together |
 | Jumping from outcome to solutions | Skips the opportunity space | Build an OST to make it explicit |
 | Asking customers what they want | You get feature requests, not needs | Story-based interviewing: "Tell me about the last time..." |
-| Testing easy assumptions, not risky ones | False confidence; the fatal assumption goes untested | Map by importance and evidence; test high-risk first |
-| Scoring opportunities in isolation | Everything looks important | Compare head-to-head with structured criteria |
 | Interview burst, then stopping | No compounding learning | Automate recruitment; block recurring time |
 
 ## Quick Diagnostic
