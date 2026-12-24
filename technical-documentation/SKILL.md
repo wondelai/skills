@@ -1,10 +1,10 @@
 ---
 name: technical-documentation
-description: 'Write, audit or fix developer docs: README, how-to, tutorial, API reference, docstrings, CLI help, changelog, migration guide. Use for "write a README", "review our docs", or "our docs are confusing", even with no style guide named. For marketing copy, see storybrand-messaging.'
+description: 'Write, rewrite, audit or fix developer docs: README, how-to, tutorial, API reference, docstrings, CLI help, changelog, migration guide. Use for "write a README", "rewrite this page", or "our docs are confusing", even with no style guide named. For marketing copy, see storybrand-messaging.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Technical Documentation
