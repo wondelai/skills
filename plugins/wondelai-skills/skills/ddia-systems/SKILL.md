@@ -4,7 +4,7 @@ description: 'Choose and check how an app stores and moves data. Use for ''which
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Designing Data-Intensive Applications Framework
@@ -24,7 +24,7 @@ A principled approach to building reliable, scalable, and maintainable data syst
 - **4-6:** three or four rows fail, e.g. default isolation level unknown and hot-key risk unhandled.
 - **<=3:** choices driven by familiarity, not requirements; ignored failure modes (replication lag, write skew, hot partitions) and accidental complexity dominate.
 
-Report the current score, which diagnostic rows failed, and the improvements needed to reach 10/10.
+When the user asked for a score, a rating or an audit, report the current score, which diagnostic rows failed, and the improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The DDIA Framework
 

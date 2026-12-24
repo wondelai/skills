@@ -4,7 +4,7 @@ description: 'Find out why customers really buy, switch or leave, and what they 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Jobs to Be Done Framework
@@ -22,7 +22,7 @@ Key elements of the definition:
 
 ## Scoring
 
-**Goal: 10/10.** Count the Quick Diagnostic rows (7) that pass, then `score = round(rows passed / 7 × 10)`. A row passes only on evidence: the competitor row needs non-consumption on the list, and the emotional/social row needs something customers said or did. Bands: **9-10** (6-7 rows) = job stated without the product, forces and dimensions evidenced, Little Hire tracked; **7-8** (5 rows) = sound job, two gaps to close; **5-6** (4 rows) = job named, but forces or emotional/social dimensions are guesses; **<=4** (0-3 rows) = product-first framing, demographic segmentation, or Pull-only thinking. Always state the current score and the specific diagnostic rows to fix.
+**Goal: 10/10.** Count the Quick Diagnostic rows (7) that pass, then `score = round(rows passed / 7 × 10)`. A row passes only on evidence: the competitor row needs non-consumption on the list, and the emotional/social row needs something customers said or did. Bands: **9-10** (6-7 rows) = job stated without the product, forces and dimensions evidenced, Little Hire tracked; **7-8** (5 rows) = sound job, two gaps to close; **5-6** (4 rows) = job named, but forces or emotional/social dimensions are guesses; **<=4** (0-3 rows) = product-first framing, demographic segmentation, or Pull-only thinking. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows to fix, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Three Dimensions of Every Job
 

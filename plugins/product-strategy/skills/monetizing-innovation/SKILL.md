@@ -4,7 +4,7 @@ description: 'Set prices, plans and packaging by what customers will pay. Use fo
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Monetizing Innovation
@@ -24,6 +24,8 @@ A framework for designing the product around the price, distilled from Simon-Kuc
 - **5-6:** Price set near launch from costs or competitors; one-size-fits-all offer; tiers or freemium copied from industry fashion
 - **3-4:** Roadmap driven by feature enthusiasm; price a finance afterthought; discounting starts in week one
 - **0-2:** No pricing conversation before launch; feature-shocked flagship, no segments, price cuts as the only lever
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

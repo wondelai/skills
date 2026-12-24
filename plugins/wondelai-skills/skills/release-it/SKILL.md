@@ -4,7 +4,7 @@ description: 'Keep a live service running when something it depends on is slow o
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Release It! Framework
@@ -17,7 +17,7 @@ Framework for designing, deploying, and operating production-ready software. The
 
 ## Scoring
 
-**Goal: 10/10.** Score a production system by the Quick Diagnostic: `score = round(rows answered "yes" / 8 × 10)` across the 8 checks (timeouts, circuit breakers, bulkheads, zero-downtime deploy, health checks that separate instance from dependency faults, correlated telemetry, load-tested past peak, failure injection). Bands: **9-10** (7-8 rows) = every integration point is bounded, isolated, observable, and deploy/release are decoupled; **7-8** (6 rows) = the main patterns are in place with two gaps; **4-6** (3-5 rows) = some patterns present but ≥3 diagnostic rows fail (e.g. unbounded retries, shared pools, shallow health checks); **<=3** (0-2 rows) = relies on the happy path with no breakers, no capacity model, no failure testing. Always state the current score, the failing rows, and the specific fix for each.
+**Goal: 10/10.** Score a production system by the Quick Diagnostic: `score = round(rows answered "yes" / 8 × 10)` across the 8 checks (timeouts, circuit breakers, bulkheads, zero-downtime deploy, health checks that separate instance from dependency faults, correlated telemetry, load-tested past peak, failure injection). Bands: **9-10** (7-8 rows) = every integration point is bounded, isolated, observable, and deploy/release are decoupled; **7-8** (6 rows) = the main patterns are in place with two gaps; **4-6** (3-5 rows) = some patterns present but ≥3 diagnostic rows fail (e.g. unbounded retries, shared pools, shallow health checks); **<=3** (0-2 rows) = relies on the happy path with no breakers, no capacity model, no failure testing. When the user asked for a score, a rating or an audit, state the current score, the failing rows, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Release It! Framework
 

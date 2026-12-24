@@ -4,7 +4,7 @@ description: 'Find out why a web page loads or responds slowly and fix it. Use f
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # High Performance Browser Networking Framework
@@ -19,7 +19,7 @@ A systematic approach to web performance grounded in how browsers, protocols, an
 
 ## Scoring
 
-**Goal: 10/10.** Score by how many of the eight Quick Diagnostic rows pass, weighted toward the field metrics. If all four field-metric rows (TTFB, LCP, INP, CLS) pass, score 10 minus 1 for each failed transport, caching, or compression row; if any field-metric row fails, score 4 minus the number of failed field-metric rows. Bands: **9-10** = field metrics green, at most one other row fails; **7-8** = field metrics green, two or three others fail; **5-6** = field metrics green, all four others fail; **<=3** = at least one field metric is in the red. Always report the score, which diagnostic rows failed, and the specific fix for each.
+**Goal: 10/10.** Score by how many of the eight Quick Diagnostic rows pass, weighted toward the field metrics. If all four field-metric rows (TTFB, LCP, INP, CLS) pass, score 10 minus 1 for each failed transport, caching, or compression row; if any field-metric row fails, score 4 minus the number of failed field-metric rows. Bands: **9-10** = field metrics green, at most one other row fails; **7-8** = field metrics green, two or three others fail; **5-6** = field metrics green, all four others fail; **<=3** = at least one field metric is in the red. When the user asked for a score, a rating or an audit, report the score, which diagnostic rows failed, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The High Performance Browser Networking Framework
 

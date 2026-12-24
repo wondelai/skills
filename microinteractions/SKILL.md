@@ -4,7 +4,7 @@ description: 'Design how a single control responds: buttons, toggles, loading st
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Microinteractions Framework
@@ -23,7 +23,7 @@ Design the tiny, contained product moments users touch every day -- toggles, pas
 - **5-6** = 4-5 rows pass: it works but has a generic feel -- e.g. feedback exists but is uniform, or the trigger lacks distinct states.
 - **<=4** = 3 or fewer rows pass: missing feedback, invisible triggers, or hidden modes that break trust.
 
-Always state the current score, which diagnostic rows failed, and the specific fix for each.
+When the user asked for a score, a rating or an audit, state the current score, which diagnostic rows failed, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Microinteraction Structure
 

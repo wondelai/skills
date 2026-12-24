@@ -4,7 +4,7 @@ description: 'Restructure working code in small steps that keep its behavior, us
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Refactoring Patterns Framework
@@ -25,7 +25,7 @@ A disciplined approach to improving the internal structure of existing code with
 - **4-6**: a few smells remain (a Long Method, some duplication) but structure is mostly sound.
 - **≤3**: pervasive smells — tangled conditionals, God classes, duplication everywhere — or no tests to refactor safely.
 
-Always state the current score, name the smells driving it down, and list the specific refactorings needed to reach 10/10.
+When the user asked for a score, a rating or an audit, state the current score, name the smells driving it down, and list the specific refactorings needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Refactoring Patterns Framework
 

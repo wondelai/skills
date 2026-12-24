@@ -4,7 +4,7 @@ description: 'Engineering judgment calls: estimating work with ranges, building 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # The Pragmatic Programmer Framework
@@ -23,7 +23,7 @@ A systems-level approach to software craftsmanship from Hunt & Thomas' "The Prag
 - **4-6**: several violations that cost real change-effort (e.g. business logic coupled to the DB, single-point estimates).
 - **<=3**: pervasive duplication, global state, or accumulated broken windows -- entropy is winning.
 
-Always state the score, name the failing diagnostic rows, and give the specific fix from the Action column to reach 10/10.
+When the user asked for a score, a rating or an audit, state the score, name the failing diagnostic rows, and give the specific fix from the Action column to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Seven Meta-Principles
 

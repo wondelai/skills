@@ -4,7 +4,7 @@ description: 'Design how engineering teams are split and what each one owns. Use
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Team Topologies
@@ -24,6 +24,8 @@ A team-first approach to organization design from Matthew Skelton and Manuel Pai
 - **5-6:** Team types named but boundaries cut by technology layer; collaboration unbounded; platform adoption mandated
 - **3-4:** Component teams everywhere; ticket-driven shared services; every change crosses several teams
 - **0-2:** Org ignores Conway's law: project-based staffing churn, "everyone talks to everyone", no notion of cognitive load
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

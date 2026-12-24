@@ -4,7 +4,7 @@ description: 'Plan the servers, databases, caches and queues an app needs for it
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # System Design Framework
@@ -17,7 +17,7 @@ A structured approach to designing large-scale distributed systems. Apply these 
 
 ## Scoring
 
-**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 (7-8 rows) = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 7-8 (6 rows) = solid, with two gaps; 4-6 (3-5 rows) = the design works but skips estimation, redundancy, or operations; <=3 (0-2 rows) = architecture proposed before requirements or estimates exist. Always state the current score, name the failing diagnostic rows, and give the specific fix for each.
+**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 (7-8 rows) = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 7-8 (6 rows) = solid, with two gaps; 4-6 (3-5 rows) = the design works but skips estimation, redundancy, or operations; <=3 (0-2 rows) = architecture proposed before requirements or estimates exist. When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The System Design Framework
 

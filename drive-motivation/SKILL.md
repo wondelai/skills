@@ -4,7 +4,7 @@ description: 'Fix motivation in teams and products. Use when a team is disengage
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Drive Motivation Framework
@@ -24,7 +24,7 @@ Design motivation systems for products, teams, and organizations using the scien
 - **5-6** — some pillars carry the system; others are weak or extrinsic.
 - **≤4** — relies on rewards, mandates, or controlling behaviors; intrinsic motivation absent.
 
-Always state the current score, which diagnostic rows failed, and the specific fixes to reach 10/10.
+When the user asked for a score, a rating or an audit, state the current score, which diagnostic rows failed, and the specific fixes to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Motivation 1.0, 2.0, and 3.0
 

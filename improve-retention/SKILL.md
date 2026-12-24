@@ -4,7 +4,7 @@ description: 'Find why users do not do what you hoped and make it easier. Use wh
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Behavior Design Framework
@@ -36,7 +36,7 @@ See: [references/behavior-model.md](references/behavior-model.md) when you need 
 
 ## Scoring
 
-**Goal: 10/10.** The six Quick Diagnostic rows are the single source of score-movers. Rate each pass/fail, then start at 10 and subtract per failing row: low motivation or below the Action Line (rows 1-2) cost **-2** each; prompts, celebration, bottleneck, and scaling (rows 3-6) cost **-1.5** each. A design that passes all six scores 10; one that fails every row scores 0. Round down to a whole number, then map to bands: **9-10** = behavior reliably crosses the Action Line at low motivation, prompts are event/anchor-tied, key actions are celebrated; **7-8** = one or two rows fail; if row 1 or 2 is among them, fix it first; **5-6** = depends on a motivation spike or optimizes a non-bottleneck factor; **<=4** = core action below the Action Line, prompts are spam, no habit wiring. Always state the score and name the specific failing rows.
+**Goal: 10/10.** The six Quick Diagnostic rows are the single source of score-movers. Rate each pass/fail, then start at 10 and subtract per failing row: low motivation or below the Action Line (rows 1-2) cost **-2** each; prompts, celebration, bottleneck, and scaling (rows 3-6) cost **-1.5** each. A design that passes all six scores 10; one that fails every row scores 0. Round down to a whole number, then map to bands: **9-10** = behavior reliably crosses the Action Line at low motivation, prompts are event/anchor-tied, key actions are celebrated; **7-8** = one or two rows fail; if row 1 or 2 is among them, fix it first; **5-6** = depends on a motivation spike or optimizes a non-bottleneck factor; **<=4** = core action below the Action Line, prompts are spam, no habit wiring. When the user asked for a score, a rating or an audit, state the score and name the specific failing rows, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Three Elements
 

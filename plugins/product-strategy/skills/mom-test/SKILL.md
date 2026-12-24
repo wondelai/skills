@@ -4,7 +4,7 @@ description: 'Get honest answers from customer conversations: write or review in
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # The Mom Test Framework
@@ -23,7 +23,7 @@ Framework for customer conversations that won't lead you astray, based on a fund
 - **5-6** (4 rows) = some past-behavior facts but leaking into hypotheticals, compliments accepted as signal, or ending without an ask.
 - **<=4** (0-3 rows) = a pitch in disguise: leading questions, opinions and fluff, a polite zombie lead, no learning.
 
-Always state the current score, name the failing diagnostic rows, and give the specific fix for each.
+When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework Sections
 

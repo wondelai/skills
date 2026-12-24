@@ -4,7 +4,7 @@ description: 'Run your team as its manager: one-on-ones, performance reviews, de
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # High Output Management
@@ -24,6 +24,8 @@ Manage teams the way Andy Grove ran Intel: a manager's output is not what the ma
 - **5-6:** 1:1s happen irregularly, indicators track busyness, delegation is all-or-nothing, planning produces documents instead of actions
 - **3-4:** Management by interruption: status theater, decisions made by rank, reviews as annual surprises
 - **0-2:** No 1:1s, no indicators, firefighting as the operating mode, output invisible and unmeasured
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

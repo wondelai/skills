@@ -4,7 +4,7 @@ description: 'Plan and run a one-week sprint that turns a big, disputed product 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Design Sprint Framework
@@ -31,6 +31,8 @@ A five-day process for answering critical business questions through design, pro
 10. End-of-sprint debrief converts the ✓/✗/~ pattern grid into a decision on next steps.
 
 A plan missing the Decider, real users, or a same-day prototype caps at 6 — those are the failure modes the sprint exists to prevent.
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The 5-Day Sprint Process
 

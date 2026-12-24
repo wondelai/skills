@@ -4,7 +4,7 @@ description: 'Find and rank usability problems in an interface. Use when users a
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # UX Heuristics Framework
@@ -17,7 +17,7 @@ Practical usability principles for evaluating and improving user interfaces. Use
 
 ## Scoring
 
-**Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost 2, minor/cosmetic 1), never below 0. Then apply the caps: any severity-4 issue caps the score at 5, and if users cannot finish the main task it is at most 2. Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. Always state the current score, the highest-severity issues, and the specific fixes needed to reach 10/10.
+**Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost 2, minor/cosmetic 1), never below 0. Then apply the caps: any severity-4 issue caps the score at 5, and if users cannot finish the main task it is at most 2. Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. When the user asked for a score, a rating or an audit, state the current score, the highest-severity issues, and the specific fixes needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Krug's Usability Principles
 
@@ -172,7 +172,7 @@ See: [references/audit-template.md](references/audit-template.md) when running a
 | **Too many choices** | Decision paralysis slows users | Remove rarely used options, group the rest, put the common choice first (menus have no 7-item limit: users read them, not memorize them) |
 | **No "you are here" indicator** | Users feel lost in the hierarchy | Highlight current section in nav and breadcrumbs |
 | **No inline validation** | Submit, error, scroll cycle frustrates | Validate on blur with specific messages |
-| **Unclear required fields** | Users confused about what's mandatory | Mark every required field (asterisk); optionally label the optional ones too |
+| **Unclear required fields** | Users confused about what's mandatory | Mark the required fields, or, when most are required, only the optional ones, and say which at the top of the form. Marking one group consistently is not a defect |
 | **Wall of text** | Nobody reads dense paragraphs | Break up with headings, bullets, whitespace |
 | **Jargon in labels** | Users don't speak your internal language | User-test all labels, use plain language |
 | **No loading indicators** | Users think the system is broken | Show spinner, progress bar, or skeleton screen |

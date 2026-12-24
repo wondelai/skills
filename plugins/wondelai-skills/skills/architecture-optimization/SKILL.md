@@ -1,10 +1,10 @@
 ---
 name: architecture-optimization
-description: 'Make a working app faster and untangle its structure, with measurements before and after each change. Use when endpoints or queries are slow, pages time out as data grows, or "it works but keeps getting slower". For code people are afraid to change at all, use remove-technical-debt.'
+description: 'Make a working app faster and untangle its structure, with measurements before and after each change. Use when an API or its queries are slow, the site falls over at peak load, or pages time out as data grows. For code people are afraid to change at all, use remove-technical-debt.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Architecture Optimization

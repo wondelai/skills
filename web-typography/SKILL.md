@@ -4,7 +4,7 @@ description: 'Choose, pair and load fonts for websites, and make text easy to re
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Web Typography
@@ -17,7 +17,7 @@ A practical guide to choosing, pairing, and implementing typefaces for the web. 
 
 ## Scoring
 
-**Goal: 10/10.** Score = number of the 10 Quick Diagnostic rows the implementation satisfies. Bands: **9-10** = body 16px+, measure under 75ch, line-height 1.4+, clear level contrast, font payload under 200KB, fallbacks set, survives 200% zoom; **7-8** = sound basics with two or three named rows to fix; **5-6** = readable but missing measure control, fallbacks, or zoom resilience; **<=4** = sub-16px body, no measure cap, FOIT, or unreadable hierarchy. Always state the current score and the specific diagnostic rows failing.
+**Goal: 10/10.** Score = number of the 10 Quick Diagnostic rows the implementation satisfies. Bands: **9-10** = body 16px+, measure under 75ch, line-height 1.4+, clear level contrast, font payload under 200KB, fallbacks set, survives 200% zoom; **7-8** = sound basics with two or three named rows to fix; **5-6** = readable but missing measure control, fallbacks, or zoom resilience; **<=4** = sub-16px body, no measure cap, FOIT, or unreadable hierarchy. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Two Contexts for Type
 

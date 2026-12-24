@@ -4,7 +4,7 @@ description: 'Decide where logic belongs in the code, so business rules don''t d
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Clean Architecture Framework
@@ -17,7 +17,7 @@ A disciplined approach to structuring software so that business rules remain ind
 
 ## Scoring
 
-**Goal: 10/10.** `score = round(rows passed / 7 × 10)` over the seven Quick Diagnostic rows. Bands: **9-10** (6-7 rows) = Dependency Rule holds, business logic is framework- and DB-independent; **7-8** (5 rows) = core is testable but some details leak inward; **4-6** (3-4 rows) = framework or persistence dictates structure; **<=3** (0-2 rows) = the rule is not applied (no boundaries — business rules live in controllers and ORM models). Report the score, the failed diagnostic rows, and the specific inversion needed to fix each.
+**Goal: 10/10.** `score = round(rows passed / 7 × 10)` over the seven Quick Diagnostic rows. Bands: **9-10** (6-7 rows) = Dependency Rule holds, business logic is framework- and DB-independent; **7-8** (5 rows) = core is testable but some details leak inward; **4-6** (3-4 rows) = framework or persistence dictates structure; **<=3** (0-2 rows) = the rule is not applied (no boundaries — business rules live in controllers and ORM models). When the user asked for a score, a rating or an audit, report the score, the failed diagnostic rows, and the specific inversion needed to fix each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ### 1. Dependency Rule and Concentric Circles
 

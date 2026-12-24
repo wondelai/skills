@@ -1,10 +1,10 @@
 ---
 name: harness-audit
-description: 'Audit how well a repository is set up for AI coding agents such as Claude Code, Codex, or Cursor, and fix it. Use for messy AGENTS.md or CLAUDE.md, broken hooks, MCP or permissions, or agents that loop, drift, and break tests. For the quality of the code itself, use improve-code-quality.'
+description: 'Set up or audit a repository for AI coding agents such as Claude Code or Codex. Use to write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, when agents hang, drift or break tests, or before they run unattended or merge. For the quality of the code itself, use improve-code-quality.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Harness Audit
@@ -29,7 +29,7 @@ Two framing rules govern every audit and remediation:
 - **5–6:** Level 2 paired ceiling — consolidate instructions, harden permissions/hooks/MCP hygiene, and establish a single fast verification loop before scaling agent autonomy.
 - **≤4:** Level 0–1 ad-hoc state — establish canonical `AGENTS.md`, deterministic local `typecheck` + `lint` + `test`, and PR-triggered CI before delegating multi-file tasks.
 
-**Hard gating caps (blocking regardless of raw score):** no instruction file and no verify command cap a repo at **Level 1**; missing CI, missing unit tests, hardcoded credentials, or retired/bypassed permission policies cap it at **Level 2**; partial CI, tautological or `.only()` tests, or a Loop or Verification station below 70 cap it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**. Exact conditions: [references/stations-and-checks.md](references/stations-and-checks.md).
+**Hard gating caps (blocking regardless of raw score):** no instruction file and no verify command cap a repo at **Level 1**; missing CI, missing unit tests, hardcoded credentials, or retired/bypassed permission policies cap it at **Level 2**; partial CI, tautological or `.only()` tests, or a Loop or Verification station below 70 cap it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**. Exact conditions: [references/stations-and-checks.md](references/stations-and-checks.md). Most users have never seen the ladder. Unless they asked for a level, leave the number out and say what the agent may do now with a person watching, and what must be in place before it runs unattended: deny rules that match the real commands, CI that blocks a merge, and a sandbox that holds no deploy or production credentials.
 
 ## Framework
 
@@ -74,7 +74,7 @@ See [references/stations-and-checks.md](references/stations-and-checks.md) when 
 
 **Key insights:**
 - **Permissions:** Commit `.claude/settings.json` with explicit `permissions.allow` for read-only and verify commands and `permissions.deny` for deploy/production scripts. In `.codex/config.toml`, use `approval_policy = "on-request"` and `sandbox_mode = "workspace-write"` — flag `approval_policy = "untrusted"` as a critical startup error (retired in Codex 0.149.0) and never commit `bypassPermissions`.
-- **Hooks:** Wire fast formatting/linting/targeted verification via `.claude/settings.json` hooks, `.cursor/hooks.json`, or `lefthook`/`.husky`. Every Claude Code `Stop` hook MUST inspect `stop_hook_active` from stdin JSON and exit 0 when true so a red suite stops cleanly instead of looping.
+- **Hooks:** Wire fast formatting/linting/targeted verification via `.claude/settings.json` hooks, `.cursor/hooks.json`, or `lefthook`/`.husky`. Every Claude Code `Stop` hook MUST inspect `stop_hook_active` from stdin JSON and exit 0 when true so a red suite stops cleanly instead of looping; if the tests still fail then, it prints a `systemMessage` so the user knows.
 - **MCP hygiene:** Claude Code reads root `.mcp.json`, never `.claude/mcp.json`. Flag archived or non-existent npm servers (`@modelcontextprotocol/server-postgres`, `-sqlite`, `-mysql`, `-slack`, `-git`, `-jira`, `-puppeteer`, `-github`), deprecated `/sse` endpoints (migrate to Streamable HTTP `type: "http"`), missing `type: "stdio"` in `.cursor/mcp.json`, and hardcoded `Authorization: Bearer` tokens or API keys (always use `${VAR}` / `${env:VAR}`).
 - **Secret hygiene:** Verify `.gitignore` covers `.env`, `.env.local`, `*.pem`, `*.key` (and `.dev.vars` for Cloudflare Workers), commit `.env.example`, scan tracked config/scripts for leaked credentials, and run `gitleaks` or `trufflehog` in CI.
 
@@ -144,7 +144,7 @@ See [references/remediation-workflow.md](references/remediation-workflow.md) whe
 | Wrapping `` `@AGENTS.md` `` in backticks in `CLAUDE.md` | Claude Code treats backticked `@` references as plain text and never loads the brief | Put `@AGENTS.md` alone on an unquoted line |
 | Leaving retired `approval_policy = "untrusted"` in `.codex/config.toml` | Removed in Codex 0.149.0; Codex fails to start | Replace with `approval_policy = "on-request"` and `sandbox_mode = "workspace-write"` |
 | Pasting stale MCP server lists (`server-postgres`, `-sqlite`, `-git`, `/sse`) | Servers fail on startup or don't exist on npm; `/sse` breaks across clients | Use the official MCP Registry (`registry.modelcontextprotocol.io`), Streamable HTTP, and `${VAR}` credentials |
-| Writing a Claude `Stop` hook without checking `stop_hook_active` | Failing tests trap the agent in an infinite blocking loop | Read stdin JSON and `exit 0` immediately when `stop_hook_active` is `true` |
+| Writing a Claude `Stop` hook without checking `stop_hook_active` | Failing tests trap the agent in an infinite blocking loop | Read stdin JSON; when `stop_hook_active` is `true`, report a remaining failure as a `systemMessage` and `exit 0` |
 | Raising autonomy before protecting tests and CI | Agents weaken assertions or skip tests to hit green exit codes | Add `.github/CODEOWNERS` on `tests/` and `.github/`, scan for `.only()`/tautologies, and require CI on PRs |
 | Judging maturity from `AGENTS.md` alone | Beautiful docs with zero CI or leaked secrets produce false Level 4 claims | Enforce honest gating caps and verify every command by running it |
 

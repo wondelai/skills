@@ -4,7 +4,7 @@ description: 'Make a product, feature, or campaign spread by word of mouth. Use 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Word-of-Mouth & Virality Framework
@@ -25,7 +25,7 @@ See: [references/word-of-mouth.md](references/word-of-mouth.md) when the brief o
 - **5-6** (raw 6-7) — drivers are mostly weak, or a few strong ones carry it alone; spread leans on paid reach or product quality.
 - **<=4** (raw 0-5) — sharing is incidental, not engineered.
 
-Report the raw count, the mapped score, and the specific driver(s) to raise next to reach 10/10.
+When the user asked for a score, a rating or an audit, report the raw count, the mapped score, and the specific driver(s) to raise next to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## STEPPS Overview
 

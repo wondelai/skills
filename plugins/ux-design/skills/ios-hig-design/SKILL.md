@@ -4,7 +4,7 @@ description: 'Design and review native iPhone and iPad apps to Apple''s guidelin
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # iOS Human Interface Guidelines Design Skill
@@ -19,7 +19,7 @@ Apple's HIG names eight design principles: purpose, agency, responsibility, fami
 
 ## Scoring
 
-**Goal: 10/10.** Score 1 point per satisfied row of the Quick Diagnostic (6 rows), plus up to 4 points for native idiom: +1 semantic colors/text styles throughout (no hardcoded values), +1 system controls over custom reimplementations, +1 standard gestures and meaningful haptics, +1 SF Symbols and correct app-icon shape. Bands: **9-10** = native, accessible, adapts to Dark Mode and Dynamic Type, zero foreign patterns; **7-8** = native and accessible with two or three named gaps; **5-6** = works but leaks Android idioms or hardcodes color/size; **<=4** = fails safe areas, touch targets, or VoiceOver. Always state the score and the specific improvements needed to reach 10/10.
+**Goal: 10/10.** Score 1 point per satisfied row of the Quick Diagnostic (6 rows), plus up to 4 points for native idiom: +1 semantic colors/text styles throughout (no hardcoded values), +1 system controls over custom reimplementations, +1 standard gestures and meaningful haptics, +1 SF Symbols and correct app-icon shape. Bands: **9-10** = native, accessible, adapts to Dark Mode and Dynamic Type, zero foreign patterns; **7-8** = native and accessible with two or three named gaps; **5-6** = works but leaks Android idioms or hardcodes color/size; **<=4** = fails safe areas, touch targets, or VoiceOver. When the user asked for a score, a rating or an audit, state the score and the specific improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## iOS Design Framework
 

@@ -4,7 +4,7 @@ description: 'Make copy, pages, and product flows more persuasive without dark p
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Influence Psychology Framework
@@ -23,6 +23,8 @@ Apply six decades of persuasion science — Cialdini's research into why people 
 - **7-8** (5 rows) — Honest and deliberate, with two gaps to close (e.g. weak reversibility).
 - **4-6** (3-4 rows) — A principle is present but generic, or its effect on the user is unexamined.
 - **<=3** (0-2 rows, or the gate) — Relying on luck, or deceptive.
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Seven Principles of Influence
 

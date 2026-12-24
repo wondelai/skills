@@ -4,7 +4,7 @@ description: 'Write or fix website copy, a one-liner, or an elevator pitch so vi
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # StoryBrand Messaging Framework
@@ -17,7 +17,7 @@ Clarify your message so customers will listen. Customers don't buy the best prod
 
 ## Scoring
 
-**Goal: 10/10.** Score any marketing copy or brand messaging by the Quick Diagnostic: 1 point per satisfied row (7 rows) plus up to 3 points for a one-liner that passes the cocktail party test (clear + repeatable in one hearing). Bands: 9-10 = at most one point lost: customer is the hero, the internal problem named, empathy + authority both shown, a 3-4 step plan, one obvious Direct CTA, both success and failure stakes painted, and a repeatable one-liner; 7-8 = two or three points lost across the rows and the one-liner; 4-6 = SB7 partly applied but the internal problem, stakes, or CTA is missing; <=3 = brand-as-hero, feature-led, or no clear ask. Always state the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Score any marketing copy or brand messaging by the Quick Diagnostic: 1 point per satisfied row (7 rows) plus up to 3 points for a one-liner that passes the cocktail party test (clear + repeatable in one hearing). Bands: 9-10 = at most one point lost: customer is the hero, the internal problem named, empathy + authority both shown, a 3-4 step plan, one obvious Direct CTA, both success and failure stakes painted, and a repeatable one-liner; 7-8 = two or three points lost across the rows and the one-liner; 4-6 = SB7 partly applied but the internal problem, stakes, or CTA is missing; <=3 = brand-as-hero, feature-led, or no clear ask. When the user asked for a score, a rating or an audit, state the current score and the specific changes needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The SB7 Framework
 

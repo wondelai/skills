@@ -4,7 +4,7 @@ description: 'Fix how a product team decides and works. Use for "our roadmap is 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Empowered Product Teams Framework
@@ -19,7 +19,7 @@ Most product failures come not from bad engineering or design but from building 
 
 ## Scoring
 
-**Goal: 10/10.** Score product team structures, discovery practices, or delivery processes by the seven-row Quick Diagnostic below: `score = round(rows satisfied / 7 × 10)`. Bands: **9-10** (6-7 rows) = empowered teams own outcomes and discovery runs continuously with engineers; **7-8** (5 rows) = the model is in place with one or two weak habits; **5-6** (4 rows) = discovery happens but inconsistently, or teams own output with partial outcome accountability; **<=4** (0-3 rows) = a feature factory: teams receive a roadmap of dated features and skip discovery. Always state the current score and the specific failed diagnostic rows to fix to reach 10/10.
+**Goal: 10/10.** Score product team structures, discovery practices, or delivery processes by the seven-row Quick Diagnostic below: `score = round(rows satisfied / 7 × 10)`. Bands: **9-10** (6-7 rows) = empowered teams own outcomes and discovery runs continuously with engineers; **7-8** (5 rows) = the model is in place with one or two weak habits; **5-6** (4 rows) = discovery happens but inconsistently, or teams own output with partial outcome accountability; **<=4** (0-3 rows) = a feature factory: teams receive a roadmap of dated features and skip discovery. When the user asked for a score, a rating or an audit, state the current score and the specific failed diagnostic rows to fix to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

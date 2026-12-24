@@ -4,7 +4,7 @@ description: 'Give a blunt ship or not-done verdict on a product, design, or roa
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Steve Jobs Design Review
@@ -17,7 +17,7 @@ Run design and product reviews the way Steve Jobs ran them: start from the custo
 
 ## Scoring
 
-**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. A row you could not check from what you were given counts as failed and is listed as "not shown". Without a cold run (row 3) or a working demo (row 4) the verdict is NOT DONE whatever the count. There is no "pretty good"; state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10.
+**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. A row you could not check from what you were given counts as failed and is listed as "not shown". Without a cold run (row 3) or a working demo (row 4) the verdict is NOT DONE whatever the count. There is no "pretty good". When the user asked for a review, audit or rating, state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

@@ -4,7 +4,7 @@ description: 'Set up weekly customer research that decides what gets built. Use 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Continuous Discovery Habits Framework
@@ -17,7 +17,7 @@ Framework for building a sustainable weekly practice of customer discovery that 
 
 ## Scoring
 
-**Goal: 10/10.** Score a discovery practice by the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = weekly cadence, a living Opportunity Solution Tree, systematic assumption testing, and every shipped feature traceable to a customer opportunity; **7-8** (5 rows) = a real cadence with gaps, usually assumption testing or traceability; **5-6** (4 rows) = some discovery happening but ad hoc, PM-only, or disconnected from delivery; **≤4** (0-3 rows) = intuition- and stakeholder-driven with no regular customer contact. Report the current score, the failing rows, and the specific fix for each.
+**Goal: 10/10.** Score a discovery practice by the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = weekly cadence, a living Opportunity Solution Tree, systematic assumption testing, and every shipped feature traceable to a customer opportunity; **7-8** (5 rows) = a real cadence with gaps, usually assumption testing or traceability; **5-6** (4 rows) = some discovery happening but ad hoc, PM-only, or disconnected from delivery; **≤4** (0-3 rows) = intuition- and stakeholder-driven with no regular customer contact. When the user asked for a score, a rating or an audit, report the current score, the failing rows, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 
@@ -104,6 +104,7 @@ See [references/interview-snapshots.md](references/interview-snapshots.md) when 
 - Five assumption types: desirability (do they want it?), viability (can we sustain it?), feasibility (can we build it?), usability (can they use it?), ethical (could it harm anyone?)
 - Map on a 2x2: importance vs. evidence; high-importance, low-evidence = leap-of-faith assumptions to test first
 - Design the smallest test that generates evidence: one-question surveys, painted-door tests, prototypes, data mining
+- Match the sample to the claim. Ten to thirty people can show whether anyone does this at all; they can't compare versions or show a lift (4 of 20 against 7 of 20 is noise). To claim a change moves a metric, randomize against a no-change control and size the groups first: seeing 20% rise to 30% takes about 290 people per group
 - Set success criteria before running the test: "validated if..."
 - One assumption test should take days, not weeks
 

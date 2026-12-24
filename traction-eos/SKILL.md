@@ -4,7 +4,7 @@ description: 'Set up EOS, one operating system for running a whole company. Use 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Entrepreneurial Operating System (EOS)
@@ -17,7 +17,7 @@ A complete system for running a business with six key components. Designed for e
 
 ## Scoring
 
-**Goal: 10/10.** Score the business by how many of the six Quick Diagnostic rows pass (each component is either in place or not), mapped to the bands below. Bands: **9-10** = all six diagnostic rows pass and rocks consistently hit 80%+ completion; **7-8** = five rows pass, one component weak; **5-6** = three to four rows pass; **3-4** = one to two rows pass; **<=2** = no operating rhythm in place. Always state the current score, the failing diagnostic rows, and the next action for each.
+**Goal: 10/10.** Score the business by how many of the six Quick Diagnostic rows pass (each component is either in place or not), mapped to the bands below. Bands: **9-10** = all six diagnostic rows pass and rocks consistently hit 80%+ completion; **7-8** = five rows pass, one component weak; **5-6** = three to four rows pass; **3-4** = one to two rows pass; **<=2** = no operating rhythm in place. When the user asked for a score, a rating or an audit, state the current score, the failing diagnostic rows, and the next action for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Six Key Components
 

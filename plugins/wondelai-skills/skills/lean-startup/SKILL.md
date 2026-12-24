@@ -4,7 +4,7 @@ description: 'Decide the smallest version to build, how to test a business idea 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Lean Startup Methodology
@@ -24,7 +24,7 @@ A systematic approach to building startups and launching new products that short
 - **5-6:** a complete plan with no evidence yet, or a tested MVP whose metrics are vanity or pivot criteria undefined—decisions can't be made from the data.
 - **≤3:** waterfall thinking—building the full product first, asking customers what they want, or scaling before product/market fit.
 
-State the current score and the lowest-scoring diagnostic row to fix next.
+When the user asked for a score, a rating or an audit, state the current score and the lowest-scoring diagnostic row to fix next, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Build-Measure-Learn Loop
 

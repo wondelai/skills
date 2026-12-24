@@ -4,7 +4,7 @@ description: 'Design and build award-level websites: bold type, scroll animation
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Top-Design: Award-Winning Digital Experiences
@@ -19,7 +19,7 @@ Create websites and applications at the level of world-class digital agencies. T
 
 ## Scoring
 
-**Goal: 10/10.** Rate any digital experience 0-10 using the rubric below -- a 10/10 would be featured on Awwwards. The [Quick Diagnostic](#quick-diagnostic) count sets the band; the weighted category total below picks the number inside that band. Always state that one score and the specific improvements needed to reach 10/10.
+**Goal: 10/10.** Rate any digital experience 0-10 using the rubric below -- a 10/10 would be featured on Awwwards. The [Quick Diagnostic](#quick-diagnostic) count sets the band; the weighted category total below picks the number inside that band. When the user asked for a score, a rating or an audit, state that one score and the specific improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ### Scoring Rubric
 

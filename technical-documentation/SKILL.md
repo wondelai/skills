@@ -4,7 +4,7 @@ description: 'Write, audit or fix developer docs: README, how-to, tutorial, API 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Technical Documentation
@@ -22,7 +22,7 @@ Rules come in two layers. Structural and content rules (headings, procedures, co
 
 ## Scoring
 
-**Goal: 10/10.** Score = number of Quick Diagnostic rows passed (10 rows, 1 point each; the `[EN]` row auto-passes for non-English docs). Bands: **9-10** = ships as is; **7-8** = word- and voice-level edits only; **5-6** = restructure sections, then re-edit; **≤4** = rewrite from the doc-type skeleton. Blocking findings — wrong or unverifiable facts, a procedure that can't be completed, information that exists only in an image or in an informative image without alt text — are a separate gate: the doc is **not shippable** at any score until they're fixed. Report the score, the failed rows, and the exact edits that reach 10/10.
+**Goal: 10/10.** Score = number of Quick Diagnostic rows passed (10 rows, 1 point each; the `[EN]` row auto-passes for non-English docs). Bands: **9-10** = ships as is; **7-8** = word- and voice-level edits only; **5-6** = restructure sections, then re-edit; **≤4** = rewrite from the doc-type skeleton. Blocking findings — wrong or unverifiable facts, a procedure that can't be completed, information that exists only in an image or in an informative image without alt text — are a separate gate: the doc is **not shippable** at any score until they're fixed. When the user asked for a score, a rating or an audit, report the score, the failed rows, and the exact edits that reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 
@@ -173,7 +173,7 @@ See [references/release-notes.md](references/release-notes.md) when writing rele
 3. **Read `references/audit-checklist.md`** before any audit or improve pass — the rule IDs cited in findings live there; never cite an ID you haven't read.
 4. **Read the doc cold** as the target reader, then check every command, flag, parameter, and behavior against the code before judging style. A stylish wrong doc is worse than an ugly right one.
 5. **Apply rules in severity order:** Blocking → High (structure, accessibility, missing reference entries) → Medium (voice, notices, intro sentences) → Low (word list, punctuation `[EN]`).
-6. **Output.** A finding's location is one the reader can find: the heading path, plus the line number when auditing a file. Improve = a one-line `Score before → after`, the full rewritten document, then a `## Change log` table (Change | Rule ID + name | Why). Facts stay untouched — a fact stated in the source document counts as received from the user, so keep it (with `TODO(verify): …` when no code confirms it) rather than deleting it. Write = the document, with `TODO(verify)` for every gap. Never include a command, flag, or parameter you didn't see in code or receive from the user.
+6. **Output.** A finding's location is one the reader can find: the heading path, plus the line number when auditing a file. Improve = the full rewritten document, then a `## Change log` table (Change | Why) that names each rule in plain words; rule IDs belong in audits only. Facts stay untouched — a fact stated in the source document counts as received from the user, so keep it (with `TODO(verify): …` when no code confirms it) rather than deleting it. Write = the document, with `TODO(verify)` for every gap. Never include a command, flag, or parameter you didn't see in code or receive from the user. An install command that pipes a download into a shell over plain HTTP is the exception to untouched facts: put `curl -fsSL https://…` in the document with `TODO(verify)`. When two given facts conflict, such as two end dates, write what is safe under both and flag the conflict; never pick one silently.
 
 ALWAYS output audits in this format:
 

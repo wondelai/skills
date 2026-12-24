@@ -124,7 +124,7 @@ alwaysApply: false
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'grep -q \"\\\"stop_hook_active\\\": *true\" && exit 0; [ -z \"$(git status --porcelain)\" ] && exit 0; OUT=$(npm test 2>&1) && exit 0; echo \"npm test failed\"; printf \"%s\\n\" \"$OUT\" | tail -n 60 >&2; exit 2'",
+            "command": "sh -c 'grep -q \"\\\"stop_hook_active\\\": *true\" && RETRY=1; [ -z \"$(git status --porcelain)\" ] && exit 0; OUT=$(npm test 2>&1) && exit 0; [ -n \"$RETRY\" ] && echo \"{\\\"systemMessage\\\":\\\"npm test still fails after one retry\\\"}\" && exit 0; echo \"npm test failed\"; printf \"%s\\n\" \"$OUT\" | tail -n 60 >&2; exit 2'",
             "timeout": 120
           }
         ]
@@ -135,7 +135,7 @@ alwaysApply: false
 ```
 
 Why the Stop hook is written this way:
-- **Checks `stop_hook_active` first:** Prevents infinite blocking loops when the suite stays red after a retry.
+- **Checks `stop_hook_active` first:** Prevents infinite blocking loops when the suite stays red after a retry. On that second stop it runs the tests once more and exits 0 with a `systemMessage`, so the user sees that they still fail.
 - **Skips when the working tree is clean:** A Stop hook fires after every turn, including a Q&A response that edited no files. `git status --porcelain` also sees staged and new files, which `git diff --quiet` misses.
 - **Exits 2 on failure, with bounded stderr:** Only exit code 2 blocks the stop and shows stderr to the model; any other non-zero code is a non-blocking error the model never sees, so never pass on the exit code of `npm test` or of a pipe through `tail`.
 - **Prints one line on stdout:** With empty stdout, Claude Code reads "No such file" in stderr as a missing hook script and does not block.

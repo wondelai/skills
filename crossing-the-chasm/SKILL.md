@@ -4,7 +4,7 @@ description: 'Move a tech product from early fans to cautious mainstream buyers:
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Crossing the Chasm Framework
@@ -26,7 +26,7 @@ If the product is modern PLG/freemium B2B SaaS, read [references/b2b-saas.md](re
 - **4-6:** beachhead picked but whole product or references still thin, or positioning still reads "revolutionary." You're mid-chasm; ship the missing whole-product layers and case studies.
 - **<=3:** multiple beachheads (or none), visionary messaging, MVP-grade product. Classic early-market tactics aimed at the mainstream -- the most common reason to stall.
 
-Report the score, name the failing diagnostic rows, and give the fix for each.
+When the user asked for a score, a rating or an audit, report the score, name the failing diagnostic rows, and give the fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Technology Adoption Life Cycle
 

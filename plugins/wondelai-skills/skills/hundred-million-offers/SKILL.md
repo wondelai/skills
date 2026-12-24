@@ -4,7 +4,7 @@ description: 'Build an offer people want to say yes to. Use for ''it''s too expe
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Grand Slam Offer Creation Framework
@@ -17,7 +17,7 @@ Framework for creating offers so good people feel stupid saying no. What you sel
 
 ## Scoring
 
-**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, named dollar-valued bonuses, a category-of-one bundle, a MAGIC name); **7-8** (5 rows) = strong, with two gaps to close; **4-6** (3-4 rows) = value and market are right but risk, bonuses, or scarcity are missing; **<=3** (0-2 rows) = a commodity priced on cost with no guarantee or reason to act now. Always report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10.
+**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, named dollar-valued bonuses, a category-of-one bundle, a MAGIC name); **7-8** (5 rows) = strong, with two gaps to close; **4-6** (3-4 rows) = value and market are right but risk, bonuses, or scarcity are missing; **<=3** (0-2 rows) = a commodity priced on cost with no guarantee or reason to act now. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Grand Slam Offer Framework
 

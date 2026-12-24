@@ -4,7 +4,7 @@ description: 'Explain why a control, form, or device confuses people and redesig
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Design of Everyday Things Framework
@@ -17,7 +17,7 @@ Foundational design principles for creating products that are intuitive, discove
 
 ## Scoring
 
-**Goal: 10/10.** Score 2 points per satisfied row of the Quick Diagnostic (5 rows = discoverability, evaluation, error recovery, mapping, constraints). Bands: **9-10** = users act without instructions, understand every outcome, and recover from any error; **7-8** = one row fails but users still finish without help; **5-6** = two rows fail, so a gulf or error path is broken; **<=4** = users must consult a manual or routinely blame themselves. Report the current score and the diagnostic rows failing it.
+**Goal: 10/10.** Score 2 points per satisfied row of the Quick Diagnostic (5 rows = discoverability, evaluation, error recovery, mapping, constraints). Bands: **9-10** = users act without instructions, understand every outcome, and recover from any error; **7-8** = one row fails but users still finish without help; **5-6** = two rows fail, so a gulf or error path is broken; **<=4** = users must consult a manual or routinely blame themselves. When the user asked for a score, a rating or an audit, report the current score and the diagnostic rows failing it, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Two Gulfs
 

@@ -4,7 +4,7 @@ description: 'Choose the one number a startup should focus on, set its target, a
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Lean Analytics
@@ -24,6 +24,8 @@ A data discipline for startups distilled from Alistair Croll and Benjamin Yoskov
 - **5-6:** Actionable and vanity metrics mixed; dashboard exists but rarely changes a decision; model and stage never named
 - **3-4:** Vanity metrics dominate — totals, cumulative charts, blended averages; metrics copied from other companies
 - **0-2:** No instrumentation, or numbers chosen to impress investors rather than drive decisions
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

@@ -4,7 +4,7 @@ description: 'Build a simple marketing plan for a small business, from picking a
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # The 1-Page Marketing Plan Framework
@@ -27,6 +27,8 @@ Most businesses treat marketing as disconnected tactics: an ad here, a social po
 | 4-6 | 3-5 | Some squares filled but vague; key phases missing (usually AFTER) |
 | 7-8 | 6-7 | All squares addressed with reasonable specificity; some lack detail |
 | 9-10 | 8-9 | Every square specific, measurable, and ready for execution |
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The 9-Square Grid
 

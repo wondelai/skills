@@ -4,7 +4,7 @@ description: 'Build an outbound B2B sales team and process: who prospects, who c
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Predictable Revenue Framework
@@ -17,7 +17,7 @@ A systematic approach to building a scalable, predictable B2B sales machine — 
 
 ## Scoring
 
-**Goal: 10/10.** Score a sales process 0-10 by awarding 2 points for each of the five [Quick Diagnostic](#quick-diagnostic) rows it satisfies (prospecting/closing separated, defined outbound process, 3-month pipeline predictability, known lead-type mix, standardized SDR→AE handoff). Bands: **9-10** = role separation plus a repeatable process that predicts pipeline; **7-8** = one row still open; **5-6** = some specialization but ad-hoc prospecting or unpredictable pipeline; **≤4** = one person prospects and closes, revenue depends on heroics. Always give the current score and the specific diagnostic rows blocking 10/10.
+**Goal: 10/10.** Score a sales process 0-10 by awarding 2 points for each of the five [Quick Diagnostic](#quick-diagnostic) rows it satisfies (prospecting/closing separated, defined outbound process, 3-month pipeline predictability, known lead-type mix, standardized SDR→AE handoff). Bands: **9-10** = role separation plus a repeatable process that predicts pipeline; **7-8** = one row still open; **5-6** = some specialization but ad-hoc prospecting or unpredictable pipeline; **≤4** = one person prospects and closes, revenue depends on heroics. When the user asked for a score, a rating or an audit, give the current score and the specific diagnostic rows blocking 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Three Types of Leads
 

@@ -4,7 +4,7 @@ description: 'Decide what your product is, who it is for, and what to compare it
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Product Positioning Framework
@@ -28,6 +28,8 @@ Positioning defines the context within which customers evaluate your product -- 
 | 5-6 | Partial: some components clear, others missing; team members describe the product differently |
 | 7-8 | Strong: all five components defined, team aligned, customers generally understand the value |
 | 9-10 | Exceptional: every component reinforces the others; customers immediately get what it is, why it's different, and why they should care |
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Positioning Canvas
 

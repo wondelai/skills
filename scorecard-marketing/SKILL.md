@@ -4,7 +4,7 @@ description: 'Design a quiz, assessment, or calculator that turns visitors into 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Scorecard Marketing Skill
@@ -19,7 +19,7 @@ A proven 4-step system for generating qualified leads through interactive assess
 
 ## Scoring
 
-**Goal: 10/10.** Score a funnel against the six [Quick Diagnostic](#quick-diagnostic) rows: `score = round(satisfied_rows / 6 × 10)`. Read the bands as: **10** = all six pass (dormant-desire hook, email captured first, scored categories, unique per-tier content and CTA, tier-segmented follow-up); **7-8** = one or two rows fail, often the segmented follow-up; **5** = the funnel exists but generic results or late email capture cost it three rows; **≤3** = at most two rows pass, so it is a form rather than a scorecard. Always give the current score and the specific rows to close to reach 10/10.
+**Goal: 10/10.** Score a funnel against the six [Quick Diagnostic](#quick-diagnostic) rows: `score = round(satisfied_rows / 6 × 10)`. Read the bands as: **10** = all six pass (dormant-desire hook, email captured first, scored categories, unique per-tier content and CTA, tier-segmented follow-up); **7-8** = one or two rows fail, often the segmented follow-up; **5** = the funnel exists but generic results or late email capture cost it three rows; **≤3** = at most two rows pass, so it is a form rather than a scorecard. When the user asked for a score, a rating or an audit, give the current score and the specific rows to close to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The 4-Step Scorecard System
 

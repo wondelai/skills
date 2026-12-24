@@ -4,7 +4,7 @@ description: 'Ship small, focused products on a fixed deadline, the Shape Up way
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # The 37signals Product Development Framework
@@ -24,6 +24,8 @@ A system for building profitable software without bloat, bureaucracy, or burnout
 - **5-6:** Some shaping happens, but backlogs persist, teams are too large, or preferences replace decisions
 - **3-4:** Heavy process (standups, sprints, story points) with occasional simplicity efforts
 - **0-2:** Feature factory: long-term roadmaps, large teams, estimation rituals, no shaping
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ### 1. Build Less, Underdo the Competition
 

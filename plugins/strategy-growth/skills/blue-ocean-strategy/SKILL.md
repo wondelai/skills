@@ -4,7 +4,7 @@ description: 'Find new market space instead of fighting rivals on price: decide 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Blue Ocean Strategy Framework
@@ -24,7 +24,7 @@ Strategic framework for creating uncontested market space that makes the competi
 - **5-6** — differentiation without cost cuts, or cost cuts without a value leap: better than rivals on the same factors, not yet value innovation (2-3 rows).
 - **<=3** — competes on the same factors as rivals with a look-alike canvas curve: a red ocean (0-1 rows).
 
-Report the current score, which diagnostic rows fail, and the specific ERRC/Six-Paths moves needed to reach 10/10.
+When the user asked for a score, a rating or an audit, report the current score, which diagnostic rows fail, and the specific ERRC/Six-Paths moves needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

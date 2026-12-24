@@ -4,7 +4,7 @@ description: 'Change code that has no tests without breaking it: pin what it doe
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Working Effectively with Legacy Code
@@ -24,6 +24,8 @@ A field manual for changing code that has no tests, distilled from Michael C. Fe
 - **5-6:** Some characterization tests, yet key paths still changed on faith; sprouted code accumulating with no payback plan
 - **3-4:** Edit-and-pray with manual verification; tests written after the change, asserting whatever the new code happens to do
 - **0-2:** Untested edits straight into tangled code, refactoring and behavior change mixed in one commit, rewrite proposed instead of tests
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

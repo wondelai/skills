@@ -4,7 +4,7 @@ description: 'Prepare and script a negotiation. Use for ''how do I ask for a rai
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Negotiation
@@ -17,7 +17,7 @@ Tactical empathy-based negotiation framework from FBI hostage negotiator Chris V
 
 ## Scoring
 
-**Goal: 10/10.** For a **plan**, use the 6-row Quick Diagnostic: `score = round(rows passed / 6 × 10)`. For a **conversation that already happened**, add four rows and score 1 point per row out of 10: emotions labeled out loud; "That's right" earned, not "You're right"; no "Why?", splitting the difference, or chasing "yes"; at least one Black Swan surfaced. Bands: **9-10** = every row, or all but one after the conversation; **7-8** = solid, with one to three gaps; **4-6** = some prep, but likely to argue the position or chase "yes"; **<=3** = no audit, no walk-away point, splitting the difference. Always state the score, which mode you used, and the specific gaps to reach 10/10.
+**Goal: 10/10.** For a **plan**, use the 6-row Quick Diagnostic: `score = round(rows passed / 6 × 10)`. For a **conversation that already happened**, add four rows and score 1 point per row out of 10: emotions labeled out loud; "That's right" earned, not "You're right"; no "Why?", splitting the difference, or chasing "yes"; at least one Black Swan surfaced. Bands: **9-10** = every row, or all but one after the conversation; **7-8** = solid, with one to three gaps; **4-6** = some prep, but likely to argue the position or chase "yes"; **<=3** = no audit, no walk-away point, splitting the difference. When the user asked for a score, a rating or an audit, state the score, which mode you used, and the specific gaps to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

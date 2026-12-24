@@ -4,7 +4,7 @@ description: 'Make code match how the business works. Use for ''the same word me
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Domain-Driven Design Framework
@@ -17,7 +17,7 @@ Framework for tackling software complexity by modeling code around the business 
 
 ## Scoring
 
-**Goal: 10/10.** Score a domain model by awarding **1 point per satisfied row of the Quick Diagnostic** (7 rows) plus up to 3 points for depth: +1 if the Core Domain has a genuinely rich model (not just CRUD), +1 if invariants live inside aggregates rather than in services, +1 if the ubiquitous language is consistent across conversation, code, and tests. Bands: **9-10** = expert-readable names, explicit context boundaries with ACLs, small aggregates, behavior-rich entities, events for cross-aggregate flow, an identified Core Domain; **7-8** = the boundaries and Core Domain are sound, with two or three points missing, e.g. one oversized aggregate or one integration that leaks a foreign model; **4-6** = some domain language but leaky boundaries or anemic objects; **<=3** = technical naming, one model for everything, logic scattered in services. Report the score and the specific diagnostic rows failing.
+**Goal: 10/10.** Score a domain model by awarding **1 point per satisfied row of the Quick Diagnostic** (7 rows) plus up to 3 points for depth: +1 if the Core Domain has a genuinely rich model (not just CRUD), +1 if invariants live inside aggregates rather than in services, +1 if the ubiquitous language is consistent across conversation, code, and tests. Bands: **9-10** = expert-readable names, explicit context boundaries with ACLs, small aggregates, behavior-rich entities, events for cross-aggregate flow, an identified Core Domain; **7-8** = the boundaries and Core Domain are sound, with two or three points missing, e.g. one oversized aggregate or one integration that leaks a foreign model; **4-6** = some domain language but leaky boundaries or anemic objects; **<=3** = technical naming, one model for everything, logic scattered in services. When the user asked for a score, a rating or an audit, report the score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 

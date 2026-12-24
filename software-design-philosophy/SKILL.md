@@ -4,7 +4,7 @@ description: 'Judge whether a module, class or API is well designed: simple inte
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # A Philosophy of Software Design Framework
@@ -24,7 +24,7 @@ A practical framework for managing the fundamental challenge of software enginee
 - **3-5** — classitis or temporal decomposition, recurring leakage, comments that only restate code. 2-4 diagnostics pass.
 - **≤2** — tactical-tornado code: shallow modules, pervasive leakage, no design intent recorded. 0-1 diagnostics pass.
 
-Always state the current score, the diagnostic rows that failed, and the specific change each one needs to reach 10/10.
+When the user asked for a score, a rating or an audit, state the current score, the diagnostic rows that failed, and the specific change each one needs to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Software Design Framework
 

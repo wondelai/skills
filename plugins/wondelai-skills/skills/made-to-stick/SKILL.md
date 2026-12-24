@@ -4,7 +4,7 @@ description: 'Make a pitch, talk, tagline, or announcement clear and hard to for
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Made to Stick Framework
@@ -17,7 +17,7 @@ A framework for crafting ideas and messages that are understood, remembered, and
 
 ## Scoring
 
-**Goal: 10/10.** Score any messaging (copy, presentations, campaigns, onboarding) by running the [Quick Diagnostic](#quick-diagnostic): rate each of the six traits 1-10, then map the 6-60 total to a band (50-60 = 9-10, extremely sticky; 35-49 = 7-8, strong; 20-34 = 4-6, forgettable; below 20 = ≤3, won't stick). If the format leaves no room for a trait (a tagline rarely carries a story), mark it n/a and scale: total = sum ÷ traits scored × 6. Always state the current score, which traits scored lowest, and the specific fix from the diagnostic's Fix column.
+**Goal: 10/10.** Score any messaging (copy, presentations, campaigns, onboarding) by running the [Quick Diagnostic](#quick-diagnostic): rate each of the six traits 1-10, then map the 6-60 total to a band (50-60 = 9-10, extremely sticky; 35-49 = 7-8, strong; 20-34 = 4-6, forgettable; below 20 = ≤3, won't stick). If the format leaves no room for a trait (a tagline rarely carries a story), mark it n/a and scale: total = sum ÷ traits scored × 6. When the user asked for a score, a rating or an audit, state the current score, which traits scored lowest, and the specific fix from the diagnostic's Fix column, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The SUCCESs Framework
 

@@ -1,10 +1,10 @@
 ---
 name: clean-code
-description: 'Review or write code for readability: names, function size, comments, error handling, tests. Use for "clean up this code", "this function is too long", "better names", or a readability review of a pull request. For step-by-step restructuring of tested code, see refactoring-patterns.'
+description: 'Review or tidy code for readability: names, function size, comments, error handling, tests. Use for "clean up this code", "tidy this function", "make these tests readable", "better names", or reviewing a pull request. For step-by-step restructuring of tested code, see refactoring-patterns.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Clean Code Framework
@@ -17,13 +17,15 @@ A disciplined approach to writing code that communicates intent, minimizes surpr
 
 ## Scoring
 
-**Goal: 10/10.** Score = [Quick Diagnostic](#quick-diagnostic) rows passed (10 rows, 1 point each). Leave out rows the material can't show, such as test run time for a pasted snippet, and scale: `score = round(passed / rows judged × 10)`. Report the score, the failed rows, and the specific improvements needed to reach 10/10. Bands:
+**Goal: 10/10.** Score = [Quick Diagnostic](#quick-diagnostic) rows passed (10 rows, 1 point each). Leave out rows the material can't show, such as test run time, and scale: `score = round(passed / rows judged × 10)`. A pasted function or two is too small for the count: give 0-2 points each for names, function design, comments, error and empty results, and flow and formatting, show the five numbers and check the total against the bands. Bands:
 
 - **9-10:** Names reveal intent, functions are small and focused, error handling is consistent, tests are clean and comprehensive
 - **7-8:** Mostly clean with minor naming ambiguities or a few long functions; tests may lack edge cases
 - **5-6:** Mixed — good patterns alongside unclear names, duplicated logic, or inconsistent error handling
 - **3-4:** Long multi-purpose functions, misleading names, poor or missing tests
 - **0-2:** Nearly unreadable — magic numbers, cryptic abbreviations, no structure, no tests
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Clean Code Framework
 
@@ -64,8 +66,8 @@ See [references/naming-conventions.md](references/naming-conventions.md) when re
 - Step-Down Rule: code reads top-down, each function calling the next level of abstraction
 - Argument count: zero best, one fine, two acceptable, three+ requires justification
 - Flag arguments are a smell — the function does two things; split it
-- Command-Query Separation: change state or return a value, never both
-- Extract till you drop, with one stop rule: extract when the new function has a simpler interface than its body. If it only moves lines behind a name as complex as the code, leave it inline
+- Command-Query Separation: change state or return a value, never both. Before you split a function that does both, find who relies on the side effect (a saved field another process reads, an email, a log), and carry over annotations such as `@Transactional`
+- Extract till you drop, with one stop rule: extract when the new function has a simpler interface than its body. If it only moves lines behind a name as complex as the code, leave it inline. A short, flat loop stays one function; put the rules its name can't carry (thresholds, rates, defaults, the empty result) in the docstring
 - No hidden side effects — the name must tell the whole truth
 
 **Code applications:**
@@ -200,9 +202,9 @@ See [references/code-smells.md](references/code-smells.md) when a smell is hard 
 | Question | If No | Action |
 |----------|-------|--------|
 | Can you understand each function without reading its body? | Names don't reveal intent | Rename to describe what it does |
-| Are all functions under 20 lines? | Functions do too many things | Extract sub-operations into named helpers |
-| Zero commented-out code blocks? | Dead code creating confusion | Delete — version control has history |
-| Is error handling separate from business logic? | Try-catch clutters the main flow | Extract handlers; exceptions over return codes |
+| Is every function under 20 lines, doing one thing, with no boolean flag argument? | Functions do too many things | Extract sub-operations into named helpers; split a flag into two functions |
+| Does every comment say something the code can't, with no commented-out code? | Noise hides the comments that matter | Delete it, or rename so the comment isn't needed |
+| Is error handling separate from business logic, with no null returned to mean "nothing" or "failed"? | Try-catch and null checks clutter the main flow | Extract handlers; exceptions over return codes; empty collections over null |
 | Does every class have a single responsibility? | Classes accumulate unrelated duties | Split into focused, well-named classes |
 | Is there a test for every public method? | No safety net for changes | Add tests before changing further |
 | Are test names descriptive of behavior? | Failures are hard to interpret | Rename to `shouldDoXWhenY` |
