@@ -63,7 +63,7 @@ Max contrast in dark mode is harsher than in light mode.
 /* Text colors for dark mode */
 --text-primary: #fafafa;   /* ~95% white, not 100% */
 --text-secondary: #a1a1aa; /* Muted text */
---text-tertiary: #94949e;  /* Subtle text; 4.5:1+ on surfaces up to #27272a */
+--text-tertiary: #909098;  /* Subtle text; 4.5:1+ on surfaces up to #27272a */
 ```
 
 **3. Desaturate colors**
@@ -111,7 +111,7 @@ Create 9-10 shades from near-black to near-white:
 --gray-800: #27272a;  /* Elevated surfaces */
 --gray-700: #3f3f46;  /* Borders, dividers */
 --gray-600: #52525b;  /* Disabled states */
---gray-500: #71717a;  /* Placeholder text */
+--gray-400: #a1a1aa;  /* Placeholder text - WCAG AA 4.5:1+ on elevated surfaces */
 --gray-400: #a1a1aa;  /* Secondary text */
 --gray-300: #d4d4d8;  /* Primary text (alt) */
 --gray-200: #e4e4e7;  /* Headings */
