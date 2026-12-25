@@ -212,7 +212,7 @@ See [references/strategic-programming.md](references/strategic-programming.md) w
 
 For the complete methodology with detailed examples:
 
-- [*"A Philosophy of Software Design"*](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X?tag=wondelai00-20) by John Ousterhout (2nd edition)
+- [*"A Philosophy of Software Design"*](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X) by John Ousterhout (2nd edition)
 
 ## About the Author
 

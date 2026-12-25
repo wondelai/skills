@@ -105,20 +105,58 @@ npx skills add wondelai/skills/architecture-optimization --global
 npx skills add wondelai/skills/hillclimb --global
 ```
 
-### Via OpenAI Codex
+### Codex
 
-Codex adopted the same open `SKILL.md` standard, so every skill here works in Codex CLI too:
+```bash
+codex plugin marketplace add wondelai/skills
+codex plugin add ux-design@wondelai-skills   # or any other collection listed above
+```
 
-- **Individual skills** — the `npx skills add wondelai/skills/<name>` commands above target Codex as well (Codex is a supported [agentskills.io](https://agentskills.io) agent).
-- **As Codex plugins** — this repo ships a Codex plugin marketplace at [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json) with the same 10 collections. In a clone, Codex auto-discovers it (and the skills under `.agents/skills/`); manage installs from the `/plugins` menu in the Codex TUI. The Codex manifests are generated from `.claude-plugin/marketplace.json` (single source of truth) by `scripts/generate-plugins.sh`.
+You can also browse the collections from the `/plugins` menu in Codex.
 
-### Via Agent Plugins (agent-plugins.org)
+### Gemini CLI
 
-The same collections also ship in the open [Agent Plugins](https://agent-plugins.org/) format (spec v1.0.0), so any conforming client can install them:
+```bash
+gemini extensions install https://github.com/wondelai/skills
+```
 
-- **Collection plugins** — each `plugins/<collection>/` directory is a self-contained Agent Plugin: a root `plugin.json` manifest plus real copies of its skills under `skills/` — the same 10 collections as the Claude marketplace.
-- **All-in-one bundle** — [`plugins/wondelai-skills/`](plugins/wondelai-skills/) is a single Agent Plugin containing all 67 skills.
-- **Installing** — the spec defines the package format; installation is client-specific. Clone this repo and point your client at a plugin directory (e.g. `plugins/marketing-cro` or `plugins/wondelai-skills`). The manifests are generated from [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) (single source of truth) by `scripts/generate-plugins.sh`.
+One extension with all 67 skills. Turn off the ones you don't need with `gemini skills disable <name>`.
+
+### Grok Build
+
+```bash
+grok plugin marketplace add wondelai/skills
+grok plugin install ux-design --trust
+```
+
+You can also browse the collections from the `/plugins` menu.
+
+### Muse Code
+
+```bash
+muse plugins marketplace add wondelai https://github.com/wondelai/skills
+muse plugins install ux-design@wondelai
+```
+
+### Antigravity
+
+```bash
+agy plugin install https://github.com/wondelai/skills/tree/main/plugins/ux-design
+```
+
+### Hermes Agent
+
+```bash
+hermes skills install wondelai/skills/negotiation
+```
+
+### ChatGPT, claude.ai, the Gemini app and other apps with an upload button
+
+Download the repository as a ZIP from GitHub, then compress the folder of the skill you want (for example `negotiation/`) and upload that archive in the app's skill settings.
+
+### Any other tool
+
+Every folder in [`plugins/`](plugins/) is a self-contained plugin in the open [Agent Plugins](https://agent-plugins.org/) format, and [`plugins/wondelai-skills/`](plugins/wondelai-skills/) holds all 67 skills. Point your tool at one of them. For tools that read plain skill folders, `npx skills add` above picks the right directory.
 
 ## Available Skills
 

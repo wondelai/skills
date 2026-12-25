@@ -1,0 +1,39 @@
+{
+  "name": "metaskills",
+  "version": "1.10.0",
+  "description": "Get step-by-step help with a whole project. 14 guided journeys to create, improve or grow a business, website or app, fix a signup or checkout people abandon, plan software architecture, speed up an app, or pay down technical debt. A separate skill, Hillclimb, scores a page, deck or document and improves it. Works best with the other Wondel.ai collections.",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "metaskills",
+    "guided-journey",
+    "orchestrator",
+    "workflow",
+    "create-business",
+    "create-website",
+    "create-app",
+    "improve-business",
+    "improve-website",
+    "improve-app",
+    "grow-business",
+    "grow-website",
+    "grow-app",
+    "code-quality",
+    "technical-debt",
+    "architecture",
+    "conversion-optimization",
+    "architecture-optimization",
+    "funnel",
+    "performance",
+    "hillclimb",
+    "quality-loop",
+    "scoring",
+    "evaluator-optimizer"
+  ],
+  "displayName": "Wondel.ai Guided Journeys"
+}

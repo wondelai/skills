@@ -272,8 +272,8 @@ See: [references/multi-channel-consistency.md](references/multi-channel-consiste
 
 For the complete methodology and worksheets:
 
-- [*"Building a StoryBrand: Clarify Your Message So Customers Will Listen"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329?tag=wondelai00-20) by Donald Miller
-- [*"Building a StoryBrand 2.0"*](https://www.amazon.com/dp/1400248876?tag=wondelai00-20) by Donald Miller (2025 revised edition)
+- [*"Building a StoryBrand: Clarify Your Message So Customers Will Listen"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329) by Donald Miller
+- [*"Building a StoryBrand 2.0"*](https://www.amazon.com/dp/1400248876) by Donald Miller (2025 revised edition)
 
 ## About the Author
 

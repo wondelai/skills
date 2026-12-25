@@ -1,0 +1,40 @@
+{
+  "name": "code-craftsmanship",
+  "version": "1.10.0",
+  "description": "Leave code easier to change than you found it. Review a pull request, refactor in small safe steps, add tests to legacy code, simplify modules and APIs, model business rules, write docs developers can follow, and audit AGENTS.md or CLAUDE.md for AI coding agents. 8 skills, including Clean Code and Refactoring.",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "clean-code",
+    "refactoring",
+    "code-quality",
+    "software-design",
+    "ddd",
+    "domain-driven-design",
+    "pragmatic",
+    "legacy-code",
+    "characterization-tests",
+    "seams",
+    "code-review",
+    "code-smells",
+    "technical-debt",
+    "over-engineered",
+    "untested-code",
+    "documentation",
+    "technical-writing",
+    "style-guide",
+    "readme",
+    "api-reference",
+    "release-notes",
+    "harness-audit",
+    "agents-md",
+    "autonomy-ladder",
+    "agentic-engineering"
+  ],
+  "displayName": "Wondel.ai Code Craftsmanship"
+}

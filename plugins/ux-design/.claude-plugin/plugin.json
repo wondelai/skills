@@ -1,0 +1,35 @@
+{
+  "name": "ux-design",
+  "version": "1.10.0",
+  "description": "Make your app or website clearer, better looking and easier to use. Review screens for usability problems, fix spacing, color and typography, design iOS apps to Apple's guidelines, polish buttons and loading states, and fix onboarding so new users stay. 11 skills, including Refactoring UI and The Design of Everyday Things.",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "ux",
+    "ui",
+    "design",
+    "ios",
+    "hig",
+    "typography",
+    "usability",
+    "refactoring-ui",
+    "hooked",
+    "retention",
+    "behavior-design",
+    "tiny-habits",
+    "steve-jobs",
+    "design-review",
+    "simplicity",
+    "make-it-look-better",
+    "ui-polish",
+    "font-pairing",
+    "microinteractions",
+    "usability-audit"
+  ],
+  "displayName": "Wondel.ai UX Design"
+}

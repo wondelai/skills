@@ -14,7 +14,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Business & Operations"
     },
     {
       "name": "ux-design",
@@ -26,7 +26,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "design"
+      "category": "Creativity"
     },
     {
       "name": "marketing-cro",
@@ -38,7 +38,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Business & Operations"
     },
     {
       "name": "sales-influence",
@@ -50,7 +50,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Business & Operations"
     },
     {
       "name": "product-innovation",
@@ -62,7 +62,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Business & Operations"
     },
     {
       "name": "strategy-growth",
@@ -74,7 +74,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Business & Operations"
     },
     {
       "name": "team-motivation",
@@ -86,7 +86,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Business & Operations"
     },
     {
       "name": "code-craftsmanship",
@@ -98,7 +98,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Developer Tools"
     },
     {
       "name": "systems-architecture",
@@ -110,7 +110,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Developer Tools"
     },
     {
       "name": "metaskills",
@@ -122,7 +122,7 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
-      "category": "productivity"
+      "category": "Productivity"
     }
   ]
 }

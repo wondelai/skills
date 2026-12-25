@@ -6,7 +6,13 @@ This is a collection of 67 agent skills for Claude, Claude Code, Claude Cowork, 
 
 ## Repository Structure
 
-The Codex plugin standard (`plugins/` + `.agents/plugins/marketplace.json`) and the [Agent Plugins](https://agent-plugins.org/) standard (root `plugin.json` in each `plugins/*` dir, plus the `plugins/wondelai-skills` all-in-one bundle) are **generated from `.claude-plugin/marketplace.json`** by `scripts/generate-plugins.sh` — same 10 collections, same skill membership, versions tracked automatically. The plugin trees contain **copies** of the skills, not symlinks (the Agent Plugins spec requires all paths to resolve inside the plugin root), so after editing any skill's `SKILL.md` or `references/`, re-run `scripts/sync-ide-skills.sh` to refresh them. Never hand-edit the generated trees.
+Every packaged format is **generated from `.claude-plugin/marketplace.json`** by `scripts/generate-plugins.sh`: same 10 collections, same skill membership, versions tracked automatically.
+
+- `plugins/<collection>/`: one self-contained plugin per collection, plus the all-in-one `plugins/wondelai-skills/`. Each carries an [Agent Plugins](https://agent-plugins.org/) `plugin.json` (with the ChatGPT/Codex listing under `extensions["com.openai"]`), a `.codex-plugin/` manifest (collections only), a `.claude-plugin/` manifest, README, LICENSE and icon, which the plugin directories require.
+- `.agents/plugins/`, `.cursor-plugin/` and `.grok-plugin/`: marketplace files for Codex, Cursor and Grok Build.
+- `gemini-extension.json`: the Gemini CLI manifest. The skills themselves ship in the archive that the release workflow attaches (`scripts/build-gemini-extension.sh`). It must stay the only asset of a release, or Gemini CLI stops finding it.
+
+Store copy (display name, subtitle, category, starter prompts) lives in `scripts/listings.json`; the per-skill lines in the plugin READMEs come from the "Available Skills" table in `README.md`. The plugin trees contain **copies** of the skills, not symlinks (the Agent Plugins spec requires all paths to resolve inside the plugin root), and the copies drop the Amazon affiliate tag, because plugin directories don't accept advertising. After editing any skill's `SKILL.md` or `references/`, re-run `scripts/sync-ide-skills.sh` to refresh them. Never hand-edit the generated files. Before a release, `claude plugin validate plugins/<name> --profile directory --strict` must pass for every plugin.
 
 ## Skill File Format
 
@@ -93,7 +99,7 @@ The 14 metaskills (create/improve/grow × business/website/app, improve-code-qua
    - Add row to "Available Skills" table
    - Add "Skill Details" section (description, About the author, Use when, Example prompts)
    - Add to "Copyright & Disclaimer" section
-5. Add the skill's path to `.claude-plugin/marketplace.json` under the appropriate plugin collection (add the `./skill-name` entry only — do **not** hand-pick a version; see Versioning Policy)
+5. Add the skill's path to `.claude-plugin/marketplace.json` under the appropriate plugin collection (add the `./skill-name` entry only — do **not** hand-pick a version; see Versioning Policy), and update that collection's `description` if its count or scope changed
 6. Run `scripts/sync-ide-skills.sh` — regenerates the IDE mirrors (`.claude/.cursor/.windsurf/.pi/.agents`) **and** the plugin trees (`plugins/` + `.agents/plugins/` — Codex and Agent Plugins formats, including the `wondelai-skills` bundle). These are generated; never hand-edit them.
 7. If the skill's Quick Diagnostic can judge a document, artifact, or UI, add it to the routing table in `hillclimb/references/lenses.md`.
 8. Sync the landing site. The README links every skill to `https://skills.wondel.ai/skills/<slug>/`, and that page exists only after the skill is added to the `skills-landing` repo (`src/data/`, synced by hand) and the site is deployed from there with `bun run deploy`. Until then the link returns 404.

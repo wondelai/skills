@@ -1,7 +1,7 @@
 {
   "name": "code-craftsmanship",
   "version": "1.10.0",
-  "description": "Code quality and software design skills including Clean Code (Robert C. Martin), Refactoring patterns (Martin Fowler), A Philosophy of Software Design (John Ousterhout), The Pragmatic Programmer (Hunt & Thomas), Domain-Driven Design (Eric Evans), Working Effectively with Legacy Code (Michael Feathers), Google's Developer Documentation Style Guide (technical-documentation), and AI coding agent harness auditing (harness-audit)",
+  "description": "Leave code easier to change than you found it. Review a pull request, refactor in small safe steps, add tests to legacy code, simplify modules and APIs, model business rules, write docs developers can follow, and audit AGENTS.md or CLAUDE.md for AI coding agents. 8 skills, including Clean Code and Refactoring.",
   "license": "MIT",
   "keywords": [
     "clean-code",
@@ -32,5 +32,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Code Craftsmanship",
+    "shortDescription": "Cleaner code and better docs",
+    "longDescription": "Leave code easier to change than you found it. Review a pull request, refactor in small safe steps, add tests to legacy code, simplify modules and APIs, model business rules, write docs developers can follow, and audit AGENTS.md or CLAUDE.md for AI coding agents. 8 skills, including Clean Code and Refactoring.",
+    "developerName": "Wondel.ai",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "Review this pull request for readability and hidden coupling.",
+      "This 900-line class has no tests. Plan the first safe refactoring.",
+      "Rewrite our README so a new developer is running the project in ten minutes."
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

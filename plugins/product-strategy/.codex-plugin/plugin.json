@@ -1,7 +1,7 @@
 {
   "name": "product-strategy",
   "version": "1.10.0",
-  "description": "Product strategy and innovation frameworks including Jobs to Be Done (Clayton Christensen) for customer discovery and product design, tactical negotiation skills (Chris Voss), willingness-to-pay pricing (Monetizing Innovation), and startup metrics (Lean Analytics)",
+  "description": "Decide what to build, what to charge and which metrics to watch. Write interview questions that don't lead customers, find out why people buy or leave, set prices and plans on what they will pay, and prepare a raise or contract negotiation. 5 skills, including Jobs to Be Done and The Mom Test.",
   "license": "MIT",
   "keywords": [
     "product-strategy",
@@ -22,5 +22,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Product Strategy",
+    "shortDescription": "Research, pricing, negotiation",
+    "longDescription": "Decide what to build, what to charge and which metrics to watch. Write interview questions that don't lead customers, find out why people buy or leave, set prices and plans on what they will pay, and prepare a raise or contract negotiation. 5 skills, including Jobs to Be Done and The Mom Test.",
+    "developerName": "Wondel.ai",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "Write interview questions that will tell me whether shop owners really need my inventory app.",
+      "We charge $29 a month and nobody ever complains. Should we raise the price?",
+      "A supplier wants 12% more from January. Help me prepare the call."
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

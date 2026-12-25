@@ -1,7 +1,7 @@
 {
   "name": "marketing-cro",
   "version": "1.10.0",
-  "description": "Marketing and conversion optimization skills including CRO methodology, StoryBrand messaging, Scorecard Marketing lead generation, viral marketing (Contagious), and 1-Page Marketing Plan",
+  "description": "Turn more visitors into customers. Find out why people leave a landing page without buying, plan A/B tests, rewrite your homepage so visitors understand what you sell, build a quiz that collects leads, plan referrals, and write a one-page marketing plan. 5 skills, including StoryBrand and Contagious.",
   "license": "MIT",
   "keywords": [
     "marketing",
@@ -19,5 +19,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Marketing & CRO",
+    "shortDescription": "Pages and campaigns that sell",
+    "longDescription": "Turn more visitors into customers. Find out why people leave a landing page without buying, plan A/B tests, rewrite your homepage so visitors understand what you sell, build a quiz that collects leads, plan referrals, and write a one-page marketing plan. 5 skills, including StoryBrand and Contagious.",
+    "developerName": "Wondel.ai",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "Our landing page gets 4,000 visits a month and 20 signups. What should we test first?",
+      "Rewrite this homepage so a stranger knows what we do in five seconds: [paste the text]",
+      "Plan a quiz that brings leads to my accounting firm."
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

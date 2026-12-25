@@ -1,7 +1,7 @@
 {
   "name": "sales-influence",
   "version": "1.10.0",
-  "description": "Sales, persuasion, and messaging skills including Cialdini's influence psychology, Aaron Ross's outbound sales methodology, Heath Brothers' sticky messaging, and Alex Hormozi's offer creation",
+  "description": "Win more deals without lowering the price. Build a stronger offer with the right bonuses and guarantee, write cold emails and set up outbound sales, make a pitch people remember, and use testimonials and urgency honestly. 4 skills, including $100M Offers and Predictable Revenue.",
   "license": "MIT",
   "keywords": [
     "sales",
@@ -19,5 +19,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Sales & Influence",
+    "shortDescription": "Offers, outreach, persuasion",
+    "longDescription": "Win more deals without lowering the price. Build a stronger offer with the right bonuses and guarantee, write cold emails and set up outbound sales, make a pitch people remember, and use testimonials and urgency honestly. 4 skills, including $100M Offers and Predictable Revenue.",
+    "developerName": "Wondel.ai",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "Buyers say my $3,000 workshop is too expensive. Help me rebuild the offer.",
+      "Write a first cold email to heads of logistics at mid-size retailers.",
+      "Nobody remembers our pitch an hour later. Help me fix it: [paste the pitch]"
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

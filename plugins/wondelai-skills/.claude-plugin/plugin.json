@@ -1,0 +1,14 @@
+{
+  "name": "wondelai-skills",
+  "version": "1.10.0",
+  "description": "Solve a business, design or code problem with the method of a well-known book, applied to your own facts. 67 skills to price an offer, fix a landing page, interview customers, review an interface, ask for a raise, refactor legacy code or design a system. 14 of them guide a whole project, such as launching an app or improving a website, step by step.",
+  "author": {
+    "name": "Wondel.ai",
+    "email": "hello@wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "displayName": "Wondel.ai Skills"
+}

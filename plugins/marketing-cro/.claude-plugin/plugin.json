@@ -1,0 +1,27 @@
+{
+  "name": "marketing-cro",
+  "version": "1.10.0",
+  "description": "Turn more visitors into customers. Find out why people leave a landing page without buying, plan A/B tests, rewrite your homepage so visitors understand what you sell, build a quiz that collects leads, plan referrals, and write a one-page marketing plan. 5 skills, including StoryBrand and Contagious.",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "cro",
+    "conversion",
+    "storybrand",
+    "copywriting",
+    "lead-generation",
+    "virality",
+    "landing-page",
+    "ab-testing",
+    "quiz-funnel",
+    "go-viral",
+    "homepage-copy"
+  ],
+  "displayName": "Wondel.ai Marketing & CRO"
+}

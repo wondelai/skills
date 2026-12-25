@@ -311,7 +311,7 @@ h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
 
 ## Further Reading
 
-- [*"On Web Typography"*](https://www.amazon.com/Web-Typography-Jason-Santa-Maria/dp/1937557065?tag=wondelai00-20) by Jason Santa Maria (A Book Apart, 2014)
+- [*"On Web Typography"*](https://www.amazon.com/Web-Typography-Jason-Santa-Maria/dp/1937557065) by Jason Santa Maria (A Book Apart, 2014)
 
 ## About the Author
 

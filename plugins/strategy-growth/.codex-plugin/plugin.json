@@ -1,7 +1,7 @@
 {
   "name": "strategy-growth",
   "version": "1.10.0",
-  "description": "Business strategy and growth frameworks including Crossing the Chasm tech adoption, Blue Ocean Strategy value innovation, EOS business operating system, Obviously Awesome positioning, Good Strategy Bad Strategy kernels, and Cold Start Problem network effects",
+  "description": "Choose where to compete, which customers to win and what to stop doing. Show how your product is different, escape a price war, reach mainstream buyers, launch a marketplace from zero, and set quarterly goals the leadership team follows. 6 skills, including Obviously Awesome and Traction.",
   "license": "MIT",
   "keywords": [
     "strategy",
@@ -22,5 +22,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Strategy & Growth",
+    "shortDescription": "Strategy, positioning, growth",
+    "longDescription": "Choose where to compete, which customers to win and what to stop doing. Show how your product is different, escape a price war, reach mainstream buyers, launch a marketplace from zero, and set quarterly goals the leadership team follows. 6 skills, including Obviously Awesome and Traction.",
+    "developerName": "Wondel.ai",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "Customers compare us with spreadsheets, not with our competitors. How should we position the product?",
+      "Is this a strategy or a list of goals? [paste your plan]",
+      "Our marketplace has sellers but no buyers. Where do we start?"
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "metaskills",
   "version": "1.10.0",
-  "description": "Fourteen guided journeys that orchestrate the whole skill library step by step — create, improve, and grow a business, website, or app, plus improve code quality, remove technical debt, design code architecture, optimize a conversion flow, and optimize an existing codebase for speed and structure. Each journey invokes the right skills phase by phase, asks the user questions at every decision point, and records results as living documents in the project docs/ folder. Plus hillclimb, a quality loop that scores every document, artifact, or interface an agent creates 0-10 against the relevant skills and improves it round by round, with effort set by how much the output matters",
+  "description": "Get step-by-step help with a whole project. 14 guided journeys to create, improve or grow a business, website or app, fix a signup or checkout people abandon, plan software architecture, speed up an app, or pay down technical debt. A separate skill, Hillclimb, scores a page, deck or document and improves it. Works best with the other Wondel.ai collections.",
   "author": {
     "name": "Wondel.ai",
     "url": "https://wondel.ai"
@@ -35,5 +35,29 @@
     "quality-loop",
     "scoring",
     "evaluator-optimizer"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Wondel.ai Guided Journeys",
+        "shortDescription": "Guided projects, step by step",
+        "longDescription": "Get step-by-step help with a whole project. 14 guided journeys to create, improve or grow a business, website or app, fix a signup or checkout people abandon, plan software architecture, speed up an app, or pay down technical debt. A separate skill, Hillclimb, scores a page, deck or document and improves it. Works best with the other Wondel.ai collections.",
+        "developerName": "Wondel.ai",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://skills.wondel.ai",
+        "supportURL": "https://github.com/wondelai/skills/issues",
+        "privacyPolicyURL": "https://wondel.ai/privacy",
+        "termsOfServiceURL": "https://wondel.ai/terms",
+        "defaultPrompt": [
+          "Take me from an idea for a dog-walking app to a plan I can build from.",
+          "Our website gets traffic but few inquiries. Lead me through improving it.",
+          "Score this proposal and keep improving it until it is ready to send: [paste it]"
+        ],
+        "brandColor": "#E84D1A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
 }

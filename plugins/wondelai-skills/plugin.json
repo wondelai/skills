@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wondelai-skills",
   "version": "1.10.0",
-  "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 67 skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, agent harnesses, and systems architecture, including 14 guided-journey metaskills that orchestrate them step by step and the hillclimb quality loop that scores and improves everything an agent creates",
+  "description": "Solve a business, design or code problem with the method of a well-known book, applied to your own facts. 67 skills to price an offer, fix a landing page, interview customers, review an interface, ask for a raise, refactor legacy code or design a system. 14 of them guide a whole project, such as launching an app or improving a website, step by step.",
   "author": {
     "name": "Wondel.ai",
     "email": "hello@wondel.ai",
@@ -10,5 +10,29 @@
   },
   "homepage": "https://github.com/wondelai/skills",
   "repository": "https://github.com/wondelai/skills",
-  "license": "MIT"
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Wondel.ai Skills",
+        "shortDescription": "Business, design & code skills",
+        "longDescription": "Solve a business, design or code problem with the method of a well-known book, applied to your own facts. 67 skills to price an offer, fix a landing page, interview customers, review an interface, ask for a raise, refactor legacy code or design a system. 14 of them guide a whole project, such as launching an app or improving a website, step by step.\n\nBring a real situation: a pricing page, a raise conversation, a slow app, a class nobody dares to touch. The matching skill loads and works through it using your facts and figures. The skills cover product strategy, UX design, marketing, sales, business strategy, leadership, code quality and systems architecture.\n\nThe guided journeys ask you at every decision and save the results as documents in your project. Hillclimb scores a draft against the matching checklists and improves it round by round.\n\nThe skills give advice and written work. They do not connect to your accounts or replace a lawyer, accountant or financial adviser.",
+        "developerName": "Wondel.ai",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://skills.wondel.ai",
+        "supportURL": "https://github.com/wondelai/skills/issues",
+        "privacyPolicyURL": "https://wondel.ai/privacy",
+        "termsOfServiceURL": "https://wondel.ai/terms",
+        "defaultPrompt": [
+          "Review my pricing page and tell me what stops people from buying: [paste the text or a link]",
+          "I have 20 minutes with my manager on Tuesday to ask for a raise. Help me prepare.",
+          "This class has no tests and everyone is afraid to change it. Where do I start?"
+        ],
+        "brandColor": "#E84D1A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
 }

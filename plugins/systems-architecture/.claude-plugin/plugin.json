@@ -1,0 +1,31 @@
+{
+  "name": "systems-architecture",
+  "version": "1.10.0",
+  "description": "Design systems that keep working when traffic grows and parts fail. Estimate load, choose a database, keep business rules separate from the framework, stop one slow service from taking down the rest, speed up page loads, and decide which team owns each service. 6 skills, including Designing Data-Intensive Applications and Release It!",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "system-design",
+    "architecture",
+    "distributed-systems",
+    "scalability",
+    "resilience",
+    "performance",
+    "clean-architecture",
+    "team-topologies",
+    "conways-law",
+    "platform-teams",
+    "org-design",
+    "system-design-interview",
+    "database-choice",
+    "circuit-breaker",
+    "core-web-vitals",
+    "sql-or-nosql"
+  ],
+  "displayName": "Wondel.ai Systems Architecture"
+}

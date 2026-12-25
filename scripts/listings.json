@@ -1,0 +1,116 @@
+{
+  "_comment": "Store copy for the generated plugins. Names, versions, descriptions and skill lists live in .claude-plugin/marketplace.json; this file adds what plugin directories ask for on top. Limits checked by generate-plugins.sh: displayName and shortDescription 30 characters, each prompt 128.",
+  "plugins": {
+    "wondelai-skills": {
+      "displayName": "Wondel.ai Skills",
+      "shortDescription": "Business, design & code skills",
+      "category": "Productivity",
+      "detail": "Bring a real situation: a pricing page, a raise conversation, a slow app, a class nobody dares to touch. The matching skill loads and works through it using your facts and figures. The skills cover product strategy, UX design, marketing, sales, business strategy, leadership, code quality and systems architecture.\n\nThe guided journeys ask you at every decision and save the results as documents in your project. Hillclimb scores a draft against the matching checklists and improves it round by round.\n\nThe skills give advice and written work. They do not connect to your accounts or replace a lawyer, accountant or financial adviser.",
+      "prompts": [
+        "Review my pricing page and tell me what stops people from buying: [paste the text or a link]",
+        "I have 20 minutes with my manager on Tuesday to ask for a raise. Help me prepare.",
+        "This class has no tests and everyone is afraid to change it. Where do I start?"
+      ]
+    },
+    "product-strategy": {
+      "displayName": "Wondel.ai Product Strategy",
+      "shortDescription": "Research, pricing, negotiation",
+      "category": "Business & Operations",
+      "prompts": [
+        "Write interview questions that will tell me whether shop owners really need my inventory app.",
+        "We charge $29 a month and nobody ever complains. Should we raise the price?",
+        "A supplier wants 12% more from January. Help me prepare the call."
+      ]
+    },
+    "ux-design": {
+      "displayName": "Wondel.ai UX Design",
+      "shortDescription": "Review and improve interfaces",
+      "category": "Creativity",
+      "prompts": [
+        "Review this settings screen for usability problems and rank them by severity: [attach a screenshot]",
+        "This dashboard works but looks amateur. What should I change first?",
+        "People sign up and never return after day two. What should we change?"
+      ]
+    },
+    "marketing-cro": {
+      "displayName": "Wondel.ai Marketing & CRO",
+      "shortDescription": "Pages and campaigns that sell",
+      "category": "Business & Operations",
+      "prompts": [
+        "Our landing page gets 4,000 visits a month and 20 signups. What should we test first?",
+        "Rewrite this homepage so a stranger knows what we do in five seconds: [paste the text]",
+        "Plan a quiz that brings leads to my accounting firm."
+      ]
+    },
+    "sales-influence": {
+      "displayName": "Wondel.ai Sales & Influence",
+      "shortDescription": "Offers, outreach, persuasion",
+      "category": "Business & Operations",
+      "prompts": [
+        "Buyers say my $3,000 workshop is too expensive. Help me rebuild the offer.",
+        "Write a first cold email to heads of logistics at mid-size retailers.",
+        "Nobody remembers our pitch an hour later. Help me fix it: [paste the pitch]"
+      ]
+    },
+    "product-innovation": {
+      "displayName": "Wondel.ai Product Innovation",
+      "shortDescription": "Test product ideas early",
+      "category": "Business & Operations",
+      "prompts": [
+        "What is the cheapest way to test whether restaurants would pay for this idea?",
+        "Plan a five-day design sprint for our new onboarding.",
+        "Three months in, 40 users and flat growth. Pivot or persevere?"
+      ]
+    },
+    "strategy-growth": {
+      "displayName": "Wondel.ai Strategy & Growth",
+      "shortDescription": "Strategy, positioning, growth",
+      "category": "Business & Operations",
+      "prompts": [
+        "Customers compare us with spreadsheets, not with our competitors. How should we position the product?",
+        "Is this a strategy or a list of goals? [paste your plan]",
+        "Our marketplace has sellers but no buyers. Where do we start?"
+      ]
+    },
+    "team-motivation": {
+      "displayName": "Wondel.ai Team Leadership",
+      "shortDescription": "Lead and motivate a team",
+      "category": "Business & Operations",
+      "prompts": [
+        "My best engineer has gone quiet in meetings. How do I open our next one-on-one?",
+        "I was promoted last week and now manage my former peers. Plan my first month.",
+        "Turn these team goals into OKRs people can act on: [paste the goals]"
+      ]
+    },
+    "code-craftsmanship": {
+      "displayName": "Wondel.ai Code Craftsmanship",
+      "shortDescription": "Cleaner code and better docs",
+      "category": "Developer Tools",
+      "prompts": [
+        "Review this pull request for readability and hidden coupling.",
+        "This 900-line class has no tests. Plan the first safe refactoring.",
+        "Rewrite our README so a new developer is running the project in ten minutes."
+      ]
+    },
+    "systems-architecture": {
+      "displayName": "Wondel.ai Systems Architecture",
+      "shortDescription": "Design systems that hold up",
+      "category": "Developer Tools",
+      "prompts": [
+        "Design a notification service for 5 million users and show the load estimates.",
+        "One slow payment provider took down our whole checkout. How do we prevent it?",
+        "Postgres or DynamoDB for an order history with 200 writes a second?"
+      ]
+    },
+    "metaskills": {
+      "displayName": "Wondel.ai Guided Journeys",
+      "shortDescription": "Guided projects, step by step",
+      "category": "Productivity",
+      "prompts": [
+        "Take me from an idea for a dog-walking app to a plan I can build from.",
+        "Our website gets traffic but few inquiries. Lead me through improving it.",
+        "Score this proposal and keep improving it until it is ready to send: [paste it]"
+      ]
+    }
+  }
+}

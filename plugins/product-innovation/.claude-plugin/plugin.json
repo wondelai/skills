@@ -1,0 +1,25 @@
+{
+  "name": "product-innovation",
+  "version": "1.10.0",
+  "description": "Find out whether an idea works before you spend months building it. Test the riskiest assumption, scope an MVP, plan a five-day design sprint, talk to customers every week, review your roadmap, decide whether to pivot, and cut scope to meet a deadline. 6 skills, including The Lean Startup and Inspired.",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "lean-startup",
+    "mvp",
+    "design-sprint",
+    "validation",
+    "innovation",
+    "prototyping",
+    "pivot-or-persevere",
+    "validate-an-idea",
+    "product-discovery",
+    "empowered-teams"
+  ],
+  "displayName": "Wondel.ai Product Innovation"
+}

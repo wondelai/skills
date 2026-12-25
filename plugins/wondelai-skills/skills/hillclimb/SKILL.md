@@ -272,7 +272,7 @@ Hillclimb is an original Wondel.ai method, released under the MIT License. It ap
 
 ## Further Reading
 
-- [*"Artificial Intelligence: A Modern Approach"*](https://www.amazon.com/Artificial-Intelligence-A-Modern-Approach/dp/0134610997?tag=wondelai00-20) by Stuart Russell & Peter Norvig — chapter 4 covers hill climbing, plateaus and random restarts
+- [*"Artificial Intelligence: A Modern Approach"*](https://www.amazon.com/Artificial-Intelligence-A-Modern-Approach/dp/0134610997) by Stuart Russell & Peter Norvig — chapter 4 covers hill climbing, plateaus and random restarts
 - [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) by Anthropic — the evaluator-optimizer workflow
-- [*"The Tyranny of Metrics"*](https://www.amazon.com/Tyranny-Metrics-Jerry-Z-Muller/dp/0691174954?tag=wondelai00-20) by Jerry Z. Muller — what happens when a measure becomes the target
-- [*"The Sciences of the Artificial"*](https://www.amazon.com/Sciences-Artificial-Herbert-Simon/dp/0262691914?tag=wondelai00-20) by Herbert A. Simon — satisficing: when good enough is the rational stopping point
+- [*"The Tyranny of Metrics"*](https://www.amazon.com/Tyranny-Metrics-Jerry-Z-Muller/dp/0691174954) by Jerry Z. Muller — what happens when a measure becomes the target
+- [*"The Sciences of the Artificial"*](https://www.amazon.com/Sciences-Artificial-Herbert-Simon/dp/0262691914) by Herbert A. Simon — satisficing: when good enough is the rational stopping point

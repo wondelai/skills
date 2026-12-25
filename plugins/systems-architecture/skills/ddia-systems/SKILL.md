@@ -233,7 +233,7 @@ See [references/fault-tolerance.md](references/fault-tolerance.md) when tuning t
 
 For the complete treatment with detailed diagrams and research references:
 
-- [*"Designing Data-Intensive Applications"*, 2nd edition](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1098119061?tag=wondelai00-20) by Martin Kleppmann and Chris Riccomini
+- [*"Designing Data-Intensive Applications"*, 2nd edition](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1098119061) by Martin Kleppmann and Chris Riccomini
 
 ## About the Author
 

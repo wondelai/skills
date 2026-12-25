@@ -210,7 +210,7 @@ See: [references/strategic-design.md](references/strategic-design.md) when decid
 
 For the complete methodology, patterns, and deeper insights:
 
-- [*"Domain-Driven Design: Tackling Complexity in the Heart of Software"*](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215?tag=wondelai00-20) by Eric Evans
+- [*"Domain-Driven Design: Tackling Complexity in the Heart of Software"*](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215) by Eric Evans
 
 ## About the Author
 

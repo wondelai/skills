@@ -1,0 +1,30 @@
+{
+  "name": "product-strategy",
+  "version": "1.10.0",
+  "description": "Decide what to build, what to charge and which metrics to watch. Write interview questions that don't lead customers, find out why people buy or leave, set prices and plans on what they will pay, and prepare a raise or contract negotiation. 5 skills, including Jobs to Be Done and The Mom Test.",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "product-strategy",
+    "jobs-to-be-done",
+    "negotiation",
+    "customer-discovery",
+    "innovation",
+    "pricing",
+    "willingness-to-pay",
+    "metrics",
+    "analytics",
+    "omtm",
+    "customer-interviews",
+    "salary-negotiation",
+    "what-to-charge",
+    "north-star-metric",
+    "product-market-fit"
+  ],
+  "displayName": "Wondel.ai Product Strategy"
+}

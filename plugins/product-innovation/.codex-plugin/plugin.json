@@ -1,7 +1,7 @@
 {
   "name": "product-innovation",
   "version": "1.10.0",
-  "description": "Product innovation and validation frameworks including Lean Startup methodology, Google Ventures Design Sprint, and Don Norman's design principles",
+  "description": "Find out whether an idea works before you spend months building it. Test the riskiest assumption, scope an MVP, plan a five-day design sprint, talk to customers every week, review your roadmap, decide whether to pivot, and cut scope to meet a deadline. 6 skills, including The Lean Startup and Inspired.",
   "license": "MIT",
   "keywords": [
     "lean-startup",
@@ -17,5 +17,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Product Innovation",
+    "shortDescription": "Test product ideas early",
+    "longDescription": "Find out whether an idea works before you spend months building it. Test the riskiest assumption, scope an MVP, plan a five-day design sprint, talk to customers every week, review your roadmap, decide whether to pivot, and cut scope to meet a deadline. 6 skills, including The Lean Startup and Inspired.",
+    "developerName": "Wondel.ai",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "What is the cheapest way to test whether restaurants would pay for this idea?",
+      "Plan a five-day design sprint for our new onboarding.",
+      "Three months in, 40 users and flat growth. Pivot or persevere?"
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

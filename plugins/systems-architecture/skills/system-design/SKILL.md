@@ -217,9 +217,9 @@ See [references/reliability-operations.md](references/reliability-operations.md)
 
 For the complete guides with detailed diagrams and walkthroughs:
 
-- [*"System Design Interview -- An Insider's Guide"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF?tag=wondelai00-20) by Alex Xu (Volume 1)
-- [*"System Design Interview -- An Insider's Guide: Volume 2"*](https://www.amazon.com/System-Design-Interview-Insiders-Guide/dp/1736049119?tag=wondelai00-20) by Alex Xu and Sahn Lam (Volume 2)
-- [*"Designing Data-Intensive Applications"*, 2nd edition](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1098119061?tag=wondelai00-20) by Martin Kleppmann and Chris Riccomini (data systems fundamentals)
+- [*"System Design Interview -- An Insider's Guide"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF) by Alex Xu (Volume 1)
+- [*"System Design Interview -- An Insider's Guide: Volume 2"*](https://www.amazon.com/System-Design-Interview-Insiders-Guide/dp/1736049119) by Alex Xu and Sahn Lam (Volume 2)
+- [*"Designing Data-Intensive Applications"*, 2nd edition](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1098119061) by Martin Kleppmann and Chris Riccomini (data systems fundamentals)
 - [ByteByteGo](https://bytebytego.com/) -- Alex Xu's platform with visual system design explanations
 
 ## About the Author

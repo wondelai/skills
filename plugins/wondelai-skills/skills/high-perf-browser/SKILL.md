@@ -219,7 +219,7 @@ See [references/real-time-communication.md](references/real-time-communication.m
 
 Based on Ilya Grigorik's comprehensive guide to browser networking and web performance:
 
-- [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763?tag=wondelai00-20) by Ilya Grigorik (the complete reference for networking protocols, browser internals, and performance optimization)
+- [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763) by Ilya Grigorik (the complete reference for networking protocols, browser internals, and performance optimization)
 - [hpbn.co](https://hpbn.co/) -- Free online edition maintained by the author
 
 ## About the Author

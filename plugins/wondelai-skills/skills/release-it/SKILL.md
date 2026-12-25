@@ -223,7 +223,7 @@ Audit any production system:
 
 For the complete methodology, war stories, and implementation details:
 
-- [*"Release It! Design and Deploy Production-Ready Software"* (2nd Edition)](https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software/dp/1680502395?tag=wondelai00-20) by Michael T. Nygard
+- [*"Release It! Design and Deploy Production-Ready Software"* (2nd Edition)](https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software/dp/1680502395) by Michael T. Nygard
 
 ## About the Author
 

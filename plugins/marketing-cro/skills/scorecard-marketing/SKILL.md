@@ -229,7 +229,7 @@ These ranges come from quiz-software vendors and practitioners, not independent 
 
 For the complete system, additional examples, and advanced strategies:
 
-- [*"Scorecard Marketing: The four-step playbook for getting better leads and bigger profits"*](https://www.amazon.com/Scorecard-Marketing-four-step-playbook-getting/dp/1781337195?tag=wondelai00-20) by Daniel Priestley and Glen Carlson
+- [*"Scorecard Marketing: The four-step playbook for getting better leads and bigger profits"*](https://www.amazon.com/Scorecard-Marketing-four-step-playbook-getting/dp/1781337195) by Daniel Priestley and Glen Carlson
 
 ## About the Author
 

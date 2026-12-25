@@ -1,7 +1,7 @@
 {
   "name": "team-motivation",
   "version": "1.10.0",
-  "description": "Team motivation and management skills including Daniel Pink's Autonomy, Mastery, Purpose (AMP) principles and Andy Grove's High Output Management (leverage, one-on-ones, OKRs, task-relevant maturity)",
+  "description": "Manage a team that does good work without being pushed, even if you are new to the job. Prepare one-on-ones and performance reviews, decide what to delegate, set clear OKRs, design bonuses that don't backfire, and help a team that has lost motivation. 2 skills, based on Drive and High Output Management.",
   "license": "MIT",
   "keywords": [
     "motivation",
@@ -21,5 +21,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Team Leadership",
+    "shortDescription": "Lead and motivate a team",
+    "longDescription": "Manage a team that does good work without being pushed, even if you are new to the job. Prepare one-on-ones and performance reviews, decide what to delegate, set clear OKRs, design bonuses that don't backfire, and help a team that has lost motivation. 2 skills, based on Drive and High Output Management.",
+    "developerName": "Wondel.ai",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "My best engineer has gone quiet in meetings. How do I open our next one-on-one?",
+      "I was promoted last week and now manage my former peers. Plan my first month.",
+      "Turn these team goals into OKRs people can act on: [paste the goals]"
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

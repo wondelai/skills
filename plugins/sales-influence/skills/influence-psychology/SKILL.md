@@ -329,8 +329,8 @@ Audit any persuasive element:
 
 Based on Robert Cialdini's research and books:
 
-- [*"Influence: The Psychology of Persuasion"*](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650?tag=wondelai00-20) by Robert B. Cialdini (New and Expanded edition, 2021, which adds the Unity principle)
-- [*"Pre-Suasion: A Revolutionary Way to Influence and Persuade"*](https://www.amazon.com/Pre-Suasion-Revolutionary-Way-Influence-Persuade/dp/1501109790?tag=wondelai00-20) by Robert B. Cialdini (Advanced: creating privileged moments for influence)
+- [*"Influence: The Psychology of Persuasion"*](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650) by Robert B. Cialdini (New and Expanded edition, 2021, which adds the Unity principle)
+- [*"Pre-Suasion: A Revolutionary Way to Influence and Persuade"*](https://www.amazon.com/Pre-Suasion-Revolutionary-Way-Influence-Persuade/dp/1501109790) by Robert B. Cialdini (Advanced: creating privileged moments for influence)
 
 ## About the Author
 

@@ -210,7 +210,7 @@ See [references/boundaries.md](references/boundaries.md) when deciding where to 
 
 Based on Robert C. Martin's definitive guide to software architecture:
 
-- [*"Clean Architecture: A Craftsman's Guide to Software Structure and Design"*](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164?tag=wondelai00-20) by Robert C. Martin
+- [*"Clean Architecture: A Craftsman's Guide to Software Structure and Design"*](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164) by Robert C. Martin
 
 ## About the Author
 

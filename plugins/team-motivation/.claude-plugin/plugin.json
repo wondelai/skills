@@ -1,0 +1,29 @@
+{
+  "name": "team-motivation",
+  "version": "1.10.0",
+  "description": "Manage a team that does good work without being pushed, even if you are new to the job. Prepare one-on-ones and performance reviews, decide what to delegate, set clear OKRs, design bonuses that don't backfire, and help a team that has lost motivation. 2 skills, based on Drive and High Output Management.",
+  "author": {
+    "name": "Wondel.ai",
+    "url": "https://wondel.ai"
+  },
+  "homepage": "https://github.com/wondelai/skills",
+  "repository": "https://github.com/wondelai/skills",
+  "license": "MIT",
+  "keywords": [
+    "motivation",
+    "autonomy",
+    "mastery",
+    "purpose",
+    "engagement",
+    "team-management",
+    "management",
+    "one-on-ones",
+    "okrs",
+    "leverage",
+    "new-manager",
+    "team-disengaged",
+    "performance-review",
+    "delegation"
+  ],
+  "displayName": "Wondel.ai Team Leadership"
+}

@@ -1,7 +1,7 @@
 {
   "name": "systems-architecture",
   "version": "1.10.0",
-  "description": "Systems architecture and distributed systems skills including Designing Data-Intensive Applications (Martin Kleppmann), System Design Interview (Alex Xu), Clean Architecture (Robert C. Martin), Release It! (Michael Nygard), High Performance Browser Networking (Ilya Grigorik), and Team Topologies (Skelton & Pais)",
+  "description": "Design systems that keep working when traffic grows and parts fail. Estimate load, choose a database, keep business rules separate from the framework, stop one slow service from taking down the rest, speed up page loads, and decide which team owns each service. 6 skills, including Designing Data-Intensive Applications and Release It!",
   "license": "MIT",
   "keywords": [
     "system-design",
@@ -23,5 +23,25 @@
   ],
   "repository": "https://github.com/wondelai/skills",
   "homepage": "https://github.com/wondelai/skills",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wondel.ai Systems Architecture",
+    "shortDescription": "Design systems that hold up",
+    "longDescription": "Design systems that keep working when traffic grows and parts fail. Estimate load, choose a database, keep business rules separate from the framework, stop one slow service from taking down the rest, speed up page loads, and decide which team owns each service. 6 skills, including Designing Data-Intensive Applications and Release It!",
+    "developerName": "Wondel.ai",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "websiteURL": "https://skills.wondel.ai",
+    "supportURL": "https://github.com/wondelai/skills/issues",
+    "privacyPolicyURL": "https://wondel.ai/privacy",
+    "termsOfServiceURL": "https://wondel.ai/terms",
+    "defaultPrompt": [
+      "Design a notification service for 5 million users and show the load estimates.",
+      "One slow payment provider took down our whole checkout. How do we prevent it?",
+      "Postgres or DynamoDB for an order history with 200 writes a second?"
+    ],
+    "brandColor": "#E84D1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }
