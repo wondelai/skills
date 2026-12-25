@@ -10,5 +10,10 @@
   "homepage": "https://github.com/wondelai/skills",
   "repository": "https://github.com/wondelai/skills",
   "license": "MIT",
-  "displayName": "Wondel.ai Skills"
+  "displayName": "Wondel.ai Skills",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://skills.wondel.ai",
+  "supportUrl": "https://github.com/wondelai/skills/issues",
+  "privacyPolicyUrl": "https://wondel.ai/privacy",
+  "termsOfServiceUrl": "https://wondel.ai/terms"
 }

@@ -21,5 +21,10 @@
     "product-discovery",
     "empowered-teams"
   ],
-  "displayName": "Wondel.ai Product Innovation"
+  "displayName": "Wondel.ai Product Innovation",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://skills.wondel.ai",
+  "supportUrl": "https://github.com/wondelai/skills/issues",
+  "privacyPolicyUrl": "https://wondel.ai/privacy",
+  "termsOfServiceUrl": "https://wondel.ai/terms"
 }

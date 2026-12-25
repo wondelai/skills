@@ -31,5 +31,10 @@
     "microinteractions",
     "usability-audit"
   ],
-  "displayName": "Wondel.ai UX Design"
+  "displayName": "Wondel.ai UX Design",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://skills.wondel.ai",
+  "supportUrl": "https://github.com/wondelai/skills/issues",
+  "privacyPolicyUrl": "https://wondel.ai/privacy",
+  "termsOfServiceUrl": "https://wondel.ai/terms"
 }

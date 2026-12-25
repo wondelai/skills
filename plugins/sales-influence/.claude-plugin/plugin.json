@@ -23,5 +23,10 @@
     "objection-handling",
     "pricing"
   ],
-  "displayName": "Wondel.ai Sales & Influence"
+  "displayName": "Wondel.ai Sales & Influence",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://skills.wondel.ai",
+  "supportUrl": "https://github.com/wondelai/skills/issues",
+  "privacyPolicyUrl": "https://wondel.ai/privacy",
+  "termsOfServiceUrl": "https://wondel.ai/terms"
 }

@@ -26,5 +26,10 @@
     "north-star-metric",
     "product-market-fit"
   ],
-  "displayName": "Wondel.ai Product Strategy"
+  "displayName": "Wondel.ai Product Strategy",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://skills.wondel.ai",
+  "supportUrl": "https://github.com/wondelai/skills/issues",
+  "privacyPolicyUrl": "https://wondel.ai/privacy",
+  "termsOfServiceUrl": "https://wondel.ai/terms"
 }

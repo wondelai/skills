@@ -26,5 +26,10 @@
     "category-creation",
     "annual-planning"
   ],
-  "displayName": "Wondel.ai Strategy & Growth"
+  "displayName": "Wondel.ai Strategy & Growth",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://skills.wondel.ai",
+  "supportUrl": "https://github.com/wondelai/skills/issues",
+  "privacyPolicyUrl": "https://wondel.ai/privacy",
+  "termsOfServiceUrl": "https://wondel.ai/terms"
 }

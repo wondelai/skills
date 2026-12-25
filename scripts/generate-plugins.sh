@@ -107,7 +107,10 @@ finish_plugin() { # <plugin dir>
   mkdir -p "$dir/.claude-plugin" "$dir/assets"
   cp LICENSE SECURITY.md "$dir/"
   cp assets/icon.png "$dir/assets/icon.png"
-  jq --argjson i "$iface" 'del(."$schema") + {displayName: $i.displayName}' \
+  jq --argjson i "$iface" 'del(."$schema") + {
+      displayName: $i.displayName, icon: $i.logo, documentationUrl: $i.websiteURL, supportUrl: $i.supportURL,
+      privacyPolicyUrl: $i.privacyPolicyURL, termsOfServiceUrl: $i.termsOfServiceURL
+    }' \
     "$dir/plugin.json" > "$dir/.claude-plugin/plugin.json"
   if [[ -f "$dir/.codex-plugin/plugin.json" ]]; then
     jq --argjson i "$iface" '. + {interface: $i}' "$dir/.codex-plugin/plugin.json" > "$dir/tmp.json"
