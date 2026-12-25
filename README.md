@@ -154,7 +154,16 @@ agy plugin install https://github.com/wondelai/skills/tree/main/plugins/ux-desig
 ### Hermes Agent
 
 ```bash
-hermes skills install wondelai/skills/negotiation
+hermes skills search https://skills.wondel.ai --source well-known   # browse the skills
+hermes skills install wondelai/skills/negotiation                   # install one by name
+```
+
+### OpenBot
+
+In [OpenBot](https://github.com/openbot-hub/openbot), open **Marketplace → Skills**, paste this link into the search field and add the skills you want:
+
+```
+https://github.com/wondelai/skills/tree/main/plugins/wondelai-skills
 ```
 
 ### ChatGPT, claude.ai, the Gemini app and other apps with an upload button
