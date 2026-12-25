@@ -12,4 +12,4 @@ We fix confirmed problems in a new release and name you in the release notes if 
 
 ## Supported versions
 
-Only the latest release gets fixes. The installers in the [README](README.md#installation) download it.
+Only the latest release gets fixes. The installers in the [README](https://github.com/wondelai/skills#installation) download it.

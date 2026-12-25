@@ -8,7 +8,7 @@ This is a collection of 67 agent skills for Claude, Claude Code, Claude Cowork, 
 
 Every packaged format is **generated from `.claude-plugin/marketplace.json`** by `scripts/generate-plugins.sh`: same 10 collections, same skill membership, versions tracked automatically.
 
-- `plugins/<collection>/`: one self-contained plugin per collection, plus the all-in-one `plugins/wondelai-skills/`. Each carries an [Agent Plugins](https://agent-plugins.org/) `plugin.json` (with the ChatGPT/Codex listing under `extensions["com.openai"]`), a `.codex-plugin/` manifest (collections only), a `.claude-plugin/` manifest, README, LICENSE and icon, which the plugin directories require.
+- `plugins/<collection>/`: one self-contained plugin per collection, plus the all-in-one `plugins/wondelai-skills/`. Each carries an [Agent Plugins](https://agent-plugins.org/) `plugin.json` (with the ChatGPT/Codex listing under `extensions["com.openai"]`), a `.codex-plugin/` manifest (collections only), a `.claude-plugin/` manifest, README, LICENSE, SECURITY.md and icon, which the plugin directories require.
 - `.agents/plugins/`, `.cursor-plugin/` and `.grok-plugin/`: marketplace files for Codex, Cursor and Grok Build.
 - `gemini-extension.json`: the Gemini CLI manifest. The skills themselves ship in the archive that the release workflow attaches (`scripts/build-gemini-extension.sh`). It must stay the only asset of a release, or Gemini CLI stops finding it.
 

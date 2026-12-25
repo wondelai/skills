@@ -13,7 +13,7 @@
 #   plugins/<collection>/.codex-plugin/plugin.json   # Codex plugin manifest
 #   plugins/<collection>/.claude-plugin/plugin.json  # Claude plugin manifest (plugin directory)
 #   plugins/<collection>/skills/<skill>              # real COPIES of repo-root skills
-#   plugins/<collection>/README.md, LICENSE, assets/icon.png
+#   plugins/<collection>/README.md, LICENSE, SECURITY.md, assets/icon.png
 #   plugins/wondelai-skills/                         # all-in-one plugin (every skill;
 #                                                    #   no .codex-plugin/, not in the Codex marketplace)
 #   .agents/plugins/marketplace.json                 # Codex marketplace (collections only)
@@ -105,7 +105,7 @@ finish_plugin() { # <plugin dir>
   iface="$(interface_json "$name" "$desc")"
 
   mkdir -p "$dir/.claude-plugin" "$dir/assets"
-  cp LICENSE "$dir/LICENSE"
+  cp LICENSE SECURITY.md "$dir/"
   cp assets/icon.png "$dir/assets/icon.png"
   jq --argjson i "$iface" 'del(."$schema") + {displayName: $i.displayName}' \
     "$dir/plugin.json" > "$dir/.claude-plugin/plugin.json"
