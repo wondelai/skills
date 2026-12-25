@@ -163,7 +163,7 @@ Download the repository as a ZIP from GitHub, then compress the folder of the sk
 
 ### Cursor, OpenCode, OpenClaw and other agents that read skill folders
 
-The `npx skills add` commands above find the agents on your computer and put the skills in the right folder. To choose one agent, add `--agent`, for example `--agent opencode`. If the installer reports that Eve or PromptScript "does not support global skill installation", you can ignore it: only those two are skipped, and the skills are installed for your other agents.
+The `npx skills add` commands above find the agents on your computer and put the skills in the right folder. To choose one agent, add `--agent`, for example `--agent opencode` or `--agent autohand-code`. If the installer reports that Eve or PromptScript "does not support global skill installation", you can ignore it: only those two are skipped, and the skills are installed for your other agents.
 
 ### Any other tool
 
