@@ -8,13 +8,13 @@
   },
   "metadata": {
     "description": "Solve a business, design or code problem with the method of a well-known book, applied to your own facts. 67 skills to price an offer, fix a landing page, interview customers, review an interface, ask for a raise, refactor legacy code or design a system. 14 of them guide a whole project, such as launching an app or improving a website, step by step.",
-    "version": "1.10.0"
+    "version": "1.11.0"
   },
   "plugins": [
     {
       "name": "product-strategy",
       "description": "Decide what to build, what to charge and which metrics to watch. Write interview questions that don't lead customers, find out why people buy or leave, set prices and plans on what they will pay, and prepare a raise or contract negotiation. 5 skills, including Jobs to Be Done and The Mom Test.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -53,7 +53,7 @@
     {
       "name": "ux-design",
       "description": "Make your app or website clearer, better looking and easier to use. Review screens for usability problems, fix spacing, color and typography, design iOS apps to Apple's guidelines, polish buttons and loading states, and fix onboarding so new users stay. 11 skills, including Refactoring UI and The Design of Everyday Things.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -103,7 +103,7 @@
     {
       "name": "marketing-cro",
       "description": "Turn more visitors into customers. Find out why people leave a landing page without buying, plan A/B tests, rewrite your homepage so visitors understand what you sell, build a quiz that collects leads, plan referrals, and write a one-page marketing plan. 5 skills, including StoryBrand and Contagious.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -139,7 +139,7 @@
     {
       "name": "sales-influence",
       "description": "Win more deals without lowering the price. Build a stronger offer with the right bonuses and guarantee, write cold emails and set up outbound sales, make a pitch people remember, and use testimonials and urgency honestly. 4 skills, including $100M Offers and Predictable Revenue.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -174,7 +174,7 @@
     {
       "name": "product-innovation",
       "description": "Find out whether an idea works before you spend months building it. Test the riskiest assumption, scope an MVP, plan a five-day design sprint, talk to customers every week, review your roadmap, decide whether to pivot, and cut scope to meet a deadline. 6 skills, including The Lean Startup and Inspired.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -209,7 +209,7 @@
     {
       "name": "strategy-growth",
       "description": "Choose where to compete, which customers to win and what to stop doing. Show how your product is different, escape a price war, reach mainstream buyers, launch a marketplace from zero, and set quarterly goals the leadership team follows. 6 skills, including Obviously Awesome and Traction.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -249,7 +249,7 @@
     {
       "name": "team-motivation",
       "description": "Manage a team that does good work without being pushed, even if you are new to the job. Prepare one-on-ones and performance reviews, decide what to delegate, set clear OKRs, design bonuses that don't backfire, and help a team that has lost motivation. 2 skills, based on Drive and High Output Management.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -284,7 +284,7 @@
     {
       "name": "code-craftsmanship",
       "description": "Leave code easier to change than you found it. Review a pull request, refactor in small safe steps, add tests to legacy code, simplify modules and APIs, model business rules, write docs developers can follow, and audit AGENTS.md or CLAUDE.md for AI coding agents. 8 skills, including Clean Code and Refactoring.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -336,7 +336,7 @@
     {
       "name": "systems-architecture",
       "description": "Design systems that keep working when traffic grows and parts fail. Estimate load, choose a database, keep business rules separate from the framework, stop one slow service from taking down the rest, speed up page loads, and decide which team owns each service. 6 skills, including Designing Data-Intensive Applications and Release It!",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -377,7 +377,7 @@
     {
       "name": "metaskills",
       "description": "Get step-by-step help with a whole project. 14 guided journeys to create, improve or grow a business, website or app, fix a signup or checkout people abandon, plan software architecture, speed up an app, or pay down technical debt. A separate skill, Hillclimb, scores a page, deck or document and improves it. Works best with the other Wondel.ai collections.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"

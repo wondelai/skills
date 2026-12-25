@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "team-motivation",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "description": "Manage a team that does good work without being pushed, even if you are new to the job. Prepare one-on-ones and performance reviews, decide what to delegate, set clear OKRs, design bonuses that don't backfire, and help a team that has lost motivation. 2 skills, based on Drive and High Output Management.",
   "author": {
     "name": "Wondel.ai",

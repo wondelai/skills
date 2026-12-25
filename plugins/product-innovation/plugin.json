@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "product-innovation",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "description": "Find out whether an idea works before you spend months building it. Test the riskiest assumption, scope an MVP, plan a five-day design sprint, talk to customers every week, review your roadmap, decide whether to pivot, and cut scope to meet a deadline. 6 skills, including The Lean Startup and Inspired.",
   "author": {
     "name": "Wondel.ai",

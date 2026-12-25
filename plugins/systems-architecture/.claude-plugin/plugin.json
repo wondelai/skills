@@ -1,6 +1,6 @@
 {
   "name": "systems-architecture",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "description": "Design systems that keep working when traffic grows and parts fail. Estimate load, choose a database, keep business rules separate from the framework, stop one slow service from taking down the rest, speed up page loads, and decide which team owns each service. 6 skills, including Designing Data-Intensive Applications and Release It!",
   "author": {
     "name": "Wondel.ai",
