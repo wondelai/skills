@@ -248,11 +248,11 @@ announce that our new dashboard will be shown once the user has logged in.
 
 ## Installing The CLI
 
-Please simply run the install script below. After that you should click on the
+Please simply run the install command below. After that you should click on the
 Deploy button in order to deploy, and the status will be changed. For
 configuration options, click here.
 
-`curl -sL get.shipd.io | sh && shipd deploy --key=<your-key> --turbo`
+`brew install shipd && shipd deploy --key=<your-key> --turbo`
 
 | shipd deploy | shipd rollback |
 | --- | --- |
@@ -275,7 +275,7 @@ headerless table), 9 ("Currently", pre-announced dashboard), 10 ("log in",
 |---|----------|------------------|--------|-------|----------|
 | 1 | Headings | S1 sentence case; S2 imperative | "Getting Started With Shipd" | "Get started with Shipd" | Medium |
 | 2 | Intro | V7 timeless; V1 second person | "Currently, we are excited to announce…" | "After you sign in, the dashboard appears." | Medium |
-| 3 | Install paragraph | V4 no please; V5 no simply | "Please simply run the install script" | "To install the CLI, run:" | Low |
+| 3 | Install paragraph | V4 no please; V5 no simply | "Please simply run the install command" | "To install the CLI, run:" | Low |
 | 4 | Install paragraph | P1 numbered steps; W1 condition first | "you should click on the Deploy button" | "1. Click **Deploy**. The status changes to **Deploying**." | High |
 | 5 | Command line | P7 colon intro; P8 placeholders | `--key=<your-key>`, no intro | `--key=API_KEY`, explained after the sample | Medium |
 | 6 | `--turbo` flag | P11 facts verified in code | In no source file or help output | `TODO(verify): --turbo not in cmd/deploy.go` | **Blocking** |

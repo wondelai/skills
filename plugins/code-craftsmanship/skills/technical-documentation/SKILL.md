@@ -4,7 +4,7 @@ description: 'Load before you write, fix or review developer docs: a README, how
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Technical Documentation

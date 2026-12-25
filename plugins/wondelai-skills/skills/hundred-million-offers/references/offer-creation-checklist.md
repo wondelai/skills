@@ -343,24 +343,24 @@ THE PROMISE: [Your Dream Outcome statement]
 
 HERE'S WHAT YOU GET:
 
-CORE OFFER: [Name and description] -- $[Value]
+CORE OFFER: [Name and description] -- [$Value]
   [2-3 bullet points describing what's included and the outcome]
 
-BONUS 1: [Name] -- $[Value] (FREE)
+BONUS 1: [Name] -- [$Value] (FREE)
   [1-2 sentences on what it is and the objection it addresses]
 
-BONUS 2: [Name] -- $[Value] (FREE)
+BONUS 2: [Name] -- [$Value] (FREE)
   [1-2 sentences on what it is and the objection it addresses]
 
-BONUS 3: [Name] -- $[Value] (FREE)
+BONUS 3: [Name] -- [$Value] (FREE)
   [1-2 sentences on what it is and the objection it addresses]
 
-BONUS 4: [Name] -- $[Value] (FREE)
+BONUS 4: [Name] -- [$Value] (FREE)
   [1-2 sentences on what it is and the objection it addresses]
 
-TOTAL VALUE: $[Sum of all components]
+TOTAL VALUE: [$Sum of all components]
 
-YOUR INVESTMENT: $[Price]
+YOUR INVESTMENT: [$Price]
   [Payment plan option 1]
   [Payment plan option 2]
 

@@ -150,7 +150,7 @@ Before committing to a market, validate that real demand exists.
 
 ### Technique 1: The "Pre-Sell" Test
 
-Describe your offer to 10-20 people in the target market. Ask: "If this existed at $[price], would you buy it?" Track responses:
+Describe your offer to 10-20 people in the target market. Ask: "If this existed at [$price], would you buy it?" Track responses:
 - "Yes, take my money" = promising (5+ of these and it is worth asking for real payment)
 - "Sounds interesting" = weak signal (polite, noncommittal)
 - "Not for me" = honest feedback (learn why)

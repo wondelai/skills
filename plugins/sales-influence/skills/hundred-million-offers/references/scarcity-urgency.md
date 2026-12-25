@@ -54,7 +54,7 @@ The most powerful offers use both together: limited spots that must be claimed b
 
 **Example:**
 - "Founding Member Pricing: $997 (first 50 members). Standard price will be $1,997."
-- "We're offering launch pricing to our first 100 customers. After that, the price goes to $[higher price] permanently."
+- "We're offering launch pricing to our first 100 customers. After that, the price goes to [$higher price] permanently."
 
 ### Pattern 3: Limited Bonus Scarcity
 
@@ -223,7 +223,7 @@ The most powerful offers use both together: limited spots that must be claimed b
 **Framework for introducing urgency on a call:**
 1. Present the offer fully first (value, bonuses, guarantee)
 2. Then: "I should mention -- we only have [X] spots in this round, and [Y] have already been taken."
-3. Or: "This pricing is available until [date]. After that, it goes to $[higher price]."
+3. Or: "This pricing is available until [date]. After that, it goes to [$higher price]."
 4. Always: "I don't want you to feel rushed. But I also don't want you to miss out because you weren't aware of the timeline."
 
 ## Scarcity and Urgency Checklist

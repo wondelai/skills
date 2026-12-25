@@ -4,7 +4,7 @@ description: 'Load before you build or review an offer, add bonuses or a guarant
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Grand Slam Offer Creation Framework
@@ -95,7 +95,7 @@ See [references/value-equation.md](references/value-equation.md) when scoring an
 
 **Copy patterns:**
 - "Here's everything you get when you join today..."
-- "Total value: $[sum of components]. Your investment: $[price]."
+- "Total value: [$sum of components]. Your investment: [$price]."
 - "Everything you need to [Dream Outcome] in one package"
 
 **Ethical boundary:** Price each component at what someone would actually pay for it standalone — never inflate values to fake the value-price gap.
@@ -153,8 +153,8 @@ See [references/starving-crowd.md](references/starving-crowd.md) when choosing o
 
 **Copy patterns:**
 - "What would it be worth to you if [Dream Outcome]?"
-- "The cost of doing nothing is $[opportunity cost] per [time period]"
-- "An investment of $[price] for $[10x value] in [outcome]"
+- "The cost of doing nothing is [$opportunity cost] per [time period]"
+- "An investment of [$price] for [$10x value] in [outcome]"
 
 See [references/pricing-strategy.md](references/pricing-strategy.md) when setting a price: value-based pricing frameworks, cost-of-inaction anchoring, and payment-plan structures.
 
@@ -179,9 +179,9 @@ See [references/pricing-strategy.md](references/pricing-strategy.md) when settin
 | **Agency** | Strategy docs, competitive analysis | "Bonus: Full competitive SEO audit ($3,000 value)" |
 
 **Copy patterns:**
-- "Bonus #1: [Name] (a $[value] value) -- FREE"
+- "Bonus #1: [Name] (a [$value] value) -- FREE"
 - "We added this because we noticed [objection] was holding people back"
-- "Total bonus value: $[sum]. Yours free when you join today."
+- "Total bonus value: [$sum]. Yours free when you join today."
 
 See [references/bonuses-stacking.md](references/bonuses-stacking.md) when designing bonuses: objection-to-bonus mapping, dollar-value assignment, and stack-order strategy.
 

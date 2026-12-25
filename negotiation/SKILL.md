@@ -4,7 +4,7 @@ description: 'Load before you ask for a raise, answer a job offer, negotiate a v
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Negotiation
@@ -224,9 +224,9 @@ For the three types of Yes (counterfeit, confirmation, commitment) and the Rule 
 | **SaaS enterprise deals** | Multi-year pricing negotiations | Decreasing discount increments across contract years |
 
 **Copy patterns:**
-- "Based on our analysis, we can offer $[precise number]..."
-- "We've stretched as far as we can -- $[precise number], and we'll include [non-monetary bonus]"
-- "I've gone back to my team and the absolute best we can do is $[precise number]" (only when it is true)
+- "Based on our analysis, we can offer [$precise number]..."
+- "We've stretched as far as we can -- [$precise number], and we'll include [non-monetary bonus]"
+- "I've gone back to my team and the absolute best we can do is [$precise number]" (only when it is true)
 
 For setting the opening anchor, soft range-anchoring, and framing loss aversion, see techniques.md section 14 before you name the first number. For a salary or raise, follow the steps at the end of section 15.
 
