@@ -246,13 +246,13 @@ A README excerpt for `shipd`, a fictional deploy CLI:
 Shipd is the fastest way to deploy your app. Currently, we are excited to
 announce that our new dashboard will be shown once the user has logged in.
 
-## Installing The CLI
+## Deploying Your App
 
-Please simply run the install command below. After that you should click on the
+Please simply run the deploy command below. After that you should click on the
 Deploy button in order to deploy, and the status will be changed. For
 configuration options, click here.
 
-`brew install shipd && shipd deploy --key=<your-key> --turbo`
+`shipd deploy --key=<your-key> --turbo`
 
 | shipd deploy | shipd rollback |
 | --- | --- |
@@ -275,8 +275,8 @@ headerless table), 9 ("Currently", pre-announced dashboard), 10 ("log in",
 |---|----------|------------------|--------|-------|----------|
 | 1 | Headings | S1 sentence case; S2 imperative | "Getting Started With Shipd" | "Get started with Shipd" | Medium |
 | 2 | Intro | V7 timeless; V1 second person | "Currently, we are excited to announce…" | "After you sign in, the dashboard appears." | Medium |
-| 3 | Install paragraph | V4 no please; V5 no simply | "Please simply run the install command" | "To install the CLI, run:" | Low |
-| 4 | Install paragraph | P1 numbered steps; W1 condition first | "you should click on the Deploy button" | "1. Click **Deploy**. The status changes to **Deploying**." | High |
+| 3 | Deploy paragraph | V4 no please; V5 no simply | "Please simply run the deploy command" | "To deploy your app, run:" | Low |
+| 4 | Deploy paragraph | P1 numbered steps; W1 condition first | "you should click on the Deploy button" | "1. Click **Deploy**. The status changes to **Deploying**." | High |
 | 5 | Command line | P7 colon intro; P8 placeholders | `--key=<your-key>`, no intro | `--key=API_KEY`, explained after the sample | Medium |
 | 6 | `--turbo` flag | P11 facts verified in code | In no source file or help output | `TODO(verify): --turbo not in cmd/deploy.go` | **Blocking** |
 | 7 | "click here" | S9 descriptive link text | "For configuration options, click here." | "see Configure Shipd" | High |

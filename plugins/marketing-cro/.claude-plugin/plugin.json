@@ -24,7 +24,7 @@
     "homepage-copy"
   ],
   "displayName": "Wondel.ai Marketing & CRO",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://skills.wondel.ai",
   "supportUrl": "https://github.com/wondelai/skills/issues",
   "privacyPolicyUrl": "https://wondel.ai/privacy",

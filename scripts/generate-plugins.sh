@@ -107,8 +107,9 @@ finish_plugin() { # <plugin dir>
   mkdir -p "$dir/.claude-plugin" "$dir/assets"
   cp LICENSE SECURITY.md "$dir/"
   cp assets/icon.png "$dir/assets/icon.png"
+  cp assets/icon.png "$dir/.claude-plugin/icon.png"
   jq --argjson i "$iface" 'del(."$schema") + {
-      displayName: $i.displayName, icon: $i.logo, documentationUrl: $i.websiteURL, supportUrl: $i.supportURL,
+      displayName: $i.displayName, icon: "./.claude-plugin/icon.png", documentationUrl: $i.websiteURL, supportUrl: $i.supportURL,
       privacyPolicyUrl: $i.privacyPolicyURL, termsOfServiceUrl: $i.termsOfServiceURL
     }' \
     "$dir/plugin.json" > "$dir/.claude-plugin/plugin.json"
