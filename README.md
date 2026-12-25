@@ -122,6 +122,13 @@ gemini extensions install https://github.com/wondelai/skills
 
 One extension with all 67 skills. Turn off the ones you don't need with `gemini skills disable <name>`.
 
+### GitHub Copilot CLI
+
+```bash
+copilot plugin marketplace add wondelai/skills
+copilot plugin install ux-design@wondelai-skills
+```
+
 ### Grok Build
 
 ```bash
@@ -154,10 +161,13 @@ hermes skills install wondelai/skills/negotiation
 
 Download the repository as a ZIP from GitHub, then compress the folder of the skill you want (for example `negotiation/`) and upload that archive in the app's skill settings.
 
+### Cursor, OpenCode, OpenClaw and other agents that read skill folders
+
+The `npx skills add` commands above find the agents on your computer and put the skills in the right folder. To choose one agent, add `--agent`, for example `--agent opencode`. If the installer reports that Eve or PromptScript "does not support global skill installation", you can ignore it: only those two are skipped, and the skills are installed for your other agents.
+
 ### Any other tool
 
-Every folder in [`plugins/`](plugins/) is a self-contained plugin in the open [Agent Plugins](https://agent-plugins.org/) format, and [`plugins/wondelai-skills/`](plugins/wondelai-skills/) holds all 67 skills. Point your tool at one of them. For tools that read plain skill folders, `npx skills add` above picks the right directory.
-
+Every folder in [`plugins/`](plugins/) is a self-contained plugin in the open [Agent Plugins](https://agent-plugins.org/) format, and [`plugins/wondelai-skills/`](plugins/wondelai-skills/) holds all 67 skills. Point your tool at one of them.
 ## Available Skills
 
 | Skill | Description | Based On |
