@@ -45,7 +45,7 @@ Text("Custom")
 ## High Contrast Mode
 
 ```swift
-@Environment(\.colorSchemeContrast) var contrast
+@Environment(\EnvironmentValues.colorSchemeContrast) var contrast
 
 var textColor: Color {
     contrast == .increased ? .primary : .secondary

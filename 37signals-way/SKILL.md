@@ -1,10 +1,10 @@
 ---
-name: 37signals-way
+name: "37signals-way"
 description: 'Load before you scope a project to a fixed deadline, cut or refuse a feature, replace sprints, or review a small team''s plan or backlog, even when the user supplies all the facts. Use for "projects keep overrunning" or "scope keeps growing". To test demand, see lean-startup.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # The 37signals Product Development Framework

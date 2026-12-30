@@ -159,14 +159,13 @@ Root `.mcp.json` (Claude Code — NOT `.claude/mcp.json`):
   "mcpServers": {
     "docs": {
       "type": "http",
-      "url": "https://your-vendor.example.com/mcp",
-      "headers": {
-        "Authorization": "Bearer ${DOCS_MCP_TOKEN}"
-      }
+      "url": "https://your-vendor.example.com/mcp"
     }
   }
 }
 ```
+
+If the server needs a token, add an `Authorization` header whose value interpolates an environment variable. Never write the token itself into the file.
 
 `.cursor/mcp.json` (Cursor — explicit `type: "stdio"` on stdio servers, `${env:VAR}` for env interpolation):
 

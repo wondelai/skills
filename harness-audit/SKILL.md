@@ -4,7 +4,7 @@ description: 'Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or p
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Harness Audit

@@ -4,7 +4,7 @@ description: 'Load before you design or review a native iPhone or iPad screen, c
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # iOS Human Interface Guidelines Design Skill

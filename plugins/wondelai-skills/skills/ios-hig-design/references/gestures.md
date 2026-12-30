@@ -36,7 +36,7 @@ selection.selectionChanged()
 - Keep animations brief and purposeful
 
 ```swift
-@Environment(\.accessibilityReduceMotion) var reduceMotion
+@Environment(\EnvironmentValues.accessibilityReduceMotion) var reduceMotion
 
 var animation: Animation? {
     reduceMotion ? nil : .spring()
