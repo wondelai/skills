@@ -8,16 +8,6 @@ Find out whether an idea works before you spend months building it. Test the ris
 - Plan a five-day design sprint for our new onboarding.
 - Three months in, 40 users and flat growth. Pivot or persevere?
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install product-innovation --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

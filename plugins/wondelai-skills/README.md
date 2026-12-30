@@ -14,14 +14,6 @@ The skills give advice and written work. They do not connect to your accounts or
 - I have 20 minutes with my manager on Tuesday to ask for a raise. Help me prepare.
 - This class has no tests and everyone is afraid to change it. Where do I start?
 
-## Install
-
-```bash
-npx skills add wondelai/skills --all --global
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

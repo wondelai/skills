@@ -8,16 +8,6 @@ Choose where to compete, which customers to win and what to stop doing. Show how
 - Is this a strategy or a list of goals? [paste your plan]
 - Our marketplace has sellers but no buyers. Where do we start?
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install strategy-growth --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

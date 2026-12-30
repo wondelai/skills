@@ -8,16 +8,6 @@ Design systems that keep working when traffic grows and parts fail. Estimate loa
 - One slow payment provider took down our whole checkout. How do we prevent it?
 - Postgres or DynamoDB for an order history with 200 writes a second?
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install systems-architecture --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

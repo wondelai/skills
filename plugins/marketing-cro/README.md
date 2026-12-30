@@ -8,16 +8,6 @@ Turn more visitors into customers. Find out why people leave a landing page with
 - Rewrite this homepage so a stranger knows what we do in five seconds: [paste the text]
 - Plan a quiz that brings leads to my accounting firm.
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install marketing-cro --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

@@ -8,16 +8,6 @@ Manage a team that does good work without being pushed, even if you are new to t
 - I was promoted last week and now manage my former peers. Plan my first month.
 - Turn these team goals into OKRs people can act on: [paste the goals]
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install team-motivation --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

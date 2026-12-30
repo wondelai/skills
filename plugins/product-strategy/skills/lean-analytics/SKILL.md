@@ -4,7 +4,7 @@ description: 'Load before you pick a startup''s key metric, set its target, judg
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Lean Analytics
@@ -120,7 +120,7 @@ See references/omtm.md when choosing or rotating the OMTM, pairing a counter-met
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| New product instrumentation | Name the model, install its metric tree | Subscription box → primary model SaaS; churn tracked before AOV |
+| New product instrumentation | Name the model, adopt its metric tree | Subscription box → primary model SaaS; churn tracked before AOV |
 | North-star debate | Derive from model mechanics, don't copy | Marketplace adopts fill rate, not a SaaS-style MRR target |
 | Investor dashboard | Report the model's canonical ratios | SaaS deck: MRR growth, net churn, LTV:CAC, CAC payback |
 
@@ -194,7 +194,7 @@ See references/case-studies.md when you want a full worked walkthrough — three
 | Can you name your OMTM right now? | Focus is diffused across a dashboard | Pick one metric from current model × stage |
 | Would this metric change what you do next? | You're reporting, not deciding | Drop it, or define the decision it gates |
 | Is it a ratio or rate, not a running total? | Vanity risk — totals only go up | Rewrite as a conversion, retention, or per-user rate; with very few customers, a dated count that can fall is fine |
-| Do you know your business model archetype? | Wrong metric tree installed | Name one of the six models; adopt its metrics |
+| Do you know your business model archetype? | Wrong metric tree in use | Name one of the six models; adopt its metrics |
 | Do you know your stage (Empathy → Scale)? | Probably optimizing a later stage too early | Find the first unpassed gate; that's your stage |
 | Is there a target with a date and a miss plan? | Goalposts will move after results | Draw the line in the sand in writing |
 | Is the data cohorted and segmented? | Averages are hiding the truth | Build cohort tables; split by channel and segment |

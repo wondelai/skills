@@ -8,16 +8,6 @@ Leave code easier to change than you found it. Review a pull request, refactor i
 - This 900-line class has no tests. Plan the first safe refactoring.
 - Rewrite our README so a new developer is running the project in ten minutes.
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install code-craftsmanship --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

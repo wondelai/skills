@@ -8,16 +8,6 @@ Get step-by-step help with a whole project. 14 guided journeys to create, improv
 - Our website gets traffic but few inquiries. Lead me through improving it.
 - Score this proposal and keep improving it until it is ready to send: [paste it]
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install metaskills --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

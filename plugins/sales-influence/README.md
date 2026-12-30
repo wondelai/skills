@@ -8,16 +8,6 @@ Win more deals without lowering the price. Build a stronger offer with the right
 - Write a first cold email to heads of logistics at mid-size retailers.
 - Nobody remembers our pitch an hour later. Help me fix it: [paste the pitch]
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install sales-influence --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

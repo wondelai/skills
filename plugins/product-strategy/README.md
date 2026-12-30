@@ -8,16 +8,6 @@ Decide what to build, what to charge and which metrics to watch. Write interview
 - We charge $29 a month and nobody ever complains. Should we raise the price?
 - A supplier wants 12% more from January. Help me prepare the call.
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install product-strategy --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.

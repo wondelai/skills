@@ -54,9 +54,9 @@ Fluff is vague, generic, or hypothetical talk that sounds informative but carrie
 - "I would definitely..." (but you haven't)
 - "If you built that, I'd..." (future tense = fiction)
 - "I think I'd probably..." (double hedging)
-- "That would be worth at least $X to me" (imaginary money)
+- "That would be worth at least $50 to me" (imaginary money)
 
-**Deflection:** "You mentioned you'd pay $X. What's the most you've actually paid for a tool like this?"
+**Deflection:** "You mentioned you'd pay $50. What's the most you've actually paid for a tool like this?"
 
 #### Future-Tense Predictions
 - "Next quarter, we're planning to..."

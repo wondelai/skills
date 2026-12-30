@@ -8,16 +8,6 @@ Make your app or website clearer, better looking and easier to use. Review scree
 - This dashboard works but looks amateur. What should I change first?
 - People sign up and never return after day two. What should we change?
 
-## Install
-
-In Claude Code:
-
-```text
-/plugin install ux-design --marketplace wondelai/skills
-```
-
-Other tools: [installation guide](https://github.com/wondelai/skills#installation).
-
 ## Skills
 
 The assistant loads a skill by itself when your request matches it. You can also ask for one by name.
