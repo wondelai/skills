@@ -27,7 +27,6 @@
     "product-market-fit"
   ],
   "displayName": "Wondel.ai Product Strategy",
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://skills.wondel.ai",
   "supportUrl": "https://github.com/wondelai/skills/issues",
   "privacyPolicyUrl": "https://wondel.ai/privacy",
