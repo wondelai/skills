@@ -21,7 +21,7 @@ A 14-person B2B SaaS company sells project-profitability analytics to creative a
 
 **Wildly different customers paid identical money.** A 3-person studio tracking five projects paid $99. A 70-person consultancy running 400 projects through the API, with finance exporting to their ERP weekly, paid $99. Support time for the consultancy was 20x the studio's.
 
-**ARPU was frozen.** The only growth lever was new logos. Expansion revenue was structurally zero — there was nothing to expand into.
+**ARPU was frozen.** The only growth lever was new customers. Expansion revenue was structurally zero — there was nothing to expand into.
 
 ### The Intervention
 
@@ -55,7 +55,7 @@ The flat $99 sat above the studios' comfort zone and at roughly one quarter of t
 | Win rate | 84% | 71% |
 | New-customer revenue per quarter | baseline | +63% |
 | Expansion revenue | $0 | 9% of ARR (tier upgrades) |
-| Logo churn (existing base) | 1.7%/mo | 1.9%/mo, settling to 1.6% |
+| Customer churn (existing base) | 1.7%/mo | 1.9%/mo, settling to 1.6% |
 | Support load per account (top tier) | unpriced | covered by Firm margin |
 
 ### Lessons Learned

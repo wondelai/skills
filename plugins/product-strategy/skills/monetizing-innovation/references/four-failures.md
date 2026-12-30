@@ -113,7 +113,7 @@ When a new product misses its revenue targets, the post-mortem almost always lan
 
 **Countermeasures:**
 
-1. Set kill criteria *before* the next checkpoint: "If fewer than N of 20 target buyers rate purchase probability 5 at $X, we stop." Agree on them while everyone is still calm
+1. Set kill criteria *before* the next checkpoint: "If fewer than N of 20 target buyers rate purchase probability 5 at the planned price, we stop." Agree on them while everyone is still calm
 2. Re-run WTP research with someone outside the project leading it
 3. Honor the criteria publicly when triggered — the cultural payoff (people trust research again) outlasts the product
 4. Salvage parts: an undead product sometimes contains a hidden gem (a component, a dataset) worth extracting before burial

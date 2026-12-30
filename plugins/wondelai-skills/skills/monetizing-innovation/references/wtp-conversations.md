@@ -61,7 +61,7 @@ The gaps matter as much as the numbers. A narrow acceptable-to-prohibitive range
 
 ### Purchase-probability scale
 
-After showing the concept at a specific price: *"On a scale of 1 to 5, where 5 is 'I would definitely buy this,' how likely would you be to buy at $X?"*
+After showing the concept at a specific price: *"On a scale of 1 to 5, where 5 is 'I would definitely buy this,' how likely would you be to buy at $50?"*
 
 Scoring discipline:
 

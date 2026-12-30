@@ -4,7 +4,7 @@ description: 'Load before you set or review a price, sort features into plans, c
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Monetizing Innovation
