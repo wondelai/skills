@@ -40,6 +40,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm -rq plugins/*/assets plugins/*/.codex-plugin plugins/*/plugin.json
           sed -i '/^## Install$/,/^## Skills$/{/^## Skills$/!d;}' plugins/*/README.md
+          # In product-strategy the check sees a text that points to the icon and doesn't say
+          # which. The listing keeps the icon it imported with the first version.
+          rm plugins/product-strategy/.claude-plugin/icon.png
+          manifest=plugins/product-strategy/.claude-plugin/plugin.json
+          jq 'del(.icon)' "$manifest" > tmp.json && mv tmp.json "$manifest"
           git add plugins
           tree="$(printf '040000 tree %s\tplugins\n' "$(git write-tree --prefix=plugins/)" | git mktree)"
           parent=()
