@@ -1,0 +1,51 @@
+name: Build the Claude directory branch
+
+# Claude's plugin directory refuses a new plugin that carries any image besides its
+# own icon, or a file that names one. The packages in plugins/ also serve Codex and
+# Cursor, which take their logo from assets/icon.png. So the directory tracks the
+# branch claude-directory: plugins/ from main without the files for other tools.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "plugins/**"
+      - ".github/workflows/claude-directory.yml"
+  # A release changes plugins/ in a push made with GITHUB_TOKEN, which starts no workflow.
+  workflow_run:
+    workflows: [Sync marketplace versions]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: claude-directory
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Commit the packages to claude-directory
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -rq plugins/*/assets plugins/*/.codex-plugin plugins/*/plugin.json
+          tree="$(printf '040000 tree %s\tplugins\n' "$(git write-tree --prefix=plugins/)" | git mktree)"
+          parent=()
+          if git fetch -q --depth=1 origin claude-directory; then
+            if [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+              echo "claude-directory already matches main — nothing to do"
+              exit 0
+            fi
+            parent=(-p FETCH_HEAD)
+          fi
+          commit="$(git commit-tree "$tree" "${parent[@]}" -m "Packages from main $(git rev-parse --short HEAD)")"
+          git push origin "$commit:refs/heads/claude-directory"
