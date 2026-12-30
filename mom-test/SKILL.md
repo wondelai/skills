@@ -4,7 +4,7 @@ description: 'Load before you write or review customer interview questions, tell
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # The Mom Test Framework
@@ -67,7 +67,7 @@ When the user asked for a score, a rating or an audit, state the current score, 
 |---------|-------------|---------|
 | Idea validation | Ask about the problem, never the solution | "Tell me about the last time you tried to [problem area]" not "Would you use an app that does X?" |
 | Feature prioritization | Discover what people do vs. what they say | "Walk me through how you handled this last week" |
-| Pricing research | Anchor to existing spending behavior | "What are you currently paying to solve this?" not "Would you pay $X?" |
+| Pricing research | Anchor to existing spending behavior | "What are you currently paying to solve this?" not "Would you pay $50?" |
 
 **Copy patterns:**
 - "Tell me about the last time you..."

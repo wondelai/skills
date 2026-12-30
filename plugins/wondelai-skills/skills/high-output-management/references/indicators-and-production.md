@@ -34,7 +34,7 @@ The limiting step is the stage that is longest, most expensive, or hardest to sc
 **Procedure:**
 
 1. **Draw the stages** of one unit of work from request to "alive in production." Six to eight boxes is the right altitude.
-2. **Measure queue time at each boundary** for the last 20-30 units of work — time *waiting* between stages, not time being worked. Git timestamps, ticket histories, and PR metadata usually contain all of it.
+2. **Measure queue time at each boundary** for the last 20-30 units of work — time *waiting* between stages, not time being worked. Commit timestamps, ticket histories, and PR metadata usually contain all of it.
 3. **The stage with the longest queue in front of it is the limiting step.** Work piles up in front of constraints; that is the whole diagnostic.
 4. **Verify with a thought experiment:** if this stage doubled its throughput, would the team's output rise? If yes, it is the constraint. If output would just pile up at the next stage, keep looking.
 
@@ -73,7 +73,7 @@ Indicators are the windows cut into the black box. Choosing them well:
 2. **Each measures output or a direct precondition of output** — not effort, not motion.
 3. **Each has an owner and a review cadence** (the weekly team review and the monthly operation review below).
 4. **Each quantity indicator gets a quality pair** — this is non-negotiable, because people will do what management measures, and an unpaired number is an instruction to game it.
-5. **Cheap to collect.** An indicator that takes an afternoon to assemble dies in a month. Pull from systems (git, CI, ticketing, observability), not from human memory.
+5. **Cheap to collect.** An indicator that takes an afternoon to assemble dies in a month. Pull from systems (version control, CI, ticketing, observability), not from human memory.
 
 ## Pairing Indicators: Three Worked Examples
 

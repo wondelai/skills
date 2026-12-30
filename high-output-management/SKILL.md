@@ -4,7 +4,7 @@ description: 'Load before you plan one-on-ones, write a performance review, dele
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # High Output Management
