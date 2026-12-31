@@ -4,7 +4,7 @@ description: 'Load before you find out why a live website underperforms or loads
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.1"
+  version: "1.3.0"
 ---
 
 # Improve a Website
@@ -307,3 +307,18 @@ them from `## Experiment Backlog` to `## Experiment Cards`, and close the tracke
 
 Forward routing: when the page is clear, usable, and fast, and the next lever is lead capture, the offer, or referrals, continue with the `grow-website` skill.
 When the friction lives in the product, not the marketing site, continue with the `improve-app` skill.
+
+## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
+
+The books behind the phases:
+
+- [*"Making Websites Win"*](https://www.amazon.com/Making-Websites-Win-Customer-Centric-Methodology/dp/1544500513?tag=wondelai00-20) by Dr. Karl Blanks and Ben Jesson (phase 1)
+- [*"Don't Make Me Think, Revisited"*](https://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515?tag=wondelai00-20) by Steve Krug (phase 2)
+- [*"Refactoring UI"*](https://www.refactoringui.com/) by Adam Wathan & Steve Schoger (phase 3)
+- [*"On Web Typography"*](https://www.amazon.com/Web-Typography-Jason-Santa-Maria/dp/1937557065?tag=wondelai00-20) by Jason Santa Maria (phase 4)
+- [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329?tag=wondelai00-20) by Donald Miller (phase 5)
+- [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763?tag=wondelai00-20) by Ilya Grigorik (phase 6)
+- [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287?tag=wondelai00-20) by Chip Heath & Dan Heath (phase 7)
+- [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654?tag=wondelai00-20) by Don Norman (phase 8)

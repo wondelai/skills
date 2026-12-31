@@ -4,7 +4,7 @@ description: 'Load before you plan a new website, write its message, design a la
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.1"
+  version: "1.3.0"
 ---
 
 # Create a Website
@@ -256,3 +256,18 @@ Exit checklist:
 - [ ] Every scarcity claim, testimonial, and guarantee on the page is true
 
 Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, with any remaining Next Actions carried into the artifacts as checkboxes. Then route forward: when the site is live and conversion data starts arriving, continue with the `improve-website` skill to turn today's assumptions into tested wins. When the website sells a product that now needs building, continue with the `create-app` skill.
+
+## Further Reading
+
+The books behind the phases:
+
+- [*"The 1-Page Marketing Plan"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013) by Allan Dib (phase 1)
+- [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329) by Donald Miller (phase 2)
+- [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287) by Chip Heath & Dan Heath (phase 3)
+- [*"Grid Systems in Graphic Design"*](https://www.amazon.com/Grid-Systems-Graphic-Design-Communication/dp/3721201450) by Josef Müller-Brockmann (phase 4)
+- [*"On Web Typography"*](https://www.amazon.com/Web-Typography-Jason-Santa-Maria/dp/1937557065) by Jason Santa Maria (phase 5)
+- [*"Refactoring UI"*](https://www.refactoringui.com/) by Adam Wathan & Steve Schoger (phase 6)
+- [*"Don't Make Me Think, Revisited"*](https://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515) by Steve Krug (phase 7)
+- [*"Making Websites Win"*](https://www.amazon.com/Making-Websites-Win-Customer-Centric-Methodology/dp/1544500513) by Dr. Karl Blanks and Ben Jesson (phase 8)
+- [*"Scorecard Marketing"*](https://www.amazon.com/Scorecard-Marketing-four-step-playbook-getting/dp/1781337195) by Daniel Priestley and Glen Carlson (phase 9)
+- [*"Steve Jobs"*](https://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648537) by Walter Isaacson (phase 10)

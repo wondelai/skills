@@ -4,7 +4,7 @@ description: 'Load before you judge a product idea, plan a roadmap, staff produc
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.6.2"
 ---
 
 # Empowered Product Teams Framework
@@ -219,7 +219,7 @@ See [references/case-studies.md](references/case-studies.md) when you want a wor
 
 For the complete methodology, case studies, and deeper insights:
 
-- [*"Inspired: How to Create Tech Products Customers Love"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507?tag=wondelai00-20) by Marty Cagan
+- [*"Inspired: How to Create Tech Products Customers Love"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers-ebook/dp/B077NRB36N?tag=wondelai00-20) by Marty Cagan
 - [*"Empowered: Ordinary People, Extraordinary Products"*](https://www.amazon.com/EMPOWERED-Ordinary-People-Extraordinary-Products/dp/111969129X?tag=wondelai00-20) by Marty Cagan and Chris Jones
 
 ## About the Author

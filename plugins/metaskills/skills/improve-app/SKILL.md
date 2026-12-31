@@ -4,7 +4,7 @@ description: 'Load before you fix a screen, button, message or flow in a live ap
 license: MIT
 metadata:
   author: wondelai
-  version: "2.2.1"
+  version: "2.3.0"
 ---
 
 # Improve an App
@@ -256,3 +256,17 @@ Forward routing: when the experience holds up and the goal shifts to habit, rete
 continue with the `grow-app` skill. When the audits keep hitting code-level causes (slow queries, crashes, untestable
 modules), continue with the `improve-code-quality` or `remove-technical-debt` skill. When the marketing site is the
 next weakest surface, continue with the `improve-website` skill.
+
+## Further Reading
+
+The books behind the phases:
+
+- [*"Competing Against Luck"*](https://www.amazon.com/Competing-Against-Luck-Innovation-Customer/dp/0062435612) by Clayton M. Christensen, Taddy Hall, Karen Dillon, and David S. Duncan (phase 1)
+- [*"Don't Make Me Think, Revisited"*](https://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515) by Steve Krug (phase 2)
+- [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654) by Don Norman (phase 3)
+- [*"Refactoring UI"*](https://www.refactoringui.com/) by Adam Wathan & Steve Schoger (phase 4)
+- [*"Microinteractions: Designing with Details"*](https://www.amazon.com/Microinteractions-Full-Color-Designing-Details/dp/1491945923) by Dan Saffer (phase 5)
+- [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287) by Chip Heath & Dan Heath (phase 6)
+- [*"Influence: The Psychology of Persuasion"*](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650) by Robert B. Cialdini (phase 7)
+- [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763) by Ilya Grigorik (phase 8)
+- [*"Steve Jobs"*](https://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648537) by Walter Isaacson (phase 9)
