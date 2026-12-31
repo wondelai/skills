@@ -48,7 +48,7 @@ Before sending, check:
 - **3-4:** Long multi-purpose functions, misleading names, poor or missing tests
 - **0-2:** Nearly unreadable — magic numbers, cryptic abbreviations, no structure, no tests
 
-When the user asked for a score, a rating or an audit, give the score (for one or two functions, the five numbers) and say in plain words what failed. For any other request, use the score to check your own work.
+When the user asked for a score, a rating or an audit, give the score (for one or two functions, the five numbers and their total) and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## The Clean Code Framework
 

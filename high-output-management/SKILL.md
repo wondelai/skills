@@ -49,7 +49,7 @@ Before you send, check:
 - **3-4:** Management by interruption: status theater, decisions made by rank, reviews as annual surprises
 - **0-2:** No 1:1s, no indicators, firefighting as the operating mode, output invisible and unmeasured
 
-When the user asked for a score, a rating or an audit, report the score, the failed rows and the change that would pass each one, in plain words. For any other request, use the score to check your own work.
+When the user asked for a score, a rating or an audit, report the score, the failed rows, the change that would pass each one and the rows the input cannot answer, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 
