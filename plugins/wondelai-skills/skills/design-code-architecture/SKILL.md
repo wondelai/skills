@@ -4,7 +4,7 @@ description: 'Load before you structure a new app, split it into modules, plan i
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Design Code Architecture
@@ -17,7 +17,7 @@ Design the architecture for a new app: get the small number of expensive-to-reve
 
 ## Working a Case
 
-When the user brings a concrete situation with questions, answer it now, in full. Skip the journey, intake, tracker and `docs/` files below; they are for users who want to be led through a whole design. State your assumptions instead of asking first. Use the user's words and the order of their questions, and leave out the names of phases, skills and methods unless the user asks. Work through this before writing:
+When the user brings a concrete situation with questions, answer it now, in full. Skip the journey, intake, tracker and `docs/` files below; they are for users who want to be led through a whole design. State your assumptions instead of asking first. Use the user's words and the order of their questions. Work through this before writing:
 
 1. **List the material.** Note every person, date, limit, contract sentence and odd remark, and deal with each or drop it on purpose. For every role that supplies a fact the design needs, check that it has a way to record it on day one.
 2. **Test every claim, the user's included.** Say plainly who is wrong and show the sum. Then lay the rules side by side and look for pairs that cannot both hold.

@@ -4,7 +4,7 @@ description: 'Load before you write or review a pitch, talk, tagline or announce
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Made to Stick Framework
@@ -17,7 +17,7 @@ A framework for crafting ideas and messages that are understood, remembered, and
 
 ## Working a Case
 
-Use this order when the request brings real material. Apply the six traits silently. Do not name them in the reply unless the user asks about them.
+Use this order when the request brings real material. The six traits should show in the text you write, not in a lecture beside it.
 
 1. **Find who decides.** Name who must act on the message or pass it on, what they must do, and what they believe now. If several people decide, take away those already sure, say how much support is still missing, and write for the people who can give it.
 2. **Test the user's diagnosis.** Check it against the material: the audience, the cause, the line they think works. Being liked, or being quoted without its meaning, does not show that a message works. Ask what people could say afterwards about who is speaking and what they should do. If the user is wrong, say so in the first lines, with the figures that decide it.
@@ -41,7 +41,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score any messaging (copy, presentations, campaigns, onboarding) by running the [Quick Diagnostic](#quick-diagnostic): rate each of the six traits 1-10, then map the 6-60 total to a band (50-60 = 9-10, extremely sticky; 35-49 = 7-8, strong; 20-34 = 4-6, forgettable; below 20 = ≤3, won't stick). If the format leaves no room for a trait (a tagline rarely carries a story), mark it n/a and scale: total = sum ÷ traits scored × 6. When the user asked for a score, a rating or an audit, state the current score, which traits scored lowest, and the specific fix from the diagnostic's Fix column, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score any messaging (copy, presentations, campaigns, onboarding) by running the [Quick Diagnostic](#quick-diagnostic): rate each of the six traits 1-10, then map the 6-60 total to a band (50-60 = 9-10, extremely sticky; 35-49 = 7-8, strong; 20-34 = 4-6, forgettable; below 20 = ≤3, won't stick). If the format leaves no room for a trait (a tagline rarely carries a story), mark it n/a and scale: total = sum ÷ traits scored × 6. When the user asked for a score, a rating or an audit, state the current score, which traits scored lowest, and the specific fix from the diagnostic's Fix column, in plain words. For any other request, use the score to check your own work.
 
 ## The SUCCESs Framework
 

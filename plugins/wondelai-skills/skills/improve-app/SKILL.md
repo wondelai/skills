@@ -4,7 +4,7 @@ description: 'Load before you fix a screen, button, message or flow in a live ap
 license: MIT
 metadata:
   author: wondelai
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # Improve an App
@@ -21,7 +21,7 @@ screen on a confusing flow loses users at the same rate — the order of the pha
 
 ## Working a Case
 
-When the user describes a situation and lists what they want back, answer that in one reply. No tracker, intake questions, phases or severity scores. Unless asked, leave this skill and its steps out of the reply.
+When the user describes a situation and lists what they want back, answer that in one reply. No tracker, intake questions, phases or severity scores.
 
 1. **List before writing.** Note every item asked for, limit, fixed rule, date, person, quote and odd remark. Each one is dealt with in the reply or left out on purpose.
 2. **Plan the length.** Aim for about 85% of the limit, tables and screen texts included, and decide first what to leave out. A message with its own limit gets the same margin: for 200 words, write about 165, greeting and sign-off included. Cut any prose that repeats a table.

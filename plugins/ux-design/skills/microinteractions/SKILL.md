@@ -4,7 +4,7 @@ description: 'Load before you design a button, toggle or loading state, show err
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Microinteractions Framework
@@ -46,7 +46,7 @@ Check before sending:
 - **5-6** = 4-5 rows pass: it works but has a generic feel -- e.g. feedback exists but is uniform, or the trigger lacks distinct states.
 - **<=4** = 3 or fewer rows pass: missing feedback, invisible triggers, or hidden modes that break trust.
 
-When the user asked for a score, a rating or an audit, state the current score, which diagnostic rows failed, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the current score, which diagnostic rows failed, and the specific fix for each, in plain words. For any other request, use the score to check your own work.
 
 ## The Microinteraction Structure
 

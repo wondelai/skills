@@ -4,7 +4,7 @@ description: 'Load before you set quarterly company goals, run a weekly leadersh
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Entrepreneurial Operating System (EOS)
@@ -17,7 +17,7 @@ A complete system for running a business with six key components. Designed for e
 
 ## Working a Case
 
-Do this work before you write. The steps are for you. The reply carries only what changes a decision, in the user's own words and in the order they asked. Leave out the names of these tools unless the user used them first.
+Do this work before you write. The reply carries only what changes a decision, in the user's own words and in the order they asked. Explain what a tool is if you name it.
 
 1. **Set the length.** If there is a limit, plan the whole reply at about 85% of it, tables and drafted messages included. You can't count while you write, and drafts run over. Give each question a share of the words, cap the rows of each table, and drop the weakest points now. Keep the sums the user asked to see. Say each fact once.
 2. **List every person, date, absence, promise, contract term and odd remark.** Use or answer each one. Ask what unfinished work from the last period still takes hours, and have it closed or counted.
@@ -41,7 +41,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score the business by how many of the six Quick Diagnostic rows pass (each component is either in place or not), mapped to the bands below. Bands: **9-10** = all six diagnostic rows pass and rocks consistently hit 80%+ completion; **7-8** = five rows pass, one component weak; **5-6** = three to four rows pass; **3-4** = one to two rows pass; **<=2** = no operating rhythm in place. When the user asked for a score, a rating or an audit, state the current score, the failing diagnostic rows, and the next action for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score the business by how many of the six Quick Diagnostic rows pass (each component is either in place or not), mapped to the bands below. Bands: **9-10** = all six diagnostic rows pass and rocks consistently hit 80%+ completion; **7-8** = five rows pass, one component weak; **5-6** = three to four rows pass; **3-4** = one to two rows pass; **<=2** = no operating rhythm in place. When the user asked for a score, a rating or an audit, state the current score, the failing diagnostic rows, and the next action for each, in plain words. For any other request, use the score to check your own work.
 
 ## The Six Key Components
 

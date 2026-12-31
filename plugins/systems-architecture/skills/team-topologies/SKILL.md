@@ -4,7 +4,7 @@ description: 'Load before you split engineering teams, decide who owns a service
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Team Topologies
@@ -17,7 +17,7 @@ A team-first approach to organization design from Matthew Skelton and Manuel Pai
 
 ## Working a Case
 
-Do this before writing. The reply gives the results in plain words. It does not show these steps or use the book's terms. The steps and checks should change a name, a date or a clause. They are not extra sections.
+Do this before writing. The reply gives the results in plain words. Explain any term of the book you use. The steps and checks should change a name, a date or a clause. They are not extra sections.
 
 **Length first.** If the user set a word limit, take 85% of it and divide by 13. That is how many lines the whole reply may have, with drafts and side notes included. A line is one sentence, one table row or one checklist item, and a bullet with two sentences is two lines. A limit of 600 words gives about 39. Before writing, list the lines you plan, part by part, and number them. If the last number is over the budget, delete lines until it fits. Do not merge them, because a merged sentence keeps the words. Then write only what is on the list.
 
@@ -48,7 +48,7 @@ Check before sending:
 
 ## Scoring
 
-**Goal: 10/10.** Run org and team designs through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply (no enabling team, for example) is left out (divide by the rows that do). Report the score, the failed rows, and the change that would pass each one. The bands describe the typical picture:
+**Goal: 10/10.** Run org and team designs through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply (no enabling team, for example) is left out (divide by the rows that do). The bands describe the typical picture:
 
 - **9-10:** Stream-aligned teams own end-to-end slices sized to cognitive load; platform, enabling, and complicated-subsystem teams exist only to reduce that load; interaction modes are explicit and evolve deliberately
 - **7-8:** Mostly stream-aligned with a real platform, but some shared ownership, undeclared interaction modes, or one overloaded team
@@ -56,7 +56,7 @@ Check before sending:
 - **3-4:** Component teams everywhere; ticket-driven shared services; every change crosses several teams
 - **0-2:** Org ignores Conway's law: project-based staffing churn, "everyone talks to everyone", no notion of cognitive load
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, report the score, the failed rows and the change that would pass each one, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 

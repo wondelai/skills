@@ -4,7 +4,7 @@ description: 'Load before you settle a design debate, turn a design idea into a 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Lean UX Framework
@@ -19,7 +19,7 @@ A practice-driven approach to UX that replaces heavy deliverables with rapid exp
 
 ## Working a Case
 
-Work in this order. The steps are for thinking: the reply holds what the user asked for and what changes their next move, not a trace of every step. Use the user's own words and keep terms like hypothesis, assumption, MVP and outcome out unless they use them.
+Work in this order. The reply holds what the user asked for and what changes their next move, not a line for every step. Use the user's own words, and explain terms like hypothesis, assumption, MVP and outcome if you use them.
 
 1. **Set the length before you write.** If there is a limit, give every requested part a word budget, with tables, drafted messages and side notes counted, and let the budgets add up to 85% of the limit. Do the same inside any part with its own limit. Then drop whole items, not single words: the fourth risk, the second fallback, the reason already given elsewhere. Keep the sums and the decision rule. If in doubt, leave it out: an answer over the limit has failed a plain request.
 2. **Recount before you believe the story.** Redo the figures by step and by group, and find where people stop or time goes. If that contradicts what the user or a sponsor says, open with the correction and its sum. Test every account of the cause against the individual records, including the account you prefer. Where none fits fully, name the record that breaks it and make it an open question.
@@ -52,7 +52,7 @@ Before sending, check:
 - **5-6** — hypotheses exist but criteria are vague or fidelity is over-invested; design and research still partly siloed.
 - **<=4** — heavy deliverables, untested assumptions, output-counting, no experiment log.
 
-When the user asked for a score, a rating or an audit, state the current score, the diagnostic rows that failed, and the specific fix for each, in plain words. For any other request, leave the score out and use the checks in Working a Case.
+When the user asked for a score, a rating or an audit, state the current score, the diagnostic rows that failed, and the specific fix for each, in plain words. For any other request, skip the score and use the checks in Working a Case.
 
 ## Framework
 

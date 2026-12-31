@@ -4,7 +4,7 @@ description: 'Load before you restructure, merge or split working code, or appro
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Refactoring Patterns Framework
@@ -39,7 +39,7 @@ Check before sending:
 - **Amounts:** each has its period, group and unit, and says what is not counted. Take a difference between two results from the rounded figures people see. A range comes with its reason, in the message itself: which other rule in the code could shrink or raise it, and which records would settle it. Suggest comparing a few real records with the code before an amount goes to anyone else.
 - **Decisions:** one line each, with its own date and your recommendation. Do not group them under a shared deadline. If someone is relying on a wrong result right now, that decision comes first and is due today, and so is the reply to whoever reported the problem.
 - **Text to be sent on:** test each "every", "always" and "never" against a case where two effects pull in opposite directions. Promise nothing that is not agreed. Do not say when a gap began or whose it is unless the material shows it. Use no code terms for a reader who does not code.
-- **Wording:** leave out names of smells and refactorings unless the user uses them or the name saves an explanation.
+- **Wording:** say what is wrong and what moves where. Add the name of a smell or a refactoring where it saves an explanation.
 
 ## Scoring
 
@@ -49,7 +49,7 @@ Check before sending:
 - **4-6**: a few smells remain (a Long Method, some duplication) but structure is mostly sound.
 - **≤3**: pervasive smells — tangled conditionals, God classes, duplication everywhere — or no tests to refactor safely.
 
-When the user asked for a score, a rating or an audit, state the current score, name the smells driving it down, and list the specific refactorings needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the current score, name the smells driving it down, and list the specific refactorings needed to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The Refactoring Patterns Framework
 

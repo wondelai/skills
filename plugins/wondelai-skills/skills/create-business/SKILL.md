@@ -4,7 +4,7 @@ description: 'Load before you test a business idea, choose its first customers, 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Create a Business
@@ -17,7 +17,7 @@ Take a raw idea to a business you can defend on every axis: who it is for, what 
 
 ## Working a Case
 
-Answer in one reply: no intake, no phase or method names, no `docs/` files. Put the decision first, then answer the user's questions in their order. Do the thinking below before writing, and show only what changes the decision.
+Answer in one reply and in plain words: no intake, no phases, no `docs/` files. Put the decision first, then answer the user's questions in their order. Work through the steps below before writing, and give the user every point that changes the decision.
 
 1. **Grade the demand.** Full payment beats a small or refundable sum, which beats money already spent on a workaround, which beats a loss they can date, which beats praise. Recount the user's headline number without friends, people who backed out and people who were never asked. When someone's words and past behaviour clash, believe the behaviour.
 2. **Find the payer.** Separate who uses it, who carries the loss and who can say yes. Then count only buyers the product is shown to work for and the user can reach now. Test the user's favourite group as hard as the others.

@@ -4,7 +4,7 @@ description: 'Load before you choose a database, split a huge table, sync data b
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Designing Data-Intensive Applications Framework
@@ -45,7 +45,7 @@ Before sending, check:
 - **4-6:** three or four rows fail, e.g. default isolation level unknown and hot-key risk unhandled.
 - **<=3:** choices driven by familiarity, not requirements; ignored failure modes (replication lag, write skew, hot partitions) and accidental complexity dominate.
 
-When the user asked for a score, a rating or an audit, report the current score, which diagnostic rows failed, and the improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, report the current score, which diagnostic rows failed, and the improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The DDIA Framework
 
