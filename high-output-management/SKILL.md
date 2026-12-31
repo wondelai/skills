@@ -4,7 +4,7 @@ description: 'Load before you plan one-on-ones, write a performance review, dele
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.4.2"
 ---
 
 # High Output Management
@@ -17,7 +17,7 @@ Manage teams the way Andy Grove ran Intel: a manager's output is not what the ma
 
 ## Working a Case
 
-**Set the size first.** If the user gives a word limit, plan the whole reply at about 85% of it, tables and drafts included. You can't count while you write, and you will land above your aim. Before writing, give each requested part a share and decide what to leave out. The steps below are for thinking: only what changes an action, a date or a number goes into the reply, in the user's order and in plain words, without naming this method or its terms.
+**Set the size first.** If the user gives a word limit, plan the whole reply at about 85% of it, tables and drafts included. You can't count while you write, and you will land above your aim. Before writing, give each requested part a share and decide what to leave out. The steps below are for thinking: only what changes an action, a date or a number goes into the reply, in the user's order and in plain words.
 
 1. **List the facts.** Go through the material for every person, date, absence, limit, approval right, promise and odd remark. Each one that affects the outcome must change the plan or get a sentence. Keep the exact wording of a limit: "up to" is not "below".
 2. **Test what the user believes.** Recompute their figures over equal periods, the same group and the same base. If a belief is wrong, say so early and show the sum. Say what your own figures assume.
@@ -41,7 +41,7 @@ Before you send, check:
 
 ## Scoring
 
-**Goal: 10/10.** Run management practices, calendars, and processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / rows the input can answer × 10)`, all 8 rows for a full management audit. State the score, the failed rows, and the change that would pass each one; list rows the input cannot answer as open questions, not failures. The bands describe the typical picture:
+**Goal: 10/10.** Run management practices, calendars, and processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / rows the input can answer × 10)`, all 8 rows for a full management audit. Rows the input cannot answer are open questions, not failures. The bands describe the typical picture:
 
 - **9-10:** Output indicators with quality pairs, subordinate-owned 1:1s on a TRM-based cadence, delegation with task-level monitoring, OKRs that stretch without driving pay, calendar built around forecasted key events
 - **7-8:** Process meetings run well, but a few activity metrics, ad hoc decision meetings, or skipped training sessions remain
@@ -49,7 +49,7 @@ Before you send, check:
 - **3-4:** Management by interruption: status theater, decisions made by rank, reviews as annual surprises
 - **0-2:** No 1:1s, no indicators, firefighting as the operating mode, output invisible and unmeasured
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, report the score, the failed rows, the change that would pass each one and the rows the input cannot answer, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -228,6 +228,8 @@ See: [references/case-studies.md](references/case-studies.md) when preparing a r
 | Have you personally taught your team anything this quarter? | Highest-leverage activity skipped | Schedule a manager-taught course now |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [*"High Output Management"*](https://www.amazon.com/High-Output-Management-Andrew-Grove/dp/0679762884?tag=wondelai00-20) by Andrew S. Grove
 - [*"Only the Paranoid Survive"*](https://www.amazon.com/Only-Paranoid-Survive-Exploit-Challenge/dp/0385483821?tag=wondelai00-20) by Andrew S. Grove

@@ -4,7 +4,7 @@ description: 'Load before you set up regular customer research, choose which pro
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Continuous Discovery Habits Framework
@@ -17,7 +17,7 @@ Framework for building a sustainable weekly practice of customer discovery that 
 
 ## Working a Case
 
-Work through these steps before writing. They guide your thinking: most deserve one line in the reply, some none. Answer in the user's words and in the order they asked. Leave out method names, scores and any step that found nothing.
+Work through these steps before writing. They guide your thinking: most deserve one line in the reply, some none. Answer in the user's words and in the order they asked. Skip any step that found nothing.
 
 1. **Redo the numbers.** Recompute every total, rate and threshold from the raw rows. Name the base of each rate, and keep periods, groups and units apart. Find where the most people are lost and compare it with where the user thinks they are lost. Name any cost the user's case leaves out.
 2. **Ask what each count misses.** People may do the thing outside the tool, or never be logged. A rate from a handful of people is a guess: say how many it rests on and when you will check it again. If records the user already holds could confirm or kill the suspected cause, make reading them the first task, before any trial.
@@ -39,7 +39,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score a discovery practice by the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = weekly cadence, a living Opportunity Solution Tree, systematic assumption testing, and every shipped feature traceable to a customer opportunity; **7-8** (5 rows) = a real cadence with gaps, usually assumption testing or traceability; **5-6** (4 rows) = some discovery happening but ad hoc, PM-only, or disconnected from delivery; **≤4** (0-3 rows) = intuition- and stakeholder-driven with no regular customer contact. When the user asked for a score, a rating or an audit, report the current score, the failing rows, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score a discovery practice by the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = weekly cadence, a living Opportunity Solution Tree, systematic assumption testing, and every shipped feature traceable to a customer opportunity; **7-8** (5 rows) = a real cadence with gaps, usually assumption testing or traceability; **5-6** (4 rows) = some discovery happening but ad hoc, PM-only, or disconnected from delivery; **≤4** (0-3 rows) = intuition- and stakeholder-driven with no regular customer contact. When the user asked for a score, a rating or an audit, report the current score, the failing rows, and the specific fix for each, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -213,6 +213,8 @@ See [references/case-studies.md](references/case-studies.md) when adapting the h
 | Comparing opportunities, not just listing them? | Prioritization by opinion | Run a structured comparison on your top 5 |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on the continuous discovery framework developed by Teresa Torres:
 

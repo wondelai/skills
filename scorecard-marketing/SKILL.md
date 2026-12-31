@@ -4,7 +4,7 @@ description: 'Load before you plan, write or review a quiz, assessment or calcul
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Scorecard Marketing Skill
@@ -19,7 +19,7 @@ A proven 4-step system for generating qualified leads through interactive assess
 
 ## Working a Case
 
-Work in this order. Write the reply in the user's own words and leave out this method's terms.
+Work in this order. Write the reply in the user's own words, and explain any term of the method you use.
 
 1. **Set the length first.** If there is a limit, plan the whole reply at about 75% of it, because drafts run well past the plan. Tables, formulas, buttons and drafts all count. Turn the plan into lines, which you can count: at 12 words a line, 450 words is about 37 lines, and a question with its answer choices takes two or three. Share the lines between the requested parts before you write. Everything nobody asked for gets three lines in total. The steps below are checks to make, not text to add.
 2. **List the loose ends.** Note every date, absence, quoted remark, limit and earlier promise in the material, and settle each one in a few words, inside the part it affects. Check launch dates and reply deadlines against public holidays.
@@ -40,7 +40,7 @@ Work in this order. Write the reply in the user's own words and leave out this m
 
 ## Scoring
 
-**Goal: 10/10.** Score a funnel against the six [Quick Diagnostic](#quick-diagnostic) rows: `score = round(satisfied_rows / 6 × 10)`. Read the bands as: **10** = all six pass; **7-8** = one or two rows fail, often the segmented follow-up; **5** = the funnel exists but three rows fail; **≤3** = at most two rows pass, so it is a form rather than a scorecard. When the user asked for a score, a rating or an audit, give the current score and the specific rows to close to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score a funnel against the six [Quick Diagnostic](#quick-diagnostic) rows: `score = round(satisfied_rows / 6 × 10)`. Read the bands as: **10** = all six pass; **7-8** = one or two rows fail, often the segmented follow-up; **5** = the funnel exists but three rows fail; **≤3** = at most two rows pass, so it is a form rather than a scorecard. When the user asked for a score, a rating or an audit, give the current score and the specific rows to close to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The 4-Step Scorecard System
 
@@ -226,6 +226,8 @@ These ranges come from quiz-software vendors and practitioners, not independent 
 | Are follow-up emails segmented by score? | Nurture feels irrelevant | Separate sequences per tier with tailored content |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete system, additional examples, and advanced strategies:
 

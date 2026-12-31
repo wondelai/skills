@@ -4,7 +4,7 @@ description: 'Load before you design a habit loop, plan notifications, streaks, 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Hook Model Framework
@@ -23,7 +23,7 @@ Trigger → Action → Variable Reward → Investment
 
 ## Working a Case
 
-Use the four phases to think, not to talk. Keep their names, the matrix and the score out of the reply unless the user asks for them. Answer the parts requested, in that order.
+The four phases are an order to think in, not an outline for the reply. Answer the parts requested, in that order, and explain the name of a phase if you use one.
 
 1. **Set the length first.** With a word limit, plan for about 85% of it (425 words for a limit of 500), with tables, drafts and notes to the sender inside it. You can't count while you write, so plan in blocks: a table row is about 10 words, a bullet 20, a short paragraph 40. Add the blocks up before writing and drop whole blocks until they fit. First to go: a second quote or figure for the same point, optional features, and long reasons for what you will not build. Never state a word count in the reply.
 2. **Separate activity from outcome.** Opens, taps, minutes and streaks are activity. The outcome is what the user came to get done. Work out both per person over the same period, and split prompted visits from unprompted ones. If the sender reads activity as habit or success, correct it in the first lines with their own figures.
@@ -46,7 +46,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** When reviewing or creating product engagement mechanics, score the loop by the four Quick Diagnostic rows (internal trigger, dead-simple action, variable reward, investment loads next trigger): each row earns 2 (fully satisfied), 1 (partial), or 0 (absent), then `score = round(total / 8 × 10)`. Then apply the ethics gate: if the Manipulation Matrix places the product as Dealer (or it hits any "When NOT to Use" condition), cap the score at 3 regardless of mechanics. Bands: 9-10 = complete loop, internal trigger identified, ethics clear; 7-8 = two rows partial, or one missing and the rest full; 5-6 = loop runs but leans on external triggers or predictable rewards; <=4 = broken loop or extractive design. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows blocking 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** When reviewing or creating product engagement mechanics, score the loop by the four Quick Diagnostic rows (internal trigger, dead-simple action, variable reward, investment loads next trigger): each row earns 2 (fully satisfied), 1 (partial), or 0 (absent), then `score = round(total / 8 × 10)`. Then apply the ethics gate: if the Manipulation Matrix places the product as Dealer (or it hits any "When NOT to Use" condition), cap the score at 3 regardless of mechanics. Bands: 9-10 = complete loop, internal trigger identified, ethics clear; 7-8 = two rows partial, or one missing and the rest full; 5-6 = loop runs but leans on external triggers or predictable rewards; <=4 = broken loop or extractive design. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows blocking 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The Four Phases
 
@@ -251,6 +251,8 @@ Audit any product feature:
 | Does investment load next trigger? | Users don't return | Connect investment to triggers |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on the Hook Model developed by Nir Eyal:
 

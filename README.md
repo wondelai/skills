@@ -179,6 +179,8 @@ The `npx skills add` commands above find the agents on your computer and put the
 Every folder in [`plugins/`](plugins/) is a self-contained plugin in the open [Agent Plugins](https://agent-plugins.org/) format, and [`plugins/wondelai-skills/`](plugins/wondelai-skills/) holds all 67 skills. Point your tool at one of them.
 ## Available Skills
 
+*The Amazon links on this page are paid links. As an Amazon Associate I earn from qualifying purchases.*
+
 | Skill | Description | Based On |
 |-------|-------------|----------|
 | [jobs-to-be-done](https://skills.wondel.ai/skills/jobs-to-be-done/) | JTBD framework for product innovation | [Clayton Christensen](https://x.com/claychristensen)'s [*"Competing Against Luck"*](https://www.amazon.com/Competing-Against-Luck-Innovation-Customer/dp/0062435612?tag=wondelai00-20) |

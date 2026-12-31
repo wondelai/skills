@@ -4,7 +4,7 @@ description: 'Load before you scope a first version, test a business idea cheapl
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Lean Startup Methodology
@@ -17,7 +17,7 @@ A systematic approach to building startups and launching new products that short
 
 ## Working a Case
 
-Work through these steps before you write. Keep the steps and this skill's vocabulary out of the reply.
+Work through these steps before you write. Explain any term of the method you use.
 
 1. **Name the decision.** What gets signed, built, funded or stopped, by when, and what is lost if it is wrong. Count the whole commitment to the end of the term, not just the first payment.
 2. **Rebuild the user's numbers from the raw data.** Recompute each total, rate, capacity and runway they state. "Ever" is not "now". A loss rate divides by the people who could have left, usually last period's active customers. Say which figure was wrong and what that changes. Where two sources disagree, say which one you use and why. Name any obvious cost missing from their sum, without inventing an amount.
@@ -35,7 +35,7 @@ Work through these steps before you write. Keep the steps and this skill's vocab
 Before sending, check:
 
 - **Length:** plan the whole reply at no more than 85% of the user's limit. Give each part its share before writing, and count table cells, working and drafts. Do the same for any part with its own limit. Decide first what to leave out. Show the sum for each figure the user must defend, and cut commentary first.
-- **Focus:** lead with the two or three findings that change the decision. These steps are for your thinking, so most results stay out of the reply. Drop any threshold, date or table that changes no action. One reader should be able to repeat the rule from memory.
+- **Focus:** lead with the two or three findings that change the decision. Drop any threshold, date or table that changes no action. One reader should be able to repeat the rule from memory.
 - **Cause:** people who chose a feature may differ from those who did not. Until a controlled test shows a cause, call it a link. If the decision rests on it, name the other likely explanation and the cheapest fair test that could prove the claim wrong.
 - **Walkthrough:** follow the plan as each person named, against their hours, absences and refusals. Allow for delivery and setup days. At each step, ask what is most likely to fail and say who does what then, including how a mistake is put right. Estimate how much volume the tightest step loses, counting everything that comes too late for it.
 - **Dependencies:** anything the plan needs from an outsider is asked for in the message to them, with a reply date before the money or work is committed. Tell the user what to do if the answer is no. Do not reopen a term that is already settled.
@@ -261,6 +261,8 @@ Audit any product development plan:
 | Is the response to a failed experiment decided in advance? | No pivot criteria | Define pivot triggers upfront |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete framework, research, and case studies:
 

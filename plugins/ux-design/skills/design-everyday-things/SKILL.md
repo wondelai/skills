@@ -4,7 +4,7 @@ description: 'Load before you explain why a button confuses people, redesign a f
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Design of Everyday Things Framework
@@ -17,7 +17,7 @@ Foundational design principles for creating products that are intuitive, discove
 
 ## Working a Case
 
-Work through this order before you write. The steps are for your thinking, not an outline for the reply. A step gets words only if it changes what the user decides, does or sends. Answer what was asked, in the user's own terms. Leave the names of principles, gulfs and error types out of the reply unless the user asks for them.
+Work through this order before you write. The steps are an order to think in, not an outline for the reply. A step gets words only if it changes what the user decides, does or sends. Answer what was asked, in the user's own terms, and explain the name of a principle, gulf or error type if you use one.
 
 1. **Set the length first.** The user's limit is a requirement, and drafts come out longer than planned. Plan the whole reply at 80% of the limit: for 600 words, 480. Headings, table cells, labels and drafts all count. Price the parts before you draft, at about 15 words for a sentence, 12 for a table row and 25 for a short message, and add them up. If the sum is over the plan, drop whole items now.
 2. **Decide what to leave out.** Drop background the user gave you and did not ask to have retold, third reasons, and ideas nobody asked for. Beyond the request, add at most three points of one line each, and choose the ones that prevent harm or a costly mistake. Never drop a requested item or a safety line to make room for an extra.
@@ -40,7 +40,7 @@ Before sending, add up the length again. If it is over the plan, take out a whol
 
 ## Scoring
 
-**Goal: 10/10.** Score 2 points per satisfied row of the Quick Diagnostic (5 rows = discoverability, evaluation, error recovery, mapping, constraints). Bands: **9-10** = users act without instructions, understand every outcome, and recover from any error; **7-8** = one row fails but users still finish without help; **5-6** = two rows fail, so a gulf or error path is broken; **<=4** = users must consult a manual or routinely blame themselves. When the user asked for a score, a rating or an audit, report the current score and the diagnostic rows failing it, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score 2 points per satisfied row of the Quick Diagnostic (5 rows = discoverability, evaluation, error recovery, mapping, constraints). Bands: **9-10** = users act without instructions, understand every outcome, and recover from any error; **7-8** = one row fails but users still finish without help; **5-6** = two rows fail, so a gulf or error path is broken; **<=4** = users must consult a manual or routinely blame themselves. When the user asked for a score, a rating or an audit, report the current score and the diagnostic rows failing it, in plain words. For any other request, use the score to check your own work.
 
 ## The Two Gulfs
 

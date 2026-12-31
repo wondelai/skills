@@ -4,7 +4,7 @@ description: 'Load before you set timeouts, retries, health checks or alerts, pl
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Release It! Framework
@@ -17,7 +17,7 @@ Framework for designing, deploying, and operating production-ready software. The
 
 ## Working a Case
 
-For an outage, a recovery, a risky change or an alert review, work through the steps that apply, in this order. Keep the steps and their names out of the reply. A point gets one line there, or none.
+For an outage, a recovery, a risky change or an alert review, work through the steps that apply, in this order. A point gets one line in the reply, or none.
 
 1. **Test the user's story against their own data.** Rebuild the timeline and redo the sums. Take start and end from what users experienced, not from the first report. Say near the top which beliefs are wrong and which figure shows it. Name the baseline of any loss figure. Where the data only shows two things together, write "probably" and name the check that would settle it.
 2. **Find what ran out first.** For each shared resource, multiply arrivals per second by seconds held. Seconds held means every attempt plus every pause, not one timeout. Take the rate from the counter that hits the limit, not from a similar one. Use the capacity that works today, minus what other clients hold, and add known growth from the day it starts.
@@ -38,7 +38,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score a production system by the Quick Diagnostic: `score = round(rows answered "yes" / 8 × 10)` across the 8 checks (timeouts, circuit breakers, bulkheads, zero-downtime deploy, health checks that separate instance from dependency faults, correlated telemetry, load-tested past peak, failure injection). Bands: **9-10** (7-8 rows) = every integration point is bounded, isolated, observable, and deploy/release are decoupled; **7-8** (6 rows) = the main patterns are in place with two gaps; **4-6** (3-5 rows) = some patterns present but ≥3 diagnostic rows fail (e.g. unbounded retries, shared pools, shallow health checks); **<=3** (0-2 rows) = relies on the happy path with no breakers, no capacity model, no failure testing. When the user asked for a score, a rating or an audit, state the current score, the failing rows, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score a production system by the Quick Diagnostic: `score = round(rows answered "yes" / 8 × 10)` across the 8 checks (timeouts, circuit breakers, bulkheads, zero-downtime deploy, health checks that separate instance from dependency faults, correlated telemetry, load-tested past peak, failure injection). Bands: **9-10** (7-8 rows) = every integration point is bounded, isolated, observable, and deploy/release are decoupled; **7-8** (6 rows) = the main patterns are in place with two gaps; **4-6** (3-5 rows) = some patterns present but ≥3 diagnostic rows fail (e.g. unbounded retries, shared pools, shallow health checks); **<=3** (0-2 rows) = relies on the happy path with no breakers, no capacity model, no failure testing. When the user asked for a score, a rating or an audit, state the current score, the failing rows, and the specific fix for each, in plain words. For any other request, use the score to check your own work.
 
 ## The Release It! Framework
 

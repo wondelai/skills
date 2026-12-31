@@ -4,7 +4,7 @@ description: 'Load before you write or review website copy, a one-liner, an elev
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # StoryBrand Messaging Framework
@@ -17,7 +17,7 @@ Clarify your message so customers will listen. Customers don't buy the best prod
 
 ## Working a Case
 
-Work in this order. Unless the user asks for a BrandScript, keep the framework out of the reply: no hero, guide, villain or stakes, only plain words, and only the parts the user asked for.
+Work in this order. Unless the user asks for a BrandScript, deliver finished text in plain words, not a filled-in template of hero, guide, villain and stakes, and only the parts the user asked for.
 
 1. **Name what is really broken.** People don't understand the offer, don't believe it, or see no reason to act. Use the user's own evidence to say which. If someone in the request blames the wrong one, say so kindly, with the numbers.
 2. **Judge existing copy by what it led to.** Compare sales or bookings per person reached, then the rate at each step before that, then what share of the people who responded could buy. Opens and clicks show attention only. Say what the numbers can't prove, such as which change did it when several changed together.
@@ -38,7 +38,7 @@ Before you send, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score any marketing copy or brand messaging by the Quick Diagnostic: 1 point per satisfied row (7 rows) plus up to 3 points for a one-liner that passes the cocktail party test (clear + repeatable in one hearing). Bands: 9-10 = at most one point lost: customer is the hero, the internal problem named, empathy + authority both shown, a 3-4 step plan, one obvious Direct CTA, both success and failure stakes painted, and a repeatable one-liner; 7-8 = two or three points lost across the rows and the one-liner; 4-6 = SB7 partly applied but the internal problem, stakes, or CTA is missing; <=3 = brand-as-hero, feature-led, or no clear ask. When the user asked for a score, a rating or an audit, state the current score and the specific changes needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score any marketing copy or brand messaging by the Quick Diagnostic: 1 point per satisfied row (7 rows) plus up to 3 points for a one-liner that passes the cocktail party test (clear + repeatable in one hearing). Bands: 9-10 = at most one point lost: customer is the hero, the internal problem named, empathy + authority both shown, a 3-4 step plan, one obvious Direct CTA, both success and failure stakes painted, and a repeatable one-liner; 7-8 = two or three points lost across the rows and the one-liner; 4-6 = SB7 partly applied but the internal problem, stakes, or CTA is missing; <=3 = brand-as-hero, feature-led, or no clear ask. When the user asked for a score, a rating or an audit, state the current score and the specific changes needed to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The SB7 Framework
 

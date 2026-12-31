@@ -4,7 +4,7 @@ description: 'Load before you write or review a strategy or annual plan, turn a 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Good Strategy Bad Strategy
@@ -17,7 +17,7 @@ A framework for creating and auditing strategy, distilled from Richard Rumelt's 
 
 ## Working a Case
 
-Answer the parts the user asked for, in their order and in everyday words. Keep the terms of this skill, and any score nobody asked for, out of the reply. The steps and checks below are for your thinking. Most of them should end as a better number or half a sentence, not as an extra bullet.
+Answer the parts the user asked for, in their order and in everyday words. The steps and checks below are an order to think in. Most of them should end as a better number or half a sentence, not as an extra bullet.
 
 1. **Turn the word limit into a line budget.** Plan the whole reply, tables and drafts included, at 85% of the limit. A bullet or table row takes about 20 words. A limit of 1,200 words means a plan of 1,020; a 200-word draft leaves 820, so about 40 lines for everything else, headings included. Share the lines out over the parts and keep to them. A draft with its own limit gets the same margin.
 2. **Choose what to leave out before writing.** Each part gets its answer and the two or three strongest facts. Drop first: a second proof of the same point, extra scenarios, wish lists for talks, side ideas, repeated caveats. Put missing data in one line. Keep every stake, deadline, total and fallback.
@@ -48,7 +48,7 @@ Check before sending:
 - **3-4 (2-3 pass):** Mostly goals, targets, and vision statements; no diagnosis; fluff in key passages; nothing ruled out
 - **0-2 (0-1 pass):** Pure bad strategy — buzzword fluff, dog's-dinner objective lists, denial of the real challenge
 
-When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and name the changes that would fix it. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and name the changes that would fix it. For any other request, use the score to check your own work.
 
 ## Framework
 

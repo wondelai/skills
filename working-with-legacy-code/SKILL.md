@@ -4,7 +4,7 @@ description: 'Load before you change or fix code that has no tests, add tests to
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Working Effectively with Legacy Code
@@ -17,7 +17,7 @@ A field manual for changing code that has no tests, distilled from Michael C. Fe
 
 ## Working a Case
 
-Work through these steps before you write. Keep the steps and the names of techniques out of the reply unless the user uses them.
+Work through these steps before you write. Explain the name of a technique if you use one.
 
 1. **Trace the code as written.** Follow every case the user gives, then the edges: empty or missing fields, values exactly on a limit, the order of operations, two events in the same call, state kept between calls. Expected values come from the existing code, never from a comment, a manual, a newer version or someone's description.
 2. **List what the code does besides returning a value:** saves, messages, changes to its arguments, work done on import or in a constructor. Ask what a second run, a retry or a restart does to the same record. If something is unsafe to run today, say so early and give the safe way.
@@ -47,7 +47,7 @@ Before you send, check:
 - **3-4:** Edit-and-pray with manual verification; tests written after the change, asserting whatever the new code happens to do
 - **0-2:** Untested edits straight into tangled code, refactoring and behavior change mixed in one commit, rewrite proposed instead of tests
 
-When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and name the steps that would fix it. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and name the steps that would fix it. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -219,6 +219,8 @@ See [references/case-studies.md](references/case-studies.md) when you want a ful
 | Will the code be better covered after this change? | The next change costs as much as this one | Leave at least one pin test at the nearest test point |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [*"Working Effectively with Legacy Code"*](https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052?tag=wondelai00-20) by Michael C. Feathers
 - [*"Refactoring: Improving the Design of Existing Code"*](https://www.amazon.com/Refactoring-Improving-Existing-Addison-Wesley-Signature/dp/0134757599?tag=wondelai00-20) by Martin Fowler

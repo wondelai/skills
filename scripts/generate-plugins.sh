@@ -122,7 +122,8 @@ finish_plugin() { # <plugin dir>
 
   # The packaged copies carry plain book links: several directories reject
   # plugins that contain advertising, and an affiliate tag can count as one.
-  find "$dir/skills" -name '*.md' -type f -exec perl -pi -e 's/\?tag=wondelai00-20//g' {} +
+  # Without the tag the links pay nothing, so the disclosure goes too.
+  find "$dir/skills" -name '*.md' -type f -exec perl -0pi -e 's/\?tag=wondelai00-20//g; s/^\*Disclosure by the publisher, Wondel\.ai:[^\n]*\n\n//mg' {} +
 
   {
     jq -r '"# \(.displayName)\n\n\(.longDescription)\n\n## Try it\n\n\(.defaultPrompt | map("- " + .) | join("\n"))\n"' <<<"$iface"

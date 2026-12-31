@@ -4,7 +4,7 @@ description: 'Load before you decide what a product is, who it is for or what to
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Product Positioning Framework
@@ -19,7 +19,7 @@ Positioning defines the context within which customers evaluate your product -- 
 
 ## Working a Case
 
-Do this thinking before you write. Reply only with what the user asked for, in their order and in plain words. Don't show these steps or name the method.
+Do this thinking before you write. Reply with what the user asked for, in their order and in plain words.
 
 1. **Open on what matters most to the decision at hand.** Compare the case in front of the user with their own past results. If it shares a trait with the cases that went wrong, that risk is the first line of the reply, even when the user feels sure. Otherwise open with the decision itself. Hold any new limit or promise against the actual result of every past case, not only the failures. The finding about rivals comes after that.
 2. **Count the real alternative.** Go through the deals, enquiries and quotes row by row and count what buyers did or planned instead, including keeping their old way. Groups must add up to the total, with customers that left again counted apart and the reason given. If the count contradicts the rival the user fears, say so early, and say where the user has no edge over that rival. Write every text to beat the option most buyers would really take.
@@ -54,7 +54,7 @@ Run the six rows of the Quick Diagnostic and compute `score = round(rows passed 
 | 7-8 | Strong: all five components defined, team aligned, customers generally understand the value |
 | 9-10 | Exceptional: every component reinforces the others; customers immediately get what it is, why it's different, and why they should care |
 
-When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and what would fix it. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score, say in plain words what failed and what would fix it. For any other request, use the score to check your own work.
 
 ## The Positioning Canvas
 

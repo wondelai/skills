@@ -4,7 +4,7 @@ description: 'Load before you write or review customer interview questions, tell
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.6.2"
 ---
 
 # The Mom Test Framework
@@ -17,7 +17,7 @@ Framework for customer conversations that won't lead you astray, based on a fund
 
 ## Working a Case
 
-Work in this order. Keep the method's name and vocabulary out of the reply.
+Work in this order, and answer in plain words.
 
 1. **Set the length first.** Plan the whole reply at about 85% of any limit, tables, scripts and drafts included. Do the same for each part with its own limit: draft a 200-word note for 170. Give each part a number of lines, and decide what to leave out before you write. Open with the answer to the main decision and follow the user's own list, with no extra sections. A step below earns words only if it changes what the user will do.
 2. **Rank evidence by what it cost the person.** Money, a signature, hours of work or access to whoever pays counts. Praise and promises don't. Say so where a cool voice has done more than a warm one.
@@ -44,7 +44,7 @@ Before sending, check:
 - **5-6** (4 rows) = some past-behavior facts but leaking into hypotheticals, compliments accepted as signal, or ending without an ask.
 - **<=4** (0-3 rows) = a pitch in disguise: leading questions, opinions and fluff, a polite zombie lead, no learning.
 
-When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work.
 
 ## Framework Sections
 

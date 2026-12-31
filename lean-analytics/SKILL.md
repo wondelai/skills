@@ -4,7 +4,7 @@ description: 'Load before you pick a startup''s key metric, set its target, judg
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.4.2"
 ---
 
 # Lean Analytics
@@ -17,9 +17,9 @@ A data discipline for startups distilled from Alistair Croll and Benjamin Yoskov
 
 ## Working a Case
 
-Work through these steps in order before you write. They will turn up far more than the reply can hold. Most of them are there to get the answer right, not to be shown. The reply carries only what changes a figure, a decision or an action. Answer the questions the user asked, in their order and their words, and do not turn the steps into headings. Leave out the name of the book and its terms, such as OMTM, line in the sand, vanity metric and the stage names.
+Work through these steps in order before you write. They will turn up far more than the reply can hold, so it carries only what changes a figure, a decision or an action. Answer the questions the user asked, in their order and their words, and do not turn the steps into headings. Explain a term such as OMTM, line in the sand or vanity metric if you use one.
 
-1. **Set the length first.** A reply or draft over its limit fails, however good it is, and most come out longer than planned. Plan the whole reply at about 85% of the limit, tables, labels and drafts included, and give each question its share before writing. Plan in lines. A line is one sentence, one short list item or one table row, and one of more than 20 words counts as two. The reply gets one line for every 14 words of its limit, drafts included, so 600 words allow 42. A draft with its own limit gets one sentence for every 17 words of it, so 200 words allow 11. Its subject line, greeting, closing question and sign-off count as sentences too. Use at most one table per question and three figures per sentence, because a dense reply is hard to act on. Beyond what was asked, keep only the two or three findings that change a decision most. Leave out first: extra scenarios, side measures, extra thresholds, second examples, text that repeats a table, and objections nobody raised. Keep the sums behind a decision, its conditions and the fallback. Never print a word count, since it is often wrong.
+1. **Set the length first.** A reply or draft over its limit fails, however good it is, and most come out longer than planned. Plan the whole reply at about 85% of the limit, tables, labels and drafts included, and give each question its share before writing. Plan in lines. A line is one sentence, one short list item or one table row, and one of more than 20 words counts as two. The reply gets one line for every 14 words of its limit, drafts included, so 600 words allow 42. A draft with its own limit gets one sentence for every 17 words of it, so 200 words allow 11. Its subject line, greeting, closing question and sign-off count as sentences too. Use at most one table per question and three figures per sentence, because a dense reply is hard to act on. Beyond what was asked, keep only the two or three findings that change a decision most. Leave out first: extra scenarios, side measures, extra thresholds, second examples, text that repeats a table, and objections nobody raised. Keep the sums behind a decision, its conditions and the fallback. Don't claim a word count, since yours is often wrong.
 2. **List the loose ends.** Note every person, date, promise, limit, complaint and missing figure in the material. Each one that affects the answer gets a few words, and the rest are left out on purpose. Check every claim people make, also those made in passing and each part of a longer one. Correct the wrong ones with the figure that shows it. Hold the promises, prices and terms against each other, since one may rule out another.
 3. **Rebuild each figure before using it.** Ask who is in the base, whether they could have done the thing in that period, what was counted, and whether everyone has had the full time. Say whether an amount is the company's own income or money that passes through. Parts must add up to the total. If a figure already reported is wrong, give the corrected formula and redo it for the period that was reported, not only the latest one. If you write a query, set the time zone inside it and filter raw timestamps by range. Unless you ran it, say so, and name a known result it must reproduce first.
 4. **Find the step that moved.** Work out the rate at each step for both periods and for each segment. Check whether an overall rate moved only because the mix of customers changed. Compare how many entered each segment too, because a steady rate can hide a shrinking intake. If one shrank, say so and name one check that could explain it. Say which steps moved and which held steady, since the steady ones rule out explanations. Size the gap in customers and in money by restoring only the step that moved, with the other steps at today's rates, and name the assumption behind that estimate.
@@ -48,7 +48,7 @@ Before sending, redo every sum a decision rests on and check that each count is 
 - **3-4:** Vanity metrics dominate — totals, cumulative charts, blended averages; metrics copied from other companies
 - **0-2:** No instrumentation, or numbers chosen to impress investors rather than drive decisions
 
-When the user asked for a score, a rating or an audit, give the score, what failed in plain words, and the changes needed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score, what failed in plain words, and the changes needed. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -201,6 +201,8 @@ See references/case-studies.md when you want a full worked walkthrough — three
 | Is a counter-metric guarding the OMTM? | The OMTM will be gamed | Pair it, e.g. signup growth × 30-day retention |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [*"Lean Analytics: Use Data to Build a Better Startup Faster"*](https://www.amazon.com/Lean-Analytics-Better-Startup-Faster/dp/1449335675?tag=wondelai00-20) by Alistair Croll & Benjamin Yoskovitz
 - [*"The Lean Startup"*](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898?tag=wondelai00-20) by Eric Ries

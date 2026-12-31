@@ -4,7 +4,7 @@ description: 'Load before you collect more leads, fix a weak offer, persuade buy
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Grow a Website
@@ -17,7 +17,7 @@ Take a site that already has traffic and under-monetizes it, and turn it into a 
 
 ## Working a Case
 
-When the user brings a real situation with figures, quotes or text to write, answer it directly and in the order they asked. Skip the intake, phases, scores and `docs/` files unless they ask for them, and keep method names out of the reply. The steps and checks below are for your own thinking. Most of them should change a number or a draft, not add a paragraph. Work in this order:
+When the user brings a real situation with figures, quotes or text to write, answer it directly and in the order they asked. Skip the intake, phases, scores and `docs/` files unless they ask for them. The steps and checks below are an order to think in. Most of them should change a number or a draft, not add a paragraph. Work in this order:
 
 1. **Size the reply before writing.** Give each part a word budget, finished texts first. All budgets together come to about 85% of the user's limit, with headings, tables and notes included. Do the same for each piece with its own limit, counting its title, greeting and sign-off. Turn budgets into sentences, which you can count: at 12 words each, a 150-word note holds ten. Decide now what stays out. Of the extra warnings you could give, keep the two or three that could change the decision.
 2. **List what must be dealt with.** Every person, date, absence, contract term, tool limit and odd remark either changes the advice or a draft, or gets a sentence. A worry that someone voiced is answered in the text written to them.

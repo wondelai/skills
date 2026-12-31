@@ -4,7 +4,7 @@ description: 'Load before you explain why customers buy, switch or leave, work o
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Jobs to Be Done Framework
@@ -22,7 +22,7 @@ Key elements of the definition:
 
 ## Working a Case
 
-This is the order to think in, not the layout of the reply. Reply in the order the user asked, open with the verdict in one sentence, and use the user's own words. Keep the framework out of sight: no "hire", "forces", "push" or "pull", and no "When I..., I want to..." sentence, unless the user asked for one.
+This is the order to think in, not the layout of the reply. Reply in the order the user asked, open with the verdict in one sentence, and use the user's own words. Write ordinary sentences: "hire", "forces", "push", "pull" and "When I..., I want to..." confuse a reader who doesn't know the method, so explain them if you use them.
 
 1. **Treat the stated reason as a claim.** Forms, sales notes, surveys and opinions inside the company record what people say. Set each one beside what they did: what they use now, what they paid in full, what they stopped using. Where the two disagree, say so with the figures, and say which part of the stated reason still holds.
 2. **Rebuild the sequence.** Start at the event that made the old way unacceptable, not at the first contact with the seller. Mark each later moment that raised the stakes, created a favourite or showed a worry. Say what the seller could have done at each one, including the time before first contact. If a date is unknown, say so.
@@ -44,7 +44,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Count the Quick Diagnostic rows (7) that pass, then `score = round(rows passed / 7 × 10)`. A row passes only on evidence: the competitor row needs non-consumption on the list, and the emotional/social row needs something customers said or did. Bands: **9-10** (6-7 rows) = job stated without the product, forces and dimensions evidenced, Little Hire tracked; **7-8** (5 rows) = sound job, two gaps to close; **5-6** (4 rows) = job named, but forces or emotional/social dimensions are guesses; **<=4** (0-3 rows) = product-first framing, demographic segmentation, or Pull-only thinking. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows to fix, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Count the Quick Diagnostic rows (7) that pass, then `score = round(rows passed / 7 × 10)`. A row passes only on evidence: the competitor row needs non-consumption on the list, and the emotional/social row needs something customers said or did. Bands: **9-10** (6-7 rows) = job stated without the product, forces and dimensions evidenced, Little Hire tracked; **7-8** (5 rows) = sound job, two gaps to close; **5-6** (4 rows) = job named, but forces or emotional/social dimensions are guesses; **<=4** (0-3 rows) = product-first framing, demographic segmentation, or Pull-only thinking. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows to fix, in plain words. For any other request, use the score to check your own work.
 
 ## Three Dimensions of Every Job
 
@@ -65,7 +65,7 @@ Look for all three in every case. Report only those the customer's words or acti
 **Why it works:** Because jobs are stable while solutions churn, anchoring on the job protects a roadmap from chasing features that the next technology shift makes irrelevant.
 
 **Key insights:**
-- Format: "When [circumstances], I want to [progress], so I can [outcome]". This is a working note for you. In the reply, say the same thing in an ordinary sentence
+- Format: "When [circumstances], I want to [progress], so I can [outcome]". The formula suits working notes; for readers who don't know it, say the same thing in an ordinary sentence
 - Circumstances matter more than demographics -- the same person has different jobs in different situations
 - A well-written job statement never mentions your product or any specific solution
 - Jobs are stable over time; solutions change but the underlying job persists

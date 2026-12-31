@@ -4,7 +4,7 @@ description: 'Load before you work out why app users do not return, judge if a c
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Grow an App
@@ -17,7 +17,7 @@ Your app has users who sign up and then quietly disappear — cohorts decay, dai
 
 ## Working a Case
 
-Use this whenever the user describes a situation and asks for a verdict, a plan, a number or a text. Skip the intake, phases, tracker and `docs/` files. Answer what was asked, in the user's order. Unless asked, leave this skill, its phases and its vocabulary out of the reply. Work in this order:
+Use this whenever the user describes a situation and asks for a verdict, a plan, a number or a text. Skip the intake, phases, tracker and `docs/` files. Answer what was asked, in the user's order and in plain words. Work in this order:
 
 1. **Settle the counts.** For every figure, note the period, the group and the base. Count as active only what the person did. Count a cohort only when its full window has passed, above and below the line. Recompute every rate somebody quotes from the raw counts. If it fits a different base than the one they name, say which.
 2. **Split before you average.** Compare by source, segment and whether people reached the key step. Set apart those who could never take that step, and say what they get instead. Recompute the starting rate for the rest, and use that same group in the diagnosis, the forecast and the later report. Show the total beside it.

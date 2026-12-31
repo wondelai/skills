@@ -4,7 +4,7 @@ description: 'Load before you judge if an AI-built app is safe to launch, add te
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Improve Code Quality
@@ -23,7 +23,7 @@ the full journey, the constituent skills carry the method, so invoke them for ea
 
 ## Working a Case
 
-Answer what was asked, in the user's order. No tracker, intake questions or `docs/` files unless they want the full journey. Unless asked, don't mention this skill, its phases, or what you used or skipped. Open with the decision or the main finding. State once, briefly, what you could not run.
+Answer what was asked, in the user's order. No tracker, intake questions or `docs/` files unless they want the full journey. Open with the decision or the main finding. State once, briefly, what you could not run.
 
 1. **Trace first.** Walk the user's real examples through the code in order, carrying over any state that survives between calls. List every fault, including those nobody asked about. For each key figure, give what the code produced and what the rule requires.
 2. **Check what the user believes.** Passing tests and quiet users don't prove the code is right. Correct a wrong belief early, with the line or record that disproves it. An outside rule or contract outranks what the code, its tests or its docs say.

@@ -4,7 +4,7 @@ description: 'Load before you design or judge a bonus, commission or reward plan
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Drive Motivation Framework
@@ -17,7 +17,7 @@ Design motivation systems for products, teams, and organizations using the scien
 
 ## Working a Case
 
-Work through this before you write. Keep these steps and the terms of this framework out of the reply. Use the user's own words for things.
+Work through this before you write. Use the user's own words for things, and explain any term of the framework you use.
 
 1. **Set the lengths first.** Plan the whole reply at about 85% of the user's limit, tables and drafts included, and each draft at 85% of its own limit. Subject line, heading, sign-off and any passage to be read aloud count too. A 100-word text is about six short sentences. Decide now what to leave out: side points and repeated figures go, sums and answers to what was asked stay.
 2. **Recount the result.** Separate what is counted (activity) from what is wanted (work that is right and useful). Take out failures and rework, then compare before and after over periods of equal length. Call the remainder only what the records show.
@@ -44,7 +44,7 @@ Work through this before you write. Keep these steps and the terms of this frame
 - **5-6** — some pillars carry the system; others are weak or extrinsic.
 - **≤4** — relies on rewards, mandates, or controlling behaviors; intrinsic motivation absent.
 
-When the user asked for a score, a rating or an audit, state the current score, which diagnostic rows failed, and the specific fixes to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the current score, which diagnostic rows failed, and the specific fixes to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## Motivation 1.0, 2.0, and 3.0
 

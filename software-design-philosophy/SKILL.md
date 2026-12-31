@@ -4,7 +4,7 @@ description: 'Load before you design or review a module, class or API, split or 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # A Philosophy of Software Design Framework
@@ -17,7 +17,7 @@ A practical framework for managing the fundamental challenge of software enginee
 
 ## Working a Case
 
-Work in this order. Write the reply in the user's own words, without naming this framework or its terms.
+Work in this order. Write the reply in the user's own words, and explain any term of the framework you use.
 
 1. **Test every claim against the code.** Take each statement in the request, the user's own included, and look for the line, count or remark that confirms or breaks it. Correct a wrong one openly and quote the evidence. Passing tests prove only what they run.
 2. **Trace one real input through the assembled code.** Use the real values, units and starting state, then repeat at the limits. Follow every early exit and note what it leaves open, half done or unreported.
@@ -44,7 +44,7 @@ Before sending, check:
 - **3-5** — classitis or temporal decomposition, recurring leakage, comments that only restate code. 2-4 diagnostics pass.
 - **≤2** — tactical-tornado code: shallow modules, pervasive leakage, no design intent recorded. 0-1 diagnostics pass.
 
-When the user asked for a score, a rating or an audit, state the current score, the diagnostic rows that failed, and the specific change each one needs to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, state the current score, the diagnostic rows that failed, and the specific change each one needs to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The Software Design Framework
 
@@ -209,6 +209,8 @@ See [references/strategic-programming.md](references/strategic-programming.md) w
 | Are you spending 10-20% of time on design improvement? | Debt accumulates with every feature | Include design improvement in every PR |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete methodology with detailed examples:
 

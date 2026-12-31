@@ -4,7 +4,7 @@ description: 'Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or p
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.3.2"
 ---
 
 # Harness Audit
@@ -22,7 +22,7 @@ Two framing rules govern every audit and remediation:
 
 ## Working a Case
 
-Most requests are a live problem, not an order for an audit. Answer the questions asked, in their order and in the user's words. Unless the user asked for a full audit or asks how you worked, leave this skill, its scan, stations and levels out of the reply. If you only have pasted material, say once that you could not open the repository and that your files are untested.
+Most requests are a live problem, not an order for an audit. Answer the questions asked, in their order and in the user's words. Give station scores and levels in a full audit or when the user asks for them. If you ran the scan for anything else, say so in one line with what it found. If you only have pasted material, say once that you could not open the repository and that your files are untested.
 
 1. **Contain first.** If an agent can still do harm, open with cutting it off now: end running sessions, block the route at the network or account, save the logs, and copy the current state before anyone repairs it. Retire an exposed credential today, after moving any live service that needs it to a new one. Do not park this in a later checklist.
 2. **Trace each event.** Say what ran, which control should have caught it, and whether that control was absent, broken or bypassed. Recount the user's totals and dates from the raw material and correct them plainly.
@@ -51,7 +51,7 @@ Score only when the user asks for a score or a full audit. **Goal: 10/10.** `sco
 - **5–6:** Level 2 paired ceiling — consolidate instructions, harden permissions/hooks/MCP hygiene, and establish a single fast verification loop before scaling agent autonomy.
 - **≤4:** Level 0–1 ad-hoc state — establish canonical `AGENTS.md`, deterministic local `typecheck` + `lint` + `test`, and PR-triggered CI before delegating multi-file tasks.
 
-**Hard gating caps (blocking regardless of raw score):** no instruction file and no verify command cap a repo at **Level 1**; missing CI, missing unit tests, hardcoded credentials, or retired/bypassed permission policies cap it at **Level 2**; partial CI, tautological or `.only()` tests, or a Loop or Verification station below 70 cap it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**. Exact conditions: [references/stations-and-checks.md](references/stations-and-checks.md). Most users have never seen the ladder. Unless they asked for a level, leave the number out and say what the agent may do now with a person watching, and what must be in place before it runs unattended: deny rules that match the real commands, CI that blocks a merge, and a sandbox that holds no deploy or production credentials.
+**Hard gating caps (blocking regardless of raw score):** no instruction file and no verify command cap a repo at **Level 1**; missing CI, missing unit tests, hardcoded credentials, or retired/bypassed permission policies cap it at **Level 2**; partial CI, tautological or `.only()` tests, or a Loop or Verification station below 70 cap it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**. Exact conditions: [references/stations-and-checks.md](references/stations-and-checks.md). Most users have never seen the ladder, so a level number alone tells them little. Say what the agent may do now with a person watching, and what must be in place before it runs unattended: deny rules that match the real commands, CI that blocks a merge, and a sandbox that holds no deploy or production credentials.
 
 ## Framework
 

@@ -4,7 +4,7 @@ description: 'Load before you plan steady sales and marketing for a business wit
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Grow a Business
@@ -19,7 +19,7 @@ The offer comes before every channel on purpose: sending traffic to a weak offer
 
 ## Working a Case
 
-When the user brings real figures and asks for specific pieces, deliver those pieces in one reply, in their order. Skip the intake, tracker, phases, scores and framework names. Where a fact is missing, state your assumption and carry on.
+When the user brings real figures and asks for specific pieces, deliver those pieces in one reply, in their order. Skip the intake, tracker, phases and scores. Where a fact is missing, state your assumption and carry on.
 
 1. **Set the length first.** Under a word limit, give each requested piece a share, adding up to about 85% of the limit with tables, scripts and messages included (for 600 words, plan 510). Decide now what to leave out. Drop extras nobody asked for before you drop the reason behind a figure.
 2. **Repair the data.** Read the notes against the table: a sale may sit under the wrong source, and a total may mix unlike groups. When you move a sale, move its enquiry, quote and value with it.

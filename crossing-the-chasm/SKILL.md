@@ -1,10 +1,10 @@
 ---
 name: crossing-the-chasm
-description: 'Load before you pick the first market for a tech product, plan its go-to-market, win mainstream buyers or line up references, even if the user gives all the facts. Use for "growth stalled after early adopters" or "which segment first". Naming or framing a product: obviously-awesome.'
+description: 'Load before you pick the first market for a tech product, plan its go-to-market, win mainstream buyers or line up references, even if the user gives all the facts. Use for "growth stalled after early adopters" or "which segment first". To name or frame a product, see obviously-awesome.'
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Crossing the Chasm Framework
@@ -19,7 +19,7 @@ If the product is modern PLG/freemium B2B SaaS, read [references/b2b-saas.md](re
 
 ## Working a Case
 
-Work in this order. Reply in the user's own words, without the framework's terms, and only in the parts they asked for.
+Work in this order. Reply in the user's own words and in the parts they asked for, and explain any framework term you use.
 
 1. **Take the brief apart.** Note every length limit, for the whole and for each part. Note every person, date, absence, contract term and odd remark. Each one shapes the answer or is set aside on purpose.
 2. **Find the scarcest resource.** It is usually selling time, delivery days, engineers or cash. Take off fixed duties first, then compare segments and deals by value per unit of it, not by number of wins or size of one contract.
@@ -48,7 +48,7 @@ Check before sending:
 - **4-6:** beachhead picked but whole product or references still thin, or positioning still reads "revolutionary." You're mid-chasm; ship the missing whole-product layers and case studies.
 - **<=3:** multiple beachheads (or none), visionary messaging, MVP-grade product. Classic early-market tactics aimed at the mainstream -- the most common reason to stall.
 
-When the user asked for a score, a rating or an audit, report the score, name the failing diagnostic rows, and give the fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, report the score, name the failing diagnostic rows, and give the fix for each, in plain words. For any other request, use the score to check your own work.
 
 ## The Technology Adoption Life Cycle
 
@@ -222,6 +222,8 @@ Audit any tech go-to-market, and re-run it as the completion gate before declari
 | Are adoption metrics accelerating (entering the tornado)? | Still stuck before the chasm | Re-check the rows above -- something is still early-market |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete methodology:
 

@@ -4,7 +4,7 @@ description: 'Load before you find out why users quit or churn, fix onboarding o
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Behavior Design Framework
@@ -36,7 +36,7 @@ See: [references/behavior-model.md](references/behavior-model.md) when you need 
 
 ## Working a Case
 
-Work through these steps before you write. Keep the method, its names and its labels out of the reply. Answer the parts the user asked for and add no others.
+Work through these steps before you write. Answer the parts the user asked for, in plain words, and add no others.
 
 1. **Set the word plan.** If the user gives a limit, plan the whole reply at 85% of it, because replies come out longer than planned. Tables, headings, message texts and notes to the user all count. Give each requested part a share, and decide now what to leave out. Side notes go first, then extra precautions, then second-best reasons. Keep the corrections, the working, the exact words and the fallback.
 2. **Rebuild the path.** For each step, divide the people who finished it by the people who reached it. Do it again for every group in the data. Compare rates, never raw counts. Judge by people who did the thing, not by opens or clicks. Many unfinished attempts point to a barrier, not to a lack of interest.
@@ -61,7 +61,7 @@ Check before sending:
 
 ## Scoring
 
-**Goal: 10/10.** The six Quick Diagnostic rows are the single source of score-movers. Rate each pass/fail, then start at 10 and subtract per failing row: low motivation or below the Action Line (rows 1-2) cost **-2** each; prompts, celebration, bottleneck, and scaling (rows 3-6) cost **-1.5** each. A design that passes all six scores 10; one that fails every row scores 0. Round down to a whole number, then map to bands: **9-10** = behavior reliably crosses the Action Line at low motivation, prompts are event/anchor-tied, key actions are celebrated; **7-8** = one or two rows fail; if row 1 or 2 is among them, fix it first; **5-6** = depends on a motivation spike or optimizes a non-bottleneck factor; **<=4** = core action below the Action Line, prompts are spam, no habit wiring. When the user asked for a score, a rating or an audit, state the score and name the specific failing rows, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** The six Quick Diagnostic rows are the single source of score-movers. Rate each pass/fail, then start at 10 and subtract per failing row: low motivation or below the Action Line (rows 1-2) cost **-2** each; prompts, celebration, bottleneck, and scaling (rows 3-6) cost **-1.5** each. A design that passes all six scores 10; one that fails every row scores 0. Round down to a whole number, then map to bands: **9-10** = behavior reliably crosses the Action Line at low motivation, prompts are event/anchor-tied, key actions are celebrated; **7-8** = one or two rows fail; if row 1 or 2 is among them, fix it first; **5-6** = depends on a motivation spike or optimizes a non-bottleneck factor; **<=4** = core action below the Action Line, prompts are spam, no habit wiring. When the user asked for a score, a rating or an audit, state the score and name the specific failing rows, in plain words. For any other request, use the score to check your own work.
 
 ## The Three Elements
 
@@ -245,6 +245,8 @@ See: [references/case-studies.md](references/case-studies.md) for a worked diagn
 | Do users scale naturally from tiny behaviors? | Forcing complexity too early | Starter Steps; let behaviors grow organically |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on BJ Fogg's behavior design research:
 

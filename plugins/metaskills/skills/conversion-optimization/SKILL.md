@@ -4,7 +4,7 @@ description: 'Load before you find where people quit a signup, checkout, onboard
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Conversion Optimization
@@ -24,7 +24,7 @@ message → offer → proof → friction in that order.
 
 ## Working a Case
 
-When the user describes a situation and asks for answers, give the full answer in one reply. Skip the intake, tracker, phases and `docs/` files, and state an assumption where a fact is missing. The journey further down is for users who want to be led through it. Answer the questions asked, in their order, in the user's own words, with no framework names and no scores.
+When the user describes a situation and asks for answers, give the full answer in one reply. Skip the intake, tracker, phases and `docs/` files, and state an assumption where a fact is missing. The journey further down is for users who want to be led through it. Answer the questions asked, in their order, in the user's own words.
 
 1. **Clean the counts.** For each figure, ask what event it records, when it fires, who is in it and which dates it covers. When two sources disagree, try to make them add up before calling one wrong. Take out people who came by another route or were not assigned like the rest, then recompute every step.
 2. **Rebuild the funnel.** Compute each step from the step before, and the final action from everyone who entered. Split by device, source and week where you can, because an average hides a sudden break. Put the rates that prove the leak in the reply, with the number of people lost there and how many who passed it went on to the next step.

@@ -4,7 +4,7 @@ description: 'Load before you estimate a software project, choose what to build 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # The Pragmatic Programmer Framework
@@ -17,7 +17,7 @@ A systems-level approach to software craftsmanship from Hunt & Thomas' "The Prag
 
 ## Working a Case
 
-Think through the steps that fit before you write. Answer in the shape the user asked for, and keep these steps and the book's terms out of the reply.
+Think through the steps that fit before you write. Answer in the shape the user asked for, and explain any term of the book you use.
 
 1. **Test what people already believe.** Redo their sums from the raw data: current counts, the same conditions as the real job, one unit, the right base. Ask what a past test really proved and what it left out. Where a belief is wrong, say so plainly, with the figure that shows it.
 2. **Estimate from what happened.** Split past actuals by type of work and use their lowest, middle and highest. Show a possible extra on its own line, not inside every case.

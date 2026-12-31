@@ -4,7 +4,7 @@ description: 'Load before you make copy, a page or a product flow more persuasiv
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Influence Psychology Framework
@@ -17,7 +17,7 @@ Apply six decades of persuasion science — Cialdini's research into why people 
 
 ## Working a Case
 
-Work in this order. Leave the skill, its method, the principle names and these steps out of the reply unless the user asks about them, and the scoring unless they asked for a score, a rating or an audit.
+Work in this order. Answer in plain words, and explain the name of a principle if you use one.
 
 1. **Set the size first.** If the user gives a limit, plan the whole reply at about 85% of it, tables and drafts included. Treat a text with its own limit, or an "about" length, the same way. Take off the planned length of those texts first, then share what is left among the other parts. You can't count words while writing, so count sentences and table rows: one short one for every dozen words of the planned length, not of the limit. A long row counts as two. Decide what to leave out before you write. If a part runs over, drop a whole point. Make each point in one place only: no prose that repeats a table, no notes that repeat what a finished text already shows. Cut your explanations to the user first, never a fact the reader of a text needs. Add no extra message, section or offer that nobody asked for.
 2. **Find what really stops people.** Compare groups who meet the same thing and act differently, then count the reasons people gave. Estimate how much each reason could explain, and say that those who answered may not speak for the rest. The group that says yes most may be keener from the start, so its rate is a ceiling, not a forecast.
@@ -43,7 +43,7 @@ Before you send, check:
 
 ## Scoring
 
-**Goal: 10/10.** This is a private check. Report the score only when the user asked for a score, a rating or an audit, with the failed rows and the changes needed. For any other request leave the score out, but still tell the user in plain words about any claim or tactic that is untrue or unfair. Run the seven-row Quick Diagnostic: `score = round(rows passed / 7 × 10)`. Then apply the ethics gate: any fabricated proof, fake scarcity, coercion, or hidden-cost dark pattern caps the score at 3 regardless of other strengths.
+**Goal: 10/10.** When the user asked for a score, a rating or an audit, report the score, the failed rows and the changes needed. For any other request, use the score to check your own work. Either way, tell the user in plain words about any claim or tactic that is untrue or unfair. Run the seven-row Quick Diagnostic: `score = round(rows passed / 7 × 10)`. Then apply the ethics gate: any fabricated proof, fake scarcity, coercion, or hidden-cost dark pattern caps the score at 3 regardless of other strengths.
 
 - **9-10** (6-7 rows) — Deliberate, honest, reversible, and still effective if the user knows the strategy.
 - **7-8** (5 rows) — Honest and deliberate, with two gaps to close (e.g. weak reversibility).
@@ -326,6 +326,8 @@ Audit any persuasive element:
 | Safe for vulnerable users (children, elderly, distressed)? | Heightened-harm risk | Apply ethics.md safeguards or exclude them |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on Robert Cialdini's research and books:
 

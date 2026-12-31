@@ -4,7 +4,7 @@ description: 'Load before you choose or pair website fonts, set text size and li
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Web Typography
@@ -17,7 +17,7 @@ A practical guide to choosing, pairing, and implementing typefaces for the web. 
 
 ## Working a Case
 
-Work in this order. Keep the steps and their names out of the reply.
+Work in this order, and answer in plain words.
 
 1. **Plan the length.** Aim at about 85% of every limit the user set, for the whole reply and for each draft or note inside it. You can't count while writing and will land above your aim. Tables and drafts count unless the user excludes them. Decide what to leave out before you start.
 2. **List the facts.** Go through every person, date, price, licence term, device, language and odd remark in the material. Each one shapes the answer, gets a line, or is left out on purpose.
@@ -37,7 +37,7 @@ Before sending, check three things:
 
 ## Scoring
 
-**Goal: 10/10.** Score = number of the 10 Quick Diagnostic rows the implementation satisfies. Bands: **9-10** = body 16px+, measure under 75ch, line-height 1.4+, clear level contrast, font payload under 200KB, fallbacks set, survives 200% zoom; **7-8** = sound basics with two or three named rows to fix; **5-6** = readable but missing measure control, fallbacks, or zoom resilience; **<=4** = sub-16px body, no measure cap, FOIT, or unreadable hierarchy. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score = number of the 10 Quick Diagnostic rows the implementation satisfies. Bands: **9-10** = body 16px+, measure under 75ch, line-height 1.4+, clear level contrast, font payload under 200KB, fallbacks set, survives 200% zoom; **7-8** = sound basics with two or three named rows to fix; **5-6** = readable but missing measure control, fallbacks, or zoom resilience; **<=4** = sub-16px body, no measure cap, FOIT, or unreadable hierarchy. When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work.
 
 ## Two Contexts for Type
 
@@ -310,6 +310,8 @@ h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
 | Are links visually distinct? | Users can't find interactive elements | Color and/or underline distinction |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [*"On Web Typography"*](https://www.amazon.com/Web-Typography-Jason-Santa-Maria/dp/1937557065?tag=wondelai00-20) by Jason Santa Maria (A Book Apart, 2014)
 

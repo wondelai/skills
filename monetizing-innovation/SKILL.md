@@ -4,7 +4,7 @@ description: 'Load before you set or review a price, sort features into plans, c
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.1"
+  version: "1.4.2"
 ---
 
 # Monetizing Innovation
@@ -17,7 +17,7 @@ A framework for designing the product around the price, distilled from Simon-Kuc
 
 ## Working a Case
 
-Work in this order. Keep the method out of the reply: no framework names, no leader, filler or killer labels, no sections nobody asked for.
+Work in this order. Answer in plain words, explain labels such as leader, filler and killer if you use them, and add no sections nobody asked for.
 
 1. **List the facts first.** Note every date, contract term, promise, person and odd remark. Each one changes the answer, gets a line in it, or is left out on purpose. Discount praise from anyone with a stake, and any yes to a price the seller named first.
 2. **Fix the base of every figure.** Name the customers, the period and the full unit. Count new money only in the months it arrives. Take out what would have happened anyway. Compare options from the same starting number of people, after costs. Round once, at the end. A markup on cost is not a margin on price. Say which customers the data leaves out, and do not stretch the result to them.
@@ -50,7 +50,7 @@ Before sending, check:
 - **3-4:** Roadmap driven by feature enthusiasm; price a finance afterthought; discounting starts in week one
 - **0-2:** No pricing conversation before launch; feature-shocked flagship, no segments, price cuts as the only lever
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -239,6 +239,8 @@ See [references/monetization-models.md](references/monetization-models.md) when 
 See [references/case-studies.md](references/case-studies.md) to watch the whole framework run end-to-end on three companies: flat-to-tiered repricing after WTP interviews surfaced three segments, catching feature shock pre-launch when the WTP curve stayed flat as scope grew, and fixing a 1.1% freemium conversion by moving the leader behind the paywall.
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [*"Monetizing Innovation: How Smart Companies Design the Product Around the Price"*](https://www.amazon.com/Monetizing-Innovation-Companies-Design-Product/dp/1119240867?tag=wondelai00-20) by Madhavan Ramanujam & Georg Tacke
 - [*"Confessions of the Pricing Man: How Price Affects Everything"*](https://www.amazon.com/Confessions-Pricing-Man-Affects-Everything/dp/3319203991?tag=wondelai00-20) by Hermann Simon
