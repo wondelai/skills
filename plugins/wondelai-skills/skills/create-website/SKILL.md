@@ -40,7 +40,7 @@ Checks before sending:
 - **Law.** Check what the visitors' country requires on payment, cancellation, delivery, privacy and company details. If a rule may limit the offer, change the page and button to fit, and say who should confirm it.
 - **Permission.** Someone who refused to be quoted may count in a total, never in a row or a story that points to them.
 - **Loose ends.** If people already heard something the new page contradicts, say whom the owner must correct.
-- **Voice.** Use the user's numbering and plain words. Add no score and no extra section beyond a short list of what to settle before launch.
+- **Voice.** Use the user's numbering and plain words. Add a score only if the user asks for one, and no extra section beyond a short list of what to settle before launch.
 
 ## Journey Map
 

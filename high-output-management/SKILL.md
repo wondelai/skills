@@ -41,7 +41,7 @@ Before you send, check:
 
 ## Scoring
 
-**Goal: 10/10.** Run management practices, calendars, and processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / rows the input can answer × 10)`, all 8 rows for a full management audit. State the score, the failed rows, and the change that would pass each one; list rows the input cannot answer as open questions, not failures. The bands describe the typical picture:
+**Goal: 10/10.** Run management practices, calendars, and processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / rows the input can answer × 10)`, all 8 rows for a full management audit. Rows the input cannot answer are open questions, not failures. The bands describe the typical picture:
 
 - **9-10:** Output indicators with quality pairs, subordinate-owned 1:1s on a TRM-based cadence, delegation with task-level monitoring, OKRs that stretch without driving pay, calendar built around forecasted key events
 - **7-8:** Process meetings run well, but a few activity metrics, ad hoc decision meetings, or skipped training sessions remain
@@ -49,7 +49,7 @@ Before you send, check:
 - **3-4:** Management by interruption: status theater, decisions made by rank, reviews as annual surprises
 - **0-2:** No 1:1s, no indicators, firefighting as the operating mode, output invisible and unmeasured
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
+When the user asked for a score, a rating or an audit, report the score, the failed rows and the change that would pass each one, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 

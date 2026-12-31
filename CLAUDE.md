@@ -48,7 +48,7 @@ How to answer someone who brings a concrete situation: 7 to 12 numbered steps in
 
 ## Scoring
 
-**Goal: 10/10.** Score with a reproducible rule tied to the Quick Diagnostic that spans the full 0-10 — e.g. `score = round(rows passed / N × 10)` — then spell out the 9-10 / 7-8 / 5-6 / <=3 bands. (Don't write "1 point per row" when there are fewer than 10 rows: the top band becomes unreachable.) End the section with when to show the score: only when the user asked for a score, a rating or an audit, in plain words (a bare "review this" wants the findings and the fix); for any other request, the model uses the score to check its own work.
+**Goal: 10/10.** Score with a reproducible rule tied to the Quick Diagnostic that spans the full 0-10 — e.g. `score = round(rows passed / N × 10)` — then spell out the 9-10 / 7-8 / 5-6 / <=3 bands. (Don't write "1 point per row" when there are fewer than 10 rows: the top band becomes unreachable.) End the section with when to show the score: only when the user asked for a score, a rating or an audit, in plain words (a bare "review this" wants the findings and the fix); for any other request, the model uses the score to check its own work or skips it. Every sentence that says to report a score sits under that condition.
 
 ## Framework Sections
 

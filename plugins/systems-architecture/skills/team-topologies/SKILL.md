@@ -48,7 +48,7 @@ Check before sending:
 
 ## Scoring
 
-**Goal: 10/10.** Run org and team designs through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply (no enabling team, for example) is left out (divide by the rows that do). Report the score, the failed rows, and the change that would pass each one. The bands describe the typical picture:
+**Goal: 10/10.** Run org and team designs through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply (no enabling team, for example) is left out (divide by the rows that do). The bands describe the typical picture:
 
 - **9-10:** Stream-aligned teams own end-to-end slices sized to cognitive load; platform, enabling, and complicated-subsystem teams exist only to reduce that load; interaction modes are explicit and evolve deliberately
 - **7-8:** Mostly stream-aligned with a real platform, but some shared ownership, undeclared interaction modes, or one overloaded team
@@ -56,7 +56,7 @@ Check before sending:
 - **3-4:** Component teams everywhere; ticket-driven shared services; every change crosses several teams
 - **0-2:** Org ignores Conway's law: project-based staffing churn, "everyone talks to everyone", no notion of cognitive load
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
+When the user asked for a score, a rating or an audit, report the score, the failed rows and the change that would pass each one, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 

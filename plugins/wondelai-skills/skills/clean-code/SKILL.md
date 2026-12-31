@@ -40,7 +40,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score = [Quick Diagnostic](#quick-diagnostic) rows passed (10 rows, 1 point each). Leave out rows the material can't show, such as test run time, and scale: `score = round(passed / rows judged × 10)`. A pasted function or two is too small for the count: give 0-2 points each for names, function design, comments, error and empty results, and flow and formatting, show the five numbers and check the total against the bands. Bands:
+**Goal: 10/10.** Score = [Quick Diagnostic](#quick-diagnostic) rows passed (10 rows, 1 point each). Leave out rows the material can't show, such as test run time, and scale: `score = round(passed / rows judged × 10)`. A pasted function or two is too small for the count: give 0-2 points each for names, function design, comments, error and empty results, and flow and formatting, and check the total against the bands. Bands:
 
 - **9-10:** Names reveal intent, functions are small and focused, error handling is consistent, tests are clean and comprehensive
 - **7-8:** Mostly clean with minor naming ambiguities or a few long functions; tests may lack edge cases
@@ -48,7 +48,7 @@ Before sending, check:
 - **3-4:** Long multi-purpose functions, misleading names, poor or missing tests
 - **0-2:** Nearly unreadable — magic numbers, cryptic abbreviations, no structure, no tests
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
+When the user asked for a score, a rating or an audit, give the score (for one or two functions, the five numbers) and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## The Clean Code Framework
 

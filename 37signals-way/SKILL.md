@@ -41,7 +41,7 @@ Checks before sending:
 
 ## Scoring
 
-**Goal: 10/10.** Run product plans, feature scopes, and team processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply is left out (divide by the rows that do). Report the score, the failed rows, and the change that would pass each one. The bands describe the typical picture:
+**Goal: 10/10.** Run product plans, feature scopes, and team processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply is left out (divide by the rows that do). The bands describe the typical picture:
 
 - **9-10:** Fixed-time cycles, shaped pitches, small teams, no backlog, opinionated defaults, clear copy
 - **7-8:** Mostly shaped work and small teams, but some scope creep or process overhead
@@ -49,7 +49,7 @@ Checks before sending:
 - **3-4:** Heavy process (standups, sprints, story points) with occasional simplicity efforts
 - **0-2:** Feature factory: long-term roadmaps, large teams, estimation rituals, no shaping
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
+When the user asked for a score, a rating or an audit, report the score, the failed rows and the change that would pass each one, in plain words. For any other request, use the score to check your own work.
 
 ### 1. Build Less, Underdo the Competition
 

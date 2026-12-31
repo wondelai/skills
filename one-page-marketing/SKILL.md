@@ -38,7 +38,7 @@ Before sending, check:
 - **Beliefs.** Correct each wrong one once, kindly, with the figure. Say what the person got right.
 - **Promises.** Messages claim only what the hours, stock and record support. List what must be true before they go out, and who still has to agree.
 - **Warnings.** Give each part of the plan, the weakest above all, a count and a date that leave time and money to act. Allow for the normal delay between lead and sale. Say what to do if the number is missed or someone says no.
-- **Cuts.** Take out terms from this file, its general statistics, scores and sections nobody asked for, and anything said twice.
+- **Cuts.** Take out general statistics from this file, scores and sections nobody asked for, and anything said twice. Explain any marketing term that stays.
 
 ## Scoring
 
