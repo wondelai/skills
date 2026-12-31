@@ -4,7 +4,7 @@ description: 'Load before you restyle, build or review a web screen, fix its lay
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Refactoring UI Design System
@@ -19,7 +19,7 @@ A practical, opinionated approach to UI design. Apply these principles when gene
 
 ## Working a Case
 
-Work through this order on any real request. Keep the steps, this framework and its terms out of the reply.
+Work through this order on any real request. Give the reason for each change in plain words.
 
 1. **Check what you were told.** Redo the user's sums, counts, sample data and contrast figures before designing on them. Read quoted rules and approvals word by word. If one covers less than someone claims, tell the user so directly, not only inside a draft. If a source got one thing wrong, say the rest of it needs a recheck.
 2. **List the fixed points.** Every limit, date, person, frozen part and odd remark must change the design or get a sentence. Note who looks at the screen, on what device, in what light and from how far.
@@ -40,7 +40,7 @@ Before sending:
 
 ## Scoring
 
-**Goal: 10/10.** Score by counting satisfied rows in the [Quick Diagnostic](#quick-diagnostic) (8 yes/no checks): `score = round(satisfied / 8 × 10)`. Bands follow directly: **10** = all 8 pass (hierarchy reads blurred and in grayscale, every value on a scale); **9** = exactly 1 gap (usually weak hierarchy or thin white space); **6-8** = 2-3 gaps; **<=5** = 4+ gaps (arbitrary spacing, color doing the work hierarchy should, or failing contrast). When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows to fix to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score by counting satisfied rows in the [Quick Diagnostic](#quick-diagnostic) (8 yes/no checks): `score = round(satisfied / 8 × 10)`. Bands follow directly: **10** = all 8 pass (hierarchy reads blurred and in grayscale, every value on a scale); **9** = exactly 1 gap (usually weak hierarchy or thin white space); **6-8** = 2-3 gaps; **<=5** = 4+ gaps (arbitrary spacing, color doing the work hierarchy should, or failing contrast). When the user asked for a score, a rating or an audit, state the current score and the specific diagnostic rows to fix to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The Refactoring UI Framework
 
@@ -259,6 +259,8 @@ Audit any UI design:
 | Are shadows appropriate for elevation? | Elements float at wrong level | Match shadow scale to element purpose |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete system with visual before/after examples:
 

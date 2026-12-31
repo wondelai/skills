@@ -4,7 +4,7 @@ description: 'Load before you write, fix or review developer docs: a README, how
 license: MIT
 metadata:
   author: wondelai
-  version: "1.3.1"
+  version: "1.3.2"
 ---
 
 # Technical Documentation
@@ -22,7 +22,7 @@ Rules come in two layers. Structural and content rules (headings, procedures, co
 
 ## Working a Case
 
-Real requests arrive with source material (code, logs, notes, an old page) and a belief about what the docs should say. Work in this order and keep the method out of the reply. These steps should make the answer more exact, not longer.
+Real requests arrive with source material (code, logs, notes, an old page) and a belief about what the docs should say. Work in this order. These steps should make the answer more exact, not longer.
 
 1. **Budget the words first.** If the user set a limit, plan the whole reply at about 85% of it, counting tables, messages and closing notes. Give each deliverable a share and decide what to leave out before you write. Limits on one part, such as a page or a number of sentences, bind too. Cut background, audience statements, repeated warnings and extra sections before you cut a step.
 2. **Trace what the system does.** Follow the user's own sample through the code or log by hand. Try defaults, zero and empty values, options used together, and what is printed or returned when something fails.
@@ -45,7 +45,7 @@ Before you send, check these points and fix what fails:
 
 ## Scoring
 
-**Goal: 10/10.** Score = number of Quick Diagnostic rows passed (10 rows, 1 point each; the `[EN]` row auto-passes for non-English docs). Bands: **9-10** = ships as is; **7-8** = word- and voice-level edits only; **5-6** = restructure sections, then re-edit; **≤4** = rewrite from the doc-type skeleton. Blocking findings — wrong or unverifiable facts, a procedure that can't be completed, information that exists only in an image or in an informative image without alt text — are a separate gate: the doc is **not shippable** at any score until they're fixed. When the user asked for a score, a rating or an audit, report the score, the failed rows, and the exact edits that reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score = number of Quick Diagnostic rows passed (10 rows, 1 point each; the `[EN]` row auto-passes for non-English docs). Bands: **9-10** = ships as is; **7-8** = word- and voice-level edits only; **5-6** = restructure sections, then re-edit; **≤4** = rewrite from the doc-type skeleton. Blocking findings — wrong or unverifiable facts, a procedure that can't be completed, information that exists only in an image or in an informative image without alt text — are a separate gate: the doc is **not shippable** at any score until they're fixed. When the user asked for a score, a rating or an audit, report the score, the failed rows, and the exact edits that reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 

@@ -4,7 +4,7 @@ description: 'Load before you write or review a small business marketing plan, p
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # The 1-Page Marketing Plan Framework
@@ -19,7 +19,7 @@ Most businesses treat marketing as disconnected tactics: an ad here, a social po
 
 ## Working a Case
 
-The nine squares are your private checklist, not the outline of the reply. Answer the questions asked, in their order and in the user's own words. Work like this:
+The nine squares are a checklist to work through, not the outline of the reply. Answer the questions asked, in their order and in the user's own words. Work like this:
 
 1. **Set the length first.** If there is a limit, plan the whole reply at about 85% of it, tables and messages included. Do the same for a message with its own limit. Give each question a share and decide what to leave out before you write.
 2. **Mark up the material.** Note every figure, date, person, quote, limit and belief. Each one changes the answer, gets a line, or is left out on purpose. Look twice at the odd remark and at the row you were about to set aside: it may hold the cause, or a cheap way to reach new customers.
@@ -51,7 +51,7 @@ Before sending, check:
 | 7-8 | 6-7 | All squares addressed with reasonable specificity; some lack detail |
 | 9-10 | 8-9 | Every square specific, measurable, and ready for execution |
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## The 9-Square Grid
 

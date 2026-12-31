@@ -4,7 +4,7 @@ description: 'Load before you move business rules out of a view, framework or da
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Clean Architecture Framework
@@ -17,7 +17,7 @@ A disciplined approach to structuring software so that business rules remain ind
 
 ## Working a Case
 
-Work in this order. Use the ideas below without naming them, their circles or their terms to the user. Answer the points in the user's own order and add no extra sections.
+Work in this order. Answer the points in the user's own order, in plain words, and add no extra sections.
 
 1. **Settle the right result first.** Work the user's own example by hand from the written rule. Then rebuild the wrong figure step by step, so each fault is visible. Where code, tests, documents and the user disagree, say which one holds and why. A passing test proves nothing if its expected value came from the code.
 2. **Trace what the code really needs.** Follow each import to its end, because an indirect chain counts as much as a direct one. Look for hidden inputs too: the clock, settings, the environment, the current user. List only the cuts that free the code in question. Moving files to new folders cuts nothing, and a type-only import does not help where a real value is used.
@@ -39,7 +39,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** `score = round(rows passed / 7 × 10)` over the seven Quick Diagnostic rows. Bands: **9-10** (6-7 rows) = Dependency Rule holds, business logic is framework- and DB-independent; **7-8** (5 rows) = core is testable but some details leak inward; **4-6** (3-4 rows) = framework or persistence dictates structure; **<=3** (0-2 rows) = the rule is not applied (no boundaries — business rules live in controllers and ORM models). When the user asked for a score, a rating or an audit, report the score, the failed diagnostic rows, and the specific inversion needed to fix each, in plain words. For any other request, leave the score out, and don't add layers just to pass a row.
+**Goal: 10/10.** `score = round(rows passed / 7 × 10)` over the seven Quick Diagnostic rows. Bands: **9-10** (6-7 rows) = Dependency Rule holds, business logic is framework- and DB-independent; **7-8** (5 rows) = core is testable but some details leak inward; **4-6** (3-4 rows) = framework or persistence dictates structure; **<=3** (0-2 rows) = the rule is not applied (no boundaries — business rules live in controllers and ORM models). When the user asked for a score, a rating or an audit, report the score, the failed diagnostic rows, and the specific inversion needed to fix each, in plain words. For any other request, skip the score, and don't add layers just to pass a row.
 
 ### 1. Dependency Rule and Concentric Circles
 

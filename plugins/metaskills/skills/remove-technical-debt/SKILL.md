@@ -4,7 +4,7 @@ description: 'Load before you pay down technical debt in a big old codebase, jud
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Remove Technical Debt
@@ -17,7 +17,7 @@ Take a large, aged, tangled codebase that everyone is afraid to touch and pay it
 
 ## Working a Case
 
-When the user describes a situation and asks for an answer, give the finished answer now. The tracker, intake, phases and sign-offs below are only for a user who wants to run the whole journey in their repo. Leave the names of this skill and its phases out of the reply. Work in this order:
+When the user describes a situation and asks for an answer, give the finished answer now. The tracker, intake, phases and sign-offs below are only for a user who wants to run the whole journey in their repo. Work in this order:
 
 1. **Set the length.** Plan the whole reply, tables and drafts included, at about 85% of the user's limit, and each draft at 85% of its own limit. Decide what to leave out before you write.
 2. **Put every date on one calendar.** Include releases, freezes, holidays, contract ends, last working days and each phase of every option, also the option you will reject. For each step, ask whether the people, systems and permissions it needs are still there that day. Name every clash.

@@ -4,7 +4,7 @@ description: 'Load before you audit an interface for usability, rank its problem
 license: MIT
 metadata:
   author: wondelai
-  version: "1.8.0"
+  version: "1.8.1"
 ---
 
 # UX Heuristics Framework
@@ -17,7 +17,7 @@ Practical usability principles for evaluating and improving user interfaces. Use
 
 ## Working a Case
 
-Work in this order. Keep the method to yourself: no heuristic names, severity numbers or scores unless the user asks for them or for an audit. These steps sharpen the parts the user asked for. What a step adds goes in as one sentence inside such a part, and only if it changes what the user does.
+Work in this order. Describe a problem by what happens to the person using the screen; the name of a heuristic alone explains nothing. Severity numbers and scores belong in an audit. These steps sharpen the parts the user asked for. What a step adds goes in as one sentence inside such a part, and only if it changes what the user does.
 
 1. **Set the length first.** Plan the reply at about 85% of any limit, with headings, tables, screen copy and drafts included. Size the copy and drafts first, because they must be complete. As a rough guide, a table row takes 15 words and a full screen 60. The analysis gets what is left: one line per reason, and a table or a list for a point, never both. Decide what to leave out before writing: repeats, background and second options, never a requested part.
 2. **List what must be dealt with:** every question, person, date, fixed rule, objection and odd remark in the material. Each one changes something in the reply or gets a short answer.
@@ -41,7 +41,7 @@ Before sending, check:
 
 ## Scoring
 
-Use this section only when the user asks for a score, a rating or an audit. **Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost 2, minor/cosmetic 1), never below 0. Then apply the caps: any severity-4 issue caps the score at 5, and if users cannot finish the main task it is at most 2. Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. State the current score, the highest-severity issues, and the specific fixes needed to reach 10/10, in plain words. For any other request, leave the score out of the reply.
+Use this section only when the user asks for a score, a rating or an audit. **Goal: 10/10.** Audit the interface, rate every issue on the severity scale below, then score the interface from its Quick Diagnostic results: start at 10 and subtract per failed diagnostic row, weighted by the worst severity it triggers (catastrophic/major rows cost 2, minor/cosmetic 1), never below 0. Then apply the caps: any severity-4 issue caps the score at 5, and if users cannot finish the main task it is at most 2. Bands: **9-10** = no severity-3+ issues and ≤1 failed diagnostic row; **6-8** = some major issues or several failed rows; **3-5** = a catastrophic issue or many failed rows; **≤2** = core tasks blocked. State the current score, the highest-severity issues, and the specific fixes needed to reach 10/10, in plain words.
 
 ## Krug's Usability Principles
 
@@ -245,6 +245,8 @@ See: [references/dark-patterns.md](references/dark-patterns.md) when you suspect
 | Analytics review | Ongoing | 30 min | Patterns and problems |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on usability principles developed by Steve Krug and Jakob Nielsen:
 

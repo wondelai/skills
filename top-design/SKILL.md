@@ -4,7 +4,7 @@ description: 'Load before you design, fix or review a showpiece website or portf
 license: MIT
 metadata:
   author: wondelai
-  version: "1.8.0"
+  version: "1.8.1"
 ---
 
 # Top-Design: Award-Winning Digital Experiences
@@ -43,7 +43,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Rate any digital experience 0-10 using the rubric below -- a 10/10 would be featured on Awwwards. The [Quick Diagnostic](#quick-diagnostic) count sets the band; the weighted category total below picks the number inside that band. When the user asked for a score, a rating or an audit, state that one score and the specific improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Rate any digital experience 0-10 using the rubric below -- a 10/10 would be featured on Awwwards. The [Quick Diagnostic](#quick-diagnostic) count sets the band; the weighted category total below picks the number inside that band. When the user asked for a score, a rating or an audit, state that one score and the specific improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ### Scoring Rubric
 
@@ -295,6 +295,8 @@ Score 1 point per row answered "yes", then map the count to the Scoring Rubric b
 | Are focus states both beautiful AND accessible? | One sacrificed for the other | Pillar 7 -- on-brand indicators meeting WCAG visibility |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [Designing with Type](https://www.amazon.com/Designing-Type-Essential-Typography/dp/0823014134?tag=wondelai00-20) by James Craig -- foundational text on typographic principles and hierarchy
 - [Grid Systems in Graphic Design](https://www.amazon.com/Grid-Systems-Graphic-Design-Communication/dp/3721201450?tag=wondelai00-20) by Josef Muller-Brockmann -- the definitive work on grid-based composition

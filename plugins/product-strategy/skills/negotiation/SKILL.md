@@ -4,7 +4,7 @@ description: 'Load before you ask for a raise, answer a job offer, negotiate a v
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.2"
+  version: "1.7.3"
 ---
 
 # Negotiation
@@ -17,7 +17,7 @@ Tactical empathy-based negotiation framework from FBI hostage negotiator Chris V
 
 ## Working a Case
 
-Do this thinking before you write. Answer the parts the user asked for, in their order. Don't name the method or its terms unless they ask about it.
+Do this thinking before you write. Answer the parts the user asked for, in their order, and explain any term of the method you use.
 
 1. **Find the interest behind the words.** Look at what the other side repeated, said in passing, or was cut off saying. Build the plan around it, but call it a guess and give the user a question that tests it. Money may still matter too.
 2. **Rebuild every figure from the source.** Check the period, what is counted twice, and what each percentage applies to. Show the other side's claim as they state it, then like for like. Correct the user's own wrong figures and beliefs in the first lines, with the reason.
@@ -39,7 +39,7 @@ Before you send, check:
 
 ## Scoring
 
-**Goal: 10/10.** For a **plan**, use the 6-row Quick Diagnostic: `score = round(rows passed / 6 × 10)`. For a **conversation that already happened**, add four rows and score 1 point per row out of 10: emotions labeled out loud; "That's right" earned, not "You're right"; no "Why?", splitting the difference, or chasing "yes"; at least one Black Swan surfaced. Bands: **9-10** = every row, or all but one after the conversation; **7-8** = solid, with one to three gaps; **4-6** = some prep, but likely to argue the position or chase "yes"; **<=3** = no audit, no walk-away point, splitting the difference. When the user asked for a score, a rating or an audit, state the score, which mode you used, and the specific gaps to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** For a **plan**, use the 6-row Quick Diagnostic: `score = round(rows passed / 6 × 10)`. For a **conversation that already happened**, add four rows and score 1 point per row out of 10: emotions labeled out loud; "That's right" earned, not "You're right"; no "Why?", splitting the difference, or chasing "yes"; at least one Black Swan surfaced. Bands: **9-10** = every row, or all but one after the conversation; **7-8** = solid, with one to three gaps; **4-6** = some prep, but likely to argue the position or chase "yes"; **<=3** = no audit, no walk-away point, splitting the difference. When the user asked for a score, a rating or an audit, state the score, which mode you used, and the specific gaps to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 

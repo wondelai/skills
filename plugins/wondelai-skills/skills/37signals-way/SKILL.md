@@ -4,7 +4,7 @@ description: 'Load before you scope a project to a fixed deadline, cut or refuse
 license: MIT
 metadata:
   author: wondelai
-  version: "1.5.1"
+  version: "1.5.2"
 ---
 
 # The 37signals Product Development Framework
@@ -17,7 +17,7 @@ A system for building profitable software without bloat, bureaucracy, or burnout
 
 ## Working a Case
 
-For a real situation, work in this order. Answer in the user's words and in the shape they asked for. Leave the terms of the method (appetite, pitch, betting table, circuit breaker) out unless they use them.
+For a real situation, work in this order. Answer in the user's words and in the shape they asked for. If you use a term of the method (appetite, pitch, betting table, circuit breaker), explain it in plain words.
 
 1. **Find the real trouble.** Compare what was asked for with what people do during the work. List each separate cause the evidence shows, with its size. If a changed rule, date or habit would remove one of them this week without software, say so first. If that change needs someone else's yes, keep it apart from the build, so the plan still works after a no.
 2. **Redo the user's numbers.** Count only the days on which work can still be added, then subtract absences, support, test days and side requests, each on its own line. Put a wrong figure next to the right one. Look for the date that really binds. It is often earlier than the one the user names. If the plan leans on something that exists already, have its builder confirm that it does the new job as it stands.
@@ -49,7 +49,7 @@ Checks before sending:
 - **3-4:** Heavy process (standups, sprints, story points) with occasional simplicity efforts
 - **0-2:** Feature factory: long-term roadmaps, large teams, estimation rituals, no shaping
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
 
 ### 1. Build Less, Underdo the Competition
 

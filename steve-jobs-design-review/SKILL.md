@@ -4,7 +4,7 @@ description: 'Load before you judge whether a product, design or roadmap is good
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Steve Jobs Design Review
@@ -17,7 +17,7 @@ Run design and product reviews the way Steve Jobs ran them: start from the custo
 
 ## Working a Case
 
-Work through this before you write. It decides what the answer says, not how it is laid out: answer the user's questions in their order, and never show them these steps, their names or a section they did not ask for.
+Work through this before you write. It decides what the answer says, not how it is laid out: answer the user's questions in their order, and add no section they did not ask for.
 
 1. **Set the length first.** Plan the whole reply, tables and drafts included, at about 85% of the user's limit. Plan every draft with its own limit at 85% of that too. Decide now what to leave out. Drop background and repeated reasons before you drop a decision, a date or a risk.
 2. **Name the promise.** Say in one sentence what the customer does first and what they get. Find the moment in the material where that breaks, and build the verdict on it.
@@ -37,7 +37,7 @@ Before sending, check three things: each table and sum agrees with the text arou
 
 ## Scoring
 
-**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. A row you could not check from what you were given counts as failed and is listed as "not shown". Without a cold run (row 3) or a working demo (row 4) the verdict is NOT DONE whatever the count. There is no "pretty good". When the user asked for a score, a rating or a full design review, state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10, in plain words. For any other request, including a ship or no-ship decision, use the score to check your own work and leave it out of the reply. If you have not used the product yourself, say so in one short line at most.
+**Goal: 10/10.** Count how many of the 7 Quick Diagnostic rows the product passes, then map to 0-10: 7/7 = 10, 6/7 = 9, 5/7 = 7, 4/7 = 6, 3/7 = 4, ≤2/7 ≤ 3. Bands: **9-10** = insanely great, ships; **5-8** = real cuts and fixes required; **≤4** = not done, back to demos. A row you could not check from what you were given counts as failed and is listed as "not shown". Without a cold run (row 3) or a working demo (row 4) the verdict is NOT DONE whatever the count. There is no "pretty good". When the user asked for a score, a rating or a full design review, state the score, the exact rows that failed, and the specific cuts or fixes required to reach 10/10, in plain words. For any other request, including a ship or no-ship decision, use the score to check your own work. If you have not used the product yourself, say so in one short line at most.
 
 ## Framework
 
@@ -275,6 +275,8 @@ See [references/review-protocol.md](references/review-protocol.md) when running 
 Steve Jobs (1955-2011) co-founded Apple and led it to create the Mac, iPod, iPhone, and iPad, building the most valuable company in the world on design-led product development. This skill distills his documented review practices and standards from Walter Isaacson's authorized biography, Ken Segall's *Insanely Simple*, and Ken Kocienda's *Creative Selection*.
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 This skill is based on documented accounts of Steve Jobs' product and design review practices:
 

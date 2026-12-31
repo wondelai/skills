@@ -4,7 +4,7 @@ description: 'Load before you judge a product idea, plan a roadmap, staff produc
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Empowered Product Teams Framework
@@ -19,7 +19,7 @@ Most product failures come not from bad engineering or design but from building 
 
 ## Working a Case
 
-Work through the steps that fit the request and keep them out of the reply. Use the user's own words and headings, not this skill's terms. A check should change a line, not add a section.
+Work through the steps that fit the request. Use the user's own words and headings, and explain any term of the method you use. A check should change a line, not add a section.
 
 1. **Set the length before you write.** You cannot count words while writing, and drafts land above their aim. Plan the whole reply at about 85% of the user's limit, with headings, tables and drafts included. Do the same for each message or page with its own limit; for a range, aim at the middle. Give each requested part a share, then decide what to leave out: repeated facts, second examples and side risks that change no decision.
 2. **Collect claims and loose facts.** List each claim the leader or stakeholder makes, and each person, date, absence, contract term and odd remark. Each one that affects the decision gets an answer or a place in the plan. Correct a wrong belief with the evidence beside it. Say so when two claims in one plan pull against each other.
@@ -41,7 +41,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score product team structures, discovery practices, or delivery processes by the seven-row Quick Diagnostic below: `score = round(rows satisfied / 7 × 10)`. Bands: **9-10** (6-7 rows) = empowered teams own outcomes and discovery runs continuously with engineers; **7-8** (5 rows) = the model is in place with one or two weak habits; **5-6** (4 rows) = discovery happens but inconsistently, or teams own output with partial outcome accountability; **<=4** (0-3 rows) = a feature factory: teams receive a roadmap of dated features and skip discovery. When the user asked for a score, a rating or an audit, state the current score and the specific failed diagnostic rows to fix to reach 10/10, in plain words. For any other request, leave the score out of the reply.
+**Goal: 10/10.** Score product team structures, discovery practices, or delivery processes by the seven-row Quick Diagnostic below: `score = round(rows satisfied / 7 × 10)`. Bands: **9-10** (6-7 rows) = empowered teams own outcomes and discovery runs continuously with engineers; **7-8** (5 rows) = the model is in place with one or two weak habits; **5-6** (4 rows) = discovery happens but inconsistently, or teams own output with partial outcome accountability; **<=4** (0-3 rows) = a feature factory: teams receive a roadmap of dated features and skip discovery. When the user asked for a score, a rating or an audit, state the current score and the specific failed diagnostic rows to fix to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -214,6 +214,8 @@ See [references/case-studies.md](references/case-studies.md) when you want a wor
 | Do you ship validated increments at least every two weeks? | Too slow to learn | Smaller increments; invest in CI/CD and feature flags |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete methodology, case studies, and deeper insights:
 

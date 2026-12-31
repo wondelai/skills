@@ -4,7 +4,7 @@ description: 'Load before you design or review a native iPhone or iPad screen, c
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.1"
+  version: "1.7.2"
 ---
 
 # iOS Human Interface Guidelines Design Skill
@@ -17,7 +17,7 @@ Apple's HIG names eight design principles: purpose, agency, responsibility, fami
 
 ## Working a Case
 
-Work through a real request in this order. Keep the steps, this skill's terms and any section nobody asked for out of the reply.
+Work through a real request in this order. Answer in plain words, and add no section nobody asked for.
 
 1. **Test what you were told.** Read code for what it does, not for what the user says it does. Check every figure, quoted remark and belief about iOS. Correct the wrong ones with the evidence, the user's own included.
 2. **Picture the moment of use.** Note the device, the oldest iOS version, the place, the light, the connection and the text size. Let them overrule a default: a stargazing app stays dark even on a phone in light mode, so lock its appearance instead of following the system.
@@ -39,7 +39,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score 1 point per satisfied row of the Quick Diagnostic (6 rows), plus up to 4 points for native idiom: +1 semantic colors/text styles throughout (no hardcoded values), +1 system controls over custom reimplementations, +1 standard gestures and meaningful haptics, +1 SF Symbols and correct app-icon shape. Bands: **9-10** = native, accessible, adapts to Dark Mode and Dynamic Type, zero foreign patterns; **7-8** = native and accessible with two or three named gaps; **5-6** = works but leaks Android idioms or hardcodes color/size; **<=4** = fails safe areas, touch targets, or VoiceOver. When the user asked for a score, a rating or an audit, state the score and the specific improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score 1 point per satisfied row of the Quick Diagnostic (6 rows), plus up to 4 points for native idiom: +1 semantic colors/text styles throughout (no hardcoded values), +1 system controls over custom reimplementations, +1 standard gestures and meaningful haptics, +1 SF Symbols and correct app-icon shape. Bands: **9-10** = native, accessible, adapts to Dark Mode and Dynamic Type, zero foreign patterns; **7-8** = native and accessible with two or three named gaps; **5-6** = works but leaks Android idioms or hardcodes color/size; **<=4** = fails safe areas, touch targets, or VoiceOver. When the user asked for a score, a rating or an audit, state the score and the specific improvements needed to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## iOS Design Framework
 
@@ -300,6 +300,8 @@ The eight framework sections above each link their deep-dive reference inline at
 - See [references/system-integration.md](references/system-integration.md) when wiring the app into the OS---Siri/Shortcuts intents, Handoff, drag-and-drop, universal links, and Spotlight indexing.
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete guidelines, platform-specific guidance, and latest updates:
 

@@ -4,7 +4,7 @@ description: 'Load before you design a referral or invite program, get a product
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Word-of-Mouth & Virality Framework
@@ -19,7 +19,7 @@ See: [references/word-of-mouth.md](references/word-of-mouth.md) when the brief o
 
 ## Working a Case
 
-Work in this order. Answer in the user's own terms and in the order they asked. Leave the framework's name and labels out of the reply.
+Work in this order. Answer in the user's own terms and in the order they asked, and explain any label of the framework you use.
 
 1. **Rebuild the numbers.** Keep people reached, people who passed it on, sign-ups and paying customers apart. Compare rates per person reached, not raw totals. If the groups differed in audience, length or terms, say so, and test whether that alone could explain the gap.
 2. **Correct wrong beliefs early**, each with the figure that disproves it. Before crediting a campaign with a rise, look for anything else that changed in the same weeks. Show traced sales and the total change side by side, and say what stays unproven.

@@ -4,12 +4,12 @@ description: 'Load before you plan a new website, write its message, design a la
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Create a Website
 
-There are two ways to use this skill. Pick one before you start, and mention the choice only if the user asks.
+There are two ways to use this skill. Pick one before you start.
 
 - **Direct answer.** The user describes a situation and asks for finished things: page text, a form, a file, a decision, a plan. Follow "Working a Case" and deliver everything in one reply. Skip the intake, tracker, phases and sign-offs.
 - **Project run.** The user wants to build a site together over several sessions, in a codebase. Run the ten phases below in order: message, design, conversion, review. Ask before each decision and keep the results in the project's `docs/` folder.
@@ -40,7 +40,7 @@ Checks before sending:
 - **Law.** Check what the visitors' country requires on payment, cancellation, delivery, privacy and company details. If a rule may limit the offer, change the page and button to fit, and say who should confirm it.
 - **Permission.** Someone who refused to be quoted may count in a total, never in a row or a story that points to them.
 - **Loose ends.** If people already heard something the new page contradicts, say whom the owner must correct.
-- **Voice.** Use the user's numbering and plain words. Leave this skill, its phases and its methods out unless the user asks about them. Add no score and no extra section beyond a short list of what to settle before launch.
+- **Voice.** Use the user's numbering and plain words. Add no score and no extra section beyond a short list of what to settle before launch.
 
 ## Journey Map
 

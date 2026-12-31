@@ -4,7 +4,7 @@ description: 'Load before you build or review an outbound B2B sales team, split 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Predictable Revenue Framework
@@ -17,7 +17,7 @@ A systematic approach to building a scalable, predictable B2B sales machine — 
 
 ## Working a Case
 
-Answer what was asked, in the user's order and in their own words for roles and stages. Don't name this method or add sections. Work through these steps before you write:
+Answer what was asked, in the user's order and in their own words for roles and stages. Add no sections. Work through these steps before you write:
 
 1. **Dates.** Look for a deadline that falls earlier than the user thinks. Open with it, and leave time for the other side to confirm. When a prospect is tied to a supplier, their decision date is the contract end minus the notice period. Contact them well before that.
 2. **Clean counts.** Rebuild each stage from the records: booked, held, accepted by the closer, won, lost, still open. Take out what never happened, repeats, and anything outside the agreed definition. Credit a source only with opportunities it found itself and that fit the definition. Use the cleaned count in the headline, the comparison and the forecast. Never leave it in a side note under a verdict built on the raw count.
@@ -37,7 +37,7 @@ Check before sending:
 
 ## Scoring
 
-**Goal: 10/10.** Score a sales process 0-10 by awarding 2 points for each of the five [Quick Diagnostic](#quick-diagnostic) rows it satisfies (prospecting/closing separated, defined outbound process, 3-month pipeline predictability, known lead-type mix, standardized SDR→AE handoff). Bands: **9-10** = role separation plus a repeatable process that predicts pipeline; **7-8** = one row still open; **5-6** = some specialization but ad-hoc prospecting or unpredictable pipeline; **≤4** = one person prospects and closes, revenue depends on heroics. When the user asked for a score, a rating or an audit, give the current score and the specific diagnostic rows blocking 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score a sales process 0-10 by awarding 2 points for each of the five [Quick Diagnostic](#quick-diagnostic) rows it satisfies (prospecting/closing separated, defined outbound process, 3-month pipeline predictability, known lead-type mix, standardized SDR→AE handoff). Bands: **9-10** = role separation plus a repeatable process that predicts pipeline; **7-8** = one row still open; **5-6** = some specialization but ad-hoc prospecting or unpredictable pipeline; **≤4** = one person prospects and closes, revenue depends on heroics. When the user asked for a score, a rating or an audit, give the current score and the specific diagnostic rows blocking 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The Three Types of Leads
 
@@ -217,6 +217,8 @@ Audit any B2B sales process:
 | Is SDR→AE handoff standardized? | Leads lost in transition | Create handoff checklist |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete system:
 

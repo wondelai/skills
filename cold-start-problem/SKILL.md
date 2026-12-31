@@ -4,7 +4,7 @@ description: 'Load before you launch or grow a marketplace, social or team app, 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # The Cold Start Problem
@@ -17,7 +17,7 @@ A framework for starting and scaling products that live or die by network effect
 
 ## Working a Case
 
-Do this working silently. Reply in the user's own words and in the order they asked, with no framework terms and no sections they did not request. A step that changes nothing for this user leaves no trace in the reply.
+Work through these steps before you write. Reply in the user's own words and in the order they asked, add no sections they did not request, and explain any framework term you use. A step that changes nothing for this user needs no line in the reply.
 
 1. **Split every total by where and when people can really serve each other:** place, time of day, team, category. Show the rows unmerged and name the level where success jumps. Set the bar for a working network where most succeed, not where results only start to improve. If you accept a lower bar, state its success rate beside it.
 2. **Find what a completed exchange depends on.** Compare exchanges that had each ingredient with those that lacked it. If the material lets you compare people who got an early success with those who did not, put both return rates in the reply: that gap is the best argument against opening too thin. Keen people may do both things, so call it a pattern and say what would test it. If those who left share a bad experience, ask how many who stayed had it too. Two similar group averages show that a measure does not tell good networks from bad ones, not that it never matters. Name any row that does not fit your reading. Every ingredient that matters must come back in the plan and in the final test.
@@ -48,7 +48,7 @@ Before sending, check:
 - **3-4:** Generic user-acquisition plan; network thinking limited to "add invites and hope it spreads"
 - **0-2:** Big-bang launch to everyone at once, vanity signups, no hard-side strategy, no liquidity measures
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -201,6 +201,8 @@ See [references/scale-ceiling-moat.md](references/scale-ceiling-moat.md) when gr
 | Is anything defending the hard side from rivals? | Cherry-pickers will peel off your best segments | Deepen hard-side economics and pro tooling |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [*"The Cold Start Problem: How to Start and Scale Network Effects"*](https://www.amazon.com/Cold-Start-Problem-Andrew-Chen/dp/0062969749?tag=wondelai00-20) by Andrew Chen
 - [*"Platform Revolution"*](https://www.amazon.com/Platform-Revolution-Networked-Markets-Transforming/dp/0393249131?tag=wondelai00-20) by Geoffrey Parker, Marshall Van Alstyne & Sangeet Paul Choudary

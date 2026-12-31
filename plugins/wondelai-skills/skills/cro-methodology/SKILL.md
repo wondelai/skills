@@ -4,7 +4,7 @@ description: 'Load before you find why visitors don''t buy or sign up, plan chan
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # CRO Methodology
@@ -17,7 +17,7 @@ Scientific, customer-centric approach to conversion rate optimization based on t
 
 ## Working a Case
 
-Use this order for a real request. Reply in the structure and words the user asked for, and keep the names of these methods out of it.
+Use this order for a real request. Reply in the structure and words the user asked for.
 
 1. **Plan the length first.** Under a word limit, plan for about 85% of it, tables and drafts included. Give each part a share and decide what to leave out before you write. Limits on a part count too, such as "two sentences". Spend the words on decisions, sums and text the user will paste, and say each point once. If the reply will be spoken, use short sentences and few tables.
 2. **List every fact that binds.** Dates, holidays, contracts, approvals, pages that can't be changed, staff time, side remarks, who agreed to be quoted. Each one changes the plan or gets a mention. Check public claims against the firm's own records and redo the sum behind each.
@@ -39,7 +39,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score any landing page, funnel, or conversion flow against the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** = at most one row fails: single clear action, research-grounded O/CO table, value prop legible in 5 seconds, proof at every friction point, funnel mapped, path free of UX blockers; **7-8** = two rows fail; **4-6** = three or four fail: guessed objections, generic best-practices copy, proof buried in FAQs; **<=3** = competing CTAs, no funnel map, claims with no proof. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score any landing page, funnel, or conversion flow against the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** = at most one row fails: single clear action, research-grounded O/CO table, value prop legible in 5 seconds, proof at every friction point, funnel mapped, path free of UX blockers; **7-8** = two rows fail; **4-6** = three or four fail: guessed objections, generic best-practices copy, proof buried in FAQs; **<=3** = competing CTAs, no funnel map, claims with no proof. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work.
 
 ## The CRO Frameworks
 

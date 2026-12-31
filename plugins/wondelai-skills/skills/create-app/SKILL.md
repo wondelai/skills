@@ -4,7 +4,7 @@ description: 'Load before you start a new app, test demand for it, choose its fi
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Create an App
@@ -17,7 +17,7 @@ Take a raw app idea to a validated, cleanly architected first version that ships
 
 ## Working a Case
 
-Most users bring a situation and want a written answer: a verdict, a scope, a plan, a message to send. Give the whole answer now, in the parts and order they asked for. State an assumption in a clause instead of asking a round of questions. Leave out the intake, the tracker, the `docs/` files and the phases, and don't bring them or this skill up unless the user asks. Run the journey below only when the user wants to be led through it step by step. Work in this order. It guides your thinking and is not an outline for the reply; a step that does not fit the case gets no words:
+Most users bring a situation and want a written answer: a verdict, a scope, a plan, a message to send. Give the whole answer now, in the parts and order they asked for. State an assumption in a clause instead of asking a round of questions. Skip the intake, the tracker, the `docs/` files and the phases. Run the journey below only when the user wants to be led through it step by step. Work in this order. It guides your thinking and is not an outline for the reply; a step that does not fit the case gets no words:
 
 1. **Find what decides the case.** Go through every name, date, price, side remark and unanswered question in the material. Open with the verdict, then correct each wrong belief with the user's own figures. Deal with every detail that changes a decision.
 2. **Rebuild the numbers.** Count only independent people who match the buyer, and say what each rate is a share of. Set demand, including what already arrives in a normal week, against the capacity people have really delivered or confirmed. Show a good and a bad case, and how long any backlog lasts.

@@ -4,7 +4,7 @@ description: 'Load before you plan servers, databases, caches or queues, size th
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # System Design Framework
@@ -17,7 +17,7 @@ A structured approach to designing large-scale distributed systems. Apply these 
 
 ## Working a Case
 
-Use this order for a real plan, review or incident. Answer in the shape the user asked for: no step names, no framework terms, no section they didn't request. A finding from these steps goes inside the part it affects, in a sentence.
+Use this order for a real plan, review or incident. Answer in the shape the user asked for, in plain words, with no section they didn't request. A finding from these steps goes inside the part it affects, in a sentence.
 
 1. **Set the length first.** If the user gives a limit, plan the whole reply at about 85% of it and split that across the parts they asked for. Sums, table cells and drafts all count as words. Decide before writing what to leave out. Cut side remarks and repeated sums first, never a figure the decision rests on.
 2. **List what the material contains:** every limit, date, promise, rule, person and odd remark. Use, correct or flag each one. Quote dates and contract wording exactly, and say what a vague term in a promise must mean for it to be testable.
@@ -38,7 +38,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 (7-8 rows) = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 7-8 (6 rows) = solid, with two gaps; 4-6 (3-5 rows) = the design works but skips estimation, redundancy, or operations; <=3 (0-2 rows) = architecture proposed before requirements or estimates exist. When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply. Don't add monitoring, deployment or caching advice just to satisfy a row the user's question doesn't touch.
+**Goal: 10/10.** Score a design by how many of the eight Quick Diagnostic rows it satisfies — `score = round(passed / 8 × 10)`: 9-10 (7-8 rows) = all/nearly all rows pass — explicit requirements, real estimates, redundancy, a stated DB-scaling and caching strategy, async via queues, monitoring, and a deployment plan, with tradeoffs named; 7-8 (6 rows) = solid, with two gaps; 4-6 (3-5 rows) = the design works but skips estimation, redundancy, or operations; <=3 (0-2 rows) = architecture proposed before requirements or estimates exist. When the user asked for a score, a rating or an audit, state the current score, name the failing diagnostic rows, and give the specific fix for each, in plain words. For any other request, use the score to check your own work. Don't add monitoring, deployment or caching advice just to satisfy a row the user's question doesn't touch.
 
 ## The System Design Framework
 

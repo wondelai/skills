@@ -4,7 +4,7 @@ description: 'Load before you plan or review a one-week sprint, settle a dispute
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Design Sprint Framework
@@ -17,7 +17,7 @@ A five-day process for answering critical business questions through design, pro
 
 ## Working a Case
 
-Take the steps that fit the request, in this order. Keep the terms of this method out of the reply unless the user uses them, and add no section they didn't ask for.
+Take the steps that fit the request, in this order. Explain any term of the method you use, and add no section the user didn't ask for.
 
 1. **Start from the decision.** Find who decides, by when, and what a wrong choice costs. Open with your recommendation, then correct each belief the material contradicts and show the evidence.
 2. **Choosing the problem.** Cost every candidate for the same period and on the same basis, with all its parts, even for the ones you reject. Show the sum behind each figure or drop the figure. Separate what the team can change from what it can't. If your choice rests on an assumed share, name the check to make before the week and the result that would change your mind.
@@ -55,7 +55,7 @@ Before sending, check:
 
 A plan missing the Decider, real users, or a same-day prototype caps at 6 — those are the failure modes the sprint exists to prevent.
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## The 5-Day Sprint Process
 
@@ -254,6 +254,8 @@ Audit any sprint plan:
 | Will team commit to no interruptions? | Won't maintain focus | Get buy-in from leadership |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete methodology, exercises, and case studies:
 

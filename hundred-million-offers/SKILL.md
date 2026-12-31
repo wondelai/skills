@@ -4,7 +4,7 @@ description: 'Load before you build or review an offer, add bonuses or a guarant
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.1"
+  version: "1.6.2"
 ---
 
 # Grand Slam Offer Creation Framework
@@ -17,7 +17,7 @@ Framework for creating offers so good people feel stupid saying no. What you sel
 
 ## Working a Case
 
-Use the rest of this file as a private toolbox. Answer the questions asked, in their order and in the user's own words, without framework terms or extra sections. Work in this order:
+Answer the questions asked, in their order and in the user's own words. Explain any framework term you use, and add no extra sections. Work in this order:
 
 1. **Set the length.** If the user gave a limit, plan the whole reply at 85% of it, tables, drafts and notes included, and each part with its own limit the same way. Decide what to leave out before writing. If a part is limited to a few sentences or lines, aim for the lowest number allowed.
 2. **Find the real obstacle.** Read what each buyer said after "too expensive" and what they bought instead: timing, cash flow, fear of failing, distrust, paying for parts they don't want. Say what is your inference and how few buyers it rests on.
@@ -39,7 +39,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, bonuses that each remove an objection, a category-of-one bundle, a MAGIC name); **7-8** (5 rows) = strong, with two gaps to close; **4-6** (3-4 rows) = value and market are right but risk, bonuses, or scarcity are missing; **<=3** (0-2 rows) = a commodity priced on cost with no guarantee or reason to act now. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score any offer by the 7-row Quick Diagnostic at the end of this file — `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** (6-7 rows) = all/nearly all rows pass (irresistible: 10x perceived value, reversed risk, ethical scarcity, bonuses that each remove an objection, a category-of-one bundle, a MAGIC name); **7-8** (5 rows) = strong, with two gaps to close; **4-6** (3-4 rows) = value and market are right but risk, bonuses, or scarcity are missing; **<=3** (0-2 rows) = a commodity priced on cost with no guarantee or reason to act now. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows that must flip to "yes" to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## The Grand Slam Offer Framework
 
@@ -318,6 +318,8 @@ Use this table to audit any existing offer:
 | Does the name say who it's for and what they get? | No self-selection | Rename using MAGIC |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on Alex Hormozi's offer creation framework:
 

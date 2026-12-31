@@ -4,7 +4,7 @@ description: 'Load before you split engineering teams, decide who owns a service
 license: MIT
 metadata:
   author: wondelai
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Team Topologies
@@ -17,7 +17,7 @@ A team-first approach to organization design from Matthew Skelton and Manuel Pai
 
 ## Working a Case
 
-Do this before writing. The reply gives the results in plain words. It does not show these steps or use the book's terms. The steps and checks should change a name, a date or a clause. They are not extra sections.
+Do this before writing. The reply gives the results in plain words. Explain any term of the book you use. The steps and checks should change a name, a date or a clause. They are not extra sections.
 
 **Length first.** If the user set a word limit, take 85% of it and divide by 13. That is how many lines the whole reply may have, with drafts and side notes included. A line is one sentence, one table row or one checklist item, and a bullet with two sentences is two lines. A limit of 600 words gives about 39. Before writing, list the lines you plan, part by part, and number them. If the last number is over the budget, delete lines until it fits. Do not merge them, because a merged sentence keeps the words. Then write only what is on the list.
 
@@ -56,7 +56,7 @@ Check before sending:
 - **3-4:** Component teams everywhere; ticket-driven shared services; every change crosses several teams
 - **0-2:** Org ignores Conway's law: project-based staffing churn, "everyone talks to everyone", no notion of cognitive load
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -225,6 +225,8 @@ See [references/case-studies.md](references/case-studies.md) when you want a ful
 | Is there a recurring mechanism to sense and evolve the topology? | Design rots as system and market shift | Quarterly review of friction, wait times, and on-call signals |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 - [*"Team Topologies: Organizing Business and Technology Teams for Fast Flow"*](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819?tag=wondelai00-20) by Matthew Skelton & Manuel Pais (a second edition, 2025, ISBN 9781966280002, speaks of a "platform grouping": a platform is usually several teams, not one)
 - [*"Accelerate: The Science of Lean Software and DevOps"*](https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339?tag=wondelai00-20) by Nicole Forsgren, Jez Humble & Gene Kim

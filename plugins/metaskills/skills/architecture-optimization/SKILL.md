@@ -4,7 +4,7 @@ description: 'Load before you speed up a slow API or query, untangle a working a
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Architecture Optimization
@@ -24,7 +24,7 @@ than improvising their frameworks.
 
 ## Working a Case
 
-Most requests are one situation with a few questions, not a journey through a codebase. Answer those in one reply, in the order the user asked. Leave out phases, trackers, intake questions, `docs/` files and the names of methods. If a fact is missing, state your assumption in one line and go on. The steps below are for your own work. Only findings that change a decision go into the reply. A reply that lists every check you made buries the ones that matter.
+Most requests are one situation with a few questions, not a journey through a codebase. Answer those in one reply, in the order the user asked and in plain words. Skip the phases, trackers, intake questions and `docs/` files. If a fact is missing, state your assumption in one line and go on. Only findings that change a decision go into the reply. A reply that lists every check you made buries the ones that matter.
 
 1. **Plan the length and the reader first.** If there is a limit, plan the whole reply at about 85% of it, with tables, notes and drafts counted unless the user excludes them. A draft with its own limit gets its own 85%. Decide before writing what to leave out. Write for the least technical person who will read each part. Open each part with its answer, and put one point in a sentence or table cell. For each change, give the three or four conditions that could stop it, not all you can think of. Show each sum once. Drop background and repeated reasons before a number or a risk.
 2. **List the loose ends.** Go through every person, date, absence, contract term, log line and passing remark. Use it, answer it or say why it does not matter. Compare what people claim with the logs, the code and the figures, and point out each contradiction. If a reading seems to contradict your own finding, explain it. Treat stated deadlines, time windows, capacities and contract terms as fixed: a way out that moves one is a question for its owner, not part of the plan.

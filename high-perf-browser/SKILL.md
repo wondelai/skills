@@ -4,7 +4,7 @@ description: 'Load before you speed up a slow web page, fix a PageSpeed or Core 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # High Performance Browser Networking Framework
@@ -19,7 +19,7 @@ A systematic approach to web performance grounded in how browsers, protocols, an
 
 ## Working a Case
 
-Work in this order on a real page, trace, log or decision. Give the user the results, not these steps or their names.
+Work in this order on a real page, trace, log or decision. Give the user the results in plain words.
 
 1. **Set the size first.** Plan the reply at about 85% of the user's limit, tables included, and decide what to leave out. Give every note or email inside the reply its own budget, with the same margin, counting subject, greeting and sign-off.
 2. **Rebuild the timeline.** Add up the steps until they match the measured total, and say what waits for what. When a handler starts late, find out which task held the main thread, and do not count that time twice. Count work that runs when a response arrives as well.
@@ -39,7 +39,7 @@ Before sending, check:
 
 ## Scoring
 
-**Goal: 10/10.** Score by how many of the eight Quick Diagnostic rows pass, weighted toward the field metrics. If all four field-metric rows (TTFB, LCP, INP, CLS) pass, score 10 minus 1 for each failed transport, caching, or compression row; if any field-metric row fails, score 4 minus the number of failed field-metric rows. Bands: **9-10** = field metrics green, at most one other row fails; **7-8** = field metrics green, two or three others fail; **5-6** = field metrics green, all four others fail; **<=3** = at least one field metric is in the red. When the user asked for a score, a rating or an audit, report the score, which diagnostic rows failed, and the specific fix for each, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+**Goal: 10/10.** Score by how many of the eight Quick Diagnostic rows pass, weighted toward the field metrics. If all four field-metric rows (TTFB, LCP, INP, CLS) pass, score 10 minus 1 for each failed transport, caching, or compression row; if any field-metric row fails, score 4 minus the number of failed field-metric rows. Bands: **9-10** = field metrics green, at most one other row fails; **7-8** = field metrics green, two or three others fail; **5-6** = field metrics green, all four others fail; **<=3** = at least one field metric is in the red. When the user asked for a score, a rating or an audit, report the score, which diagnostic rows failed, and the specific fix for each, in plain words. For any other request, use the score to check your own work.
 
 ## The High Performance Browser Networking Framework
 
@@ -216,6 +216,8 @@ See [references/real-time-communication.md](references/real-time-communication.m
 | Is compression enabled (Brotli/Gzip)? | Uncompressed text transfers | Enable Brotli on server/CDN; Gzip fallback |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on Ilya Grigorik's comprehensive guide to browser networking and web performance:
 

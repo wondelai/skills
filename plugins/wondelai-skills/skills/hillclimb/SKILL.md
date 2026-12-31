@@ -4,7 +4,7 @@ description: 'Load before you score a document, page, screen, deck or email, pol
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Hillclimb
@@ -23,7 +23,7 @@ Run it on every request to create one of these: make the first version at full e
 
 ## Working a Case
 
-Most requests come with a draft, some source material and a list of things to send back. Work in this order, and keep the loop itself out of the reply. Most steps are thinking: only what changes a decision, a figure or the finished text gets words.
+Most requests come with a draft, some source material and a list of things to send back. Work in this order. Most steps are thinking: only what changes a decision, a figure or the finished text gets words.
 
 1. **List what must be answered:** every numbered ask, limit, date, person, objection and odd remark in the material. Each one changes the answer or gets a line in it.
 2. **Judge the draft by what its real reader must do with it**, not by its finish. Treat any earlier mark as a claim: ask who gave it, for what, and what happened when the draft was used. Set every version's mark beside the result it was meant to improve. Where the reader has published rules, minimums or limits, apply those before any average.
@@ -41,7 +41,7 @@ Most requests come with a draft, some source material and a list of things to se
 Before sending, check the reply:
 
 - **Length:** plan it at about 85% of the user's limit, and give each ask its share before writing: the finished text first, the explanation from what is left. Tables, notes, drafts and alternative wordings all count, and the last two are what usually push a reply over. One line per finding. You cannot count reliably, so before sending take out the least useful paragraph. Limits on a single part get the same margin.
-- **No trace of the run:** no stakes line, tier, rounds, lens, judge, "independent reader" score or list of late edits. The user cannot check them, and they weaken a text that gets forwarded. The mark is your own and is called that. If asked how you checked, say so truthfully.
+- **How it was checked:** tell the user in one line, outside any text they will forward: the tier, who judged it and what was not tested. The mark is your own and is called that.
 - **Agreement:** no advice contradicts a caveat, a mark or a bar stated elsewhere in the reply, and every figure matches across the sums, the artifact and any covering note. Redo any figure the user did not ask for, or cut it.
 - **Ready to use:** the user's list is the structure, and anything to be pasted, said or forwarded works as it stands. A note that closes a decision ends on the decision, not on open questions.
 
@@ -112,7 +112,7 @@ On a request to create something, write the frame and set the stakes, then make 
 
 ### 2. Set the stakes
 
-Rate the four signals and find the tier. When the user asked for a run on a file or a page, announce it in one line and continue without waiting. When they asked for a finished reply, keep it to yourself:
+Rate the four signals and find the tier. When the user asked for a run on a file or a page, announce it in one line and continue without waiting. When they asked for a finished reply, put the tier in the line that says how it was checked:
 
 `Stakes: T2 Important (reach 2, consequence 1, permanence 1, lifespan 1 = 5). Target 8, up to 4 rounds. Tell me if it matters more or less.`
 
@@ -199,7 +199,7 @@ Stopping below target is legitimate. Stopping silently is not: the report says h
 
 ### 8. Report
 
-When the user said what they want back, deliver that and nothing from this step: open points go in their list, in plain words, with what was not tested. If the artifact is still below the bar, say so and why. The formats below are for a user who asked for a run or a score history.
+When the user said what they want back, deliver that in place of the formats below: open points go in their list, in plain words, and one line says how it was checked and what was not tested. If the artifact is still below the bar, say so and why. The formats are for a user who asked for a run or a score history.
 
 At T1, two lines: the score before and after with the stop reason, then what is still open, questions for the owner included. At T2 and T3, use this format:
 

@@ -4,7 +4,7 @@ description: 'Load before you model a business in code, split a big system into 
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Domain-Driven Design Framework
@@ -38,11 +38,11 @@ Before sending, check:
 - **Code.** Cover the whole path the old code handled, from creating the record to the job that uses the result. Put each guard in one function that every way in calls. Where the user's words leave a case open, code the stricter reading and ask. Let the job skip unverified records and list them with the reason. Trace the old code before you say what it loses. Call the check, and let it test one blocked case and a repeat run. Say whether you ran it.
 - **Line limit.** Imports, blank lines and the check count towards it, even in a block of its own. If the code runs over, cut convenience methods and comments, never a guard. Don't claim a line count.
 - **Length.** You can't count while writing. Plan for 85% of a word limit, tables and drafts included. Decide first what to leave out. Add at most three points nobody asked for, the ones that change a decision, in a sentence or two each.
-- **Words.** Don't name this method or use its terms (aggregate, bounded context, domain event) unless the user did. Say "saved together", "own records", "what gets handed over".
+- **Words.** Say it the way the user's teams would: "saved together", "own records", "what gets handed over". If a term such as aggregate, bounded context or domain event helps, explain it in the same sentence.
 
 ## Scoring
 
-**Goal: 10/10.** Score a domain model by awarding **1 point per satisfied row of the Quick Diagnostic** (7 rows) plus up to 3 points for depth: +1 if the Core Domain has a genuinely rich model (not just CRUD), +1 if invariants live inside aggregates rather than in services, +1 if the ubiquitous language is consistent across conversation, code, and tests. Bands: **9-10** = expert-readable names, explicit context boundaries with ACLs, small aggregates, behavior-rich entities, events for cross-aggregate flow, an identified Core Domain; **7-8** = the boundaries and Core Domain are sound, with two or three points missing, e.g. one oversized aggregate or one integration that leaks a foreign model; **4-6** = some domain language but leaky boundaries or anemic objects; **<=3** = technical naming, one model for everything, logic scattered in services. When the user asked for a score, a rating or an audit, report the score and the specific diagnostic rows failing, in plain words. For any other request, leave the score out and use the checks in "Working a Case".
+**Goal: 10/10.** Score a domain model by awarding **1 point per satisfied row of the Quick Diagnostic** (7 rows) plus up to 3 points for depth: +1 if the Core Domain has a genuinely rich model (not just CRUD), +1 if invariants live inside aggregates rather than in services, +1 if the ubiquitous language is consistent across conversation, code, and tests. Bands: **9-10** = expert-readable names, explicit context boundaries with ACLs, small aggregates, behavior-rich entities, events for cross-aggregate flow, an identified Core Domain; **7-8** = the boundaries and Core Domain are sound, with two or three points missing, e.g. one oversized aggregate or one integration that leaks a foreign model; **4-6** = some domain language but leaky boundaries or anemic objects; **<=3** = technical naming, one model for everything, logic scattered in services. When the user asked for a score, a rating or an audit, report the score and the specific diagnostic rows failing, in plain words. For any other request, skip the score and use the checks in "Working a Case".
 
 ## Framework
 
@@ -207,6 +207,8 @@ See: [references/strategic-design.md](references/strategic-design.md) when decid
 | Have you identified which subdomain is core? | Best talent spread thin | Classify subdomains; focus deep modeling on the Core Domain |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 For the complete methodology, patterns, and deeper insights:
 

@@ -4,7 +4,7 @@ description: 'Load before you review a pull request, tidy a function, pick bette
 license: MIT
 metadata:
   author: wondelai
-  version: "1.7.0"
+  version: "1.7.1"
 ---
 
 # Clean Code Framework
@@ -17,7 +17,7 @@ A disciplined approach to writing code that communicates intent, minimizes surpr
 
 ## Working a Case
 
-Readable code that does the wrong thing is still wrong, so settle what the code does before how it reads. Work in this order and keep the method out of the reply: no principle names, no framework terms.
+Readable code that does the wrong thing is still wrong, so settle what the code does before how it reads. Work in this order, and give the reason for a change in plain words: the name of a principle is not a reason.
 
 1. **Trace it by hand.** Run the real values from the material through the code, old and new version. Where code, comments, names, tests and people disagree, trust observed records over memory, and the binding rule over the code. Give a clear verdict on each conflict, including what the user believes. If a wrong belief has looked right until now, explain why. Passing tests and full coverage show that the code ran, not that it is right.
 2. **Hunt for what a tidy-up hides.** Look for a function that sounds like a question but changes state (`isAvailable()` that also reserves the item), an error that vanishes or turns into a normal-looking value, a shifted boundary, a doubtful unit, state shared between calls. Follow each one to its effect and state it in the reply: what was stored, sent or decided because of it, and what did it leave behind for the next run?
@@ -26,7 +26,7 @@ Readable code that does the wrong thing is still wrong, so settle what the code 
 5. **Choose the shape for the newcomer.** A calculation that runs straight down and fits on one screen reads best as one function with good names and a short comment per step. Extract only what hides real detail or is reused. In a review, keep the author's good structure.
 6. **Write down what someone would otherwise undo.** Keep the reason for a limit or a guard, even one that seems never to apply. Note a name fixed from outside and a call that must stay free of side effects. A docstring names every side effect and what happens on failure.
 7. **Know what each test is for.** A test that proves the code is correct takes its expected values from the rule, not from current output. A characterization test, written before refactoring to pin existing behavior, does take them from current output; say so, since it doesn't show that the behavior is right. For each category, test exactly on every limit and just inside it, the failure path, a failure that repeats, that one failing item doesn't stop the others, that a failure writes nothing, and the exact values passed on. Each test builds its own data, controls the clock, and shows the inputs that decide its result instead of hiding them in a helper. When you judge an existing test, also ask what could change its result while the code stays the same: the real clock, the time zone, the run order.
-8. **Date every fix.** Say now, after which event, or later, and why not sooner. Judge each fault alone: does its fix alter a result that must stay the same for now? If not, and the harm is still growing, make it now as its own small change. If so, name the protection until then. Hold back optional changes just before a deadline or when nobody can watch them. Say how to find and repair what already went wrong, and whether the records needed for that are complete. Check who reads stored data before changing its form. If the data shows a live problem, say it needs checking today, apart from the code.
+8. **Date every fix.** Say now, after which event, or later, and why not sooner. Judge each fault alone: does its fix alter a result that must stay the same for now? If not, and the harm is still growing, make it now as its own small change. If so, name the protection until then. Postpone an optional change that would go live just before a deadline or while nobody is there to monitor it. Say how to find and repair what already went wrong, and whether the records needed for that are complete. Check who reads stored data before changing its form. If the data shows a live problem, say it needs checking today, apart from the code.
 9. **Make a message to a non-coder stand alone.** Use everyday words: what happens, who is affected, count × amount per group, the total and the assumption behind it, whether earlier periods or completed actions need review, when it gets fixed. If the material says how long the fault has run, add a rough total for that whole time, marked as an estimate. Give each decision a recommendation and say what happens if the answer is no. That fallback must be safe: never one that knowingly lets the fault reach people, or that the user has ruled out. Reassure only as far as the facts go.
 
 Before sending, check:
@@ -48,7 +48,7 @@ Before sending, check:
 - **3-4:** Long multi-purpose functions, misleading names, poor or missing tests
 - **0-2:** Nearly unreadable — magic numbers, cryptic abbreviations, no structure, no tests
 
-When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work.
 
 ## The Clean Code Framework
 
@@ -235,6 +235,8 @@ See [references/code-smells.md](references/code-smells.md) when a smell is hard 
 | Do all tests run in under 10 seconds? | Slow tests don't get run | Mock external deps; split integration tests |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on Robert C. Martin's seminal guide to software craftsmanship:
 

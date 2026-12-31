@@ -4,7 +4,7 @@ description: 'Load before you escape a price war, find untapped buyers, cut or a
 license: MIT
 metadata:
   author: wondelai
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Blue Ocean Strategy Framework
@@ -17,7 +17,7 @@ Strategic framework for creating uncontested market space that makes the competi
 
 ## Working a Case
 
-Think in this order, then write only what the user asked for, in their order and their words. Leave out this method, its terms and any score unless the user brings them up.
+Think in this order, then write what the user asked for, in their order and their words. Explain any term of the method you use.
 
 1. **Plan the length.** Plan the whole reply, tables and drafts included, at about 85% of the user's limit. A part with its own limit gets its own 85%. Decide now what to leave out.
 2. **Rebuild today's figures.** Count every cost, including unbilled work and the full cost of winning a customer. If the user's margin or belief is wrong, say so early and show the sum or the evidence.
@@ -46,7 +46,7 @@ Before sending, check:
 - **5-6** — differentiation without cost cuts, or cost cuts without a value leap: better than rivals on the same factors, not yet value innovation (2-3 rows).
 - **<=3** — competes on the same factors as rivals with a look-alike canvas curve: a red ocean (0-1 rows).
 
-When the user asked for a score, a rating or an audit, report the current score, which diagnostic rows fail, and the specific ERRC/Six-Paths moves needed to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
+When the user asked for a score, a rating or an audit, report the current score, which diagnostic rows fail, and the specific ERRC/Six-Paths moves needed to reach 10/10, in plain words. For any other request, use the score to check your own work.
 
 ## Framework
 
@@ -183,6 +183,8 @@ See [references/sequence.md](references/sequence.md) when validating an idea gat
 | Is there a leap in buyer utility (at least one utility-map cell goes from 1-2 to 4-5)? | Incremental improvement | Fill in the buyer utility map in references/sequence.md and redesign for its weakest cells |
 
 ## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
 
 Based on Blue Ocean Strategy by W. Chan Kim and Renée Mauborgne:
 

@@ -4,7 +4,7 @@ description: 'Load before you find out why a live website underperforms or loads
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Improve a Website
@@ -24,7 +24,7 @@ In a full journey, the constituent skills carry the method. Invoke them rather t
 
 ## Working a Case
 
-Use this section when the user describes a situation and wants an answer or finished work. The journey, intake, tracker and `docs/` files apply only if they ask for a full audit or already have a tracker. Open with the answer. Leave this skill and its phases out of the reply unless the user asks, but do say what you could not check. Deliver the parts they asked for, in their order, and add no others except the urgent corrections in step 7. Give one version unless they asked for options.
+Use this section when the user describes a situation and wants an answer or finished work. The journey, intake, tracker and `docs/` files apply only if they ask for a full audit or already have a tracker. Open with the answer, and say what you could not check. Deliver the parts they asked for, in their order, and add no others except the urgent corrections in step 7. Give one version unless they asked for options.
 
 1. **Plan the length.** Give each part a word budget. Together they add up to about 85% of any limit, tables and drafts included. The checks below suggest more points than fit, so let each one you use replace a weaker point. Drop whole minor points, not the reasons behind major ones. Under a limit, finish by deleting the weakest line of every part. If a part has its own cap, plan to stay under that too, and decide beforehand which fact each sentence carries.
 2. **List the loose ends.** Note every person, date, quote, limit and odd remark in the material. Each one changes the answer, gets a line, or is left out on purpose. When you compare a page with its source, list what the page leaves out as well as what it gets wrong.

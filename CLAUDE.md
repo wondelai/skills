@@ -13,7 +13,7 @@ Every packaged format is **generated from `.claude-plugin/marketplace.json`** by
 - The branch `claude-directory`: `plugins/` without the files for other tools (`assets/`, `.codex-plugin/`, the root `plugin.json`), and without the README's Install section, because Claude's plugin directory refuses a plugin that carries a second image, a file that names one, or an install command. Its check matches words, so `$X` in a sample sentence can count as a shell variable. `product-strategy` goes there without its icon, because the check sees a pointer to it that nobody has found. The submissions on claude.ai track it; `.github/workflows/claude-directory.yml` builds it, so never commit there.
 - `gemini-extension.json`: the Gemini CLI manifest. The skills themselves ship in the archive that the release workflow attaches (`scripts/build-gemini-extension.sh`). It must stay the only asset of a release, or Gemini CLI stops finding it.
 
-Store copy (display name, subtitle, category, starter prompts) lives in `scripts/listings.json`; the per-skill lines in the plugin READMEs come from the "Available Skills" table in `README.md`. The plugin trees contain **copies** of the skills, not symlinks (the Agent Plugins spec requires all paths to resolve inside the plugin root), and the copies drop the Amazon affiliate tag, because plugin directories don't accept advertising. After editing any skill's `SKILL.md` or `references/`, re-run `scripts/sync-ide-skills.sh` to refresh them. Never hand-edit the generated files. Before a release, `claude plugin validate plugins/<name> --profile directory --strict` must pass for every plugin.
+Store copy (display name, subtitle, category, starter prompts) lives in `scripts/listings.json`; the per-skill lines in the plugin READMEs come from the "Available Skills" table in `README.md`. The plugin trees contain **copies** of the skills, not symlinks (the Agent Plugins spec requires all paths to resolve inside the plugin root), and the copies drop the Amazon affiliate tag and its disclosure, because plugin directories don't accept advertising. After editing any skill's `SKILL.md` or `references/`, re-run `scripts/sync-ide-skills.sh` to refresh them. Never hand-edit the generated files. Before a release, `claude plugin validate plugins/<name> --profile directory --strict` must pass for every plugin.
 
 ## Skill File Format
 
@@ -40,14 +40,15 @@ Intro paragraph about the framework.
 ## Working a Case
 
 How to answer someone who brings a concrete situation: 7 to 12 numbered steps in working order, then a short "Before sending, check" list. This is the section that lifts answers most, so it is written for the reply, not for the framework:
-- answer the parts asked for, in their order, in the user's words, with the framework's vocabulary left out unless asked
+- answer the parts asked for, in their order, in the user's words, and explain any framework term you use
+- never tell the agent to hide the skill, its method, its steps or its score ("without naming this method", "keep the steps out of the reply", "work silently", "private checklist"): it keeps things from the user, and Snyk reports it on skills.sh as prompt injection (E004, critical). Say what the reply should be instead: plain words, the user's order, no extra sections
 - rebuild the figures before advising, and correct wrong beliefs in the material early
 - plan the reply at about 85% of any length limit, since answers run over
 - general rules only: nothing that makes sense for one industry or one test request, and nothing that hides from the user what was not checked
 
 ## Scoring
 
-**Goal: 10/10.** Score with a reproducible rule tied to the Quick Diagnostic that spans the full 0-10 — e.g. `score = round(rows passed / N × 10)` — then spell out the 9-10 / 7-8 / 5-6 / <=3 bands. (Don't write "1 point per row" when there are fewer than 10 rows: the top band becomes unreachable.) End the section with when to show the score: only when the user asked for a score, a rating or an audit, in plain words (a bare "review this" wants the findings and the fix); otherwise it is the model's own check and stays out of the reply.
+**Goal: 10/10.** Score with a reproducible rule tied to the Quick Diagnostic that spans the full 0-10 — e.g. `score = round(rows passed / N × 10)` — then spell out the 9-10 / 7-8 / 5-6 / <=3 bands. (Don't write "1 point per row" when there are fewer than 10 rows: the top band becomes unreachable.) End the section with when to show the score: only when the user asked for a score, a rating or an audit, in plain words (a bare "review this" wants the findings and the fix); for any other request, the model uses the score to check its own work.
 
 ## Framework Sections
 
@@ -68,7 +69,7 @@ See [references/file.md](references/file.md) when <situation> — <what it adds>
 (Table: Question | If No | Action)
 
 ## Further Reading
-(Amazon links with ?tag=wondelai00-20)
+(First the disclosure line, copied word for word from another skill: Amazon requires its middle sentence, and Snyk flags affiliate links without one. `scripts/generate-plugins.sh` matches the line's opening words to remove it from the packaged copies. Then Amazon links with ?tag=wondelai00-20)
 
 ## About the Author
 (Author bio)
