@@ -5,469 +5,469 @@
       "name": "37signals-way",
       "type": "skill-md",
       "description": "Load before you scope a project to a fixed deadline, cut or refuse a feature, replace sprints, or review a small team's plan or backlog, even when the user supplies all the facts. Use for \"projects keep overrunning\" or \"scope keeps growing\". To test demand, see lean-startup.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/37signals-way/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/37signals-way/SKILL.md",
       "digest": "sha256:544aface67310ee8bb41a7d986c2835d5bfdd262d215ce7067c60ddc7a394895"
     },
     {
       "name": "architecture-optimization",
       "type": "skill-md",
       "description": "Load before you speed up a slow API or query, untangle a working app's code, or review a fix for heavy load, even when the user supplies all the facts. Use for \"the site falls over at peak load\" or \"pages time out as data grows\". Code nobody dares change: remove-technical-debt.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/architecture-optimization/SKILL.md",
-      "digest": "sha256:8892f34d879b48678a71029cf525ed329605647d86b3e3a32c897817226186b6"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/architecture-optimization/SKILL.md",
+      "digest": "sha256:62b099dc03a9936dae7fee0832385da7d7b21611c97215e769a854afa5ef3fd3"
     },
     {
       "name": "blue-ocean-strategy",
       "type": "skill-md",
       "description": "Load before you escape a price war, find untapped buyers, cut or add parts of an offer, or judge a new-market plan, even when the user supplies all the facts. Use for \"our market is too crowded\" or \"everyone offers the same thing\". To position an existing product: obviously-awesome.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/blue-ocean-strategy/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/blue-ocean-strategy/SKILL.md",
       "digest": "sha256:ed5aa90fb526a98371ec72509368e803a4c2a1c7b6ddbd604c0128f371b89e4f"
     },
     {
       "name": "clean-architecture",
       "type": "skill-md",
       "description": "Load before you move business rules out of a view, framework or database, share one rule between several entry points, or review a rewrite that does. Use for \"where should this logic go\", fat controllers or switching databases. Modeling the business itself: domain-driven-design.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/clean-architecture/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/clean-architecture/SKILL.md",
       "digest": "sha256:6ba23e770185edb002a6acf57c9638977f8fed1e2baed8bcad42de2125c8c6eb"
     },
     {
       "name": "clean-code",
       "type": "skill-md",
       "description": "Load before you review a pull request, tidy a function, pick better names, or clean up comments, error handling or tests, even when the user supplies the code. Use for \"clean up this code\" or \"make these tests readable\". To restructure tested code, see refactoring-patterns.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/clean-code/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/clean-code/SKILL.md",
       "digest": "sha256:ee73f7a432a22ec7bd97d9083346a02a7eee7bbc61d46191e70cf524c6960c49"
     },
     {
       "name": "cold-start-problem",
       "type": "skill-md",
       "description": "Load before you launch or grow a marketplace, social or team app, find its first users or city, or judge its launch plan, even when the user supplies all the facts. Use for \"chicken and egg\" or \"no buyers or sellers yet\". To get people to share a product, see contagious.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/cold-start-problem/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/cold-start-problem/SKILL.md",
       "digest": "sha256:5a293e21152c47338f892bf0bd0e8f7b603b63ca0d2d7425387f61fb7ca997bd"
     },
     {
       "name": "contagious",
       "type": "skill-md",
       "description": "Load before you design a referral or invite program, get a product or campaign shared, build share cards, or judge a viral plan, even when the user supplies all the facts. Use for \"how do we go viral\" or \"nobody is sharing it\". Message heard but forgotten: made-to-stick.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/contagious/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/contagious/SKILL.md",
       "digest": "sha256:d862b84dced670aedb90ee257c7753e04303462e03fb8e886b80dd447f333317"
     },
     {
       "name": "continuous-discovery",
       "type": "skill-md",
       "description": "Load before you set up regular customer research, choose which problem to tackle, test a risky assumption, or judge a research plan, even with all the facts given. Use for \"we keep building things nobody uses\" or \"how do we talk to customers weekly\". Interview wording: mom-test.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/continuous-discovery/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/continuous-discovery/SKILL.md",
       "digest": "sha256:e7d081323d9e7d3f891ec3bfcdff481adc3875f55dbbb920f5dd876a3a3d5f96"
     },
     {
       "name": "conversion-optimization",
       "type": "skill-md",
       "description": "Load before you find where people quit a signup, checkout, onboarding or landing page, fix that step, or plan or judge the test, even when the user supplies all the facts. Use for \"people start but never finish\" or \"carts are abandoned\". To grow a site with traffic: grow-website.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/conversion-optimization/SKILL.md",
-      "digest": "sha256:db6a253d396a9a5771a0ec7c24c099c43b6583a45f4ce046f8b5d9cd2c72f6f3"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/conversion-optimization/SKILL.md",
+      "digest": "sha256:73e7d9ced58ff68d0b587f6f7ae0333a9c3a8dc1b3faf74ef5473f4c79a27fab"
     },
     {
       "name": "create-app",
       "type": "skill-md",
       "description": "Load before you start a new app, test demand for it, choose its first features and structure, or judge an MVP or launch plan, even when the user supplies all the facts. Use for \"I have an app idea\" or \"help me build my app the right way\". App already live but clumsy: improve-app.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/create-app/SKILL.md",
-      "digest": "sha256:bf888799322e68be85676cbff86adcd83625f9a948785dc3d575166eef4d6247"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/create-app/SKILL.md",
+      "digest": "sha256:fcdfb6297a307a0daa88571fc25843750e8b43f73e31a4db905cc8e0fb7ebe25"
     },
     {
       "name": "create-business",
       "type": "skill-md",
       "description": "Load before you test a business idea, choose its first customers, shape the offer, set its first price or judge a startup plan, even if the user gives all the facts. Use for \"I have an idea for a company\" or \"will anyone pay for this\". Already have paying customers: grow-business.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/create-business/SKILL.md",
-      "digest": "sha256:e71dc96a1b4b8a68c18f951ac3d8525eb76b543192ce5a48911c5db5221d39cc"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/create-business/SKILL.md",
+      "digest": "sha256:b6c63b0a568b37b782b00add7bf3bbf0c798c5d7a2a54cff78963b4a681dd66e"
     },
     {
       "name": "create-website",
       "type": "skill-md",
       "description": "Load before you plan a new website, write its message, design a landing page or review a draft before launch, even when the user supplies all the facts. Use for \"build me a landing page\", \"we have no site yet\" or \"a page that sells\". Site already exists: improve-website.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/create-website/SKILL.md",
-      "digest": "sha256:9595e8ac7d24c739fbe20761e8d87ece68a66ef006daa954fbf573b7c7778378"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/create-website/SKILL.md",
+      "digest": "sha256:fa3e7a820400ab34a86f9a0afa972e925946bf325a239ebb65608ce9e73c1e71"
     },
     {
       "name": "cro-methodology",
       "type": "skill-md",
       "description": "Load before you find why visitors don't buy or sign up, plan changes to a page or checkout, design an A/B test or judge its result, even if the user gives all the facts. Use for \"my landing page isn't converting\" or \"is this test result real?\". Confusing interface: ux-heuristics.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/cro-methodology/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/cro-methodology/SKILL.md",
       "digest": "sha256:7e87578455e8f7656e550480aacffe2d39b0bea8c14a7803f33eb3c653ea4e1b"
     },
     {
       "name": "crossing-the-chasm",
       "type": "skill-md",
       "description": "Load before you pick the first market for a tech product, plan its go-to-market, win mainstream buyers or line up references, even if the user gives all the facts. Use for \"growth stalled after early adopters\" or \"which segment first\". To name or frame a product, see obviously-awesome.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/crossing-the-chasm/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/crossing-the-chasm/SKILL.md",
       "digest": "sha256:b1f0f6d521edfb8f1bae3a6ea972d505d9efb30b7034aa0acb4eb5048141189e"
     },
     {
       "name": "ddia-systems",
       "type": "skill-md",
       "description": "Load before you choose a database, split a huge table, sync data between systems, fix stale reads and double bookings or review a data design, even if the user gives all the facts. Use for \"which database should I use\" or \"SQL or NoSQL\". Sizing the whole architecture: system-design.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/ddia-systems/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/ddia-systems/SKILL.md",
       "digest": "sha256:3b1c5a1c1beeb5c2b68e53fd1ba371ccfad7a9af1afb430cef7ce2e43e90b97e"
     },
     {
       "name": "design-code-architecture",
       "type": "skill-md",
       "description": "Load before you structure a new app, split it into modules, plan its data model or review its design before coding, even when the user supplies all the facts. Use for \"how should I structure this app\" or \"monolith or microservices\". Working but messy code: improve-code-quality.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/design-code-architecture/SKILL.md",
-      "digest": "sha256:2c4c3bf548e5068106723f5c45c71165434a2dc0337f60cffa6b9abdee8aff4b"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/design-code-architecture/SKILL.md",
+      "digest": "sha256:855cec6a32783d9b7eaefa1ad0fa23cf9cf4c66572149c50f68278f09be104c1"
     },
     {
       "name": "design-everyday-things",
       "type": "skill-md",
       "description": "Load before you explain why a button confuses people, redesign a form or device, make a feature easy to find or review a control, even when the user supplies all the facts. Use for \"this is unintuitive\" or \"they press the wrong button\". Scoring a whole interface: ux-heuristics.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/design-everyday-things/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/design-everyday-things/SKILL.md",
       "digest": "sha256:7ae4003ce10aaa4bc39dd0c979d4608a5e293105d6c2d8df9a6c534a551157e6"
     },
     {
       "name": "design-sprint",
       "type": "skill-md",
       "description": "Load before you plan or review a one-week sprint, settle a disputed product decision, prototype an idea or test it with five customers, even if the user gives all the facts. Use for \"we keep debating\" or \"test this before we build it\". Testing a live first version: lean-startup.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/design-sprint/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/design-sprint/SKILL.md",
       "digest": "sha256:f74f14b4a775b55496c1f4bc4421c100a2041a1b177fc1fe952300d0d1f5b16d"
     },
     {
       "name": "domain-driven-design",
       "type": "skill-md",
       "description": "Load before you model a business in code, split a big system into parts, name classes or review rules that must always hold, even if the user gives all the facts. Use for \"the same word means different things\" or \"one huge Customer class\". Layers and frameworks: clean-architecture.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/domain-driven-design/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/domain-driven-design/SKILL.md",
       "digest": "sha256:dbb51bd49d80d051a9c99f628fe23abd6003092985067e070544267a2cf0d3e5"
     },
     {
       "name": "drive-motivation",
       "type": "skill-md",
       "description": "Load before you design or judge a bonus, commission or reward plan, revive a disengaged team, or fix failing points and badges, even with all the facts given. Use for \"the bonus backfired\" or \"motivate people without paying more\". For daily-habit product loops, see hooked-ux.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/drive-motivation/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/drive-motivation/SKILL.md",
       "digest": "sha256:cfa02bbe0eef0198c002879e3c813edc93ca997d00655da8a4e29fb7a2ef4914"
     },
     {
       "name": "good-strategy-bad-strategy",
       "type": "skill-md",
       "description": "Load before you write or review a strategy or annual plan, turn a list of goals into one, or decide what to stop, even with all the facts given. Use for \"our strategy is just goals\", \"review our strategy doc\" or \"too many priorities\". For new market space: blue-ocean-strategy.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/good-strategy-bad-strategy/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/good-strategy-bad-strategy/SKILL.md",
       "digest": "sha256:239bb76573230790638f5b8e8dfbf473d928b6d8688ac8f7cce1427151309284"
     },
     {
       "name": "grow-app",
       "type": "skill-md",
       "description": "Load before you work out why app users do not return, judge if a change hurt retention, fix their first days or build habits, even with all the facts given. Use for \"users sign up then disappear\", \"low day-30 retention\" or \"daily use is flat\". App feels clumsy or confusing: improve-app.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/grow-app/SKILL.md",
-      "digest": "sha256:add46aaf12f11fd376cd0ae65ac837e1c080e513c5eeb7075af6fb994adf8089"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/grow-app/SKILL.md",
+      "digest": "sha256:b900e7a12655db950184731dc52591701fa329d39d6f2efe5dfbf4e9f0a5bdbd"
     },
     {
       "name": "grow-business",
       "type": "skill-md",
       "description": "Load before you plan steady sales and marketing for a business with customers, set up outreach, sharpen the offer or start a referral program, even with all the facts given. Use for \"revenue is lumpy\" or \"we depend on referrals\". Sales stalled, cause unknown: improve-business.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/grow-business/SKILL.md",
-      "digest": "sha256:594561f07a0cb7a274ff7823134c98cb4ea32feb1e5d9b0e055cb48eb8a18b63"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/grow-business/SKILL.md",
+      "digest": "sha256:1054dfe43be7ca731618702b68b1cf26f4baa0e95cb8e7e10dfeef4938de115a"
     },
     {
       "name": "grow-website",
       "type": "skill-md",
       "description": "Load before you collect more leads, fix a weak offer, persuade buyers or add referrals on a site that has visitors, even with all the facts given. Use for \"my site gets traffic but nobody buys\" or \"they say it's too expensive\". Page unclear, slow or hard to read: improve-website.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/grow-website/SKILL.md",
-      "digest": "sha256:a47f020d65c50fa75c2652a6b4e5ff1e7a9332a04fbd7e02b801c9e7ee7f2eaf"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/grow-website/SKILL.md",
+      "digest": "sha256:7da6ca2215bce71192639cd18919b482805fe3da8839ea1805fdeb24e37a29fd"
     },
     {
       "name": "harness-audit",
       "type": "skill-md",
       "description": "Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, audit a repo for AI coding agents or let them run unattended, even with all the facts given. Use for \"my agent hangs or breaks tests\" or \"review our CLAUDE.md\". Code quality itself: improve-code-quality.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/harness-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/harness-audit/SKILL.md",
       "digest": "sha256:d88b5ac2340ec37216ad6f0dc655416f04824a2a9d34d0491a32f0498dd971cd"
     },
     {
       "name": "high-output-management",
       "type": "skill-md",
       "description": "Load before you plan one-on-ones, write a performance review, delegate work or set team goals, OKRs and metrics, even with all the facts given. Use for \"I just became a manager\", \"I'm drowning in meetings\" or \"I can't let go of work\". To run a whole company, see traction-eos.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/high-output-management/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/high-output-management/SKILL.md",
       "digest": "sha256:a572d94b7df18594bba6f69a1190b3ac93f8c11a0f17f7c39a2f343329eecff2"
     },
     {
       "name": "high-perf-browser",
       "type": "skill-md",
       "description": "Load before you speed up a slow web page, fix a PageSpeed or Core Web Vitals score, set up browser or CDN caching or pick WebSockets or server-sent events, even with all the facts given. Use for \"my site is slow\" or \"clicks feel laggy\". Backend or database overload: system-design.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/high-perf-browser/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/high-perf-browser/SKILL.md",
       "digest": "sha256:8b832f17fc2807ef73892e228115ad1771d96bc576954e3f388c90310c71bc73"
     },
     {
       "name": "hillclimb",
       "type": "skill-md",
       "description": "Load before you score a document, page, screen, deck or email, polish one to a quality bar, or decide if it is good enough to send or publish. Use for \"is this good enough?\", \"make this excellent\" or \"get it to 8/10\". Live signup or checkout flow: conversion-optimization.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/hillclimb/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/hillclimb/SKILL.md",
       "digest": "sha256:573694e74e8109ad2e98770f5e6e5da5b588d23105c4c059f0d016c97e7c871b"
     },
     {
       "name": "hooked-ux",
       "type": "skill-md",
       "description": "Load before you design a habit loop, plan notifications, streaks, feeds or rewards, or judge if they are manipulative, even with all the facts given. Use for \"they only come back if reminded\" or \"is this manipulative\". Users quit in signup or first days: improve-retention.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/hooked-ux/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/hooked-ux/SKILL.md",
       "digest": "sha256:6279cdfec1d0b71cca6aa9784fb3dec5d5aa26d5944090ead2aa29934030f46b"
     },
     {
       "name": "hundred-million-offers",
       "type": "skill-md",
       "description": "Load before you build or review an offer, add bonuses or a guarantee, name a package, set a deadline, or work out why a good product is not selling, even with all the facts given. Use for \"it's too expensive\" or \"nobody is buying\". What price to charge: monetizing-innovation.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/hundred-million-offers/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/hundred-million-offers/SKILL.md",
       "digest": "sha256:3414b8bae5825fddb0f9e842f6f7395aabb6d10d0cf56c34184703c50f7d7b27"
     },
     {
       "name": "improve-app",
       "type": "skill-md",
       "description": "Load before you fix a screen, button, message or flow in a live app, or decide what to cut from it, even for a single complaint. Use for \"the app is clunky\", confusing screens or text, or slow interactions. Users like it but do not come back: grow-app.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/improve-app/SKILL.md",
-      "digest": "sha256:2a59e9231bc5aec4cce91fb10ff5324200a0d45f8609d1a46525f11a5f292b8a"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/improve-app/SKILL.md",
+      "digest": "sha256:675a403faa73f537933900c55c649a3e8506ce871b45d2029626175e786c3c60"
     },
     {
       "name": "improve-business",
       "type": "skill-md",
       "description": "Load before you find out why a business has stalled, plan a turnaround, or fix its strategy, team, metrics or prices, even with all the facts given. Use for \"revenue is flat and I don't know why\" or \"my team has checked out\". Basics work, you want more customers: grow-business.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/improve-business/SKILL.md",
-      "digest": "sha256:32f2db4a7b51950ff02284a09b9a49b7ddc4fb875da5f90224aa34edb5dc2131"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/improve-business/SKILL.md",
+      "digest": "sha256:65c0ef83f728568f3ecf90750063eb6070107e3bd98e52cb997e1f9782e412ba"
     },
     {
       "name": "improve-code-quality",
       "type": "skill-md",
       "description": "Load before you judge if an AI-built app is safe to launch, add tests before changing it, or make a prototype production-ready, even with all the facts given. Use for \"I'm scared to change it\" or \"is it safe to launch\". Old, large codebase nobody dares touch: remove-technical-debt.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/improve-code-quality/SKILL.md",
-      "digest": "sha256:75f3be266fd3b9cdb0cf4c42b3505fe49eb56a6c1b991944da15d4f365bd7e89"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/improve-code-quality/SKILL.md",
+      "digest": "sha256:75d8a55cc3e948b3e9ed3c37397a57bc4c547ccdfbee9cd6efc6b26acb02760e"
     },
     {
       "name": "improve-retention",
       "type": "skill-md",
       "description": "Load before you find out why users quit or churn, fix onboarding or a first session, or make a key step easier, even with all the facts given. Use for \"people sign up but don't stick around\" or \"they ignore our notifications\". Streaks, rewards, engagement loops: hooked-ux.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/improve-retention/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/improve-retention/SKILL.md",
       "digest": "sha256:43c1eb55cf06953a2780166c1928d6324ff57ce30d7746e516bf779dddfe196b"
     },
     {
       "name": "improve-website",
       "type": "skill-md",
       "description": "Load before you find out why a live website underperforms or loads slowly, fix its message, layout, text or speed, or rank the fixes, even with all the facts given. Use for \"visitors leave\" or \"nobody understands what we do\". Clear page but weak offer or lead capture: grow-website.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/improve-website/SKILL.md",
-      "digest": "sha256:8e6f72a26741722be53e4785b88f44927d03223f198da00f37a802d13c5ed6c9"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/improve-website/SKILL.md",
+      "digest": "sha256:1d7ce419b92406708508547de5cc8c15ee233087d70de8e53fa6f2baf331d76f"
     },
     {
       "name": "influence-psychology",
       "type": "skill-md",
       "description": "Load before you make copy, a page or a product flow more persuasive, add testimonials, trust signals or urgency, or judge if a sales tactic is fair, even with all the facts given. Use for \"why don't users convert\" or \"get more people to say yes\". For a deal or a raise: negotiation.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/influence-psychology/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/influence-psychology/SKILL.md",
       "digest": "sha256:917fc7b14b2ab0dcf9286801b74f9ea56c556c7f5cd9702aea56a57f06add193"
     },
     {
       "name": "inspired-product",
       "type": "skill-md",
       "description": "Load before you judge a product idea, plan a roadmap, staff product teams or write a product vision, even when the user supplies all the facts. Use for \"our roadmap is just a feature list\" or \"should we build this\". For a weekly customer research habit, see continuous-discovery.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/inspired-product/SKILL.md",
-      "digest": "sha256:8b4b9b1460b1458df1b4094b6fce6533f38082d2f383138a0281f23f7588f89b"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/inspired-product/SKILL.md",
+      "digest": "sha256:5789ebab2456a5afef37a260a9f61534631d9bd44519dab9fa45a2a91644d4dc"
     },
     {
       "name": "ios-hig-design",
       "type": "skill-md",
       "description": "Load before you design or review a native iPhone or iPad screen, choose tabs, sheets or navigation, or plan widgets, icons, permission prompts or accessibility, even with all the facts given. Use for \"make my app feel native\" or \"review my SwiftUI screen\". For web: refactoring-ui.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/ios-hig-design/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/ios-hig-design/SKILL.md",
       "digest": "sha256:6774674217cd6a98ff7ce6c6637afe1c9941a7432645e87739d2b256da480497"
     },
     {
       "name": "jobs-to-be-done",
       "type": "skill-md",
       "description": "Load before you explain why customers buy, switch or leave, work out what they use instead, or decide which need a product or feature serves, even with all the facts given. Use for \"why do people churn\" or \"why did they pick a competitor\". Wording interview questions: mom-test.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/jobs-to-be-done/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/jobs-to-be-done/SKILL.md",
       "digest": "sha256:90ec9eea0b664df7779314444ba0d5a3a7bb1b5d58ca05cbcdbfa23e7b989d51"
     },
     {
       "name": "lean-analytics",
       "type": "skill-md",
       "description": "Load before you pick a startup's key metric, set its target, judge if a number is good, or review a dashboard, even with all the numbers given. Use for \"which KPIs should we track\", \"is our churn good\", \"do we have product-market fit\". To fix weak retention: improve-retention.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/lean-analytics/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/lean-analytics/SKILL.md",
       "digest": "sha256:03b953f92d765842cb6f8334a5a7b2fb631afc9a13ac024ab97c05942a6add60"
     },
     {
       "name": "lean-startup",
       "type": "skill-md",
       "description": "Load before you scope a first version, test a business idea cheaply, judge if early growth is real, or decide whether to change direction, even with all facts given. Use for \"what should the MVP include\", \"is this traction real\", \"should we pivot\". 5-day prototype test: design-sprint.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/lean-startup/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/lean-startup/SKILL.md",
       "digest": "sha256:0968630fce40535a99ddb6e64c02f30f417525ec404c579aeb8ee7acb25450e5"
     },
     {
       "name": "lean-ux",
       "type": "skill-md",
       "description": "Load before you settle a design debate, turn a design idea into a quick test, run a group sketching session, or fit user research into sprints, even with all the facts given. Use for \"we keep arguing about designs\", \"nobody reads our specs\". Business idea or MVP: lean-startup.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/lean-ux/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/lean-ux/SKILL.md",
       "digest": "sha256:045cb0e16d9b201ef25193084f77a2ded2c1f79e253b3a4fe2c73f3b1c26e53d"
     },
     {
       "name": "made-to-stick",
       "type": "skill-md",
       "description": "Load before you write or review a pitch, talk, tagline or announcement, explain an idea to non-experts, or make a dull message memorable, even with all the facts given. Use for \"nobody remembers our pitch\", \"my presentation is boring\". Overall website message: storybrand-messaging.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/made-to-stick/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/made-to-stick/SKILL.md",
       "digest": "sha256:2b45603a4cc568f7a5c0772712bb6ac2203e5b25c9573c4032a1acc454aa9a2a"
     },
     {
       "name": "microinteractions",
       "type": "skill-md",
       "description": "Load before you design a button, toggle or loading state, show errors as people type, add undo, vibration or pull-to-refresh, or review how a control responds, even just one. Use for \"the interface feels dead\", \"what to show while it loads\". Static visual polish: refactoring-ui.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/microinteractions/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/microinteractions/SKILL.md",
       "digest": "sha256:be7976e99929e404f19b419e8c0920a526f91681b707a5bcfaf283cfc9bb2d99"
     },
     {
       "name": "mom-test",
       "type": "skill-md",
       "description": "Load before you write or review customer interview questions, tell real interest from politeness, or find people to ask, even with full notes. Use for \"validate my idea\", \"are these questions leading\", \"they said they'd buy but didn't\". Why people buy or leave: jobs-to-be-done.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/mom-test/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/mom-test/SKILL.md",
       "digest": "sha256:f28747163cac8f47fc9455abafdf5f1edd28ac6152b5516f66f67129870af5b2"
     },
     {
       "name": "monetizing-innovation",
       "type": "skill-md",
       "description": "Load before you set or review a price, sort features into plans, choose freemium or a free trial, or test what customers will pay, even with all facts given. Use for \"how much should we charge\", \"should we raise prices\". Guarantees, bonuses, offer wording: hundred-million-offers.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/monetizing-innovation/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/monetizing-innovation/SKILL.md",
       "digest": "sha256:85353d2b7ed8f30d50831468d2233d0433dae3b9a63dc8fa1061c25c3bea590a"
     },
     {
       "name": "negotiation",
       "type": "skill-md",
       "description": "Load before you ask for a raise, answer a job offer, negotiate a vendor or contract price, settle a pricing dispute, or plan a difficult conversation, even with all the facts given. Use for \"how do I ask for a raise\", \"they won't budge\". Persuasive copy: influence-psychology.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/negotiation/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/negotiation/SKILL.md",
       "digest": "sha256:b26e1132e948151c1268907b434480d48c19326780c1f717b1eda165a0ba9668"
     },
     {
       "name": "obviously-awesome",
       "type": "skill-md",
       "description": "Load before you decide what a product is, who it is for or what to compare it with, pick its market category, or review its positioning, even with all the facts given. Use for \"people don't understand what we do\", \"how are we different\". Writing website copy: storybrand-messaging.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/obviously-awesome/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/obviously-awesome/SKILL.md",
       "digest": "sha256:ca9c64caad9466a7df162697dfcd39546d165d3adb437ce8aefe8d7bf4bce8b4"
     },
     {
       "name": "one-page-marketing",
       "type": "skill-md",
       "description": "Load before you write or review a small business marketing plan, pick a target customer, choose channels or fix follow-up and referrals, even when given all the facts. Use for \"we need a marketing plan\" or \"leads go cold\". For one page that doesn't convert: cro-methodology.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/one-page-marketing/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/one-page-marketing/SKILL.md",
       "digest": "sha256:0447eaa3308b19f36e2659d771952fe5509938f42c89b2af865f298cec5bd34d"
     },
     {
       "name": "pragmatic-programmer",
       "type": "skill-md",
       "description": "Load before you estimate a software project, choose what to build first, judge whether a vendor or database choice locks you in, or review a technical plan, even when given all the facts. Use for \"how long will this take\" or \"are we locked in\". For code readability, see clean-code.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/pragmatic-programmer/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/pragmatic-programmer/SKILL.md",
       "digest": "sha256:ee864b6cd37a6dd365efd634946b4d1d3aae2611644e3c2d0a53cefb7a0e6f03"
     },
     {
       "name": "predictable-revenue",
       "type": "skill-md",
       "description": "Load before you build or review an outbound B2B sales team, split prospecting from closing, write cold emails, or work out how many reps and leads you need, even when given all the facts. Use for \"fill my pipeline\" or \"set up an SDR team\". For persuasion, see influence-psychology.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/predictable-revenue/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/predictable-revenue/SKILL.md",
       "digest": "sha256:36bc84cb91dd9ee1b5972e23a4aa99fc612963a995c6fd8ec635d704a41c18fe"
     },
     {
       "name": "refactoring-patterns",
       "type": "skill-md",
       "description": "Load before you restructure, merge or split working code, or approve somebody's cleanup, even when the user pastes all of it. Use for \"refactor this\", \"remove this duplication\" or \"is this tidy-up safe to merge\". Needs tests; if the code has none, see working-with-legacy-code.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/refactoring-patterns/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/refactoring-patterns/SKILL.md",
       "digest": "sha256:2c373f51f3878615aa9d2fad58327e6f25d16074406f490fc99350c19826b993"
     },
     {
       "name": "refactoring-ui",
       "type": "skill-md",
       "description": "Load before you restyle, build or review a web screen, fix its layout, spacing, contrast or clutter, choose or repair its colors, or add dark mode, even with all the facts given. Use for \"make this look better\", \"my UI looks off\" or \"tidy this dashboard\". People get lost: ux-heuristics.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/refactoring-ui/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/refactoring-ui/SKILL.md",
       "digest": "sha256:9a30f0e3ca4db7b7a50e4f0a8f9bf0eea4a30703cb97bafead9ca0012dee5af5"
     },
     {
       "name": "release-it",
       "type": "skill-md",
       "description": "Load before you set timeouts, retries, health checks or alerts, plan a deploy or migration without downtime, restart a crashed system, or prevent or review outages, even with all facts given. Use for \"one slow API took down our app\" or \"it crashes under load\". Sizing: system-design.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/release-it/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/release-it/SKILL.md",
       "digest": "sha256:11ccb8a7ef35d1fe1fb36d974ad424eb339ad6c0c41bb71bd8f51819c1f7d65a"
     },
     {
       "name": "remove-technical-debt",
       "type": "skill-md",
       "description": "Load before you pay down technical debt in a big old codebase, judge a rewrite, switch from an old system to new code, or test code the team fears, even with all the facts given. Use for \"every change breaks something\" or \"should we rewrite it\". Young AI prototype: improve-code-quality.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/remove-technical-debt/SKILL.md",
-      "digest": "sha256:9efb639f39e8ba6105a31731403634f062320f364e7dfb6680c2e6a53d640025"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/remove-technical-debt/SKILL.md",
+      "digest": "sha256:825543274dde5f025f89aeecea0a71389ab47b9c47232e8aef795ad5f9e028d1"
     },
     {
       "name": "scorecard-marketing",
       "type": "skill-md",
       "description": "Load before you plan, write or review a quiz, assessment or calculator that wins leads, score its answers or word its result page, even when given all the facts. Use for \"build a quiz for my website\" or \"nobody downloads our PDF\". To fix a normal landing page, see cro-methodology.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/scorecard-marketing/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/scorecard-marketing/SKILL.md",
       "digest": "sha256:70c7f3ed7ccb2cbf1eed408bceaa5fafae056144dfb35d28f535cd9b7f075567"
     },
     {
       "name": "software-design-philosophy",
       "type": "skill-md",
       "description": "Load before you design or review a module, class or API, split or merge classes, or judge if an abstraction or layer is worth it, even when given all the facts. Use for \"this API is too complex\", \"over-engineered\" or \"too many small classes\". Line-level readability: clean-code.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/software-design-philosophy/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/software-design-philosophy/SKILL.md",
       "digest": "sha256:36e78bdfbda911141ecf8009f5d55a4ebb617d8f5d90a0b1a26dd39f8f8fd0fd"
     },
     {
       "name": "steve-jobs-design-review",
       "type": "skill-md",
       "description": "Load before you judge whether a product, design or roadmap is good enough, give a blunt design review or choose which features to cut, even when given all the facts. Use for \"is this good enough to ship?\" or \"what would Steve Jobs do?\". To list usability problems: ux-heuristics.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/steve-jobs-design-review/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/steve-jobs-design-review/SKILL.md",
       "digest": "sha256:6e732124a505e87bbb666c894e1b1486693cbd95fd9d5cf458b647ac99abffb0"
     },
     {
       "name": "storybrand-messaging",
       "type": "skill-md",
       "description": "Load before you write or review website copy, a one-liner, an elevator pitch or welcome emails, even when the user supplies all the facts. Use for \"people don't understand what we do\", \"rewrite my homepage\" or \"our copy is all about us\". To pick a market category: obviously-awesome.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/storybrand-messaging/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/storybrand-messaging/SKILL.md",
       "digest": "sha256:c770aae71b0e42274178ad8d90211b6e6b4521f94f2bffc2fec38eea617ad309"
     },
     {
       "name": "system-design",
       "type": "skill-md",
       "description": "Load before you plan servers, databases, caches or queues, size them for growth, or review a system design, even when the user supplies all the facts. Use for \"will this scale\", \"how many servers do we need\" or \"system design interview\". Database choice or data races: ddia-systems.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/system-design/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/system-design/SKILL.md",
       "digest": "sha256:0c146b0540bcad6ca719d55c39c96916e88349972d545101850f99d00559edcb"
     },
     {
       "name": "team-topologies",
       "type": "skill-md",
       "description": "Load before you split engineering teams, decide who owns a service, set up a platform team or review a reorg, even when the user supplies all the facts. Use for \"every feature waits on another team\" or \"a team owns too much\". To split a domain model in code: domain-driven-design.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/team-topologies/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/team-topologies/SKILL.md",
       "digest": "sha256:396715cd5dbcc7f7146cb787d22bbcfef5d3fe59c77c2575395e333d5bd32476"
     },
     {
       "name": "technical-documentation",
       "type": "skill-md",
       "description": "Load before you write, fix or review developer docs: a README, how-to, tutorial, API reference, changelog or migration guide, even when the user supplies all the facts. Use for \"write a README\", \"rewrite this page\" or \"our docs are confusing\". Marketing copy: storybrand-messaging.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/technical-documentation/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/technical-documentation/SKILL.md",
       "digest": "sha256:d1e14707e17344d8e538be00c9525755bed7aaabbe68d84555d459eb407b116a"
     },
     {
       "name": "top-design",
       "type": "skill-md",
       "description": "Load before you design, fix or review a showpiece website or portfolio, add or speed up scroll animation or 3D, or judge if a striking site works, even with all the facts given. Use for \"make it look like an Awwwards site\" or \"it needs a wow factor\". Everyday product UI: refactoring-ui.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/top-design/SKILL.md",
-      "digest": "sha256:c7e323a55315902b661a368b3fa5fe5de5753edebb54e67e83fb33eec76e2b62"
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/top-design/SKILL.md",
+      "digest": "sha256:0e8bf65c089014ddc04d50910399fdda0fd9e6043c6f9675b474e91ef160ea93"
     },
     {
       "name": "traction-eos",
       "type": "skill-md",
       "description": "Load before you set quarterly company goals, run a weekly leadership meeting, decide who owns what or build a scorecard, even when the user supplies all the facts. Use for \"our business is chaotic\" or \"the same problems keep coming back\". To manage one team: high-output-management.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/traction-eos/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/traction-eos/SKILL.md",
       "digest": "sha256:e732fb1732b80e32c47fc072fe183d65208809db7b4c079d62aef9ef1f4d208f"
     },
     {
       "name": "ux-heuristics",
       "type": "skill-md",
       "description": "Load before you audit an interface for usability, rank its problems, fix confusing navigation or forms, or check if a flow tricks people, even when the user supplies all the facts. Use for \"is this easy to use?\" or \"users get lost\". One confusing control: design-everyday-things.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/ux-heuristics/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/ux-heuristics/SKILL.md",
       "digest": "sha256:dc4cda880b1a38f68ec3e5cddc04c87edeac4aa284b6640d8fb3c7e1fd3a2418"
     },
     {
       "name": "web-typography",
       "type": "skill-md",
       "description": "Load before you choose or pair website fonts, set text size and line height, fix slow or flashing fonts, or judge if text is readable, even when the user supplies all the facts. Use for \"which font should I use\" or \"text is too small on mobile\". Look of the whole UI: refactoring-ui.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/web-typography/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/web-typography/SKILL.md",
       "digest": "sha256:1d434782b957667536b274f2ba190271ebad6f003d8c1ab8c1b9fbea4f75a7e2"
     },
     {
       "name": "working-with-legacy-code",
       "type": "skill-md",
       "description": "Load before you change or fix code that has no tests, add tests to a tangled class, or review such a change, even when the user supplies all the facts. Use for \"legacy code\", \"afraid to touch this\" or \"how do I test this class\". Restructuring tested code: refactoring-patterns.",
-      "url": "https://raw.githubusercontent.com/wondelai/skills/36ce075918eaf104dcce248e13b3ded39b3badba/working-with-legacy-code/SKILL.md",
+      "url": "https://raw.githubusercontent.com/wondelai/skills/704fad7c5fa229702651a05fd30d6bb254a23f92/working-with-legacy-code/SKILL.md",
       "digest": "sha256:fce89d47db1700e59bd9898c0fd3388db8c7c871a0d36da530c037cd9604ab51"
     }
   ]
