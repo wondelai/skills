@@ -4,7 +4,7 @@ description: 'Load before you plan steady sales and marketing for a business wit
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.1"
+  version: "1.3.0"
 ---
 
 # Grow a Business
@@ -252,3 +252,17 @@ Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`,
 
 - When growth stalls because the fundamentals underneath it are broken — retention, churn, operational drag — continue with the `improve-business` skill.
 - When the product itself must carry the growth loops — in-app referrals, network features, instrumentation — continue with the `grow-app` skill.
+
+## Further Reading
+
+The books behind the phases:
+
+- [*"The 1-Page Marketing Plan"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013) by Allan Dib (phase 1)
+- [*"$100M Offers"*](https://www.amazon.com/100M-Offers-People-Stupid-Saying/dp/1737475731) by Alex Hormozi (phase 2)
+- [*"Predictable Revenue"*](https://www.amazon.com/Predictable-Revenue-Business-Practices-Salesforce-com/dp/0984380213) by Aaron Ross & Marylou Tyler (phase 3)
+- [*"Contagious: Why Things Catch On"*](https://www.amazon.com/Contagious-Things-Catch-Jonah-Berger/dp/1451686579) by Jonah Berger (phase 4)
+- [*"Influence: The Psychology of Persuasion"*](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650) by Robert B. Cialdini (phase 5)
+- [*"Crossing the Chasm"*](https://www.amazon.com/Crossing-Chasm-3rd-Disruptive-Mainstream/dp/0062292986) by Geoffrey A. Moore (phase 6)
+- [*"The Cold Start Problem"*](https://www.amazon.com/Cold-Start-Problem-Andrew-Chen/dp/0062969749) by Andrew Chen (phase 7)
+- [*"Lean Analytics"*](https://www.amazon.com/Lean-Analytics-Better-Startup-Faster/dp/1449335675) by Alistair Croll & Benjamin Yoskovitz (phase 8)
+- [*"Never Split the Difference"*](https://www.amazon.com/Never-Split-Difference-Negotiating-Depended/dp/0062407805) by Chris Voss with Tahl Raz (phase 9)

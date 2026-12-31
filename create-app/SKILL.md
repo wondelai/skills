@@ -4,7 +4,7 @@ description: 'Load before you start a new app, test demand for it, choose its fi
 license: MIT
 metadata:
   author: wondelai
-  version: "1.2.1"
+  version: "1.3.0"
 ---
 
 # Create an App
@@ -263,3 +263,19 @@ Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`,
 - When the first version is in users' hands, continue with the `improve-app` skill if it works but feels rough, or the `grow-app` skill if people sign up and do not come back.
 - When the idea underneath the app turns out to be unvalidated, or is really a commercial-model question, continue with the `create-business` skill.
 - When the app grows past its first architecture and the structure itself becomes the hard problem, continue with the `design-code-architecture` skill.
+
+## Further Reading
+
+*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*
+
+The books behind the phases:
+
+- [*"The Lean Startup"*](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898?tag=wondelai00-20) by Eric Ries (phase 1)
+- [*"Sprint"*](https://www.amazon.com/Sprint-Solve-Problems-Test-Ideas/dp/150112174X?tag=wondelai00-20) by Jake Knapp, John Zeratsky, Braden Kowitz (phase 2)
+- [*"Clean Architecture"*](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164?tag=wondelai00-20) by Robert C. Martin (phase 3)
+- [*"Domain-Driven Design"*](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215?tag=wondelai00-20) by Eric Evans (phase 4)
+- [*"Clean Code"*](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882?tag=wondelai00-20) by Robert C. Martin (phase 5)
+- [*"The Pragmatic Programmer"*](https://www.amazon.com/Pragmatic-Programmer-journey-mastery-Anniversary/dp/0135957052?tag=wondelai00-20) by Andrew Hunt and David Thomas (phase 6)
+- [*"System Design Interview"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF?tag=wondelai00-20) by Alex Xu (phase 7)
+- [*"Getting Real"*](https://www.amazon.com/Getting-Real-Smarter-Successful-Application/dp/0578012812?tag=wondelai00-20) by Jason Fried & David Heinemeier Hansson (phase 9)
+- [*"A Philosophy of Software Design"*](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X?tag=wondelai00-20) by John Ousterhout (phase 10)
