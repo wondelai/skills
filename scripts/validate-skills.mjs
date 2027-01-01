@@ -46,7 +46,7 @@ for (const [slug, text] of skills) {
 
   check(versionOf(text), `${slug}: no metadata.version in the form "1.2.3"`);
 
-  for (const [, file] of text.matchAll(/\]\((references\/[^)#\s]+)/g)) {
+  for (const [, file] of text.matchAll(/\]\((?:\.\/)?(references\/[^)#\s]+)/g)) {
     check(existsSync(join(root, slug, file)), `${slug}: links to ${file}, which does not exist`);
   }
 
