@@ -57,8 +57,11 @@ check(versions.size === 1, `.claude-plugin/marketplace.json mixes versions: ${[.
 // The journeys share operating rules 1-7 word for word, apart from the name of their own tracker.
 const rules = new Map();
 for (const [slug, text] of skills) {
-  const section = text.split(/^## Operating Rules$/m)[1]?.split(/^## /m)[0];
-  if (section) rules.set(slug, section.match(/^[1-7]\. .+$/gm)?.join('\n').replaceAll(`docs/${slug.toUpperCase()}-PLAN.md`, '<tracker>'));
+  if (!/^## (?:Journey Map|Operating Rules)$/m.test(text)) continue;
+  const section = text.split(/^## Operating Rules$/m)[1]?.split(/^## /m)[0] ?? '';
+  const shared = section.match(/^[1-7]\. .+$/gm) ?? [];
+  check(shared.length === 7, `${slug}: a journey needs operating rules 1 to 7`);
+  rules.set(slug, shared.join('\n').replaceAll(`docs/${slug.toUpperCase()}-PLAN.md`, '<tracker>'));
 }
 const wordings = Object.groupBy(rules.keys(), (slug) => rules.get(slug));
 const [, ...outliers] = Object.values(wordings).sort((a, b) => b.length - a.length);
