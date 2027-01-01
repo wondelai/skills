@@ -16,7 +16,7 @@ import { join, resolve } from 'node:path';
 const MAX_DESCRIPTION = 290; // Claude Code cuts the description at about 300 characters
 const root = resolve(import.meta.dirname, '..');
 const read = (path) => readFileSync(join(root, path), 'utf8').replaceAll('\r\n', '\n');
-const git = (...args) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8' });
+const git = (...args) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8' }).replaceAll('\r\n', '\n');
 const DISCLOSURE =
   '*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*';
 
