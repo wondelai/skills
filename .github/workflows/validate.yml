@@ -34,8 +34,8 @@ jobs:
 
       - name: Rules from CLAUDE.md
         env:
-          BASE: ${{ github.base_ref && format('origin/{0}', github.base_ref) }}
-        run: node scripts/validate-skills.mjs ${BASE:+--base "$BASE"}
+          BASE: ${{ github.base_ref && format('origin/{0}', github.base_ref) || github.event.before }}
+        run: node scripts/validate-skills.mjs --base "$BASE"
 
       - name: Generated copies are current
         run: |

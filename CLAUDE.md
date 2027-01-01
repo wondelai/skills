@@ -120,7 +120,7 @@ The versions in `.claude-plugin/marketplace.json` (top-level `metadata.version` 
 
 ## Testing
 
-**Validation.** `.github/workflows/validate.yml` runs on every pull request and every push to `main`, and needs no model: the front matter parses (`scripts/build-agent-skills-index.mjs`), the rules above hold (`scripts/validate-skills.mjs`: description length and sibling route, version bump, links to `references/`, collections, the shared operating rules, the affiliate disclosure), and `scripts/sync-ide-skills.sh` changes nothing. Run it locally after a commit with `node scripts/validate-skills.mjs --base origin/main`.
+**Validation.** `.github/workflows/validate.yml` runs on every pull request and every push to `main`, and needs no model: the front matter parses (`scripts/build-agent-skills-index.mjs`), the rules above hold (`scripts/validate-skills.mjs`: description length and sibling route, version bump, links to `references/`, collections, the shared operating rules, the affiliate disclosure), and `scripts/sync-ide-skills.sh` changes nothing. To check only the rules locally, commit and run `node scripts/validate-skills.mjs --base origin/main`.
 
 **Evals.** `evals/` holds two `claude plugin eval` suites, `routing/` (does the right skill load) and `tasks/` (does the reply meet the requirements, with and without the skills), and one comparison, `compare/` (how much better are the answers to four long requests per skill, scored blind by three models). Run `routing/` after any change to a description, and `compare/` for a skill whose method you rewrite. Commands and costs are in [evals/README.md](evals/README.md).
 

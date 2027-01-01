@@ -25,10 +25,17 @@ const check = (ok, message) => {
 
 const slugs = readdirSync(root).filter((dir) => existsSync(join(root, dir, 'SKILL.md')));
 const skills = new Map(slugs.map((slug) => [slug, read(`${slug}/SKILL.md`)]));
-const versionOf = (text) => text.match(/^ {2}version: "(\d+\.\d+\.\d+)"$/m)?.[1];
+const frontMatter = (text) => text.split(/^---$/m)[1] ?? '';
+const versionOf = (text) => frontMatter(text).match(/^metadata:\n(?: {2}.+\n)*? {2}version: "(\d+\.\d+\.\d+)"$/m)?.[1];
+const descriptionOf = (text) => {
+  const raw = frontMatter(text).match(/^description: (.*)$/m)?.[1] ?? '';
+  if (raw.startsWith("'")) return raw.slice(1, -1).replaceAll("''", "'");
+  if (raw.startsWith('"')) return raw.slice(1, -1).replaceAll('\\"', '"');
+  return raw;
+};
 
 for (const [slug, text] of skills) {
-  const description = (text.match(/^description: (.*)$/m)?.[1] ?? '').replace(/^(['"])(.*)\1$/, '$2').replaceAll("''", "'");
+  const description = descriptionOf(text);
   check(description.length <= MAX_DESCRIPTION, `${slug}: the description has ${description.length} characters, the limit is ${MAX_DESCRIPTION}`);
 
   // The description ends by routing the neighbouring job: "Scoring a whole interface: ux-heuristics."
@@ -59,7 +66,8 @@ const rules = new Map();
 for (const [slug, text] of skills) {
   if (!/^## (?:Journey Map|Operating Rules)$/m.test(text)) continue;
   const section = text.split(/^## Operating Rules$/m)[1]?.split(/^## /m)[0] ?? '';
-  const shared = section.match(/^[1-7]\. .+$/gm) ?? [];
+  // A rule runs on through its continuation lines, up to the next number.
+  const shared = section.match(/^[1-7]\. .+(?:\n+ .+|\n(?!\d+\. ).+)*/gm) ?? [];
   check(shared.length === 7, `${slug}: a journey needs operating rules 1 to 7`);
   rules.set(slug, shared.join('\n').replaceAll(`docs/${slug.toUpperCase()}-PLAN.md`, '<tracker>'));
 }
@@ -72,14 +80,15 @@ if (base) {
   const since = git('merge-base', base, 'HEAD').trim();
   const before = new Set(git('ls-tree', '-r', '--name-only', since).split('\n'));
   const changed = new Set(
-    git('diff', '--name-only', since, 'HEAD')
+    git('diff', '--name-only', '--no-renames', since, 'HEAD')
       .split('\n')
       .flatMap((path) => path.match(/^([^/]+)\/(?:SKILL\.md|references\/.+)$/)?.[1] ?? []),
   );
   for (const slug of changed) {
     if (!skills.has(slug) || !before.has(`${slug}/SKILL.md`)) continue;
-    const old = versionOf(git('show', `${since}:${slug}/SKILL.md`));
-    check(old !== versionOf(skills.get(slug)), `${slug}: changed, but its version is still ${old}`);
+    const old = versionOf(git('show', `${since}:${slug}/SKILL.md`)) ?? '0.0.0';
+    const now = versionOf(skills.get(slug)) ?? '0.0.0';
+    check(now.localeCompare(old, 'en', { numeric: true }) > 0, `${slug}: changed, but its version went from ${old} to ${now}`);
   }
 }
 
