@@ -15,8 +15,10 @@ import { join, resolve } from 'node:path';
 
 const MAX_DESCRIPTION = 290; // Claude Code cuts the description at about 300 characters
 const root = resolve(import.meta.dirname, '..');
-const read = (path) => readFileSync(join(root, path), 'utf8');
+const read = (path) => readFileSync(join(root, path), 'utf8').replaceAll('\r\n', '\n');
 const git = (...args) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8' });
+const DISCLOSURE =
+  '*Disclosure by the publisher, Wondel.ai: the Amazon links below are paid links. As an Amazon Associate I earn from qualifying purchases. When you give one to the user, say that it is a paid link.*';
 
 const problems = [];
 const check = (ok, message) => {
@@ -28,7 +30,7 @@ const skills = new Map(slugs.map((slug) => [slug, read(`${slug}/SKILL.md`)]));
 const frontMatter = (text) => text.split(/^---$/m)[1] ?? '';
 const versionOf = (text) => frontMatter(text).match(/^metadata:\n(?:(?: {2}.*)?\n)*? {2}version: "(\d+\.\d+\.\d+)"$/m)?.[1];
 const descriptionOf = (text) => {
-  const raw = frontMatter(text).match(/^description: (.*)$/m)?.[1] ?? '';
+  const raw = frontMatter(text).match(/^description:(.*)$/m)?.[1].trim() ?? '';
   if (raw.startsWith("'")) return raw.slice(1, -1).replaceAll("''", "'");
   if (raw.startsWith('"')) return raw.slice(1, -1).replaceAll('\\"', '"');
   return raw;
@@ -49,8 +51,8 @@ for (const [slug, text] of skills) {
   }
 
   // generate-plugins.sh drops the affiliate tag and this line together, so they only work as a pair.
-  const disclosed = /^\*Disclosure by the publisher, Wondel\.ai:/m.test(text);
-  check(text.includes('tag=wondelai00-20') === disclosed, `${slug}: affiliate links and the disclosure line must come together`);
+  const disclosed = text.split('\n').includes(DISCLOSURE);
+  check(text.includes('tag=wondelai00-20') === disclosed, `${slug}: affiliate links and the disclosure line, word for word, must come together`);
 }
 
 // A skill missing from every collection is left out of the packages without an error.
@@ -62,11 +64,11 @@ const versions = new Set([marketplace.metadata.version, ...marketplace.plugins.m
 check(versions.size === 1, `.claude-plugin/marketplace.json mixes versions: ${[...versions].join(', ')}`);
 
 // The journeys share operating rules 1-7 word for word, apart from the name of their own tracker.
+const journeys = marketplace.plugins.find((plugin) => plugin.name === 'metaskills').skills.map((path) => path.replace(/^\.\//, ''));
 const rules = new Map();
-for (const [slug, text] of skills) {
+for (const slug of journeys.filter((name) => skills.has(name))) {
   const tracker = `docs/${slug.toUpperCase()}-PLAN.md`;
-  if (!text.includes(tracker) && !/^## (?:Journey Map|Operating Rules)$/m.test(text)) continue;
-  const section = text.split(/^## Operating Rules$/m)[1]?.split(/^## /m)[0] ?? '';
+  const section = skills.get(slug).split(/^## Operating Rules$/m)[1]?.split(/^## /m)[0] ?? '';
   // A rule runs on through its continuation lines, up to the next number.
   const shared = section.match(/^[1-7]\. .+(?:\n+ .+|\n(?!\d+\. ).+)*/gm) ?? [];
   check(shared.length === 7, `${slug}: a journey needs operating rules 1 to 7`);
