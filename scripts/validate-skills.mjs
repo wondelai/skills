@@ -64,9 +64,10 @@ const versions = new Set([marketplace.metadata.version, ...marketplace.plugins.m
 check(versions.size === 1, `.claude-plugin/marketplace.json mixes versions: ${[...versions].join(', ')}`);
 
 // The journeys share operating rules 1-7 word for word, apart from the name of their own tracker.
-const journeys = marketplace.plugins.find((plugin) => plugin.name === 'metaskills').skills.map((path) => path.replace(/^\.\//, ''));
+// The metaskills collection holds the journeys, and hillclimb, which is a single loop without phases.
+const metaskills = marketplace.plugins.find((plugin) => plugin.name === 'metaskills').skills.map((path) => path.replace(/^\.\//, ''));
 const rules = new Map();
-for (const slug of journeys.filter((name) => skills.has(name))) {
+for (const slug of metaskills.filter((name) => name !== 'hillclimb' && skills.has(name))) {
   const tracker = `docs/${slug.toUpperCase()}-PLAN.md`;
   const section = skills.get(slug).split(/^## Operating Rules$/m)[1]?.split(/^## /m)[0] ?? '';
   // A rule runs on through its continuation lines, up to the next number.
