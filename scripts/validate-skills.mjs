@@ -26,7 +26,7 @@ const check = (ok, message) => {
 const slugs = readdirSync(root).filter((dir) => existsSync(join(root, dir, 'SKILL.md')));
 const skills = new Map(slugs.map((slug) => [slug, read(`${slug}/SKILL.md`)]));
 const frontMatter = (text) => text.split(/^---$/m)[1] ?? '';
-const versionOf = (text) => frontMatter(text).match(/^metadata:\n(?: {2}.+\n)*? {2}version: "(\d+\.\d+\.\d+)"$/m)?.[1];
+const versionOf = (text) => frontMatter(text).match(/^metadata:\n(?:(?: {2}.*)?\n)*? {2}version: "(\d+\.\d+\.\d+)"$/m)?.[1];
 const descriptionOf = (text) => {
   const raw = frontMatter(text).match(/^description: (.*)$/m)?.[1] ?? '';
   if (raw.startsWith("'")) return raw.slice(1, -1).replaceAll("''", "'");
@@ -64,12 +64,13 @@ check(versions.size === 1, `.claude-plugin/marketplace.json mixes versions: ${[.
 // The journeys share operating rules 1-7 word for word, apart from the name of their own tracker.
 const rules = new Map();
 for (const [slug, text] of skills) {
-  if (!/^## (?:Journey Map|Operating Rules)$/m.test(text)) continue;
+  const tracker = `docs/${slug.toUpperCase()}-PLAN.md`;
+  if (!text.includes(tracker) && !/^## (?:Journey Map|Operating Rules)$/m.test(text)) continue;
   const section = text.split(/^## Operating Rules$/m)[1]?.split(/^## /m)[0] ?? '';
   // A rule runs on through its continuation lines, up to the next number.
   const shared = section.match(/^[1-7]\. .+(?:\n+ .+|\n(?!\d+\. ).+)*/gm) ?? [];
   check(shared.length === 7, `${slug}: a journey needs operating rules 1 to 7`);
-  rules.set(slug, shared.join('\n').replaceAll(`docs/${slug.toUpperCase()}-PLAN.md`, '<tracker>'));
+  rules.set(slug, shared.join('\n').replaceAll(tracker, '<tracker>'));
 }
 const wordings = Object.groupBy(rules.keys(), (slug) => rules.get(slug));
 const [, ...outliers] = Object.values(wordings).sort((a, b) => b.length - a.length);
