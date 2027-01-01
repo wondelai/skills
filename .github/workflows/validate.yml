@@ -1,0 +1,47 @@
+name: Validate skills
+
+# Everything else here runs after a merge, when a broken front matter stops the public
+# index and a stale copy is already in the packages. This runs before it.
+# Read-only and without secrets, so it is safe on a pull request from a fork.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Front matter
+        run: node scripts/build-agent-skills-index.mjs HEAD --out "$RUNNER_TEMP/index.json"
+
+      - name: Rules from CLAUDE.md
+        env:
+          BASE: ${{ github.base_ref && format('origin/{0}', github.base_ref) || github.event.before }}
+        run: node scripts/validate-skills.mjs --base "$BASE"
+
+      - name: Generated copies are current
+        run: |
+          scripts/sync-ide-skills.sh
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short | head -50
+            echo "::error::Generated files are out of date. Run scripts/sync-ide-skills.sh and commit the result."
+            exit 1
+          fi
